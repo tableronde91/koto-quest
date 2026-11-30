@@ -37,6 +37,7 @@ model User {
   sessions          Session[]
   resetTokens       PasswordResetToken[]
   emailCodes        EmailCode[]
+  authTickets       AuthTicket[]
   preferences       UserPreferences?
   notificationPrefs NotificationPreferences?
   pushSubscriptions PushSubscription[]
@@ -88,6 +89,22 @@ model EmailCode {
   createdAt DateTime  @default(now())
 
   @@index([userId, createdAt])
+}
+
+/// Ticket à usage unique (2 minutes) de la connexion Google dans l'application mobile : le navigateur du téléphone
+/// ne peut pas recevoir de cookie pour l'appli, il lui rapporte donc un ticket qu'elle échange contre une session.
+model AuthTicket {
+  id        String    @id @default(uuid())
+  /// login : ouvrir une session ; link : relier Google au compte déjà connecté
+  kind      String
+  tokenHash String    @unique
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// Empreinte du secret gardé par l'appli (login) : sans lui, un ticket intercepté ne sert à rien
+  challenge String?
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
 }
 
 model PasswordResetToken {

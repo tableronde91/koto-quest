@@ -1,4 +1,5 @@
 import request from 'supertest';
+import { createHash } from 'crypto';
 import { Agent, Ctx, createTestApp, resetUsers, signUp } from './helpers';
 import { GoogleService, type GoogleProfile } from '../src/auth/google.service';
 import { config } from '../src/config';
@@ -250,6 +251,66 @@ describe('Session de l’application mobile (jeton Bearer)', () => {
       expect((await request(ctx.app.getHttpServer()).get('/api/auth/google/start?link=1').expect(302)).headers.location).toMatch(/google=failed/);
       await agent.delete('/api/auth/google').expect(204);
       expect((await agent.get('/api/me').expect(200)).body).toMatchObject({ googleLinked: false, emailVerified: true });
+    });
+
+    it('application mobile : le navigateur rapporte un ticket à usage unique, échangé contre un jeton avec le secret de l’appli', async () => {
+      const verifier = 'secret-garde-par-l-appli-0123456789';
+      const challenge = createHash('sha256').update(verifier).digest('hex');
+      const p = profile();
+      const browser = request.agent(ctx.app.getHttpServer());
+      const start = await browser.get(`/api/auth/google/start?app=${challenge}`).expect(302);
+      const state = new URL(start.headers.location).searchParams.get('state')!;
+      jest.spyOn(google, 'exchange').mockResolvedValueOnce(p);
+      const back = await browser.get(`/api/auth/google/callback?code=abc&state=${state}`).expect(302);
+      // Retour dans l'appli par son schéma d'adresse, sans cookie de session ni jeton dans l'adresse.
+      expect(back.headers.location).toMatch(/^kotoquest:\/\/auth\?ticket=[\w-]+$/);
+      expect(String(back.headers['set-cookie'] ?? '')).not.toMatch(/koto_session/);
+      const ticket = new URL(back.headers.location).searchParams.get('ticket')!;
+      const appClient = () => request(ctx.app.getHttpServer()).post('/api/auth/google/ticket').set('X-Koto-Client', 'mobile');
+      // Sans le bon secret, le ticket est refusé… et consommé : il ne peut plus servir.
+      await appClient().send({ ticket, verifier: 'un-autre-secret-0123456789abcdef' }).expect(401);
+      await appClient().send({ ticket, verifier }).expect(401);
+      // Nouveau passage : cette fois l'appli présente le bon secret.
+      const start2 = await browser.get(`/api/auth/google/start?app=${challenge}`).expect(302);
+      jest.spyOn(google, 'exchange').mockResolvedValueOnce(p);
+      const back2 = await browser.get(`/api/auth/google/callback?code=abc&state=${new URL(start2.headers.location).searchParams.get('state')}`).expect(302);
+      const ticket2 = new URL(back2.headers.location).searchParams.get('ticket')!;
+      const session = await appClient().send({ ticket: ticket2, verifier }).expect(200);
+      expect(session.body.token).toEqual(expect.any(String));
+      const me = await request(ctx.app.getHttpServer()).get('/api/me').set('Authorization', `Bearer ${session.body.token}`).expect(200);
+      expect(me.body).toMatchObject({ email: p.email, googleLinked: true, emailVerified: true });
+      await appClient().send({ ticket: ticket2, verifier }).expect(401);
+      // Un ticket périmé (plus de 2 minutes) est refusé ; une empreinte mal formée aussi, dès le départ.
+      const start3 = await browser.get(`/api/auth/google/start?app=${challenge}`).expect(302);
+      jest.spyOn(google, 'exchange').mockResolvedValueOnce(p);
+      const back3 = await browser.get(`/api/auth/google/callback?code=abc&state=${new URL(start3.headers.location).searchParams.get('state')}`).expect(302);
+      ctx.clock.advance(121_000);
+      await appClient().send({ ticket: new URL(back3.headers.location).searchParams.get('ticket'), verifier }).expect(401);
+      expect((await browser.get('/api/auth/google/start?app=pas-une-empreinte').expect(302)).headers.location).toBe('kotoquest://auth?google=failed');
+      // Les refus reviennent aussi dans l'appli, avec leur raison.
+      const start4 = await browser.get(`/api/auth/google/start?app=${challenge}`).expect(302);
+      jest.spyOn(google, 'exchange').mockResolvedValueOnce(profile({ emailVerified: false }));
+      expect((await browser.get(`/api/auth/google/callback?code=abc&state=${new URL(start4.headers.location).searchParams.get('state')}`).expect(302)).headers.location).toBe('kotoquest://auth?google=unverified');
+    });
+
+    it('application mobile : relie Google au compte connecté grâce à un ticket obtenu avec la session', async () => {
+      const http = request(ctx.app.getHttpServer());
+      const email = `mobile${Date.now()}@test.local`;
+      const reg = await http.post('/api/auth/register').set('X-Koto-Client', 'mobile').send({ email, password: 'motdepasse123', displayName: 'Mobile' }).expect(201);
+      const bearer = { Authorization: `Bearer ${reg.body.token}` };
+      await http.post('/api/auth/google/link-ticket').expect(401);
+      const { ticket } = (await http.post('/api/auth/google/link-ticket').set(bearer).expect(200)).body;
+      const challenge = 'a'.repeat(64);
+      const browser = request.agent(ctx.app.getHttpServer());
+      const start = await browser.get(`/api/auth/google/start?app=${challenge}&link=${ticket}`).expect(302);
+      expect(new URL(start.headers.location).hostname).toBe('accounts.google.com');
+      jest.spyOn(google, 'exchange').mockResolvedValueOnce(profile({ email }));
+      const back = await browser.get(`/api/auth/google/callback?code=abc&state=${new URL(start.headers.location).searchParams.get('state')}`).expect(302);
+      expect(back.headers.location).toBe('kotoquest://auth?google=linked');
+      expect((await http.get('/api/me').set(bearer).expect(200)).body).toMatchObject({ googleLinked: true, emailVerified: true });
+      // Le ticket de liaison ne sert qu'une fois, et un ticket inventé ne relie rien.
+      expect((await browser.get(`/api/auth/google/start?app=${challenge}&link=${ticket}`).expect(302)).headers.location).toBe('kotoquest://auth?google=failed');
+      expect((await browser.get(`/api/auth/google/start?app=${challenge}&link=ticket-invente-0123456789`).expect(302)).headers.location).toBe('kotoquest://auth?google=failed');
     });
 
     it('lit le jeton Google : destinataire, émetteur, péremption et nonce sont contrôlés', () => {

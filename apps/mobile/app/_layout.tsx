@@ -21,6 +21,8 @@ function Gate() {
   useEffect(() => {
     if (!ready) return;
     const first = segments[0];
+    // Retour de Google : l'écran « auth » rend lui-même la main à l'écran précédent.
+    if (first === 'auth') return;
     if (!me && first !== 'welcome') router.replace('/welcome');
     else if (me && !me.onboarded && first !== 'onboarding') router.replace('/onboarding');
     else if (me && me.onboarded && (first === 'welcome' || first === 'onboarding')) router.replace('/');

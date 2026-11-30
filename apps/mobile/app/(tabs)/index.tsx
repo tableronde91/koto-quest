@@ -6,6 +6,8 @@ import { C } from '../../src/theme';
 import { Button, Card, ErrorBox, H2, Loading, P, ProgressBar } from '../../src/ui';
 import { T, plural } from '../../src/i18n';
 import { useStudyLang, useDecor } from '../../src/study';
+import { useAuth } from '../../src/auth';
+import { VerifyEmailBanner } from '../../src/security';
 
 function greeting(lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de', name: string) {
   const h = new Date().getHours();
@@ -21,6 +23,7 @@ export default function Home() {
   const D = useDecor();
   const w = useStudyLang();
   const router = useRouter();
+  const { me } = useAuth();
   const { data: d, isLoading, error, refetch, isRefetching } = useDashboard();
   if (isLoading) return <Loading />;
   if (error || !d) return <View style={{ padding: 18, paddingTop: 60 }}><ErrorBox error={error} onRetry={refetch} /></View>;
@@ -37,6 +40,8 @@ export default function Home() {
             <Text style={{ fontWeight: '800', color: C.goldInk }}>🪙 {d.coins}</Text>
           </Pressable>
         </View>
+
+        {me && <VerifyEmailBanner me={me} />}
 
         {/* Action principale */}
         <View style={{ backgroundColor: C.ink, borderRadius: 24, padding: 20, gap: 12, overflow: 'hidden' }}>

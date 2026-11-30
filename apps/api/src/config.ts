@@ -41,6 +41,8 @@ export const config = {
   authRateLimit: Number(process.env.AUTH_RATE_LIMIT ?? 10),
 };
 
+/** Adresse de retour dans l'application mobile après un passage chez Google (schéma déclaré dans apps/mobile/app.json). */
+export const APP_RETURN_URL = 'kotoquest://auth';
 export const SESSION_COOKIE = 'koto_session';
 /** Cookie éphémère (10 min) qui protège l'aller-retour vers Google. */
 export const OAUTH_COOKIE = 'koto_oauth';

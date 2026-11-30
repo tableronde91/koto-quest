@@ -177,6 +177,8 @@ https://koto-quest.ananda-garapati.fr/api/auth/google/callback
 
 Le code secret ne doit figurer nulle part ailleurs que dans Render (ni dans le dépôt, ni dans un message). L'adresse de retour est calculée à partir de la première adresse de `WEB_ORIGIN` ; si tu en utilises une autre, renseigne `PUBLIC_URL`.
 
+L'application mobile utilise ces mêmes identifiants et la même adresse de redirection : rien à ajouter chez Google pour elle.
+
 Un compte existant n'est relié automatiquement à Google que si son adresse a déjà été vérifiée par code ; sinon le joueur se connecte avec son mot de passe et relie Google depuis son profil.
 
 ---

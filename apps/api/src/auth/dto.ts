@@ -28,6 +28,11 @@ export class EmailCodeDto {
   @ApiProperty() @IsString() @Matches(/^\s*\d{6}\s*$/, { message: 'Le code comporte 6 chiffres.' }) code: string;
 }
 
+export class GoogleTicketDto {
+  @ApiProperty() @IsString() @Length(20, 200) ticket: string;
+  @ApiProperty() @IsString() @Length(20, 200) verifier: string;
+}
+
 export class ResetPasswordDto {
   @ApiProperty() @IsString() @Length(10, 200) token: string;
   @ApiProperty() @IsString() @MinLength(8, { message: 'Le mot de passe doit contenir au moins 8 caractères.' }) @MaxLength(128) password: string;

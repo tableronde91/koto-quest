@@ -14,6 +14,7 @@
     "plugins": [
       "expo-router",
       "expo-secure-store",
+      "expo-web-browser",
       ["expo-notifications", { "color": "#C8323F" }]
     ],
     "experiments": { "typedRoutes": false }

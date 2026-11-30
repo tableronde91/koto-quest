@@ -169,6 +169,44 @@ export class AuthService {
     await this.prisma.user.update({ where: { id: userId }, data: { googleSub: g.sub, ...(proves ? { emailVerifiedAt: this.clock.now() } : {}) } });
   }
 
+  // ───────────────────────────── Tickets de l'application mobile ─────────────────────────────
+
+  private async newTicket(kind: 'login' | 'link', userId: string, challenge?: string) {
+    const token = newToken();
+    await this.prisma.authTicket.create({ data: { kind, userId, tokenHash: hashToken(token), challenge: challenge ?? null, expiresAt: new Date(this.clock.now().getTime() + 120_000) } });
+    return token;
+  }
+
+  /** Consomme un ticket (une seule fois, dans les 2 minutes). Renvoie null s'il est inconnu, périmé ou déjà utilisé. */
+  private async useTicket(kind: 'login' | 'link', token: string) {
+    const now = this.clock.now();
+    const row = await this.prisma.authTicket.findUnique({ where: { tokenHash: hashToken(token) } });
+    if (!row || row.kind !== kind || row.usedAt || row.expiresAt <= now) return null;
+    const done = await this.prisma.authTicket.updateMany({ where: { id: row.id, usedAt: null }, data: { usedAt: now } });
+    return done.count === 1 ? row : null;
+  }
+
+  /** Appli connectée qui veut relier Google : ticket à présenter au départ vers Google (le navigateur n'a pas la session de l'appli). */
+  linkTicket(userId: string) {
+    return this.newTicket('link', userId);
+  }
+
+  async userOfLinkTicket(token: string) {
+    return (await this.useTicket('link', token))?.userId ?? null;
+  }
+
+  /** Fin d'une connexion Google réussie depuis l'appli : ticket rapporté par le navigateur, lié au secret de l'appli. */
+  loginTicket(userId: string, challenge: string) {
+    return this.newTicket('login', userId, challenge);
+  }
+
+  /** L'appli échange son ticket contre une session, en prouvant qu'elle détient le secret annoncé au départ. */
+  async redeemLoginTicket(token: string, verifier: string) {
+    const row = await this.useTicket('login', token);
+    if (!row || !row.challenge || row.challenge !== hashToken(verifier)) throw new UnauthorizedException('Connexion expirée. Réessaie.');
+    return row.userId;
+  }
+
   /** Détache le compte Google, à condition qu'il reste un mot de passe pour se connecter. */
   async unlinkGoogle(userId: string) {
     const user = await this.prisma.user.findUniqueOrThrow({ where: { id: userId } });

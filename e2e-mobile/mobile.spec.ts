@@ -365,3 +365,40 @@ test('appli mobile en chinois : choix de la langue, parcours HSK 1, examen blanc
   await page.getByTestId('exam-question').getByRole('radio').first().click();
   await expect(page.getByText('1 réponse sur 40.')).toBeVisible();
 });
+
+test('appli mobile : adresse non vérifiée rappelée à l’accueil, code refusé, changement d’adresse protégé', async ({ page }) => {
+  const email = `mobsec${Date.now()}@test.local`;
+  await page.goto('/');
+  await page.getByRole('tab', { name: 'Créer un compte' }).click();
+  // Google passe par le schéma « kotoquest:// » : proposé dans l'appli installée seulement, jamais dans l'aperçu web.
+  await expect(page.getByRole('button', { name: 'Continuer avec Google' })).toHaveCount(0);
+  await page.getByLabel('Pseudo').fill('Sécu');
+  await page.getByLabel('Adresse e-mail').fill(email);
+  await page.getByLabel('Mot de passe').fill('motdepasse123');
+  await page.getByRole('button', { name: 'Créer mon compte' }).click();
+  await expect(page.getByRole('heading', { name: 'Bienvenue dans l’archipel !' })).toBeVisible();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+
+  // Accueil : rappel non bloquant, qui mène au profil.
+  const banner = page.getByTestId('verify-banner');
+  await expect(banner).toContainText('Ton adresse e-mail n’est pas encore vérifiée.');
+  await banner.getByRole('button', { name: 'Vérifier mon adresse' }).click();
+  const card = page.getByTestId('security');
+  await expect(card).toContainText(email);
+  await expect(card.getByTestId('email-status')).toHaveText('Non vérifiée');
+
+  // Un mauvais code est refusé ; un code vient de partir à l'inscription, donc pas de second envoi dans la minute.
+  await card.getByLabel('Code de vérification').fill('000000');
+  await card.getByRole('button', { name: 'Valider le code' }).click();
+  await expect(card.getByRole('alert')).toContainText(/Code incorrect ou expiré|Le code comporte 6 chiffres/);
+  await card.getByRole('button', { name: 'Renvoyer un code' }).click();
+  await expect(card.getByRole('alert')).toContainText('Patiente une minute');
+
+  // Changer d'adresse redemande le mot de passe.
+  await card.getByRole('button', { name: 'Changer d’adresse e-mail' }).click();
+  await card.getByLabel('Nouvelle adresse e-mail').fill(`autre${Date.now()}@test.local`);
+  await card.getByLabel('Ton mot de passe actuel').fill('pas-le-bon');
+  await card.getByRole('button', { name: 'Recevoir un code à cette adresse' }).click();
+  await expect(card.getByRole('alert')).toContainText('Mot de passe incorrect.');
+  await expect(card.getByTestId('email-status')).toHaveText('Non vérifiée');
+});

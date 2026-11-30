@@ -6,9 +6,11 @@ import { C } from '../src/theme';
 import { Button, Card, H1, P, Screen } from '../src/ui';
 import { LanguageSwitch } from '../src/LanguageSwitch';
 import { T } from '../src/i18n';
+import { GoogleButton, useGoogleEnabled } from '../src/security';
 
 export default function Welcome() {
-  const { login, register } = useAuth();
+  const { login, register, loginWithGoogle } = useAuth();
+  const googleEnabled = useGoogleEnabled();
   const [mode, setMode] = useState<'register' | 'login'>('login');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -22,6 +24,18 @@ export default function Welcome() {
     try {
       if (mode === 'register') await register(name.trim(), email.trim(), password);
       else await login(email.trim(), password);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : T('Erreur'));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function google() {
+    setBusy(true);
+    setError(null);
+    try {
+      await loginWithGoogle();
     } catch (e) {
       setError(e instanceof Error ? e.message : T('Erreur'));
     } finally {
@@ -52,6 +66,12 @@ export default function Welcome() {
           <TextInput placeholder={T('Mot de passe (8 caractères minimum)')} accessibilityLabel={T('Mot de passe')} secureTextEntry value={password} onChangeText={setPassword} style={field} />
           {error && <Text style={{ color: C.ko, fontWeight: '700' }}>{error}</Text>}
           <Button label={busy ? '…' : mode === 'login' ? T('Se connecter') : T('Créer mon compte')} disabled={busy || !email || password.length < 8 || (mode === 'register' && !name.trim())} onPress={submit} />
+          {googleEnabled && (
+            <>
+              <P soft style={{ textAlign: 'center', fontSize: 13 }}>{T('ou')}</P>
+              <GoogleButton label={T('Continuer avec Google')} disabled={busy} onPress={google} />
+            </>
+          )}
         </Card>
         <P soft style={{ textAlign: 'center', fontSize: 12 }}>{T('Serveur : {0}', [API_URL])}</P>
       </Screen>

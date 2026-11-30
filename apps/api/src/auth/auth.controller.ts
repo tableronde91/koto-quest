@@ -3,11 +3,11 @@ import { ApiTags } from '@nestjs/swagger';
 import { Throttle } from '@nestjs/throttler';
 import type { Request, Response } from 'express';
 import { CurrentUser, Public, AuthUser } from '../common/decorators';
-import { OAUTH_COOKIE, SESSION_COOKIE, config } from '../config';
+import { APP_RETURN_URL, OAUTH_COOKIE, SESSION_COOKIE, config } from '../config';
 import { AuthService, GoogleSignInError } from './auth.service';
 import { GoogleService } from './google.service';
 import { MailService } from './mail.service';
-import { EmailChangeDto, EmailCodeDto, ForgotPasswordDto, LoginDto, RegisterDto, ResetPasswordDto } from './dto';
+import { EmailChangeDto, EmailCodeDto, ForgotPasswordDto, GoogleTicketDto, LoginDto, RegisterDto, ResetPasswordDto } from './dto';
 import { newToken } from '../common/crypto';
 import { asLocale } from '../common/i18n';
 
@@ -98,50 +98,73 @@ export class AuthController {
   }
 
   /**
-   * Départ vers Google. « link=1 » : relier Google au compte déjà connecté (depuis le profil).
+   * Départ vers Google.
+   *  - Site web : « link=1 » relie Google au compte déjà connecté (depuis le profil).
+   *  - Application mobile : « app=<empreinte> » (SHA-256, en hexadécimal, d'un secret que l'appli garde pour elle) ;
+   *    pour relier, l'appli ajoute « link=<ticket> » obtenu avec sa session.
    * Un cookie éphémère garde l'état de la demande : au retour, il doit correspondre à ce que Google renvoie.
    */
   @Public() @Throttle(authLimit) @Get('google/start')
-  async googleStart(@Query('link') link: string | undefined, @Req() req: Request, @Res() res: Response) {
-    if (!this.google.enabled) return res.redirect(`${config.publicUrl}/welcome?google=unavailable`);
+  async googleStart(@Query('link') link: string | undefined, @Query('app') app: string | undefined, @Req() req: Request, @Res() res: Response) {
+    const isApp = app !== undefined;
+    const fail = (outcome: string) => res.redirect(isApp ? `${APP_RETURN_URL}?google=${outcome}` : `${config.publicUrl}/welcome?google=${outcome}`);
+    if (isApp && !/^[0-9a-f]{64}$/.test(app)) return fail('failed');
+    if (!this.google.enabled) return fail('unavailable');
     let linkUserId: string | undefined;
     if (link) {
-      const session = req.cookies?.[SESSION_COOKIE] ? await this.auth.validateSession(req.cookies[SESSION_COOKIE]) : null;
-      if (!session) return res.redirect(`${config.publicUrl}/welcome?google=failed`);
-      linkUserId = session.id;
+      if (isApp) linkUserId = (await this.auth.userOfLinkTicket(link)) ?? undefined;
+      else linkUserId = (req.cookies?.[SESSION_COOKIE] ? await this.auth.validateSession(req.cookies[SESSION_COOKIE]) : null)?.id;
+      if (!linkUserId) return fail('failed');
     }
     const state = newToken();
     const nonce = newToken();
-    res.cookie(OAUTH_COOKIE, JSON.stringify({ state, nonce, link: linkUserId }), { httpOnly: true, sameSite: 'lax', secure: config.cookieSecure, maxAge: 600_000, path: '/api/auth/google' });
+    res.cookie(OAUTH_COOKIE, JSON.stringify({ state, nonce, link: linkUserId, app: isApp ? app : undefined }), { httpOnly: true, sameSite: 'lax', secure: config.cookieSecure, maxAge: 600_000, path: '/api/auth/google' });
     return res.redirect(this.google.authUrl(state, nonce));
   }
 
   @Public() @Throttle(authLimit) @Get('google/callback')
   async googleCallback(@Query('code') code: string | undefined, @Query('state') state: string | undefined, @Req() req: Request, @Res() res: Response) {
-    const home = config.publicUrl;
-    let saved: { state?: string; nonce?: string; link?: string } = {};
+    let saved: { state?: string; nonce?: string; link?: string; app?: string } = {};
     try { saved = JSON.parse(req.cookies?.[OAUTH_COOKIE] ?? '{}'); } catch { /* cookie illisible : traité comme absent */ }
     res.clearCookie(OAUTH_COOKIE, { path: '/api/auth/google' });
-    const back = (page: string, outcome: string) => res.redirect(`${home}${page}?google=${outcome}`);
+    const isApp = typeof saved.app === 'string';
     const page = saved.link ? '/profile' : '/welcome';
-    if (!this.google.enabled || !code || !state || !saved.state || state !== saved.state || !saved.nonce) return back(page, 'failed');
+    // L'appli revient par son propre schéma d'adresse ; le site, sur la page d'où il est parti.
+    const back = (outcome: string, webPage = page) => res.redirect(isApp ? `${APP_RETURN_URL}?google=${outcome}` : `${config.publicUrl}${webPage}?google=${outcome}`);
+    if (!this.google.enabled || !code || !state || !saved.state || state !== saved.state || !saved.nonce) return back('failed');
     const profile = await this.google.exchange(code, saved.nonce);
-    if (!profile) return back(page, 'failed');
+    if (!profile) return back('failed');
     try {
       if (saved.link) {
-        // La personne qui revient de Google doit être celle qui est partie du profil.
-        const session = req.cookies?.[SESSION_COOKIE] ? await this.auth.validateSession(req.cookies[SESSION_COOKIE]) : null;
-        if (!session || session.id !== saved.link) return back('/welcome', 'failed');
-        await this.auth.linkGoogle(session.id, profile);
-        return back('/profile', 'linked');
+        if (!isApp) {
+          // La personne qui revient de Google doit être celle qui est partie du profil.
+          const session = req.cookies?.[SESSION_COOKIE] ? await this.auth.validateSession(req.cookies[SESSION_COOKIE]) : null;
+          if (!session || session.id !== saved.link) return back('failed', '/welcome');
+        }
+        await this.auth.linkGoogle(saved.link, profile);
+        return back('linked');
       }
       const user = await this.auth.loginWithGoogle(profile);
+      if (isApp) return res.redirect(`${APP_RETURN_URL}?ticket=${await this.auth.loginTicket(user.id, saved.app!)}`);
       await this.startSession(res, req, user.id);
-      return res.redirect(`${home}/`);
+      return res.redirect(`${config.publicUrl}/`);
     } catch (e) {
-      if (e instanceof GoogleSignInError) return back(page, e.reason);
+      if (e instanceof GoogleSignInError) return back(e.reason);
       throw e;
     }
+  }
+
+  /** Application mobile : ticket à présenter pour relier Google au compte connecté. */
+  @Throttle(authLimit) @Post('google/link-ticket') @HttpCode(200)
+  async googleLinkTicket(@CurrentUser() user: AuthUser) {
+    return { ticket: await this.auth.linkTicket(user.id) };
+  }
+
+  /** Application mobile : échange le ticket rapporté par le navigateur contre une session. */
+  @Public() @Throttle(authLimit) @Post('google/ticket') @HttpCode(200)
+  async googleTicket(@Body() dto: GoogleTicketDto, @Req() req: Request, @Res({ passthrough: true }) res: Response) {
+    const userId = await this.auth.redeemLoginTicket(dto.ticket, dto.verifier);
+    return { id: userId, ...(await this.startSession(res, req, userId)) };
   }
 
   @Delete('google') @HttpCode(204)

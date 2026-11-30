@@ -7,6 +7,7 @@ import { examLevelLabel, levelLabel, levelsOfLanguage, type MeDto } from '@koto/
 import { put } from '../../src/api';
 import { useAuth } from '../../src/auth';
 import { FriendsManager } from '../../src/Friends';
+import { SecurityCard } from '../../src/security';
 import { useDuelLobby } from '../../src/hooks';
 import { RankBadge } from '../../src/RankBadge';
 import { Avatar } from '../../src/Avatar';
@@ -66,6 +67,7 @@ export default function Profile() {
       </View>
 
       <Goals me={me} />
+      <SecurityCard me={me} />
 
       {lobby ? <FriendsManager code={lobby.profile.code} /> : null}
     </Screen>

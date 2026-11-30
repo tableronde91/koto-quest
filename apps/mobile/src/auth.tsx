@@ -3,12 +3,15 @@ import { useQuery, useQueryClient } from '@tanstack/react-query';
 import type { MeDto } from '@koto/shared';
 import { ApiError, api, loadToken, post, saveToken } from './api';
 import { T } from './i18n';
+import { googleOutcome, passThroughGoogle } from './security';
 
 interface AuthState {
   ready: boolean;
   me: MeDto | null;
   login: (email: string, password: string) => Promise<void>;
   register: (displayName: string, email: string, password: string) => Promise<void>;
+  /** Connexion (ou création de compte) par Google. Ne fait rien si la personne referme la fenêtre. */
+  loginWithGoogle: () => Promise<void>;
   logout: () => Promise<void>;
 }
 
@@ -58,6 +61,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     me: hasToken ? meQuery.data ?? null : null,
     login: async (email, password) => start((await post<{ token?: string }>('/auth/login', { email, password })).token),
     register: async (displayName, email, password) => start((await post<{ token?: string }>('/auth/register', { displayName, email, password })).token),
+    loginWithGoogle: async () => {
+      const { ticket, verifier, outcome } = await passThroughGoogle();
+      if (!ticket) {
+        const out = googleOutcome(outcome);
+        if (out) throw new Error(out.text);
+        return;
+      }
+      await start((await post<{ token?: string }>('/auth/google/ticket', { ticket, verifier })).token);
+    },
     logout: async () => {
       await post('/auth/logout').catch(() => undefined);
       await saveToken(null);
