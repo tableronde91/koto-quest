@@ -21,7 +21,7 @@ export function SettingsPage({ me }: { me: MeDto }) {
       <PageTitle>{T("Réglages")}</PageTitle>
       <RemindersSection />
       <StudySection me={me} />
-      {LOCAL ? <LocalDataSection /> : <DataSection />}
+      {LOCAL ? <LocalDataSection /> : <DataSection me={me} />}
     </div>
   );
 }
@@ -210,7 +210,7 @@ function StudySection({ me }: { me: MeDto }) {
   );
 }
 
-function DataSection() {
+function DataSection({ me }: { me: MeDto }) {
   const [confirming, setConfirming] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const qc = useQueryClient();
@@ -245,7 +245,7 @@ function DataSection() {
       {confirming && (
         <form onSubmit={remove} className="flex flex-col gap-3 rounded-2xl border-2 border-ko p-4">
           <p className="font-bold">{T("La suppression est définitive : progression, révisions et statistiques seront effacées.")}</p>
-          <label className="flex flex-col gap-1">{T("Confirme avec ton mot de passe")}<input name="password" type="password" required className="field max-w-xs" autoComplete="current-password" />
+          <label className="flex flex-col gap-1">{me.hasPassword ? T("Confirme avec ton mot de passe") : T("Confirme en saisissant l’adresse e-mail du compte")}<input name="password" type={me.hasPassword ? 'password' : 'email'} required className="field max-w-xs" autoComplete={me.hasPassword ? 'current-password' : 'off'} />
           </label>
           {error && <p role="alert" className="text-ko">{error}</p>}
           <div className="flex gap-3">

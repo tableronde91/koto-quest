@@ -1,5 +1,6 @@
 import { StrictMode, Suspense, lazy, useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
+import { VerifyEmailBanner } from './components/AccountSecurity';
 import { BrowserRouter, HashRouter, Navigate, Route, Routes, useLocation } from 'react-router';
 import { MutationCache, QueryCache, QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MotionConfig, motion } from 'motion/react';
@@ -92,6 +93,7 @@ function App() {
       <AppShell me={me}>
         {/* Transition douce à chaque changement de page (désactivée si animations réduites) */}
         <motion.div key={location.pathname} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.22, ease: 'easeOut' }}>
+        {location.pathname === '/' && <VerifyEmailBanner me={me} />}
         <Routes>
           <Route path="/" element={<DashboardPage />} />
           <Route path="/path" element={<PathPage />} />

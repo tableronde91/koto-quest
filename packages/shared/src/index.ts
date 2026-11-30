@@ -16,6 +16,12 @@ export type DifficultArea = (typeof DIFFICULT_AREAS)[number];
 export interface MeDto {
   id: string;
   email: string;
+  /** L'adresse a-t-elle été prouvée (code reçu par e-mail ou compte Google) ? */
+  emailVerified: boolean;
+  /** Un compte Google est-il relié ? */
+  googleLinked: boolean;
+  /** Le compte a-t-il un mot de passe (faux pour un compte créé avec Google) ? */
+  hasPassword: boolean;
   displayName: string;
   onboarded: boolean;
   xp: number;

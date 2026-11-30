@@ -1,5 +1,5 @@
 import { ApiProperty } from '@nestjs/swagger';
-import { IsEmail, IsString, Length, MaxLength, MinLength } from 'class-validator';
+import { IsEmail, IsOptional, IsString, Length, Matches, MaxLength, MinLength } from 'class-validator';
 import { Transform } from 'class-transformer';
 
 const lower = ({ value }: { value: unknown }) => (typeof value === 'string' ? value.trim().toLowerCase() : value);
@@ -17,6 +17,15 @@ export class LoginDto {
 
 export class ForgotPasswordDto {
   @ApiProperty() @Transform(lower) @IsEmail({}, { message: 'Adresse e-mail invalide.' }) email: string;
+}
+
+export class EmailChangeDto {
+  @ApiProperty() @Transform(lower) @IsEmail({}, { message: 'Adresse e-mail invalide.' }) @MaxLength(254) email: string;
+  @ApiProperty({ required: false }) @IsOptional() @IsString() @MaxLength(128) password?: string;
+}
+
+export class EmailCodeDto {
+  @ApiProperty() @IsString() @Matches(/^\s*\d{6}\s*$/, { message: 'Le code comporte 6 chiffres.' }) code: string;
 }
 
 export class ResetPasswordDto {

@@ -9,6 +9,7 @@ import { ClockService } from './common/clock.service';
 import { AuthController } from './auth/auth.controller';
 import { AuthService } from './auth/auth.service';
 import { AuthGuard } from './auth/auth.guard';
+import { GoogleService } from './auth/google.service';
 import { MailService } from './auth/mail.service';
 import { MeController } from './me/me.controller';
 import { MeService } from './me/me.service';
@@ -57,6 +58,7 @@ import { FriendsService } from './duel/friends.service';
     PrismaService,
     ClockService,
     MailService,
+    GoogleService,
     RetentionService,
     AuthService,
     MeService,

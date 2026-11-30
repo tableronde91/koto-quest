@@ -79,6 +79,7 @@ Il n'y a rien d'autre à faire dans Neon : les tables sont créées automatiquem
 | `WEB_ORIGIN` | `https://koto-quest.ananda-garapati.fr,https://koto-quest.onrender.com` |
 | `VAPID_PUBLIC_KEY` / `VAPID_PRIVATE_KEY` | Laisse vide pour l'instant (facultatif, voir plus bas) |
 | `SMTP_URL` | Laisse vide pour l'instant (facultatif, voir plus bas) |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Laisse vide pour l'instant (facultatif, voir plus bas) |
 
 Si Render donne un autre nom que `koto-quest.onrender.com` (par exemple `koto-quest-ab12.onrender.com`), mets ce nom-là dans `WEB_ORIGIN`.
 
@@ -145,7 +146,9 @@ npx web-push generate-vapid-keys
 
 Copie les deux clés dans Render : **Environment** → `VAPID_PUBLIC_KEY` et `VAPID_PRIVATE_KEY`, puis **Save changes**. Le service redémarre tout seul.
 
-### Facultatif — e-mails « mot de passe oublié »
+### E-mails : code de vérification et « mot de passe oublié »
+
+À l'inscription, chaque joueur reçoit un code à 6 chiffres pour prouver que l'adresse est bien la sienne (il peut aussi la changer depuis son profil). Ces e-mails ne partent réellement que si `SMTP_URL` est renseigné.
 
 Avec une adresse e-mail IONOS, mets dans `SMTP_URL` :
 
@@ -153,7 +156,28 @@ Avec une adresse e-mail IONOS, mets dans `SMTP_URL` :
 smtps://adresse%40ananda-garapati.fr:MOT_DE_PASSE@smtp.ionos.fr:465
 ```
 
-Dans l'adresse, `@` s'écrit `%40`. Mets aussi `MAIL_FROM` à `Koto Quest <adresse@ananda-garapati.fr>`. Sans SMTP, le site fonctionne, mais le lien de réinitialisation n'apparaît que dans les logs Render.
+Dans l'adresse, `@` s'écrit `%40`. Mets aussi `MAIL_FROM` à `Koto Quest <adresse@ananda-garapati.fr>`. Sans SMTP, le site fonctionne, mais les codes et les liens de réinitialisation n'apparaissent que dans les logs Render : personne ne peut alors vérifier son adresse. Dans ce cas, le site ne réclame pas de code aux joueurs : le bandeau de rappel et le formulaire de vérification n'apparaissent qu'une fois `SMTP_URL` renseigné.
+
+Pour vérifier que l'envoi marche : crée un compte de test avec une de tes adresses, puis regarde les **Logs** Render. `✉️  E-mail envoyé à …` : c'est bon. `Échec d'envoi de l'e-mail` : l'adresse, le mot de passe ou le serveur de `SMTP_URL` est faux.
+
+### Facultatif — connexion avec Google
+
+Le bouton « Continuer avec Google » n'apparaît que lorsque les deux variables ci-dessous sont renseignées.
+
+1. Va sur <https://console.cloud.google.com/> avec ton compte Google et crée un projet (par exemple « Koto Quest »).
+2. Menu **API et services** → **Écran de consentement OAuth** (ou **Google Auth Platform** → **Branding**) : type **Externe**, nom de l'application « Koto Quest », ton adresse e-mail comme contact. Dans **Audience**, clique sur **Publier l'application** : tant qu'elle reste en mode « Test », seuls les comptes que tu ajoutes à la main peuvent se connecter.
+3. **Identifiants** (ou **Clients**) → **Créer des identifiants** → **ID client OAuth** → type **Application Web**.
+4. Dans **URI de redirection autorisés**, ajoute exactement :
+
+```
+https://koto-quest.ananda-garapati.fr/api/auth/google/callback
+```
+
+5. Google affiche un **ID client** (il finit par `.apps.googleusercontent.com`) et un **code secret du client**. Copie-les dans Render : **Environment** → `GOOGLE_CLIENT_ID` et `GOOGLE_CLIENT_SECRET`, puis **Save changes**.
+
+Le code secret ne doit figurer nulle part ailleurs que dans Render (ni dans le dépôt, ni dans un message). L'adresse de retour est calculée à partir de la première adresse de `WEB_ORIGIN` ; si tu en utilises une autre, renseigne `PUBLIC_URL`.
+
+Un compte existant n'est relié automatiquement à Google que si son adresse a déjà été vérifiée par code ; sinon le joueur se connecte avec son mot de passe et relie Google depuis son profil.
 
 ---
 

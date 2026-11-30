@@ -17,6 +17,9 @@ export class MeService {
     return {
       id: u.id,
       email: u.email,
+      emailVerified: !!u.emailVerifiedAt,
+      googleLinked: !!u.googleSub,
+      hasPassword: u.passwordHash !== '!',
       displayName: u.displayName,
       onboarded: !!u.onboardedAt,
       xp: u.xp,
@@ -132,7 +135,11 @@ export class MeService {
 
   /** Suppression définitive du compte et de toutes ses données (cascade). */
   async deleteAccount(userId: string, password: string) {
-    if (!(await this.auth.verifyPassword(userId, password))) throw new ForbiddenException('Mot de passe incorrect.');
+    const user = await this.prisma.user.findUniqueOrThrow({ where: { id: userId } });
+    // Compte créé avec Google : pas de mot de passe à redemander, on confirme en saisissant l'adresse du compte.
+    if (user.passwordHash === '!') {
+      if (password.trim().toLowerCase() !== user.email) throw new ForbiddenException('Adresse e-mail incorrecte.');
+    } else if (!(await this.auth.verifyPassword(userId, password))) throw new ForbiddenException('Mot de passe incorrect.');
     await this.prisma.user.delete({ where: { id: userId } });
   }
 }

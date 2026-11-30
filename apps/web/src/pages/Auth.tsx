@@ -7,6 +7,7 @@ import { DEFAULT_AVATAR } from '@koto/learning-engine';
 import { HeroScene } from '../components/Illustrations';
 import { LanguageSwitch } from '../components/LanguageSwitch';
 import { T } from '../i18n';
+import { GoogleButton, googleOutcome, useGoogleEnabled } from '../components/AccountSecurity';
 import { SiteFooter } from './Legal';
 
 /** Accueil public : présentation courte + connexion / inscription. */
@@ -19,6 +20,9 @@ export function WelcomePage() {
   const location = useLocation();
   const from = (location.state as { from?: string } | null)?.from;
   const [lang, setLang] = useState<(typeof LANGS)[number]['id']>('ja');
+  const googleEnabled = useGoogleEnabled();
+  // Retour de Google sans connexion : le serveur explique pourquoi dans « ?google= ».
+  const googleError = googleOutcome(new URLSearchParams(location.search).get('google'));
   const current = LANGS.find((l) => l.id === lang)!;
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
@@ -101,11 +105,17 @@ export function WelcomePage() {
           <label className="flex flex-col gap-1 font-bold">{T("Mot de passe")}<input name="password" type="password" required minLength={mode === 'register' ? 8 : 1} autoComplete={mode === 'register' ? 'new-password' : 'current-password'} className="field font-normal" />
             {mode === 'register' && <span className="text-sm font-normal text-ink-soft">{T("8 caractères minimum.")}</span>}
           </label>
-          {error && <p role="alert" className="rounded-xl bg-ko-bg p-3 font-bold">{error}</p>}
+          {(error ?? googleError?.text) && <p role="alert" className="rounded-xl bg-ko-bg p-3 font-bold">{error ?? googleError?.text}</p>}
           <button className="btn btn-primary mt-2" disabled={pending}>
             {pending ? T("Un instant…") : mode === 'register' ? T("Créer mon compte") : T("Me connecter")}
           </button>
           {mode === 'login' && <Link to="/forgot-password" className="text-center text-ink-soft underline">{T("Mot de passe oublié ?")}</Link>}
+          {googleEnabled && (
+            <>
+              <p className="flex items-center gap-3 text-sm text-ink-soft" aria-hidden="true"><span className="h-px flex-1 bg-line" />{T("ou")}<span className="h-px flex-1 bg-line" /></p>
+              <GoogleButton>{T("Continuer avec Google")}</GoogleButton>
+            </>
+          )}
           {mode === 'register' && (
             <p className="text-sm text-ink-soft">
               {T("En créant un compte, tu acceptes les")} <Link to="/conditions" className="underline">{T("conditions d’utilisation")}</Link>. {T("Tes données restent exportables et supprimables à tout moment depuis les réglages")} (<Link to="/confidentialite" className="underline">{T("confidentialité")}</Link>).

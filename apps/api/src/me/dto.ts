@@ -32,5 +32,5 @@ export class PreferencesDto {
 }
 
 export class DeleteAccountDto {
-  @ApiProperty({ description: 'Mot de passe (confirmation)' }) @IsString() @Length(1, 128) password: string;
+  @ApiProperty({ description: 'Mot de passe (confirmation)' }) @IsString() @Length(1, 254) password: string;
 }

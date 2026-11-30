@@ -33,7 +33,12 @@ services:
         sync: false
       - key: VAPID_SUBJECT
         value: mailto:contact@ananda-garapati.fr
-      # Facultatif : e-mails « mot de passe oublié »
+      # Facultatif : connexion avec Google (voir docs/DEPLOIEMENT-RENDER.md)
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      # Facultatif : e-mails (code de vérification de l'adresse, « mot de passe oublié »)
       - key: SMTP_URL
         sync: false
       - key: MAIL_FROM

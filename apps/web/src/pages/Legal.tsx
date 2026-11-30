@@ -135,7 +135,7 @@ function privacy(): Block[] {
         table: {
           head: ['Data', 'Purpose', 'Legal basis', 'Retention'],
           rows: [
-            ['Email address, username, password (stored only as an irreversible hash)', 'Create and secure your account, log in, reset a forgotten password', 'Performance of the service (contract)', 'As long as the account exists; deleted after 3 years without a visit'],
+            ['Email address, username, password (stored only as an irreversible hash); Google account identifier if you link one', 'Create and secure your account, log in, verify your address, reset a forgotten password', 'Performance of the service (contract)', 'As long as the account exists; deleted after 3 years without a visit'],
             ['Learning data: lessons, answers, reviews, scores, XP, coins, achievements, exams, mini-games, character', 'Run the course, spaced repetition, progress tracking', 'Performance of the service', 'As long as the account exists'],
             ['Duels and friends: duellist profile and code, ranking points, wins/losses, duel history, friend list and requests, last time online', 'Online duels, leaderboard, friends and challenges between players', 'Performance of the service', 'As long as the account exists'],
             ['Preferences: level, goals, exam date, language, theme, time zone', 'Adapt the programme and display', 'Performance of the service', 'As long as the account exists'],
@@ -155,7 +155,8 @@ function privacy(): Block[] {
         list: [
           <><strong>{site.host.name}</strong> (hosting of the application, United States). Transfers to the United States are covered by the EU–US Data Privacy Framework, under which Render is certified.</>,
           <><strong>{site.database.name}</strong> (database hosting, servers in Frankfurt, European Union).</>,
-          <><strong>IONOS</strong> (domain name and, where applicable, sending of emails such as password resets).</>,
+          <><strong>IONOS</strong> (domain name and, where applicable, sending of emails such as verification codes and password resets).</>,
+          'Google, only if you choose “Continue with Google” or link a Google account: Google confirms your identity to us and passes on your email address, your name and an account identifier. We receive neither your Google password nor any other data from your Google account.',
           'Browser push services (Google, Mozilla, Apple…), only if you turn on notifications: they relay an encrypted message to your device.',
           'Read-aloud: Japanese, Korean, English and Chinese are read by your browser’s speech synthesis. Depending on the browser, it may use an online service from its publisher (for example Google for Chrome); only the text to be read aloud is concerned.',
         ],
@@ -195,7 +196,7 @@ function privacy(): Block[] {
       table: {
         head: ['Données', 'Finalité', 'Base légale', 'Conservation'],
         rows: [
-          ['Adresse e-mail, pseudo, mot de passe (conservé uniquement sous forme d’empreinte irréversible)', 'Créer et sécuriser le compte, se connecter, réinitialiser un mot de passe oublié', 'Exécution du service (contrat)', 'Tant que le compte existe ; suppression après 3 ans sans visite'],
+          ['Adresse e-mail, pseudo, mot de passe (conservé uniquement sous forme d’empreinte irréversible) ; identifiant du compte Google si vous en reliez un', 'Créer et sécuriser le compte, se connecter, vérifier l’adresse, réinitialiser un mot de passe oublié', 'Exécution du service (contrat)', 'Tant que le compte existe ; suppression après 3 ans sans visite'],
           ['Données d’apprentissage : leçons, réponses, révisions, scores, XP, pièces, succès, examens, mini-jeux, personnage', 'Faire fonctionner le cours, la répétition espacée, le suivi des progrès', 'Exécution du service', 'Tant que le compte existe'],
           ['Duels et amis : profil et code de duelliste, points de classement, victoires/défaites, historique, liste d’amis et demandes, dernière présence en ligne', 'Duels en ligne, classement, amis et défis entre joueurs', 'Exécution du service', 'Tant que le compte existe'],
           ['Préférences : niveau, objectifs, date d’examen, langue, thème, fuseau horaire', 'Adapter le programme et l’affichage', 'Exécution du service', 'Tant que le compte existe'],
@@ -215,7 +216,8 @@ function privacy(): Block[] {
       list: [
         <><strong>{site.host.name}</strong> (hébergement de l’application, États-Unis). Les transferts vers les États-Unis sont encadrés par le cadre de protection des données UE–États-Unis (Data Privacy Framework), auquel Render est certifié.</>,
         <><strong>{site.database.name}</strong> (hébergement de la base de données, serveurs à Francfort, Union européenne).</>,
-        <><strong>IONOS</strong> (nom de domaine et, le cas échéant, envoi des e-mails, comme la réinitialisation du mot de passe).</>,
+        <><strong>IONOS</strong> (nom de domaine et, le cas échéant, envoi des e-mails, comme le code de vérification et la réinitialisation du mot de passe).</>,
+        'Google, uniquement si vous choisissez « Continuer avec Google » ou reliez un compte Google : Google nous confirme votre identité et nous transmet votre adresse e-mail, votre nom et un identifiant de compte. Nous ne recevons ni votre mot de passe Google ni aucune autre donnée de votre compte Google.',
         'Services de notification des navigateurs (Google, Mozilla, Apple…), uniquement si vous activez les notifications : ils relaient un message chiffré jusqu’à votre appareil.',
         'Lecture audio : le japonais, le coréen, l’anglais et le chinois sont lus par la synthèse vocale de votre navigateur. Selon le navigateur, elle peut s’appuyer sur un service en ligne de son éditeur (par exemple Google pour Chrome) ; seul le texte à prononcer est concerné.',
       ],

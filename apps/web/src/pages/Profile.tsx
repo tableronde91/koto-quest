@@ -12,6 +12,8 @@ import { useUpdatePrefs } from '../api/hooks';
 import { Avatar } from '../components/Avatar';
 import { RankBadge } from '../components/DuelBits';
 import { FriendsPanel } from '../components/Friends';
+import { SecuritySection } from '../components/AccountSecurity';
+import { LOCAL } from '../api/client';
 import { ErrorBox, PageTitle, Spinner } from '../components/ui';
 import { Coins } from './Character';
 import { T } from '../i18n';
@@ -22,7 +24,7 @@ export function ProfilePage({ me }: { me: MeDto }) {
   const qc = useQueryClient();
   const lobby = useQuery({ queryKey: ['duels'], queryFn: () => api<DuelLobbyDto>('/duels'), refetchInterval: 15_000 });
   useEffect(() => {
-    if (lobby.data && /^#[\w-]+$/.test(hash)) document.querySelector(hash)?.scrollIntoView();
+    if ((lobby.data || hash === '#securite') && /^#[\w-]+$/.test(hash)) document.querySelector(hash)?.scrollIntoView();
   }, [hash, lobby.data]);
 
   return (
@@ -33,6 +35,7 @@ export function ProfilePage({ me }: { me: MeDto }) {
       </div>
       <IdentityCard me={me} lobby={lobby.data} />
       <GoalsSection me={me} />
+      {!LOCAL && <SecuritySection me={me} />}
       {lobby.isLoading ? <Spinner /> : lobby.error || !lobby.data ? <ErrorBox error={lobby.error} /> : (
         <FriendsPanel lobby={lobby.data} onChange={() => qc.invalidateQueries({ queryKey: ['duels'] })} />
       )}

@@ -783,7 +783,7 @@ function me(): MeDto {
   const s = load();
   const { desiredRetention: _r, ...prefs } = s.prefs;
   const preferences = { ...prefs, locale, studyLanguage: languageOfLevel(prefs.targetLevel) };
-  return { id: 'local', email: 'local', displayName: s.user.displayName, onboarded: !!s.user.onboardedAt, xp: s.user.xp, coins: s.coins ?? 0, avatar: normalizeAvatar(s.avatar), preferences };
+  return { id: 'local', email: 'local', emailVerified: true, googleLinked: false, hasPassword: false, displayName: s.user.displayName, onboarded: !!s.user.onboardedAt, xp: s.user.xp, coins: s.coins ?? 0, avatar: normalizeAvatar(s.avatar), preferences };
 }
 
 /** Langue et niveau visé, en gardant en mémoire le dernier niveau de chaque langue. */

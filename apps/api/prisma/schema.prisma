@@ -17,6 +17,11 @@ datasource db {
 model User {
   id           String    @id @default(uuid())
   email        String    @unique
+  /// Date à laquelle l'adresse a été prouvée (code reçu par e-mail ou compte Google) ; null = non vérifiée
+  emailVerifiedAt DateTime?
+  /// Identifiant Google (« sub ») du compte relié, s'il y en a un
+  googleSub    String?   @unique
+  /// « ! » = pas de mot de passe (compte créé avec Google)
   passwordHash String
   displayName  String
   xp           Int       @default(0)
@@ -31,6 +36,7 @@ model User {
 
   sessions          Session[]
   resetTokens       PasswordResetToken[]
+  emailCodes        EmailCode[]
   preferences       UserPreferences?
   notificationPrefs NotificationPreferences?
   pushSubscriptions PushSubscription[]
@@ -66,6 +72,22 @@ model Session {
   expiresAt DateTime
 
   @@index([userId])
+}
+
+/// Code à 6 chiffres envoyé par e-mail pour prouver une adresse (celle du compte, ou une nouvelle adresse à adopter).
+model EmailCode {
+  id        String    @id @default(uuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  /// Adresse à laquelle le code a été envoyé
+  email     String
+  codeHash  String
+  expiresAt DateTime
+  attempts  Int       @default(0)
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId, createdAt])
 }
 
 model PasswordResetToken {
