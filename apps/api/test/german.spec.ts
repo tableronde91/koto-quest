@@ -26,7 +26,7 @@ describe('Allemand : préparer le Goethe-Zertifikat', () => {
     expect(me.preferences).toMatchObject({ studyLanguage: 'de', targetLevel: 'GOETHEA1' });
     const path = (await agent.get('/api/path/GOETHEA1').expect(200)).body;
     expect(path.level).toMatchObject({ code: 'GOETHEA1', region: 'Route des contes' });
-    expect(path.levels.map((l: any) => l.code)).toEqual(['GOETHEA1', 'GOETHEA2', 'GOETHEB1', 'GOETHEB2', 'GOETHEC1']);
+    expect(path.levels.map((l: any) => l.code)).toEqual(['GOETHEA1', 'GOETHEA2', 'GOETHEB1', 'GOETHEB2', 'GOETHEC1', 'GOETHEC2']);
     expect(path.worlds).toHaveLength(9);
     expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['Ä', 'Ö', 'ß', 'ä', 'ö', '7', '❄', '♪']);
     expect(path.worlds.at(-1)).toMatchObject({ slug: 'goethea1-final', exam: { slug: 'goethea1-official' } });
@@ -50,7 +50,7 @@ describe('Allemand : préparer le Goethe-Zertifikat', () => {
     expect(s.questions.length).toBeGreaterThan(5);
 
     const reading = (await agent.get('/api/reading').expect(200)).body;
-    expect(reading.stories.map((x: any) => x.slug)).toEqual(['bremer-stadtmusikanten', 'suesser-brei', 'sterntaler', 'froschkoenig', 'hans-im-glueck', 'fischer-und-frau', 'heinzelmaennchen', 'zauberlehrling', 'erlkoenig', 'siegfried-drache', 'lieber-augustin']);
+    expect(reading.stories.map((x: any) => x.slug)).toEqual(['bremer-stadtmusikanten', 'suesser-brei', 'sterntaler', 'froschkoenig', 'hans-im-glueck', 'fischer-und-frau', 'heinzelmaennchen', 'zauberlehrling', 'erlkoenig', 'siegfried-drache', 'lieber-augustin', 'peter-schlemihl', 'das-kalte-herz']);
     await agent.get('/api/reading/chapters/medio-pollito-1').expect(404);
     const ch = stories.stories.find((x: any) => x.slug === 'suesser-brei').chapters[0];
     const r = (await agent.post('/api/reading/chapters/suesser-brei-1/complete').send({ answers: ch.questions.map((q: any) => q.answer) }).expect(201)).body;
@@ -193,6 +193,28 @@ describe('Allemand : préparer le Goethe-Zertifikat', () => {
     expect(ok).toMatchObject({ passed: true, percent: 100 });
     const saga = JSON.parse(readFileSync(resolve(__dirname, '../../../content/story/story.json'), 'utf8')).levels.GOETHEC1;
     expect(saga).toMatchObject({ glyph: 'ü', jp: 'Donau' });
+    expect(Object.keys(saga.chapters)).toHaveLength(9);
+  });
+
+  it('Goethe C2 : Berlin et les romantiques, Großes Deutsches Sprachdiplom de 195 minutes', async () => {
+    const { agent } = await signUpGerman(ctx);
+    await agent.put('/api/me/preferences').send({ targetLevel: 'GOETHEC2' }).expect(200);
+    const path = (await agent.get('/api/path/GOETHEC2').expect(200)).body;
+    expect(path.level).toMatchObject({ code: 'GOETHEC2', region: 'Berlin des maîtres' });
+    expect(path.worlds).toHaveLength(9);
+    expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['☽', '✹', '✵', '❃', '✶', '⚙', '❈', '❁']);
+    expect(path.worlds.at(-1)).toMatchObject({ slug: 'goethec2-final', exam: { slug: 'goethec2-official' } });
+    expect(path.worlds[0].chapters[0].lessons[0]).toMatchObject({ slug: 'de-konj-formeln' });
+    const exam = (await agent.post('/api/exams/goethec2-official/start').expect(201)).body;
+    expect(exam.questions).toHaveLength(65);
+    expect(exam.exam).toMatchObject({ durationMin: 195, passPercent: 60, sectionMinPercent: 60 });
+    expect(exam.questions.filter((q: any) => q.type === 'listening_choice')).toHaveLength(30);
+    const answers: Record<string, unknown> = {};
+    for (const q of exam.questions) answers[q.id] = await correctAnswer(ctx.prisma, q.id);
+    const ok = (await agent.post('/api/exams/goethec2-official/submit').send({ sessionId: exam.sessionId, answers }).expect(200)).body;
+    expect(ok).toMatchObject({ passed: true, percent: 100 });
+    const saga = JSON.parse(readFileSync(resolve(__dirname, '../../../content/story/story.json'), 'utf8')).levels.GOETHEC2;
+    expect(saga).toMatchObject({ glyph: 'ä', jp: 'Berlin' });
     expect(Object.keys(saga.chapters)).toHaveLength(9);
   });
 

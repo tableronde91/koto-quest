@@ -5049,6 +5049,159 @@
      }
     }
    }
+  },
+  "GOETHEC2": {
+   "glyph": "ä",
+   "jp": "Berlin",
+   "color": "#2E3A4A",
+   "saga": {
+    "fr": "La porte des maîtres",
+    "en": "The masters’ gate"
+   },
+   "hero": {
+    "fr": "Apprenti·e des frères Grimm",
+    "en": "The Brothers Grimm’s apprentice"
+   },
+   "short": {
+    "fr": "L’apprenti·e",
+    "en": "The apprentice"
+   },
+   "prologue": {
+    "fr": "Berlin, un soir d’hiver. Dans le cabinet des frères Grimm, le grand dictionnaire est ouvert à la lettre Z, et il manque le dernier mot. « Nous n’irons pas plus loin, dit Jacob. Les règles, tu les connais toutes. » Wilhelm désigne la fenêtre : dans les rues, les créatures des romantiques se promènent, un marchand de lunettes, un homme sans ombre, un calife changé en cigogne. « Eux ne respectent rien : ni l’ordre des mots, ni le sens propre, ni le ton attendu. Derrière la porte des maîtres, on ne te demandera plus si c’est juste, mais si c’est bien dit. »",
+    "en": "Berlin, a winter evening. In the Brothers Grimm’s study, the great dictionary lies open at the letter Z, and the last word is missing. “We shall go no further,” says Jacob. “You know all the rules.” Wilhelm points to the window: in the streets the creatures of the Romantics are out walking, a seller of spectacles, a man without a shadow, a caliph turned into a stork. “They respect nothing: not word order, not literal meaning, not the expected tone. Behind the masters’ gate nobody will ask whether it is correct any more, only whether it is well said.”"
+   },
+   "epilogue": {
+    "fr": "Maître Hans Sachs repose son marteau : pas un coup. Dans le cabinet de Berlin, Jacob trempe la plume et te la tend. « Le dernier mot du dictionnaire, c’est à toi de l’écrire. » Tu écris, et Wilhelm lit par-dessus ton épaule en souriant. « Il était une fois un·e apprenti·e qui suivait la Route des contes. Désormais, c’est toi qui racontes. » La route s’arrête ici, et la langue t’appartient.",
+    "en": "Master Hans Sachs lays down his hammer: not a single stroke. In the Berlin study, Jacob dips the quill and hands it to you. “The last word of the dictionary is yours to write.” You write, and Wilhelm reads over your shoulder, smiling. “Once upon a time there was an apprentice who followed the Fairy Tale Route. From now on, you are the one who tells the tales.” The road ends here, and the language is yours."
+   },
+   "chapters": {
+    "goethec2-w1": {
+     "title": {
+      "fr": "La nuit du Marchand de sable",
+      "en": "The Sandman’s night"
+     },
+     "intro": {
+      "fr": "À la nuit tombée, le Marchand de sable vend des lunettes qui montrent ce qui n’est pas. Manie les subjonctifs figés, le souhait et le regret, et dis ce qui n’est qu’apparence.",
+      "en": "At nightfall, the Sandman sells spectacles that show what is not there. Handle the fixed subjunctives, wishes and regrets, and say what is mere appearance."
+     },
+     "outro": {
+      "fr": "Les verres se brisent sur le pavé. Le Marchand de sable referme sa boîte : tu as vu clair, quoi qu’il en soit.",
+      "en": "The lenses shatter on the cobbles. The Sandman shuts his box: you saw clearly, be that as it may."
+     }
+    },
+    "goethec2-w2": {
+     "title": {
+      "fr": "La bataille du Roi des souris",
+      "en": "The Mouse King’s battle"
+     },
+     "intro": {
+      "fr": "Sous le sapin, le Roi des souris aux sept couronnes range son armée. Place en tête ce qui doit frapper, rejette le reste après le verbe, et rappelle-toi l’enfance.",
+      "en": "Under the tree, the seven-crowned Mouse King draws up his army. Put first what must strike, move the rest after the verb, and remember childhood."
+     },
+     "outro": {
+      "fr": "Sept couronnes roulent sur le parquet. Le casse-noisette salue, et les bougies du sapin se rallument une à une.",
+      "en": "Seven crowns roll across the floor. The nutcracker salutes, and the candles on the tree light up again one by one."
+     }
+    },
+    "goethec2-w3": {
+     "title": {
+      "fr": "Le marché de l’Homme gris",
+      "en": "The Grey Man’s bargain"
+     },
+     "intro": {
+      "fr": "Dans le jardin, l’Homme gris sort de sa poche une bourse sans fond et réclame ton ombre. Déjoue les faux amis, choisis le mot juste et ne confonds pas le prix et la valeur.",
+      "en": "In the garden, the Grey Man takes a bottomless purse from his pocket and asks for your shadow. Avoid the false friends, choose the right word and do not confuse price with worth."
+     },
+     "outro": {
+      "fr": "L’Homme gris range sa bourse, vexé : aucun mot ne t’a trompé. Ton ombre s’allonge au soleil, intacte.",
+      "en": "The Grey Man puts away his purse, piqued: not one word deceived you. Your shadow stretches out in the sun, intact."
+     }
+    },
+    "goethec2-w4": {
+     "title": {
+      "fr": "La sapinière de Michel le Hollandais",
+      "en": "Dutch Michael’s fir wood"
+     },
+     "intro": {
+      "fr": "Au fond de la Forêt-Noire, Michel le Hollandais aligne sur une étagère des cœurs dans des bocaux. Comprends proverbes et images sans les prendre au pied de la lettre, et dresse un portrait juste.",
+      "en": "Deep in the Black Forest, Dutch Michael lines up hearts in jars on a shelf. Understand proverbs and images without taking them literally, and draw a fair portrait."
+     },
+     "outro": {
+      "fr": "Michel le Hollandais rend le cœur qu’il gardait, en maugréant. Dans les bocaux, un à un, les autres se remettent à battre.",
+      "en": "Dutch Michael hands back the heart he was keeping, grumbling. In the jars, one by one, the others start beating again."
+     }
+    },
+    "goethec2-w5": {
+     "title": {
+      "fr": "Le palais du Calife Cigogne",
+      "en": "Caliph Stork’s palace"
+     },
+     "intro": {
+      "fr": "Sur le toit du palais, le Calife Cigogne cherche le mot qui lui rendra forme humaine. Distingue les préfixes selon l’accent, traduis les mots savants et parle de la langue elle-même.",
+      "en": "On the palace roof, Caliph Stork searches for the word that will make him human again. Tell prefixes apart by stress, translate learned words and talk about language itself."
+     },
+     "outro": {
+      "fr": "« Mutabor ! » Le Calife retrouve ses deux jambes et sa barbe, et jure de ne plus jamais rire en latin.",
+      "en": "“Mutabor!” The Caliph has his two legs and his beard back, and swears never to laugh in Latin again."
+     }
+    },
+    "goethec2-w6": {
+     "title": {
+      "fr": "Le procès de Michael Kohlhaas",
+      "en": "Michael Kohlhaas’s trial"
+     },
+     "intro": {
+      "fr": "Devant le tribunal, Michael Kohlhaas brandit sa plainte : une seule phrase, longue d’une page. Lis la langue des administrations, démêle la période et parle droit.",
+      "en": "Before the court, Michael Kohlhaas brandishes his complaint: a single sentence, a page long. Read the language of officialdom, untangle the period and talk law."
+     },
+     "outro": {
+      "fr": "Le verbe principal est trouvé, et le jugement tombe : on rend à Kohlhaas ses deux chevaux, gras et luisants.",
+      "en": "The main verb is found, and the judgment falls: Kohlhaas gets his two horses back, fat and gleaming."
+     }
+    },
+    "goethec2-w7": {
+     "title": {
+      "fr": "La bibliothèque de l’Archiviste",
+      "en": "The Archivist’s library"
+     },
+     "intro": {
+      "fr": "Dans la bibliothèque aux palmiers, l’Archiviste Lindhorst te confie un manuscrit à copier sans une tache. Lis la langue des classiques, manie le génitif soutenu et analyse le texte.",
+      "en": "In the library with the palm trees, Archivist Lindhorst entrusts you with a manuscript to copy without a single blot. Read the language of the classics, handle the formal genitive and analyse the text."
+     },
+     "outro": {
+      "fr": "Pas une tache. L’Archiviste s’incline, et dans le sureau, un petit serpent vert et or te fait un clin d’œil.",
+      "en": "Not a blot. The Archivist bows, and in the elder bush a little gold-green snake winks at you."
+     }
+    },
+    "goethec2-w8": {
+     "title": {
+      "fr": "Le concours de Maître Hans Sachs",
+      "en": "Master Hans Sachs’s contest"
+     },
+     "intro": {
+      "fr": "Sur la prairie de Nuremberg, Maître Hans Sachs lève son marteau : un coup par faute. Emploie les figures, l’ironie et la litote, et tiens ton discours jusqu’au bout.",
+      "en": "On the meadow at Nuremberg, Master Hans Sachs raises his hammer: one stroke per mistake. Use the figures, irony and understatement, and carry your speech through to the end."
+     },
+     "outro": {
+      "fr": "Le marteau reste en l’air. « Ce n’était pas mal », dit Hans Sachs, et toute la prairie comprend que c’était magnifique.",
+      "en": "The hammer stays in the air. “That was not bad,” says Hans Sachs, and the whole meadow understands that it was magnificent."
+     }
+    },
+    "goethec2-final": {
+     "title": {
+      "fr": "Le Grand Diplôme",
+      "en": "The Great Diploma"
+     },
+     "intro": {
+      "fr": "Dans le cabinet des frères Grimm, la dernière épreuve t’attend : lis, écoute et écris comme au Goethe-Zertifikat C2, le Großes Deutsches Sprachdiplom. Chaque module se valide à 60 points.",
+      "en": "In the Brothers Grimm’s study, the last test awaits: read, listen and write as in the Goethe-Zertifikat C2, the Großes Deutsches Sprachdiplom. Each module is passed at 60 points."
+     },
+     "outro": {
+      "fr": "Le dictionnaire est complet. Niveau Goethe C2 validé : tu lis, tu écris et tu parles l’allemand comme un maître !",
+      "en": "The dictionary is complete. Goethe C2 level complete: you read, write and speak German like a master!"
+     }
+    }
+   }
   }
  }
 }

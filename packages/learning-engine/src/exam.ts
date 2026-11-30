@@ -566,6 +566,8 @@ export const EXAM_GOETHEB2 = GOETHE_OFFICIAL('GOETHEB2', 180, 30, 30, 5, 60);
 export const EXAM_GOETHEB2_MOCK = GOETHE_MOCK('GOETHEB2');
 export const EXAM_GOETHEC1 = GOETHE_OFFICIAL('GOETHEC1', 180, 30, 30, 5, 60);
 export const EXAM_GOETHEC1_MOCK = GOETHE_MOCK('GOETHEC1');
+export const EXAM_GOETHEC2 = GOETHE_OFFICIAL('GOETHEC2', 195, 30, 30, 5, 60);
+export const EXAM_GOETHEC2_MOCK = GOETHE_MOCK('GOETHEC2');
 
 export const EXAM_DELEA1 = DELE_OFFICIAL('DELEA1', 90, 25, 25, 5);
 export const EXAM_DELEA1_MOCK = DELE_MOCK('DELEA1');
@@ -603,6 +605,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_GOETHEB2.slug]: EXAM_GOETHEB2,
   [EXAM_GOETHEC1_MOCK.slug]: EXAM_GOETHEC1_MOCK,
   [EXAM_GOETHEC1.slug]: EXAM_GOETHEC1,
+  [EXAM_GOETHEC2_MOCK.slug]: EXAM_GOETHEC2_MOCK,
+  [EXAM_GOETHEC2.slug]: EXAM_GOETHEC2,
   [EXAM_DELEA1_MOCK.slug]: EXAM_DELEA1_MOCK,
   [EXAM_DELEA1.slug]: EXAM_DELEA1,
   [EXAM_DELEA2_MOCK.slug]: EXAM_DELEA2_MOCK,
@@ -993,11 +997,19 @@ const TIPS_GOETHE_C1: Partial<Record<ExamSectionId, string>> = {
   writing: 'Schreiben : entraîne-toi à une contribution de forum structurée (position, pesée des arguments, proposition) et à un message formel au registre irréprochable, avec connecteurs soutenus et mots de reprise.',
 };
 
+/** Conseils propres au Goethe C2 : nuances, registres, langue littéraire et administrative, rhétorique. */
+const TIPS_GOETHE_C2: Partial<Record<ExamSectionId, string>> = {
+  grammar: 'Grammaire : à ce niveau, ce sont les nuances qui comptent — subjonctifs figés (wie dem auch sei), ordre des mots expressif, préfixes séparables ou non selon l’accent, génitif soutenu, langue administrative. Reprends-les dans l’atelier Goethe.',
+  listening: 'Hören : écoute des reportages, des conversations à débit naturel et des entretiens d’experts ; entraîne-toi à distinguer ce qui est affirmé, concédé ou seulement suggéré, et à attribuer une opinion à l’un, à l’autre ou aux deux interlocuteurs.',
+  reading: 'Lesen : lis des textes de fond, des commentaires et des reportages en repérant l’implicite — ironie, réserves, sous-entendus ; pour les annonces, vérifie chaque condition avant d’associer une offre à une personne.',
+  writing: 'Schreiben : entraîne-toi à reformuler une phrase sans en changer le sens (style nominal, passif, discours indirect), puis à rédiger une lettre de lecteur ou une recension nuancée, au registre soutenu et sans familiarité.',
+};
+
 export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
   if (/^GOETHE[ABC][12]$/.test(level)) {
     const weakDe = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakDe.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
-    const tipsDe = level === 'GOETHEA1' ? TIPS_GOETHE : level === 'GOETHEA2' ? { ...TIPS_GOETHE, ...TIPS_GOETHE_A2 } : level === 'GOETHEB1' ? { ...TIPS_GOETHE, ...TIPS_GOETHE_A2, ...TIPS_GOETHE_B1 } : level === 'GOETHEB2' ? { ...TIPS_GOETHE, ...TIPS_GOETHE_A2, ...TIPS_GOETHE_B1, ...TIPS_GOETHE_B2 } : { ...TIPS_GOETHE, ...TIPS_GOETHE_A2, ...TIPS_GOETHE_B1, ...TIPS_GOETHE_B2, ...TIPS_GOETHE_C1 };
+    const tipsDe = level === 'GOETHEA1' ? TIPS_GOETHE : level === 'GOETHEA2' ? { ...TIPS_GOETHE, ...TIPS_GOETHE_A2 } : level === 'GOETHEB1' ? { ...TIPS_GOETHE, ...TIPS_GOETHE_A2, ...TIPS_GOETHE_B1 } : level === 'GOETHEB2' ? { ...TIPS_GOETHE, ...TIPS_GOETHE_A2, ...TIPS_GOETHE_B1, ...TIPS_GOETHE_B2 } : level === 'GOETHEC1' ? { ...TIPS_GOETHE, ...TIPS_GOETHE_A2, ...TIPS_GOETHE_B1, ...TIPS_GOETHE_B2, ...TIPS_GOETHE_C1 } : { ...TIPS_GOETHE, ...TIPS_GOETHE_A2, ...TIPS_GOETHE_B1, ...TIPS_GOETHE_B2, ...TIPS_GOETHE_C1, ...TIPS_GOETHE_C2 };
     return weakDe.map((s) => tipsDe[s.id] ?? tipsDe.grammar!).filter(Boolean);
   }
   if (/^DELE[ABC][12]$/.test(level)) {

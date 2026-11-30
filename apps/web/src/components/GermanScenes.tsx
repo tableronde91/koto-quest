@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
  * Mode histoire allemand (l'apprenti·e des frères Grimm) : le décor de chaque île raconte son chapitre.
  * Goethe A1, la Route des contes : maisons à colombages de Hanau et Steinau, ruelles de Marbourg, maison de pain d'épices,
  * château de Sababurg sous les ronces, marché de Göttingen, mont de Dame Holle, Hamelin et les Musiciens de Brême.
+ * Goethe C2, Berlin et les romantiques : réverbère du Marchand de sable, sapin de Noël, cadran solaire, cœurs en bocaux, palais du Calife, balance du tribunal, bibliothèque aux palmiers, estrade des maîtres chanteurs, porte de Brandebourg.
  * Goethe C1, le Danube des Nibelungen : trésor de Fafnir, cathédrale de Worms, source de l'Odenwald, puits et taverne de Vienne, synagogue de Prague, mont de Vénus, nacelle au cygne, université.
  * Goethe B2, Weimar : route du Roi des Aulnes, atelier de l'Apprenti sorcier, gouffre du Plongeur, arène, théâtre de Corinthe, forêt, lac, bibliothèque.
  * Goethe B1, le pays des légendes : grotte de Barberousse, monts de Rübezahl, barque du Pêcheur, Cologne, cabinet de Faust, rocher de la Lorelei, Brocken.
@@ -557,6 +558,122 @@ function University({ ...p }: P) {
   );
 }
 
+/** Réverbère berlinois et croissant de lune : la nuit du Marchand de sable (des lunettes tant qu'il rôde). */
+function NightLamp({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-14 0 V-22" stroke={BEAM} strokeWidth="2" /><path d="M-18 -22 H-10 L-11.5 -29 H-16.5Z" fill={calm ? '#F4D878' : '#C9B87A'} stroke={BEAM} strokeWidth="0.8" />
+      <path d="M10 -30 a7 7 0 1 0 6 11 a5.5 5.5 0 1 1 -6 -11Z" fill={calm ? '#F4EDDC' : '#D8D4C0'} />
+      {!calm && <g stroke={BEAM} strokeWidth="1.2" fill="#C9E4EC"><circle cx="2" cy="-4" r="3.4" /><circle cx="11" cy="-4" r="3.4" /><path d="M5.4 -4 H7.6" fill="none" /></g>}
+    </g>
+  );
+}
+
+/** Sapin de Noël aux bougies (éteintes pendant la bataille des souris). */
+function ChristmasTree({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-1.5" y="-4" width="3" height="4" fill={WOOD} />
+      <path d="M0 -32 L-7 -22 H-4 L-11 -12 H-7 L-14 -3 H14 L7 -12 H11 L4 -22 H7Z" fill={FIR} />
+      <path d="M0 -36 l1.4 3 l3.2 0.3 l-2.4 2.2 l0.8 3.2 l-3 -1.8 l-3 1.8 l0.8 -3.2 l-2.4 -2.2 l3.2 -0.3Z" fill={GOLD} />
+      <g fill={calm ? '#F4D878' : '#8A8A7A'}><circle cx="-5" cy="-16" r="1.4" /><circle cx="5" cy="-18" r="1.4" /><circle cx="-8" cy="-7" r="1.4" /><circle cx="0" cy="-10" r="1.4" /><circle cx="8" cy="-7" r="1.4" /></g>
+      <g fill={RED}><circle cx="2" cy="-24" r="1.2" /><circle cx="-3" cy="-5" r="1.2" /><circle cx="4" cy="-13" r="1.2" /></g>
+    </g>
+  );
+}
+
+/** Cadran solaire du jardin et bourse d'or : l'ombre revient quand l'Homme gris s'en va. */
+function Sundial({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-3" y="-8" width="6" height="8" fill={STONE} /><ellipse cx="0" cy="-9" rx="10" ry="3.4" fill="#D8D4C8" stroke="#7A766C" strokeWidth="0.8" />
+      <path d="M0 -9 L4 -17 L4 -9Z" fill={BEAM} />
+      {calm && <path d="M0 -9 L-8 -7.6 L-1 -8.4Z" fill="#5A564C" opacity="0.8" />}
+      {!calm && <g transform="translate(18 -4)"><path d="M-5 -2 Q-6 5 0 5 Q6 5 5 -2Z" fill="#8A5A2A" /><path d="M-4 -2 Q0 -6 4 -2" stroke={BEAM} strokeWidth="1" fill="none" /><circle cx="0" cy="1" r="1.6" fill={GOLD} /></g>}
+    </g>
+  );
+}
+
+/** Étagère aux cœurs en bocaux de Michel le Hollandais (ils battent de nouveau une fois le géant vaincu). */
+function HeartJars({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-16 -1 H16" stroke={WOOD} strokeWidth="2.4" />
+      {[-11, 0, 11].map((x) => (
+        <g key={x} transform={`translate(${x} -2)`}>
+          <rect x="-4" y="-11" width="8" height="11" rx="1.6" fill="#C9E4EC" opacity="0.75" stroke="#7A9AA8" strokeWidth="0.7" />
+          <rect x="-3" y="-13" width="6" height="2.4" fill={WOOD} />
+          <path d="M0 -3 q-4 -3 -2.4 -5.4 q1.4 -1.6 2.4 0.2 q1 -1.8 2.4 -0.2 q1.6 2.4 -2.4 5.4Z" fill={calm ? RED : '#8A8478'} />
+        </g>
+      ))}
+    </g>
+  );
+}
+
+/** Palais d'Orient à coupole, avec une cigogne sur le toit tant que le Calife n'a pas retrouvé le mot. */
+function OrientPalace({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-14" y="-12" width="28" height="12" fill="#E8D8B0" stroke={BEAM} strokeWidth="0.8" />
+      <path d="M-8 -12 Q-8 -24 0 -27 Q8 -24 8 -12Z" fill="#3F8A9A" /><path d="M0 -27 v-4" stroke={GOLD} strokeWidth="1.2" />
+      <rect x="-19" y="-20" width="4" height="20" fill="#E8D8B0" stroke={BEAM} strokeWidth="0.6" /><path d="M-20 -20 L-17 -25 L-14 -20Z" fill="#3F8A9A" />
+      <path d="M-3 0 V-6 Q0 -10 3 -6 V0Z" fill={WOOD} />
+      {!calm && <g transform="translate(17 -13)"><ellipse cx="0" cy="-5" rx="3.6" ry="2.4" fill={SNOW} /><path d="M2.6 -6 Q4 -11 2.6 -12" stroke={SNOW} strokeWidth="1.6" fill="none" /><path d="M2.6 -12 l4 1" stroke={RED} strokeWidth="1.2" /><path d="M-1 -3 V1 M1 -3 V1" stroke={RED} strokeWidth="0.8" /></g>}
+    </g>
+  );
+}
+
+/** Balance de la justice devant le tribunal (elle penche tant que Kohlhaas attend son jugement). */
+function Scales({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M0 0 V-24 M-6 0 H6" stroke={BEAM} strokeWidth="2" />
+      <g transform={`rotate(${calm ? 0 : -12} 0 -24)`}>
+        <path d="M-13 -24 H13" stroke={GOLD} strokeWidth="1.8" />
+        <path d="M-13 -24 L-17 -14 H-9Z M13 -24 L9 -14 H17Z" fill="none" stroke={BEAM} strokeWidth="0.7" />
+        <path d="M-18 -14 Q-13 -9 -8 -14Z M8 -14 Q13 -9 18 -14Z" fill={GOLD} />
+      </g>
+      <circle cx="0" cy="-25" r="1.8" fill={GOLD} />
+    </g>
+  );
+}
+
+/** Palmier d'or de la bibliothèque de l'Archiviste et fiole de cristal. */
+function PalmLibrary({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-8 0 Q-6 -12 -8 -22" stroke={GOLD} strokeWidth="2.4" fill="none" />
+      <path d="M-8 -22 Q-18 -26 -20 -18 M-8 -22 Q-14 -32 -4 -32 M-8 -22 Q2 -28 4 -20 M-8 -22 Q-2 -22 0 -15 M-8 -22 Q-14 -20 -16 -13" stroke="#2F6B3A" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+      <rect x="6" y="-12" width="14" height="12" fill={WOOD} /><path d="M8 -9 H18 M8 -6 H18 M8 -3 H18" stroke={PLASTER} strokeWidth="1.4" />
+      {!calm && <g transform="translate(13 -17)"><path d="M-2 -6 H2 V-3 Q5 0 5 3 Q5 6 0 6 Q-5 6 -5 3 Q-5 0 -2 -3Z" fill="#C9E4EC" opacity="0.85" stroke="#7A9AA8" strokeWidth="0.7" /><circle cx="0" cy="2.4" r="1.4" fill={BEAM} /></g>}
+    </g>
+  );
+}
+
+/** Estrade des maîtres chanteurs sur la prairie de Nuremberg : bannière et lyre. */
+function SingersStage({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-18 0 H18 V-5 H-18Z" fill={WOOD} /><path d="M-18 -5 H18" stroke={BEAM} strokeWidth="1" />
+      <path d="M-14 -5 V-28 M14 -5 V-28" stroke={BEAM} strokeWidth="1.6" />
+      <path d="M-14 -28 Q0 -22 14 -28 V-20 Q0 -14 -14 -20Z" fill={RED} />
+      <g transform="translate(0 -10)" stroke={GOLD} strokeWidth="1.4" fill="none"><path d="M-4 3 Q-7 -6 -3 -8 M4 3 Q7 -6 3 -8 M-4 3 H4 M-3 -8 H3" /><path d="M-1.4 -8 V3 M1.4 -8 V3" strokeWidth="0.7" /></g>
+    </g>
+  );
+}
+
+/** Porte de Brandebourg : six colonnes et quadrige. */
+function BrandenburgGate({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-20" y="-20" width="40" height="5" fill="#D8CDB0" stroke={BEAM} strokeWidth="0.7" />
+      {[-17, -10, -3, 4, 11, 16].map((x) => <rect key={x} x={x} y="-15" width="2.6" height="15" fill="#E8DCC0" stroke="#A89A78" strokeWidth="0.5" />)}
+      <path d="M-22 0 H22" stroke={STONE} strokeWidth="1.6" />
+      <g fill="#5E8A7A"><rect x="-5" y="-24" width="10" height="4" /><path d="M-4 -24 l1.4 -4 l1.4 4Z M-1 -24 l1.4 -5 l1.4 5Z M2 -24 l1.4 -4 l1.4 4Z" /><path d="M0 -29 v-4 M-2 -33 h4" stroke="#5E8A7A" strokeWidth="1" /></g>
+    </g>
+  );
+}
+
 export const GERMAN_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Hanau : la maison natale des Grimm et le feu du Rumpelstilzchen
   'goethea1-w1': (calm) => (<><TimberHouse x={-12} y={12} /><Campfire x={12} y={14} calm={calm} /><Fir x={28} y={12} s={0.7} /></>),
@@ -652,4 +769,23 @@ export const GERMAN_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'goethec1-w8': () => (<><SwanBoat x={0} y={12} /></>),
   // L'université de Vienne : la porte des savants
   'goethec1-final': () => (<><University x={0} y={13} /></>),
+  // ───── Goethe C2 : Berlin et les contes des romantiques ─────
+  // La nuit du Marchand de sable
+  'goethec2-w1': (calm) => (<><NightLamp x={0} y={13} calm={calm} /><TimberHouse x={28} y={13} s={0.7} /></>),
+  // Le salon de Noël et le Roi des souris
+  'goethec2-w2': (calm) => (<><ChristmasTree x={0} y={14} calm={calm} /></>),
+  // Le jardin de l'Homme gris : le cadran solaire retrouve son ombre
+  'goethec2-w3': (calm) => (<><Sundial x={-6} y={13} calm={calm} /><Fir x={-30} y={12} s={0.6} /></>),
+  // La sapinière de Michel le Hollandais
+  'goethec2-w4': (calm) => (<><Fir x={-28} y={12} s={0.9} /><HeartJars x={2} y={13} calm={calm} /><Fir x={30} y={12} s={0.8} /></>),
+  // Le palais du Calife Cigogne
+  'goethec2-w5': (calm) => (<><OrientPalace x={0} y={13} calm={calm} /></>),
+  // Le tribunal de Michael Kohlhaas
+  'goethec2-w6': (calm) => (<><Scales x={-14} y={13} calm={calm} /><TimberHouse x={14} y={13} s={0.85} /></>),
+  // La bibliothèque de l'Archiviste Lindhorst
+  'goethec2-w7': (calm) => (<><PalmLibrary x={0} y={13} calm={calm} /></>),
+  // La prairie de Nuremberg et le concours des maîtres chanteurs
+  'goethec2-w8': () => (<><SingersStage x={0} y={13} /></>),
+  // Berlin : la porte des maîtres
+  'goethec2-final': () => (<><BrandenburgGate x={0} y={13} /></>),
 };

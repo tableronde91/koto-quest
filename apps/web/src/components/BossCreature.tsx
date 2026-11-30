@@ -762,6 +762,71 @@ const SPECIES: Record<string, Species> = {
     face: <path d="M92 114 Q100 118 108 114" stroke="#7A4A3A" strokeWidth="2.5" fill="none" strokeLinecap="round" />,
     front: <g transform="translate(156 152)"><path d="M-18 -20 H18 V4 Q18 22 0 30 Q-18 22 -18 4Z" fill="#3A5A9A" stroke="#E2B84A" strokeWidth="2.5" /><ellipse cx="2" cy="6" rx="8" ry="5" fill="#FFFFFF" /><path d="M-4 4 Q-10 -8 -3 -10" stroke="#FFFFFF" strokeWidth="3.4" fill="none" strokeLinecap="round" /><path d="M-3 -10 l5 1 l-4.4 2Z" fill="#E2703A" /></g>,
   },
+  // ───── Gardiens allemands (Goethe C2 — Berlin et les contes des romantiques) ─────
+  // Le Marchand de sable : haut-de-forme, lunettes rondes, sac de sable
+  '☽': {
+    body: '#2E3350', belly: '#5A6088', head: '#D8D0C0', eye: '#1F1A2A',
+    top: <><rect x="72" y="4" width="56" height="50" rx="4" fill="#1F1F2E" /><ellipse cx="100" cy="56" rx="50" ry="8" fill="#1F1F2E" /><rect x="72" y="40" width="56" height="7" fill="#C8A84A" /></>,
+    face: <><circle cx="80" cy="92" r="17" fill="#C9E4EC" opacity="0.55" stroke="#1F1A2A" strokeWidth="3" /><circle cx="120" cy="92" r="17" fill="#C9E4EC" opacity="0.55" stroke="#1F1A2A" strokeWidth="3" /><path d="M97 92 H103" stroke="#1F1A2A" strokeWidth="3" /><path d="M88 122 Q100 116 112 122" stroke="#4A3A3A" strokeWidth="3" fill="none" strokeLinecap="round" /></>,
+    front: <g transform="translate(160 158)"><path d="M-16 -14 Q-20 16 0 18 Q20 16 16 -14Z" fill="#C8B078" stroke="#8A7A4A" strokeWidth="2" /><path d="M-12 -14 Q0 -24 12 -14" stroke="#8A7A4A" strokeWidth="3" fill="none" /><g fill="#F4E4A8"><circle cx="-30" cy="20" r="2" /><circle cx="-22" cy="28" r="2" /><circle cx="-36" cy="30" r="2" /></g></g>,
+  },
+  // Le Roi des souris : sept petites couronnes, grandes oreilles, moustaches, sabre
+  '✹': {
+    body: '#7A7480', belly: '#C8C0C8', head: '#9A94A0', eye: '#C8323F',
+    back: <><circle cx="52" cy="62" r="24" fill="#8A8490" /><circle cx="52" cy="62" r="14" fill="#E8B8C0" /><circle cx="148" cy="62" r="24" fill="#8A8490" /><circle cx="148" cy="62" r="14" fill="#E8B8C0" /></>,
+    top: <>{[58, 72, 86, 100, 114, 128, 142].map((x, i) => <path key={x} d={`M${x - 6} ${50 - (3 - Math.abs(i - 3)) * 5} l1.5 -9 l3 5 l1.5 -7 l1.5 7 l3 -5 l1.5 9Z`} fill="#E2B84A" stroke="#9A7A2A" strokeWidth="1" />)}</>,
+    face: <><ellipse cx="100" cy="108" rx="6" ry="4.4" fill="#E8909A" /><path d="M94 110 L66 104 M94 113 L66 116 M106 110 L134 104 M106 113 L134 116" stroke="#4A4450" strokeWidth="1.6" /><path d="M96 118 h8 v7 h-8Z" fill="#FFFFFF" stroke="#4A4450" strokeWidth="1" /></>,
+    front: <g transform="translate(160 160) rotate(20)"><path d="M0 12 V-42" stroke="#C9D4E4" strokeWidth="5" strokeLinecap="round" /><path d="M-9 12 H9" stroke="#E2B84A" strokeWidth="5" strokeLinecap="round" /></g>,
+  },
+  // L'Homme gris : redingote grise, chapeau plat, ombre roulée sous le bras
+  '✵': {
+    body: '#8A8A8E', belly: '#B8B8BC', head: '#D8D4CC', eye: '#3A3A3E',
+    top: <><ellipse cx="100" cy="60" rx="54" ry="8" fill="#5A5A5E" /><path d="M68 60 Q70 34 100 32 Q130 34 132 60Z" fill="#5A5A5E" /></>,
+    face: <path d="M86 116 Q100 122 114 114" stroke="#5A5A5E" strokeWidth="2.5" fill="none" strokeLinecap="round" />,
+    under: <path d="M100 126 V170 M88 132 L100 142 L112 132" stroke="#5A5A5E" strokeWidth="3" fill="none" />,
+    front: <g><g transform="translate(40 150) rotate(-24)"><rect x="-9" y="-30" width="18" height="60" rx="9" fill="#2A2A30" /><path d="M-9 -16 H9 M-9 0 H9 M-9 16 H9" stroke="#4A4A52" strokeWidth="1.5" /></g><g transform="translate(160 160)"><path d="M-11 -6 Q-13 12 0 12 Q13 12 11 -6Z" fill="#8A5A2A" /><path d="M-9 -6 Q0 -14 9 -6" stroke="#5A3A1A" strokeWidth="2.5" fill="none" /><circle cx="0" cy="2" r="4" fill="#E2B84A" /></g></g>,
+  },
+  // Michel le Hollandais : géant flotteur, chapeau large, perche, cœur de pierre en main
+  '❃': {
+    body: '#3E5A46', belly: '#7A6A4A', head: '#D8B090', eye: '#2A2A1A',
+    top: <><ellipse cx="100" cy="56" rx="66" ry="10" fill="#2A2A22" /><path d="M66 56 Q68 26 100 24 Q132 26 134 56Z" fill="#2A2A22" /></>,
+    under: <path d="M70 110 Q100 136 130 110 Q126 150 100 160 Q74 150 70 110Z" fill="#8A4A2A" />,
+    back: <path d="M24 200 L40 6" stroke="#6A4A2A" strokeWidth="7" strokeLinecap="round" />,
+    front: <g transform="translate(160 156)"><path d="M0 16 q-22 -16 -13 -30 q8 -9 13 1 q5 -10 13 -1 q9 14 -13 30Z" fill="#8A8478" stroke="#5A564C" strokeWidth="2" /><path d="M-5 -6 l4 6 l-3 6" stroke="#5A564C" strokeWidth="1.6" fill="none" /></g>,
+  },
+  // Le Calife Cigogne : turban à plume, long bec rouge, ailes blanches bordées de noir
+  '✶': {
+    body: '#F4F0E8', belly: '#FFFFFF', head: '#F8F4EC', eye: '#2A2A2A',
+    back: <><path d="M56 130 Q14 120 8 160 Q34 150 60 164Z" fill="#F4F0E8" stroke="#2A2A2A" strokeWidth="5" strokeLinejoin="round" /><path d="M144 130 Q186 120 192 160 Q166 150 140 164Z" fill="#F4F0E8" stroke="#2A2A2A" strokeWidth="5" strokeLinejoin="round" /></>,
+    top: <><path d="M58 70 Q56 32 100 30 Q144 32 142 70 Q122 54 100 54 Q78 54 58 70Z" fill="#3F8A9A" /><path d="M62 58 Q100 40 138 58" stroke="#E2B84A" strokeWidth="4" fill="none" /><circle cx="100" cy="44" r="6" fill="#C8323F" /><path d="M100 38 Q104 12 116 8 Q112 24 106 40Z" fill="#FFFFFF" stroke="#C9D4E4" strokeWidth="1" /></>,
+    face: <path d="M90 102 L100 146 L110 102Z" fill="#D8423A" stroke="#9A2A22" strokeWidth="1.5" />,
+    under: <path d="M82 196 V178 M118 196 V178" stroke="#D8423A" strokeWidth="5" strokeLinecap="round" />,
+  },
+  // Michael Kohlhaas : chapeau de maquignon, barbe rousse, plainte scellée et torche
+  '⚙': {
+    body: '#5A4030', belly: '#9A7A5A', head: '#E0C0A0', eye: '#2A1A10',
+    top: <><ellipse cx="100" cy="58" rx="58" ry="9" fill="#3A2A1E" /><path d="M70 58 Q70 30 100 28 Q130 30 130 58Z" fill="#3A2A1E" /><path d="M70 50 H130" stroke="#C8323F" strokeWidth="5" /></>,
+    under: <path d="M74 108 Q100 124 126 108 Q124 146 100 156 Q76 146 74 108Z" fill="#B8582A" />,
+    face: <path d="M72 76 L92 82 M128 76 L108 82" stroke="#3A2A1E" strokeWidth="4" strokeLinecap="round" />,
+    front: <g><g transform="translate(40 150) rotate(-12)"><rect x="-12" y="-24" width="24" height="46" rx="3" fill="#F4EDDC" stroke="#8A7A5A" strokeWidth="1.5" /><path d="M-7 -15 H7 M-7 -8 H7 M-7 -1 H7 M-7 6 H3" stroke="#8A7A5A" strokeWidth="1.4" /><circle cx="5" cy="15" r="4.4" fill="#C8323F" /></g><g transform="translate(164 150)"><path d="M0 30 V-10" stroke="#6A4A2A" strokeWidth="6" strokeLinecap="round" /><path d="M0 -8 Q-12 -24 0 -40 Q4 -30 10 -28 Q14 -16 0 -8Z" fill="#E2703A" /><path d="M0 -10 Q-5 -20 1 -28 Q6 -20 0 -10Z" fill="#F2D94E" /></g></g>,
+  },
+  // L'Archiviste Lindhorst : robe de chambre à ramages, yeux de feu, salamandre et plume
+  '❈': {
+    body: '#B8482A', belly: '#F2C24A', head: '#E8D0B8', eye: '#E2703A',
+    back: <path d="M44 86 Q20 50 44 26 Q40 50 62 66 M156 86 Q180 50 156 26 Q160 50 138 66" fill="#E2703A" />,
+    top: <path d="M58 76 Q56 34 100 30 Q144 34 142 76 Q122 56 100 56 Q78 56 58 76Z" fill="#E8E4DC" />,
+    face: <><path d="M74 76 L92 84 M126 76 L108 84" stroke="#8A8478" strokeWidth="4" strokeLinecap="round" /><path d="M88 116 Q100 124 112 116" stroke="#7A3A2A" strokeWidth="3" fill="none" strokeLinecap="round" /></>,
+    under: <g fill="#F4E4A8" opacity="0.8"><circle cx="78" cy="146" r="5" /><circle cx="100" cy="158" r="5" /><circle cx="122" cy="146" r="5" /></g>,
+    front: <g><path d="M34 190 Q46 150 66 122" stroke="#F4EDDC" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M66 122 l-10 2 l6 8Z" fill="#2A2A2A" /><g transform="translate(160 164)"><path d="M-18 4 Q-8 -10 6 -4 Q16 0 20 -10" stroke="#4FA85A" strokeWidth="7" fill="none" strokeLinecap="round" /><circle cx="-18" cy="4" r="5" fill="#4FA85A" /><circle cx="-20" cy="2.6" r="1.2" fill="#F2D94E" /></g></g>,
+  },
+  // Maître Hans Sachs : béret de maître, barbe blanche, tablier de cordonnier, marteau
+  '❁': {
+    body: '#6A3A2A', belly: '#C8A878', head: '#E8C8A8', eye: '#3A2A1A',
+    top: <><path d="M48 66 Q56 26 104 26 Q152 30 148 62 Q124 50 100 54 Q70 56 48 66Z" fill="#7A1F26" /><circle cx="140" cy="38" r="7" fill="#E2B84A" /></>,
+    under: <path d="M72 108 Q100 120 128 108 Q126 152 100 164 Q74 152 72 108Z" fill="#F4F0E8" />,
+    face: <path d="M88 112 Q100 120 112 112" stroke="#8A5A4A" strokeWidth="3" fill="none" strokeLinecap="round" />,
+    front: <g><path d="M70 170 H130 V198 H70Z" fill="#8A6A4A" opacity="0.9" /><g transform="translate(160 150) rotate(24)"><path d="M0 34 V-18" stroke="#6A4A2A" strokeWidth="6" strokeLinecap="round" /><rect x="-16" y="-32" width="32" height="16" rx="3" fill="#6A7280" stroke="#3A424E" strokeWidth="2" /></g></g>,
+  },
   // ───── Gardiens espagnols (DELE A2 — la route de Barcelone) ─────
   // Lamia : nymphe des rivières, longue chevelure dorée, peigne d'or
   ñ: {
@@ -1911,7 +1976,7 @@ export function BossCreature({ glyph, mood = 'idle', size = 180, title }: { glyp
       {sp.under}
       <Eyes mood={mood} color={sp.eye ?? INK} />
       {sp.face}
-      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜'].includes(glyph) && <Mouth mood={mood} />}
+      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁'].includes(glyph) && <Mouth mood={mood} />}
       {sp.front}
     </svg>
   );

@@ -241,15 +241,15 @@ const LANGS = [
   },
   {
     id: 'de', glyph: 'ß', exam: 'Goethe-Zertifikat', name: () => T("Allemand"),
-    pitch: () => T("Les Goethe-Zertifikat A1 à C1, des contes des frères Grimm à l’épopée des Nibelungen."),
-    about: () => T("Le Goethe-Zertifikat est le diplôme d’allemand du Goethe-Institut, reconnu dans le monde entier. Il suit les six niveaux du CECRL, de A1 (« Start Deutsch 1 ») à C2, et évalue quatre épreuves : Hören, Lesen, Schreiben et Sprechen. Koto Quest t’y prépare en suivant les contes des frères Grimm, de Hanau à Brême, puis du Rhin à la Forêt-Noire, au pays des légendes et à Weimar, parmi les ballades de Goethe et de Schiller, puis le long du Danube avec les Nibelungen ; les niveaux A1 à C1 sont prêts, le C2 arrive. Les examens blancs sont notés sur 100, avec réussite à 60 points (par module à partir du B1) ; l’épreuve orale n’est pas évaluée."),
+    pitch: () => T("Du A1 au C2, des contes des frères Grimm aux récits des romantiques."),
+    about: () => T("Le Goethe-Zertifikat est le diplôme d’allemand du Goethe-Institut, reconnu dans le monde entier. Il suit les six niveaux du CECRL, de A1 (« Start Deutsch 1 ») à C2, et évalue quatre épreuves : Hören, Lesen, Schreiben et Sprechen. Koto Quest t’y prépare en suivant les contes des frères Grimm, de Hanau à Brême, puis du Rhin à la Forêt-Noire, au pays des légendes et à Weimar, parmi les ballades de Goethe et de Schiller, puis le long du Danube avec les Nibelungen et jusqu’à Berlin, chez les conteurs romantiques ; les six niveaux, de A1 à C2, sont prêts. Les examens blancs sont notés sur 100, avec réussite à 60 points (par module à partir du B1) ; l’épreuve orale n’est pas évaluée."),
     levels: [
       { id: 'Goethe A1', name: () => T("Découverte") },
       { id: 'Goethe A2', name: () => T("Survie") },
       { id: 'Goethe B1', name: () => T("Seuil") },
       { id: 'Goethe B2', name: () => T("Avancé") },
       { id: 'Goethe C1', name: () => T("Autonome") },
-      { id: 'Goethe C2', name: () => T("Bientôt") },
+      { id: 'Goethe C2', name: () => T("Maîtrise") },
     ],
   },
 ] as const;

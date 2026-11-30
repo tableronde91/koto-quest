@@ -1,0 +1,3838 @@
+{
+ "contentVersion": "2026.11.27",
+ "level": {
+  "code": "GOETHEC2",
+  "title": "Goethe C2 : la porte des maîtres",
+  "region": "Berlin des maîtres",
+  "order": 45
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau C2 du CECRL et préparent au Goethe-Zertifikat C2, mais ne sont pas des listes officielles du Goethe-Institut.",
+ "worlds": [
+  {
+   "slug": "goethec2-w1",
+   "title": "La nuit du Marchand de sable",
+   "region": "Berlin des maîtres",
+   "description": "Employer les subjonctifs figés de la langue soutenue, exprimer le souhait et l’irréel avec finesse, parler de perception et d’illusion.",
+   "boss": {
+    "name": "Le Marchand de sable",
+    "glyph": "☽",
+    "intro": "À la nuit tombée, le Marchand de sable vend des lunettes qui font voir ce qui n’est pas. Quoi qu’il en soit, garde les yeux ouverts : distingue ce qui est, ce qui serait et ce qui aurait pu être."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w1-c1",
+     "title": "Quoi qu’il en soit",
+     "lessons": [
+      {
+       "slug": "de-konj-formeln",
+       "title": "Les subjonctifs figés : wie dem auch sei",
+       "objective": "Reconnaître et placer les formules au Konjunktiv I de la langue soutenue.",
+       "minutes": 9,
+       "explanation": [
+        "Concession figée : wie dem auch sei (quoi qu’il en soit), sei es… sei es / oder (que ce soit… ou), komme, was wolle (advienne que pourra), koste es, was es wolle (coûte que coûte), es sei denn (à moins que).",
+        "Souhait et consigne : Es lebe die Freiheit! (vive…). Gott sei Dank. Man nehme drei Eier (prendre…, style des recettes). Es sei hier nur erwähnt, dass… (qu’il suffise de mentionner). Dem sei, wie ihm wolle.",
+        "Hypothèse savante : Gegeben sei ein Dreieck (soit un triangle). Angenommen, es sei so… Es sei dahingestellt, ob… (reste à savoir si, laissons de côté la question de savoir si)."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-wie-dem-auch-sei",
+         "kind": "grammar",
+         "front": "wie dem auch sei",
+         "reading": null,
+         "romaji": null,
+         "meaning": "quoi qu’il en soit"
+        },
+        {
+         "slug": "gram-de-sei-es-sei-es",
+         "kind": "grammar",
+         "front": "sei es …, sei es …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "que ce soit… ou…"
+        },
+        {
+         "slug": "gram-de-komme-was-wolle",
+         "kind": "grammar",
+         "front": "komme, was wolle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "advienne que pourra"
+        },
+        {
+         "slug": "gram-de-koste-es",
+         "kind": "grammar",
+         "front": "koste es, was es wolle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "coûte que coûte"
+        },
+        {
+         "slug": "gram-de-es-lebe",
+         "kind": "grammar",
+         "front": "Es lebe …!",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Vive… !"
+        },
+        {
+         "slug": "gram-de-man-nehme",
+         "kind": "grammar",
+         "front": "Man nehme …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Prendre… (consigne impersonnelle)"
+        },
+        {
+         "slug": "gram-de-dahingestellt",
+         "kind": "grammar",
+         "front": "Es sei dahingestellt, ob …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Reste à savoir si…"
+        },
+        {
+         "slug": "gram-de-es-sei-erwaehnt",
+         "kind": "grammar",
+         "front": "Es sei erwähnt, dass …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Mentionnons que…"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Ob der Sandmann wirklich existierte, sei dahingestellt; Nathanael glaubte jedenfalls an ihn.",
+         "reading": null,
+         "fr": "Que le Marchand de sable ait réellement existé, laissons la question ouverte ; Nathanaël, en tout cas, croyait en lui."
+        },
+        {
+         "jp": "Wie dem auch sei: Er wollte die Wahrheit erfahren, koste es, was es wolle.",
+         "reading": null,
+         "fr": "Quoi qu’il en soit, il voulait connaître la vérité, coûte que coûte."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Wie dem auch ＿, wir müssen heute eine Entscheidung treffen.",
+         "choices": [
+          "sei",
+          "ist",
+          "wäre"
+         ],
+         "answer": "sei",
+         "explanation": "Formule figée au Konjunktiv I : wie dem auch sei.",
+         "translation": "Quoi qu’il en soit, nous devons prendre une décision aujourd’hui."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Ich halte mein Versprechen, ＿, was wolle.",
+         "choices": [
+          "komme",
+          "kommt",
+          "käme"
+         ],
+         "answer": "komme",
+         "explanation": "Komme, was wolle.",
+         "translation": "Je tiendrai ma promesse, advienne que pourra."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Ob das klug war, sei ＿.",
+         "choices": [
+          "dahingestellt",
+          "dahingestanden",
+          "dargestellt"
+         ],
+         "answer": "dahingestellt",
+         "explanation": "Es sei dahingestellt, ob…",
+         "translation": "Était-ce judicieux ? La question reste ouverte."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Sei es aus Angst, sei es aus Neugier: Er öffnete die Tür nicht.",
+         "translation": "On sait précisément pourquoi il n’a pas ouvert.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Sei es… sei es = que ce soit… ou : la raison reste ouverte."
+        }
+       ]
+      },
+      {
+       "slug": "de-wunsch-irreal",
+       "title": "Le souhait et le regret : wäre doch, hätte nur",
+       "objective": "Exprimer un souhait irréalisable et nuancer l’irréel.",
+       "minutes": 9,
+       "explanation": [
+        "Souhait irréel avec doch, nur, bloß : Wenn er doch käme! ou, sans wenn, verbe en tête : Käme er doch! Au passé : Hätte ich bloß geschwiegen! Wäre ich nur zu Hause geblieben!",
+        "Irréel après zu… als dass (trop… pour que) : Die Geschichte ist zu seltsam, als dass man sie glauben könnte. Après beinahe / fast (il s’en est fallu de peu) : Beinahe wäre er gefallen.",
+        "Atténuation polie et prudente : Ich würde meinen… ; Das dürfte stimmen ; Dem wäre noch hinzuzufügen, dass… ; Es wäre zu überlegen, ob… Le Konjunktiv II marque ici la réserve, non l’irréel."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-wunschsatz",
+         "kind": "grammar",
+         "front": "Käme er doch! / Hätte ich bloß …!",
+         "reading": null,
+         "romaji": null,
+         "meaning": "souhait irréel (verbe en tête)"
+        },
+        {
+         "slug": "gram-de-zu-als-dass",
+         "kind": "grammar",
+         "front": "zu …, als dass … könnte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "trop… pour que…"
+        },
+        {
+         "slug": "gram-de-beinahe-waere",
+         "kind": "grammar",
+         "front": "Beinahe wäre er gefallen.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Il a failli tomber (irréel avec beinahe)"
+        },
+        {
+         "slug": "gram-de-waere-hinzuzufuegen",
+         "kind": "grammar",
+         "front": "Dem wäre hinzuzufügen, dass …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Il faudrait ajouter que… (réserve polie)"
+        },
+        {
+         "slug": "de-schweigen-bloss",
+         "kind": "vocabulary",
+         "front": "Hätte ich bloß geschwiegen!",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Si seulement je m’étais tu !"
+        },
+        {
+         "slug": "de-taeuschen",
+         "kind": "vocabulary",
+         "front": "täuschen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "tromper, duper"
+        },
+        {
+         "slug": "de-sich-irren",
+         "kind": "vocabulary",
+         "front": "sich irren",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se tromper"
+        },
+        {
+         "slug": "de-verhaengnisvoll",
+         "kind": "vocabulary",
+         "front": "verhängnisvoll",
+         "reading": null,
+         "romaji": null,
+         "meaning": "funeste, lourd de conséquences"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Hätte Nathanael das Fernglas doch nie gekauft!",
+         "reading": null,
+         "fr": "Si seulement Nathanaël n’avait jamais acheté cette lunette !"
+        },
+        {
+         "jp": "Olimpia war zu vollkommen, als dass sie ein Mensch hätte sein können.",
+         "reading": null,
+         "fr": "Olimpia était trop parfaite pour pouvoir être un être humain."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "＿ ich doch früher auf dich gehört!",
+         "choices": [
+          "Hätte",
+          "Wäre",
+          "Würde"
+         ],
+         "answer": "Hätte",
+         "explanation": "Hören avec haben : Hätte ich… gehört!",
+         "translation": "Si seulement je t’avais écouté plus tôt !"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Das Angebot ist zu gut, als dass es wahr sein ＿.",
+         "choices": [
+          "könnte",
+          "kann",
+          "konnte"
+         ],
+         "answer": "könnte",
+         "explanation": "Zu… als dass + Konjunktiv II.",
+         "translation": "L’offre est trop belle pour être vraie."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Beinahe ＿ ich den Termin vergessen.",
+         "choices": [
+          "hätte",
+          "habe",
+          "wäre"
+         ],
+         "answer": "hätte",
+         "explanation": "Beinahe + Konjunktiv II passé : hätte vergessen.",
+         "translation": "J’ai failli oublier le rendez-vous."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Remets dans l’ordre : « Si seulement il était resté chez lui ! »",
+         "answer": [
+          "Wäre",
+          "er",
+          "doch",
+          "zu",
+          "Hause",
+          "geblieben!"
+         ],
+         "explanation": "Sans wenn, le verbe conjugué ouvre la phrase."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w1-c2",
+     "title": "Ce que voient les yeux",
+     "lessons": [
+      {
+       "slug": "de-wahrnehmung",
+       "title": "La perception et l’illusion",
+       "objective": "Décrire ce que l’on croit voir, entendre ou deviner.",
+       "minutes": 8,
+       "explanation": [
+        "Percevoir : wahrnehmen (percevoir), erblicken (apercevoir), vernehmen (entendre, soutenu), spüren (sentir), erahnen (pressentir), gewahr werden + génitif (s’aviser de), starren auf (fixer du regard).",
+        "L’illusion : die Täuschung (l’illusion, la tromperie), der Schein (l’apparence), der Wahn (le délire), das Trugbild (le mirage), die Einbildung (l’imagination, la chimère), vorgaukeln (faire miroiter), sich als… erweisen (se révéler).",
+        "Formules : Der Schein trügt (les apparences sont trompeuses). Mir war, als ob… (j’avais l’impression que). Es kam mir vor, als… Seinen Augen nicht trauen (ne pas en croire ses yeux)."
+       ],
+       "items": [
+        {
+         "slug": "de-wahrnehmen",
+         "kind": "vocabulary",
+         "front": "wahrnehmen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "percevoir"
+        },
+        {
+         "slug": "de-erblicken",
+         "kind": "vocabulary",
+         "front": "erblicken",
+         "reading": null,
+         "romaji": null,
+         "meaning": "apercevoir"
+        },
+        {
+         "slug": "de-vernehmen",
+         "kind": "vocabulary",
+         "front": "vernehmen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "entendre, percevoir (soutenu)"
+        },
+        {
+         "slug": "de-taeuschung",
+         "kind": "vocabulary",
+         "front": "die Täuschung",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’illusion, la tromperie"
+        },
+        {
+         "slug": "de-schein",
+         "kind": "vocabulary",
+         "front": "der Schein",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’apparence"
+        },
+        {
+         "slug": "de-wahn",
+         "kind": "vocabulary",
+         "front": "der Wahn",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le délire, la folie"
+        },
+        {
+         "slug": "de-trugbild",
+         "kind": "vocabulary",
+         "front": "das Trugbild",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le mirage, la chimère"
+        },
+        {
+         "slug": "de-sich-erweisen",
+         "kind": "vocabulary",
+         "front": "sich erweisen als",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se révéler, s’avérer"
+        },
+        {
+         "slug": "de-augen-trauen",
+         "kind": "vocabulary",
+         "front": "seinen Augen nicht trauen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ne pas en croire ses yeux"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Die schöne Olimpia erwies sich als Automat aus Holz und Rädern.",
+         "reading": null,
+         "fr": "La belle Olimpia se révéla être un automate de bois et de rouages."
+        },
+        {
+         "jp": "Nathanael traute seinen Augen nicht: Der Schein hatte ihn getäuscht.",
+         "reading": null,
+         "fr": "Nathanaël n’en crut pas ses yeux : les apparences l’avaient trompé."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Der ＿ trügt: Das alte Haus ist innen ganz modern.",
+         "choices": [
+          "Schein",
+          "Wahn",
+          "Blick"
+         ],
+         "answer": "Schein",
+         "explanation": "Der Schein trügt.",
+         "translation": "Les apparences sont trompeuses : la vieille maison est très moderne à l’intérieur."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Die Nachricht erwies sich ＿ falsch.",
+         "choices": [
+          "als",
+          "für",
+          "wie"
+         ],
+         "answer": "als",
+         "explanation": "Sich erweisen als.",
+         "translation": "La nouvelle s’est révélée fausse."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "In der Ferne vernahm sie leise Schritte.",
+         "translation": "Elle a vu quelqu’un au loin.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Vernehmen = entendre."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Freundin",
+           "jp": "Hast du das Licht im leeren Haus auch gesehen?"
+          }
+         ],
+         "translation": "Une amie te demande si tu as vu la lumière (tu penses t’être trompé).",
+         "choices": [
+          "Mir war so, aber vielleicht habe ich mich getäuscht.",
+          "Mir war so, aber vielleicht habe ich mir getäuscht.",
+          "Ich war so, aber vielleicht habe ich mich erwiesen."
+         ],
+         "answer": "Mir war so, aber vielleicht habe ich mich getäuscht.",
+         "explanation": "Mir war so ; sich täuschen (accusatif)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-w2",
+   "title": "La bataille du Roi des souris",
+   "region": "Berlin des maîtres",
+   "description": "Jouer avec l’ordre des mots pour mettre en relief, rejeter un élément après le verbe final, parler d’enfance et de souvenir.",
+   "boss": {
+    "name": "Le Roi des souris",
+    "glyph": "✹",
+    "intro": "La nuit de Noël, sous le sapin, le Roi des souris aux sept couronnes mène son armée contre les jouets. Ce n’est pas la force qui le vaincra, mais l’ordre de tes mots : place en tête ce qui doit frapper."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w2-c1",
+     "title": "En tête, ce qui compte",
+     "lessons": [
+      {
+       "slug": "de-vorfeld",
+       "title": "La première place : mettre en relief",
+       "objective": "Placer en tête de phrase l’élément que l’on veut souligner.",
+       "minutes": 9,
+       "explanation": [
+        "Presque tout peut ouvrir la phrase, le verbe conjugué restant deuxième : Den Nussknacker hatte Marie sofort ins Herz geschlossen (objet). Gesehen habe ich ihn nicht, aber gehört (participe). Schön ist das nicht (attribut).",
+        "Mise en relief par extraction : Es war Marie, die ihn rettete (c’est Marie qui…). Was mich wundert, ist seine Ruhe. Nicht der Lärm stört mich, sondern die Unhöflichkeit.",
+        "Une négation ou une restriction en tête frappe plus fort : Nie hätte ich das gedacht. Kaum war er fort, da begann der Streit. Nur selten gelingt das. Umso mehr überraschte mich seine Antwort."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-vorfeld-objekt",
+         "kind": "grammar",
+         "front": "Den Brief habe ich nie bekommen.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "objet en tête (mise en relief)"
+        },
+        {
+         "slug": "gram-de-vorfeld-partizip",
+         "kind": "grammar",
+         "front": "Gesehen habe ich ihn nicht.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "participe en tête (contraste)"
+        },
+        {
+         "slug": "gram-de-spaltsatz",
+         "kind": "grammar",
+         "front": "Es war …, der / die …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "c’est… qui (phrase clivée)"
+        },
+        {
+         "slug": "gram-de-was-ist",
+         "kind": "grammar",
+         "front": "Was mich wundert, ist …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ce qui m’étonne, c’est…"
+        },
+        {
+         "slug": "gram-de-nie-vorfeld",
+         "kind": "grammar",
+         "front": "Nie hätte ich das gedacht.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "négation en tête (emphase)"
+        },
+        {
+         "slug": "gram-de-kaum-da",
+         "kind": "grammar",
+         "front": "Kaum …, da …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "à peine…, que…"
+        },
+        {
+         "slug": "de-ins-herz-schliessen",
+         "kind": "vocabulary",
+         "front": "ins Herz schließen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "prendre en affection"
+        },
+        {
+         "slug": "de-umso-mehr",
+         "kind": "vocabulary",
+         "front": "umso mehr",
+         "reading": null,
+         "romaji": null,
+         "meaning": "d’autant plus"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Kaum hatte die Uhr zwölf geschlagen, da krochen die Mäuse aus allen Ecken.",
+         "reading": null,
+         "fr": "À peine l’horloge avait-elle sonné minuit que les souris sortirent de tous les coins."
+        },
+        {
+         "jp": "Nicht das Schwert besiegte den Mausekönig, sondern Maries Pantoffel.",
+         "reading": null,
+         "fr": "Ce n’est pas l’épée qui vainquit le Roi des souris, mais la pantoufle de Marie."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "sentence_order",
+         "prompt": "Remets dans l’ordre en mettant l’objet en relief : « Ce livre, je ne l’ai jamais lu. »",
+         "answer": [
+          "Dieses",
+          "Buch",
+          "habe",
+          "ich",
+          "nie",
+          "gelesen."
+         ],
+         "explanation": "L’objet en tête, le verbe conjugué reste deuxième."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Kaum war er angekommen, ＿ klingelte das Telefon.",
+         "choices": [
+          "da",
+          "dass",
+          "als"
+         ],
+         "answer": "da",
+         "explanation": "Kaum…, da…",
+         "translation": "À peine était-il arrivé que le téléphone sonna."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Es war meine Schwester, ＿ mir geholfen hat.",
+         "choices": [
+          "die",
+          "der",
+          "was"
+         ],
+         "answer": "die",
+         "explanation": "Phrase clivée, antécédent féminin : die.",
+         "translation": "C’est ma sœur qui m’a aidé."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Nie ＿ so etwas erlebt.",
+         "choices": [
+          "habe ich",
+          "ich habe",
+          "ich hätte"
+         ],
+         "answer": "habe ich",
+         "explanation": "Négation en tête : le verbe suit immédiatement.",
+         "translation": "Je n’ai jamais rien vécu de pareil."
+        }
+       ]
+      },
+      {
+       "slug": "de-nachfeld",
+       "title": "Après le verbe final : rejet et incise",
+       "objective": "Alléger une phrase longue en rejetant un élément après le verbe.",
+       "minutes": 8,
+       "explanation": [
+        "Rejet (Ausklammerung) : un complément lourd peut suivre le verbe final. Sie hat länger gewartet als ich (comparaison). Er ist gestern angekommen mit seiner ganzen Familie. Ich habe mich gefreut über deinen Brief.",
+        "Les subordonnées et les infinitives se rejettent presque toujours : Er hat versucht, das Schloss zu öffnen (plutôt que : Er hat das Schloss zu öffnen versucht). Ich habe den Mann getroffen, von dem du erzählt hast.",
+        "Incise et apposition, entre virgules ou tirets : Der Pate, ein seltsamer alter Herr, baute Uhren. Marie — so viel sei verraten — behielt recht. L’apposition prend le cas du nom qu’elle précise."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-ausklammerung",
+         "kind": "grammar",
+         "front": "Sie hat länger gewartet als ich.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rejet après le verbe final (comparaison)"
+        },
+        {
+         "slug": "gram-de-ausklammerung-praep",
+         "kind": "grammar",
+         "front": "Ich habe mich gefreut über deinen Brief.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rejet d’un groupe prépositionnel"
+        },
+        {
+         "slug": "gram-de-apposition",
+         "kind": "grammar",
+         "front": "Der Pate, ein alter Herr, …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "apposition (même cas que le nom)"
+        },
+        {
+         "slug": "gram-de-parenthese",
+         "kind": "grammar",
+         "front": "— so viel sei verraten —",
+         "reading": null,
+         "romaji": null,
+         "meaning": "incise entre tirets"
+        },
+        {
+         "slug": "de-pate",
+         "kind": "vocabulary",
+         "front": "der Pate",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le parrain"
+        },
+        {
+         "slug": "de-recht-behalten",
+         "kind": "vocabulary",
+         "front": "recht behalten",
+         "reading": null,
+         "romaji": null,
+         "meaning": "avoir raison au bout du compte"
+        },
+        {
+         "slug": "de-verraten-sagen",
+         "kind": "vocabulary",
+         "front": "so viel sei verraten",
+         "reading": null,
+         "romaji": null,
+         "meaning": "disons seulement ceci"
+        },
+        {
+         "slug": "de-schwerfaellig",
+         "kind": "vocabulary",
+         "front": "schwerfällig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "lourd, pesant"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Der Pate Droßelmeier, ein kleiner Mann mit einer Glasperücke, brachte jedes Jahr ein Kunstwerk mit.",
+         "reading": null,
+         "fr": "Le parrain Drosselmeier, un petit homme à la perruque de verre, apportait chaque année un chef-d’œuvre."
+        },
+        {
+         "jp": "Niemand hat Marie geglaubt außer ihrem Paten.",
+         "reading": null,
+         "fr": "Personne n’a cru Marie, à part son parrain."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Ich habe mit Herrn Weiß, ＿, gesprochen.",
+         "choices": [
+          "dem neuen Direktor",
+          "der neue Direktor",
+          "den neuen Direktor"
+         ],
+         "answer": "dem neuen Direktor",
+         "explanation": "L’apposition suit le cas de Herrn Weiß (datif après mit).",
+         "translation": "J’ai parlé avec M. Weiß, le nouveau directeur."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Remets dans l’ordre : « Il a travaillé plus longtemps que tous les autres. »",
+         "answer": [
+          "Er",
+          "hat",
+          "länger",
+          "gearbeitet",
+          "als",
+          "alle",
+          "anderen."
+         ],
+         "explanation": "La comparaison est rejetée après le participe."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Sie hat versucht, ＿.",
+         "choices": [
+          "ihn zu überzeugen",
+          "ihn überzeugen zu",
+          "zu ihn überzeugen"
+         ],
+         "answer": "ihn zu überzeugen",
+         "explanation": "Infinitive rejetée : zu juste avant l’infinitif.",
+         "translation": "Elle a essayé de le convaincre."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Das Buch — übrigens sein bestes — erschien erst nach seinem Tod.",
+         "translation": "L’incise donne une information secondaire.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "Entre tirets : une remarque ajoutée en passant."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w2-c2",
+     "title": "La nuit de Noël",
+     "lessons": [
+      {
+       "slug": "de-erinnerung",
+       "title": "L’enfance et le souvenir",
+       "objective": "Évoquer un souvenir, la nostalgie et l’oubli.",
+       "minutes": 8,
+       "explanation": [
+        "Se souvenir : sich erinnern an, sich entsinnen + génitif (soutenu), einfallen (venir à l’esprit), im Gedächtnis bleiben (rester en mémoire), sich etwas einprägen (graver dans sa mémoire), verdrängen (refouler).",
+        "L’enfance : die Kindheit, aufwachsen (grandir), die Geborgenheit (le sentiment de sécurité), unbeschwert (insouciant), die Bescherung (la distribution des cadeaux), staunen (s’émerveiller), die Sehnsucht.",
+        "Formules : Wenn ich daran zurückdenke… Soweit ich mich entsinne… Es ist mir entfallen (cela m’a échappé). Das weckt Erinnerungen. Damals schien alles größer."
+       ],
+       "items": [
+        {
+         "slug": "de-sich-entsinnen",
+         "kind": "vocabulary",
+         "front": "sich entsinnen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se souvenir (soutenu)"
+        },
+        {
+         "slug": "de-einfallen",
+         "kind": "vocabulary",
+         "front": "einfallen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "venir à l’esprit"
+        },
+        {
+         "slug": "de-entfallen",
+         "kind": "vocabulary",
+         "front": "entfallen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "oublier sur le moment"
+        },
+        {
+         "slug": "de-verdraengen",
+         "kind": "vocabulary",
+         "front": "verdrängen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "refouler ; évincer"
+        },
+        {
+         "slug": "de-aufwachsen",
+         "kind": "vocabulary",
+         "front": "aufwachsen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "grandir"
+        },
+        {
+         "slug": "de-geborgenheit",
+         "kind": "vocabulary",
+         "front": "die Geborgenheit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le sentiment de sécurité, le cocon"
+        },
+        {
+         "slug": "de-unbeschwert",
+         "kind": "vocabulary",
+         "front": "unbeschwert",
+         "reading": null,
+         "romaji": null,
+         "meaning": "insouciant"
+        },
+        {
+         "slug": "de-staunen",
+         "kind": "vocabulary",
+         "front": "staunen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "s’émerveiller, s’étonner"
+        },
+        {
+         "slug": "de-zurueckdenken",
+         "kind": "vocabulary",
+         "front": "zurückdenken an",
+         "reading": null,
+         "romaji": null,
+         "meaning": "repenser à"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Wenn ich an die Weihnachtsabende meiner Kindheit zurückdenke, sehe ich zuerst die Kerzen.",
+         "reading": null,
+         "fr": "Quand je repense aux soirs de Noël de mon enfance, je vois d’abord les bougies."
+        },
+        {
+         "jp": "Der Name des Paten ist mir entfallen, sein Gesicht aber nicht.",
+         "reading": null,
+         "fr": "Le nom du parrain m’a échappé, mais pas son visage."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Wie hieß der Film? Der Titel fällt ＿ nicht ein.",
+         "choices": [
+          "mir",
+          "mich",
+          "ich"
+         ],
+         "answer": "mir",
+         "explanation": "Einfallen + datif.",
+         "translation": "Comment s’appelait le film ? Le titre ne me revient pas."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Sie ist in einem kleinen Dorf an der Ostsee ＿.",
+         "choices": [
+          "aufgewachsen",
+          "eingefallen",
+          "entfallen"
+         ],
+         "answer": "aufgewachsen",
+         "explanation": "Grandir : aufwachsen.",
+         "translation": "Elle a grandi dans un petit village au bord de la Baltique."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Er hat die Niederlage lange verdrängt.",
+         "translation": "Il a beaucoup parlé de sa défaite.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Verdrängen = refouler, ne pas vouloir y penser."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Bekannter",
+           "jp": "Wissen Sie noch, wie das Café an der Ecke früher hieß?"
+          }
+         ],
+         "translation": "Une connaissance te demande l’ancien nom d’un café (tu ne t’en souviens plus).",
+         "choices": [
+          "Leider nicht, der Name ist mir entfallen.",
+          "Leider nicht, der Name ist mich eingefallen.",
+          "Leider nicht, ich habe den Namen aufgewachsen."
+         ],
+         "answer": "Leider nicht, der Name ist mir entfallen.",
+         "explanation": "Etwas ist mir entfallen."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-w3",
+   "title": "Le marché de l’Homme gris",
+   "region": "Berlin des maîtres",
+   "description": "Déjouer les faux amis entre le français et l’allemand, choisir le mot juste parmi des synonymes, parler d’argent et de valeur.",
+   "boss": {
+    "name": "L’Homme gris",
+    "glyph": "✵",
+    "intro": "Dans un jardin, un inconnu en habit gris propose à Peter Schlemihl une bourse inépuisable contre son ombre. L’Homme gris joue sur les mots qui se ressemblent : ne signe rien avant d’avoir pesé chacun d’eux."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w3-c1",
+     "title": "Les mots qui trompent",
+     "lessons": [
+      {
+       "slug": "de-falsche-freunde",
+       "title": "Les faux amis français-allemand",
+       "objective": "Ne plus confondre les mots allemands qui ressemblent au français.",
+       "minutes": 9,
+       "explanation": [
+        "Objets et lieux : das Regal = l’étagère (le régal = der Genuss) ; die Garderobe = le vestiaire ; der Tresor = le coffre-fort (le trésor = der Schatz) ; das Parterre = le rez-de-chaussée ; die Kaution = la caution locative ; das Etikett = l’étiquette collée (la bienséance = die Etikette).",
+        "Adjectifs : ordinär = vulgaire (ordinaire = gewöhnlich) ; eventuell = peut-être (éventuel) mais jamais « finalement » ; genial = de génie ; seriös = sérieux, fiable (mais pas « grave » = ernst) ; apart = original, qui a du cachet ; brav = sage, gentil (brave = tapfer).",
+        "Verbes et noms : sich blamieren = se ridiculiser (blâmer = tadeln) ; sich revanchieren = rendre la pareille, en bien aussi ; die Demonstration = la manifestation ; der Konkurs = la faillite (le concours = der Wettbewerb) ; die Phantasie = l’imagination ; das Baiser = la meringue."
+       ],
+       "items": [
+        {
+         "slug": "de-regal",
+         "kind": "vocabulary",
+         "front": "das Regal",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’étagère"
+        },
+        {
+         "slug": "de-tresor",
+         "kind": "vocabulary",
+         "front": "der Tresor",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le coffre-fort"
+        },
+        {
+         "slug": "de-ordinaer",
+         "kind": "vocabulary",
+         "front": "ordinär",
+         "reading": null,
+         "romaji": null,
+         "meaning": "vulgaire"
+        },
+        {
+         "slug": "de-serioes",
+         "kind": "vocabulary",
+         "front": "seriös",
+         "reading": null,
+         "romaji": null,
+         "meaning": "sérieux, fiable, digne de confiance"
+        },
+        {
+         "slug": "de-sich-blamieren",
+         "kind": "vocabulary",
+         "front": "sich blamieren",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se ridiculiser"
+        },
+        {
+         "slug": "de-sich-revanchieren",
+         "kind": "vocabulary",
+         "front": "sich revanchieren",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rendre la pareille"
+        },
+        {
+         "slug": "de-konkurs",
+         "kind": "vocabulary",
+         "front": "der Konkurs",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la faillite"
+        },
+        {
+         "slug": "de-phantasie",
+         "kind": "vocabulary",
+         "front": "die Phantasie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "imagination"
+        },
+        {
+         "slug": "de-brav",
+         "kind": "vocabulary",
+         "front": "brav",
+         "reading": null,
+         "romaji": null,
+         "meaning": "sage, obéissant"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Das Angebot des grauen Herrn klang seriös, war es aber keineswegs.",
+         "reading": null,
+         "fr": "L’offre du monsieur en gris semblait sérieuse, mais elle ne l’était nullement."
+        },
+        {
+         "jp": "Schlemihl legte das Gold in den Tresor und blamierte sich doch bei jedem Schritt in der Sonne.",
+         "reading": null,
+         "fr": "Schlemihl mit l’or au coffre-fort et se ridiculisa pourtant à chaque pas au soleil."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Die Bücher stehen alle im ＿ neben dem Fenster.",
+         "choices": [
+          "Regal",
+          "Tresor",
+          "Etikett"
+         ],
+         "answer": "Regal",
+         "explanation": "Das Regal = l’étagère.",
+         "translation": "Les livres sont tous sur l’étagère à côté de la fenêtre."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Nach drei schlechten Jahren musste die Firma ＿ anmelden.",
+         "choices": [
+          "Konkurs",
+          "Wettbewerb",
+          "Kaution"
+         ],
+         "answer": "Konkurs",
+         "explanation": "Der Konkurs = la faillite.",
+         "translation": "Après trois mauvaises années, l’entreprise a dû déposer le bilan."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Danke für die Einladung! Ich werde mich bald revanchieren.",
+         "translation": "La personne veut se venger.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Sich revanchieren = rendre la pareille, ici inviter à son tour."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Die Kinder waren den ganzen Abend sehr ＿ und haben still gespielt.",
+         "choices": [
+          "brav",
+          "tapfer",
+          "ordinär"
+         ],
+         "answer": "brav",
+         "explanation": "Brav = sage ; tapfer = courageux.",
+         "translation": "Les enfants ont été très sages toute la soirée et ont joué en silence."
+        }
+       ]
+      },
+      {
+       "slug": "de-synonyme",
+       "title": "Le mot juste : nuances de synonymes",
+       "objective": "Choisir entre des verbes proches selon le contexte et le registre.",
+       "minutes": 9,
+       "explanation": [
+        "Dire : äußern (exprimer), behaupten (prétendre), erwähnen (mentionner), andeuten (laisser entendre), murmeln (marmonner), stammeln (balbutier), einwerfen (lancer en passant), entgegnen (rétorquer).",
+        "Voir et marcher : blicken (porter le regard), mustern (toiser, examiner), spähen (guetter), anstarren (dévisager) ; schlendern (flâner), eilen (se hâter), schleichen (se glisser), stapfen (marcher lourdement), taumeln (tituber).",
+        "Changer : ändern (modifier), verändern (transformer), wechseln (remplacer par un autre), tauschen (échanger), umstellen (réorganiser), wandeln (métamorphoser, soutenu). Das Wetter ändert sich ; den Reifen wechseln ; die Plätze tauschen."
+       ],
+       "items": [
+        {
+         "slug": "de-aeussern",
+         "kind": "vocabulary",
+         "front": "äußern",
+         "reading": null,
+         "romaji": null,
+         "meaning": "exprimer, formuler"
+        },
+        {
+         "slug": "de-entgegnen",
+         "kind": "vocabulary",
+         "front": "entgegnen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rétorquer, répliquer"
+        },
+        {
+         "slug": "de-stammeln",
+         "kind": "vocabulary",
+         "front": "stammeln",
+         "reading": null,
+         "romaji": null,
+         "meaning": "balbutier"
+        },
+        {
+         "slug": "de-mustern",
+         "kind": "vocabulary",
+         "front": "mustern",
+         "reading": null,
+         "romaji": null,
+         "meaning": "toiser, examiner du regard"
+        },
+        {
+         "slug": "de-schlendern",
+         "kind": "vocabulary",
+         "front": "schlendern",
+         "reading": null,
+         "romaji": null,
+         "meaning": "flâner"
+        },
+        {
+         "slug": "de-schleichen",
+         "kind": "vocabulary",
+         "front": "schleichen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se glisser, marcher à pas de loup"
+        },
+        {
+         "slug": "de-taumeln",
+         "kind": "vocabulary",
+         "front": "taumeln",
+         "reading": null,
+         "romaji": null,
+         "meaning": "tituber, chanceler"
+        },
+        {
+         "slug": "de-eilen",
+         "kind": "vocabulary",
+         "front": "eilen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se hâter"
+        },
+        {
+         "slug": "de-wechseln",
+         "kind": "vocabulary",
+         "front": "wechseln",
+         "reading": null,
+         "romaji": null,
+         "meaning": "changer (remplacer)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Der graue Herr musterte Schlemihls Schatten wie ein Kenner ein Gemälde.",
+         "reading": null,
+         "fr": "Le monsieur en gris toisa l’ombre de Schlemihl comme un connaisseur examine un tableau."
+        },
+        {
+         "jp": "„Ich würde ihn gern tauschen“, warf er ein, „gegen diesen Beutel.“",
+         "reading": null,
+         "fr": "« Je l’échangerais volontiers, lança-t-il, contre cette bourse. »"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Wir haben Zeit. Lass uns ein wenig durch die Altstadt ＿.",
+         "choices": [
+          "schlendern",
+          "eilen",
+          "schleichen"
+         ],
+         "answer": "schlendern",
+         "explanation": "Sans hâte : schlendern.",
+         "translation": "Nous avons le temps. Flânons un peu dans la vieille ville."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Um die Kinder nicht zu wecken, ＿ er auf Zehenspitzen ins Zimmer.",
+         "choices": [
+          "schlich",
+          "stapfte",
+          "eilte"
+         ],
+         "answer": "schlich",
+         "explanation": "Sans bruit : schleichen.",
+         "translation": "Pour ne pas réveiller les enfants, il se glissa dans la chambre sur la pointe des pieds."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Können wir die Plätze ＿? Ich sitze lieber am Fenster.",
+         "choices": [
+          "tauschen",
+          "ändern",
+          "verändern"
+         ],
+         "answer": "tauschen",
+         "explanation": "Échanger l’un contre l’autre : tauschen.",
+         "translation": "Pouvons-nous échanger nos places ? Je préfère être côté fenêtre."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "„Das stimmt nicht“, ＿ sie scharf.",
+         "choices": [
+          "entgegnete",
+          "stammelte",
+          "erwähnte"
+         ],
+         "answer": "entgegnete",
+         "explanation": "Répliquer : entgegnen.",
+         "translation": "« Ce n’est pas vrai », rétorqua-t-elle sèchement."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w3-c2",
+     "title": "Une ombre contre de l’or",
+     "lessons": [
+      {
+       "slug": "de-geld-wert",
+       "title": "L’argent et la valeur",
+       "objective": "Parler de richesse, de prix et de ce qui ne s’achète pas.",
+       "minutes": 8,
+       "explanation": [
+        "La richesse : das Vermögen (la fortune), wohlhabend (aisé), der Reichtum, der Besitz (la possession), verschwenden (gaspiller), verprassen (dilapider), geizen mit (lésiner sur), die Gier (l’avidité), bescheiden (modeste).",
+        "Le marché : der Handel (le marché conclu, le commerce), einen Handel abschließen, feilschen (marchander), der Preis, etwas einbüßen (perdre, y laisser), auf etwas hereinfallen (se laisser prendre à), jemanden übers Ohr hauen (rouler quelqu’un).",
+        "La valeur : wertvoll (précieux), unbezahlbar (inestimable), der Wert (la valeur), sich lohnen (valoir la peine), etwas zu schätzen wissen (savoir apprécier), der Ruf ist mehr wert als Gold."
+       ],
+       "items": [
+        {
+         "slug": "de-vermoegen",
+         "kind": "vocabulary",
+         "front": "das Vermögen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la fortune"
+        },
+        {
+         "slug": "de-wohlhabend",
+         "kind": "vocabulary",
+         "front": "wohlhabend",
+         "reading": null,
+         "romaji": null,
+         "meaning": "aisé, fortuné"
+        },
+        {
+         "slug": "de-verprassen",
+         "kind": "vocabulary",
+         "front": "verprassen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "dilapider, flamber"
+        },
+        {
+         "slug": "de-gier",
+         "kind": "vocabulary",
+         "front": "die Gier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’avidité, la cupidité"
+        },
+        {
+         "slug": "de-feilschen",
+         "kind": "vocabulary",
+         "front": "feilschen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "marchander"
+        },
+        {
+         "slug": "de-einbuessen",
+         "kind": "vocabulary",
+         "front": "einbüßen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "perdre, y laisser"
+        },
+        {
+         "slug": "de-hereinfallen",
+         "kind": "vocabulary",
+         "front": "hereinfallen auf",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se laisser prendre à, tomber dans le panneau"
+        },
+        {
+         "slug": "de-uebers-ohr-hauen",
+         "kind": "vocabulary",
+         "front": "jemanden übers Ohr hauen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rouler quelqu’un, tromper sur la marchandise"
+        },
+        {
+         "slug": "de-schaetzen-wissen",
+         "kind": "vocabulary",
+         "front": "zu schätzen wissen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "savoir apprécier"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Schlemihl fiel auf den Handel herein und büßte dabei mehr ein, als er gewann.",
+         "reading": null,
+         "fr": "Schlemihl se laissa prendre au marché et y perdit plus qu’il ne gagna."
+        },
+        {
+         "jp": "Erst als er keinen Schatten mehr hatte, wusste er zu schätzen, was unbezahlbar ist.",
+         "reading": null,
+         "fr": "Ce n’est qu’une fois privé d’ombre qu’il sut apprécier ce qui n’a pas de prix."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Sei vorsichtig: Auf solche Angebote fällt man leicht ＿.",
+         "choices": [
+          "herein",
+          "ein",
+          "über"
+         ],
+         "answer": "herein",
+         "explanation": "Auf etwas hereinfallen.",
+         "translation": "Sois prudent : on se laisse facilement prendre à ce genre d’offres."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Er hat sein ganzes ＿ in zwei Jahren verschwendet.",
+         "choices": [
+          "Vermögen",
+          "Gier",
+          "Handel"
+         ],
+         "answer": "Vermögen",
+         "explanation": "La fortune : das Vermögen.",
+         "translation": "Il a dilapidé toute sa fortune en deux ans."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Der Händler hat mich übers Ohr gehauen: Die Uhr war nur die Hälfte wert.",
+         "translation": "Le marchand a été honnête.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Übers Ohr hauen = rouler, arnaquer."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Der graue Herr",
+           "jp": "Nun, mein Herr? Ein Beutel voll Gold gegen einen bloßen Schatten!"
+          }
+         ],
+         "translation": "L’Homme gris te presse d’accepter (refuse : certaines choses n’ont pas de prix).",
+         "choices": [
+          "Ich verzichte: Manches ist unbezahlbar.",
+          "Ich verzichte: Manches ist wohlhabend.",
+          "Ich verschwende: Manches ist eingebüßt."
+         ],
+         "answer": "Ich verzichte: Manches ist unbezahlbar.",
+         "explanation": "Unbezahlbar = qui n’a pas de prix."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-w4",
+   "title": "La sapinière de Michel le Hollandais",
+   "region": "Berlin des maîtres",
+   "description": "Comprendre et employer proverbes et métaphores, décrire un caractère avec précision.",
+   "boss": {
+    "name": "Michel le Hollandais",
+    "glyph": "❃",
+    "intro": "Au fond de la Forêt-Noire, Michel le Hollandais échange les cœurs de chair contre des cœurs de pierre. Avec lui, tout se dit en images : prends-les au pied de la lettre, et tu y laisseras le tien."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w4-c1",
+     "title": "Un cœur de pierre",
+     "lessons": [
+      {
+       "slug": "de-sprichwoerter",
+       "title": "Les proverbes",
+       "objective": "Reconnaître un proverbe et en saisir la leçon.",
+       "minutes": 8,
+       "explanation": [
+        "Sagesse courante : Aller Anfang ist schwer (tout début est difficile). Übung macht den Meister (c’est en forgeant qu’on devient forgeron). Ende gut, alles gut. Wer A sagt, muss auch B sagen (quand le vin est tiré, il faut le boire).",
+        "Argent et prudence : Geld allein macht nicht glücklich. Es ist nicht alles Gold, was glänzt. Lieber den Spatz in der Hand als die Taube auf dem Dach (un tiens vaut mieux que deux tu l’auras). Hochmut kommt vor dem Fall.",
+        "Les proverbes gardent une syntaxe ancienne : pas d’article (Morgenstund hat Gold im Mund), relative en tête (Wer zuletzt lacht, lacht am besten), rime ou rythme. On les introduit par : Wie heißt es so schön: … ; Nicht umsonst sagt man: …"
+       ],
+       "items": [
+        {
+         "slug": "de-aller-anfang",
+         "kind": "vocabulary",
+         "front": "Aller Anfang ist schwer.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Tout début est difficile."
+        },
+        {
+         "slug": "de-uebung-meister",
+         "kind": "vocabulary",
+         "front": "Übung macht den Meister.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "C’est en forgeant qu’on devient forgeron."
+        },
+        {
+         "slug": "de-nicht-alles-gold",
+         "kind": "vocabulary",
+         "front": "Es ist nicht alles Gold, was glänzt.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Tout ce qui brille n’est pas or."
+        },
+        {
+         "slug": "de-spatz-in-der-hand",
+         "kind": "vocabulary",
+         "front": "Lieber den Spatz in der Hand als die Taube auf dem Dach.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Un tiens vaut mieux que deux tu l’auras."
+        },
+        {
+         "slug": "de-hochmut-fall",
+         "kind": "vocabulary",
+         "front": "Hochmut kommt vor dem Fall.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "L’orgueil précède la chute."
+        },
+        {
+         "slug": "de-wer-zuletzt-lacht",
+         "kind": "vocabulary",
+         "front": "Wer zuletzt lacht, lacht am besten.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Rira bien qui rira le dernier."
+        },
+        {
+         "slug": "de-morgenstund",
+         "kind": "vocabulary",
+         "front": "Morgenstund hat Gold im Mund.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "L’avenir appartient à ceux qui se lèvent tôt."
+        },
+        {
+         "slug": "de-wer-a-sagt",
+         "kind": "vocabulary",
+         "front": "Wer A sagt, muss auch B sagen.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Quand le vin est tiré, il faut le boire."
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Peter wollte reich werden, doch wie heißt es so schön: Es ist nicht alles Gold, was glänzt.",
+         "reading": null,
+         "fr": "Peter voulait devenir riche, mais comme le dit si bien le proverbe : tout ce qui brille n’est pas or."
+        },
+        {
+         "jp": "Er hatte den Handel begonnen; wer A sagt, muss auch B sagen, meinte der Holländer-Michel.",
+         "reading": null,
+         "fr": "Il avait commencé le marché ; quand le vin est tiré, il faut le boire, estima Michel le Hollandais."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Du spielst erst seit einem Monat Klavier? Keine Sorge: Übung macht den ＿.",
+         "choices": [
+          "Meister",
+          "Anfang",
+          "Spatz"
+         ],
+         "answer": "Meister",
+         "explanation": "Übung macht den Meister.",
+         "translation": "Tu ne joues du piano que depuis un mois ? Pas d’inquiétude : c’est en forgeant qu’on devient forgeron."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Nimm die sichere Stelle. Lieber den ＿ in der Hand als die Taube auf dem Dach.",
+         "choices": [
+          "Spatz",
+          "Fall",
+          "Mund"
+         ],
+         "answer": "Spatz",
+         "explanation": "Lieber den Spatz in der Hand…",
+         "translation": "Prends le poste sûr. Un tiens vaut mieux que deux tu l’auras."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "„Hochmut kommt vor dem Fall“, sagte sie, als der arrogante Kollege entlassen wurde.",
+         "translation": "Elle trouve le licenciement injuste.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Le proverbe dit que l’orgueil est puni."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Kollegin",
+           "jp": "Die ersten Wochen im neuen Job sind so anstrengend!"
+          }
+         ],
+         "translation": "Une collègue trouve ses débuts difficiles (encourage-la avec le proverbe qui convient).",
+         "choices": [
+          "Aller Anfang ist schwer, das wird schon.",
+          "Hochmut kommt vor dem Fall, das wird schon.",
+          "Wer zuletzt lacht, ist aller Anfang."
+         ],
+         "answer": "Aller Anfang ist schwer, das wird schon.",
+         "explanation": "Pour un début difficile : Aller Anfang ist schwer."
+        }
+       ]
+      },
+      {
+       "slug": "de-metaphern",
+       "title": "La langue imagée : métaphores et comparaisons",
+       "objective": "Comprendre une image et l’employer sans la prendre au pied de la lettre.",
+       "minutes": 9,
+       "explanation": [
+        "Le cœur et la tête : ein Herz aus Stein haben (avoir un cœur de pierre), das Herz auf dem rechten Fleck haben (avoir bon cœur), sich ein Herz fassen (prendre son courage à deux mains), den Kopf verlieren, mit dem Kopf durch die Wand wollen (foncer tête baissée).",
+        "Comparaisons figées : arm wie eine Kirchenmaus (pauvre comme Job), stur wie ein Esel (têtu comme une mule), kalt wie Eis, schlau wie ein Fuchs, wie ein Fels in der Brandung (inébranlable), wie Pilze aus dem Boden schießen (pousser comme des champignons).",
+        "Images abstraites de la presse : eine Brücke schlagen (jeter un pont), auf Eis legen (mettre en suspens), grünes Licht geben (donner le feu vert), die Weichen stellen (poser les jalons), im Sande verlaufen (tourner court), Öl ins Feuer gießen."
+       ],
+       "items": [
+        {
+         "slug": "de-herz-aus-stein",
+         "kind": "vocabulary",
+         "front": "ein Herz aus Stein haben",
+         "reading": null,
+         "romaji": null,
+         "meaning": "avoir un cœur de pierre"
+        },
+        {
+         "slug": "de-herz-rechter-fleck",
+         "kind": "vocabulary",
+         "front": "das Herz auf dem rechten Fleck haben",
+         "reading": null,
+         "romaji": null,
+         "meaning": "avoir bon cœur"
+        },
+        {
+         "slug": "de-herz-fassen",
+         "kind": "vocabulary",
+         "front": "sich ein Herz fassen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "prendre son courage à deux mains"
+        },
+        {
+         "slug": "de-kopf-durch-wand",
+         "kind": "vocabulary",
+         "front": "mit dem Kopf durch die Wand wollen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "vouloir foncer tête baissée"
+        },
+        {
+         "slug": "de-kirchenmaus",
+         "kind": "vocabulary",
+         "front": "arm wie eine Kirchenmaus",
+         "reading": null,
+         "romaji": null,
+         "meaning": "pauvre comme Job"
+        },
+        {
+         "slug": "de-auf-eis-legen",
+         "kind": "vocabulary",
+         "front": "auf Eis legen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "mettre en suspens, geler"
+        },
+        {
+         "slug": "de-weichen-stellen",
+         "kind": "vocabulary",
+         "front": "die Weichen stellen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "poser les jalons, orienter"
+        },
+        {
+         "slug": "de-im-sande-verlaufen",
+         "kind": "vocabulary",
+         "front": "im Sande verlaufen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "tourner court, finir en queue de poisson"
+        },
+        {
+         "slug": "de-oel-ins-feuer",
+         "kind": "vocabulary",
+         "front": "Öl ins Feuer gießen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "jeter de l’huile sur le feu"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Der Kohlenbrenner war arm wie eine Kirchenmaus, hatte aber das Herz auf dem rechten Fleck.",
+         "reading": null,
+         "fr": "Le charbonnier était pauvre comme Job, mais il avait bon cœur."
+        },
+        {
+         "jp": "Mit dem steinernen Herzen wurde er reich, kalt wie Eis und einsam.",
+         "reading": null,
+         "fr": "Avec son cœur de pierre, il devint riche, froid comme la glace et solitaire."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Wegen fehlender Mittel wurde das Projekt vorerst auf ＿ gelegt.",
+         "choices": [
+          "Eis",
+          "Sand",
+          "Feuer"
+         ],
+         "answer": "Eis",
+         "explanation": "Auf Eis legen = mettre en suspens.",
+         "translation": "Faute de moyens, le projet a été mis en suspens pour l’instant."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Die Verhandlungen sind leider im ＿ verlaufen.",
+         "choices": [
+          "Sande",
+          "Eis",
+          "Feuer"
+         ],
+         "answer": "Sande",
+         "explanation": "Im Sande verlaufen = tourner court.",
+         "translation": "Les négociations ont malheureusement tourné court."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Mit seiner Bemerkung hat er nur Öl ins Feuer gegossen.",
+         "translation": "Sa remarque a calmé la dispute.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Öl ins Feuer gießen = envenimer."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Nach langem Zögern ＿ sie sich ein Herz und sprach ihn an.",
+         "choices": [
+          "fasste",
+          "nahm",
+          "machte"
+         ],
+         "answer": "fasste",
+         "explanation": "Sich ein Herz fassen.",
+         "translation": "Après une longue hésitation, elle prit son courage à deux mains et lui adressa la parole."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w4-c2",
+     "title": "Le portrait de Peter",
+     "lessons": [
+      {
+       "slug": "de-charakter",
+       "title": "Décrire un caractère",
+       "objective": "Nommer qualités et défauts avec précision.",
+       "minutes": 8,
+       "explanation": [
+        "Qualités : großzügig (généreux), aufrichtig (sincère), gewissenhaft (consciencieux), besonnen (réfléchi, posé), einfühlsam (empathique), bescheiden, zuvorkommend (prévenant), standhaft (ferme).",
+        "Défauts : geizig (avare), knauserig (pingre), hartherzig (dur, sans cœur), eitel (vaniteux), überheblich (hautain), leichtsinnig (étourdi, imprudent), nachtragend (rancunier), launisch (lunatique), hinterlistig (sournois).",
+        "Nuancer un portrait : Er neigt dazu, … zu… (il a tendance à). Ihr fehlt es an Geduld (elle manque de). Er zeichnet sich durch Ehrgeiz aus. Sie gilt als schwierig, erweist sich aber als verlässlich."
+       ],
+       "items": [
+        {
+         "slug": "de-grosszuegig",
+         "kind": "vocabulary",
+         "front": "großzügig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "généreux"
+        },
+        {
+         "slug": "de-aufrichtig",
+         "kind": "vocabulary",
+         "front": "aufrichtig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "sincère"
+        },
+        {
+         "slug": "de-gewissenhaft",
+         "kind": "vocabulary",
+         "front": "gewissenhaft",
+         "reading": null,
+         "romaji": null,
+         "meaning": "consciencieux"
+        },
+        {
+         "slug": "de-besonnen",
+         "kind": "vocabulary",
+         "front": "besonnen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "réfléchi, posé"
+        },
+        {
+         "slug": "de-knauserig",
+         "kind": "vocabulary",
+         "front": "knauserig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "pingre, radin"
+        },
+        {
+         "slug": "de-hartherzig",
+         "kind": "vocabulary",
+         "front": "hartherzig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "dur, sans cœur"
+        },
+        {
+         "slug": "de-ueberheblich",
+         "kind": "vocabulary",
+         "front": "überheblich",
+         "reading": null,
+         "romaji": null,
+         "meaning": "hautain, arrogant"
+        },
+        {
+         "slug": "de-nachtragend",
+         "kind": "vocabulary",
+         "front": "nachtragend",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rancunier"
+        },
+        {
+         "slug": "de-neigen-zu",
+         "kind": "vocabulary",
+         "front": "dazu neigen, … zu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "avoir tendance à"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Je reicher Peter wurde, desto geiziger und hartherziger behandelte er die Armen.",
+         "reading": null,
+         "fr": "Plus Peter s’enrichissait, plus il traitait les pauvres avec avarice et dureté."
+        },
+        {
+         "jp": "Seine Frau dagegen blieb großzügig und aufrichtig, was ihn nur noch mehr reizte.",
+         "reading": null,
+         "fr": "Sa femme, en revanche, resta généreuse et sincère, ce qui ne fit que l’irriter davantage."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Er verzeiht nie etwas: Er ist sehr ＿.",
+         "choices": [
+          "nachtragend",
+          "großzügig",
+          "besonnen"
+         ],
+         "answer": "nachtragend",
+         "explanation": "Rancunier : nachtragend.",
+         "translation": "Il ne pardonne jamais rien : il est très rancunier."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "In der Krise blieb die Direktorin ruhig und ＿.",
+         "choices": [
+          "besonnen",
+          "leichtsinnig",
+          "launisch"
+         ],
+         "answer": "besonnen",
+         "explanation": "Posé, réfléchi : besonnen.",
+         "translation": "Pendant la crise, la directrice est restée calme et posée."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Er neigt ＿, alles zu dramatisieren.",
+         "choices": [
+          "dazu",
+          "darauf",
+          "daran"
+         ],
+         "answer": "dazu",
+         "explanation": "Dazu neigen, … zu.",
+         "translation": "Il a tendance à tout dramatiser."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Sie gilt als überheblich, ist aber in Wirklichkeit nur schüchtern.",
+         "translation": "Elle est réellement hautaine.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Gilt als = passe pour ; in Wirklichkeit = en réalité."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-w5",
+   "title": "Le palais du Calife Cigogne",
+   "region": "Berlin des maîtres",
+   "description": "Distinguer les verbes à préfixe séparable ou non selon l’accent, comprendre les mots savants, parler de la langue elle-même.",
+   "boss": {
+    "name": "Le Calife Cigogne",
+    "glyph": "✶",
+    "intro": "Un mot latin a changé le Calife en cigogne, et il a ri : le voilà incapable de s’en souvenir. Avec le Calife Cigogne, une syllabe accentuée ou non change tout le sens. Écoute bien avant de prononcer « mutabor »."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w5-c1",
+     "title": "Une syllabe de trop",
+     "lessons": [
+      {
+       "slug": "de-trennbar-untrennbar",
+       "title": "Séparable ou non : úmfahren / umfáhren",
+       "objective": "Reconnaître les préfixes à double emploi et leur sens.",
+       "minutes": 10,
+       "explanation": [
+        "Durch-, über-, um-, unter-, wider-, wieder- sont séparables quand ils portent l’accent (sens concret) et inséparables quand le verbe le porte (sens figuré). Er fährt den Baum um (il renverse l’arbre). Er umfährt den Baum (il le contourne).",
+        "Paires utiles : übersetzen (traduire) / über|setzen (faire traverser) ; unterstellen (insinuer) / unter|stellen (mettre à l’abri) ; wiederholen (répéter) / wieder|holen (aller rechercher) ; durchschauen (percer à jour) / durch|schauen (regarder à travers).",
+        "Au parfait : séparable → ge- au milieu (umgefahren, übergesetzt) ; inséparable → pas de ge- (umfahren, übersetzt). À l’infinitif avec zu : umzufahren / zu umfahren."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-doppelpraefix",
+         "kind": "grammar",
+         "front": "úmfahren (trennbar) / umfáhren (untrennbar)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "préfixe séparable si accentué, sinon inséparable"
+        },
+        {
+         "slug": "gram-de-partizip-doppelpraefix",
+         "kind": "grammar",
+         "front": "umgefahren / umfahren",
+         "reading": null,
+         "romaji": null,
+         "meaning": "participe avec ou sans ge- selon le sens"
+        },
+        {
+         "slug": "de-uebersetzen-trad",
+         "kind": "vocabulary",
+         "front": "übersetzen (untrennbar)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "traduire"
+        },
+        {
+         "slug": "de-uebersetzen-faehre",
+         "kind": "vocabulary",
+         "front": "übersetzen (trennbar)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "faire traverser, passer sur l’autre rive"
+        },
+        {
+         "slug": "de-unterstellen-vorwurf",
+         "kind": "vocabulary",
+         "front": "jemandem etwas unterstellen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "prêter (une intention) à quelqu’un, insinuer"
+        },
+        {
+         "slug": "de-durchschauen",
+         "kind": "vocabulary",
+         "front": "durchschauen (untrennbar)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "percer à jour"
+        },
+        {
+         "slug": "de-umgehen-meiden",
+         "kind": "vocabulary",
+         "front": "umgehen (untrennbar)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "contourner, éluder"
+        },
+        {
+         "slug": "de-umgehen-mit",
+         "kind": "vocabulary",
+         "front": "umgehen mit (trennbar)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "manier, se comporter avec"
+        },
+        {
+         "slug": "de-widersprechen-sich",
+         "kind": "vocabulary",
+         "front": "sich widersprechen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se contredire"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Der Zauberer hatte den Kalifen längst durchschaut: Er wusste, dass dieser lachen würde.",
+         "reading": null,
+         "fr": "Le sorcier avait depuis longtemps percé le calife à jour : il savait qu’il rirait."
+        },
+        {
+         "jp": "Der Wesir versuchte, das lateinische Wort zu übersetzen, aber es fiel ihm nicht mehr ein.",
+         "reading": null,
+         "fr": "Le vizir essaya de traduire le mot latin, mais il ne lui revenait plus."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Sie hat den Roman ins Französische ＿.",
+         "choices": [
+          "übersetzt",
+          "übergesetzt",
+          "übersetzen"
+         ],
+         "answer": "übersetzt",
+         "explanation": "Traduire, inséparable : pas de ge-.",
+         "translation": "Elle a traduit le roman en français."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Der Fährmann hat uns ans andere Ufer ＿.",
+         "choices": [
+          "übergesetzt",
+          "übersetzt",
+          "geübersetzt"
+         ],
+         "answer": "übergesetzt",
+         "explanation": "Faire traverser, séparable : ge- au milieu.",
+         "translation": "Le passeur nous a fait traverser jusqu’à l’autre rive."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Er weiß nicht, wie man mit Kritik ＿.",
+         "choices": [
+          "umgeht",
+          "umgehen",
+          "geht um"
+         ],
+         "answer": "umgeht",
+         "explanation": "Umgehen mit, séparable, mais réuni en fin de subordonnée.",
+         "translation": "Il ne sait pas comment gérer la critique."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Sie hat die Regel geschickt umgangen.",
+         "translation": "Elle a respecté la règle.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Umgehen (inséparable) = contourner."
+        }
+       ]
+      },
+      {
+       "slug": "de-fremdwoerter",
+       "title": "Les mots savants et leurs doublets allemands",
+       "objective": "Comprendre un mot d’origine latine ou grecque et connaître son équivalent germanique.",
+       "minutes": 8,
+       "explanation": [
+        "Beaucoup de mots savants ont un doublet allemand : das Resultat / das Ergebnis ; die Differenz / der Unterschied ; die Konsequenz / die Folge ; das Motiv / der Beweggrund ; präzise / genau ; relevant / bedeutsam ; akzeptieren / annehmen.",
+        "Les verbes en -ieren sont réguliers et sans ge- au participe : diskutieren → diskutiert ; analysieren, definieren, interpretieren, kritisieren, reduzieren, sich konzentrieren. Noms : -tion, -ität, -ismus, -enz (féminins sauf -ismus).",
+        "Le mot savant sonne plus technique, le mot allemand plus concret. Dans un texte soigné, on varie : Die Analyse ergab… Diese Untersuchung zeigt ferner… Trop de mots étrangers passe pour du jargon (das Kauderwelsch)."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-ieren",
+         "kind": "grammar",
+         "front": "-ieren (diskutiert, analysiert)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "verbes en -ieren : participe sans ge-"
+        },
+        {
+         "slug": "de-beweggrund",
+         "kind": "vocabulary",
+         "front": "der Beweggrund",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le mobile, le motif"
+        },
+        {
+         "slug": "de-bedeutsam",
+         "kind": "vocabulary",
+         "front": "bedeutsam",
+         "reading": null,
+         "romaji": null,
+         "meaning": "important, significatif"
+        },
+        {
+         "slug": "de-unterschied-differenz",
+         "kind": "vocabulary",
+         "front": "die Differenz",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la différence, l’écart"
+        },
+        {
+         "slug": "de-praezise",
+         "kind": "vocabulary",
+         "front": "präzise",
+         "reading": null,
+         "romaji": null,
+         "meaning": "précis"
+        },
+        {
+         "slug": "de-kauderwelsch",
+         "kind": "vocabulary",
+         "front": "das Kauderwelsch",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le charabia, le jargon"
+        },
+        {
+         "slug": "de-fachbegriff",
+         "kind": "vocabulary",
+         "front": "der Fachbegriff",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le terme technique"
+        },
+        {
+         "slug": "de-verdeutschen",
+         "kind": "vocabulary",
+         "front": "verdeutschen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "germaniser, dire en bon allemand"
+        },
+        {
+         "slug": "de-gelaeufig",
+         "kind": "vocabulary",
+         "front": "geläufig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "courant, familier (mot)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "„Mutabor“ war dem Kalifen als Fachbegriff nicht geläufig, und gerade deshalb vergaß er ihn.",
+         "reading": null,
+         "fr": "« Mutabor » n’était pas un terme familier au calife, et c’est justement pourquoi il l’oublia."
+        },
+        {
+         "jp": "Der Gelehrte sprach ein solches Kauderwelsch, dass niemand seine Beweggründe verstand.",
+         "reading": null,
+         "fr": "Le savant parlait un tel charabia que personne ne comprit ses mobiles."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Wir haben das Problem lange ＿.",
+         "choices": [
+          "diskutiert",
+          "gediskutiert",
+          "diskutieren"
+         ],
+         "answer": "diskutiert",
+         "explanation": "-ieren : pas de ge- au participe.",
+         "translation": "Nous avons longuement discuté du problème."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Welche ＿ hatte der Täter? Die Polizei kennt sein Motiv noch nicht.",
+         "choices": [
+          "Beweggründe",
+          "Fachbegriffe",
+          "Differenzen"
+         ],
+         "answer": "Beweggründe",
+         "explanation": "Das Motiv = der Beweggrund.",
+         "translation": "Quels étaient les mobiles du coupable ? La police ne connaît pas encore son motif."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Das Wort ist mir nicht geläufig.",
+         "translation": "La personne utilise souvent ce mot.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Nicht geläufig = pas familier."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Studentin",
+           "jp": "Der Text ist voller Fremdwörter. Ich verstehe nur Bahnhof!"
+          }
+         ],
+         "translation": "Une étudiante ne comprend rien à un texte plein de mots savants (propose de le reformuler simplement).",
+         "choices": [
+          "Soll ich es dir in einfachem Deutsch erklären?",
+          "Soll ich es dir in einfachem Kauderwelsch erklären?",
+          "Soll ich es dich in präzise Fachbegriff umgehen?"
+         ],
+         "answer": "Soll ich es dir in einfachem Deutsch erklären?",
+         "explanation": "Reformuler simplement : in einfachem Deutsch."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w5-c2",
+     "title": "La langue des oiseaux",
+     "lessons": [
+      {
+       "slug": "de-sprache",
+       "title": "Parler de la langue",
+       "objective": "Décrire un mot, un accent, un style ou un malentendu.",
+       "minutes": 8,
+       "explanation": [
+        "Les mots : der Ausdruck (l’expression), die Bedeutung (le sens), die Redewendung, mehrdeutig (ambigu), wörtlich / im übertragenen Sinn (au sens propre / figuré), die Aussprache, die Betonung (l’accent tonique), die Mundart (le dialecte).",
+        "Maîtriser : eine Sprache beherrschen (maîtriser), fließend sprechen, sich ausdrücken, sich verständigen (se faire comprendre), den richtigen Ton treffen (trouver le ton juste), um Worte ringen (chercher ses mots).",
+        "Les malentendus : das Missverständnis, aneinander vorbeireden (parler sans se comprendre), etwas falsch auffassen (mal interpréter), zwischen den Zeilen lesen (lire entre les lignes), das Sprachgefühl (le sens de la langue)."
+       ],
+       "items": [
+        {
+         "slug": "de-mehrdeutig",
+         "kind": "vocabulary",
+         "front": "mehrdeutig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ambigu, à plusieurs sens"
+        },
+        {
+         "slug": "de-uebertragener-sinn",
+         "kind": "vocabulary",
+         "front": "im übertragenen Sinn",
+         "reading": null,
+         "romaji": null,
+         "meaning": "au sens figuré"
+        },
+        {
+         "slug": "de-betonung",
+         "kind": "vocabulary",
+         "front": "die Betonung",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’accent tonique, l’accentuation"
+        },
+        {
+         "slug": "de-mundart",
+         "kind": "vocabulary",
+         "front": "die Mundart",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le dialecte, le parler"
+        },
+        {
+         "slug": "de-beherrschen",
+         "kind": "vocabulary",
+         "front": "beherrschen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "maîtriser"
+        },
+        {
+         "slug": "de-sich-verstaendigen",
+         "kind": "vocabulary",
+         "front": "sich verständigen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se faire comprendre, communiquer"
+        },
+        {
+         "slug": "de-vorbeireden",
+         "kind": "vocabulary",
+         "front": "aneinander vorbeireden",
+         "reading": null,
+         "romaji": null,
+         "meaning": "parler sans se comprendre"
+        },
+        {
+         "slug": "de-zwischen-den-zeilen",
+         "kind": "vocabulary",
+         "front": "zwischen den Zeilen lesen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "lire entre les lignes"
+        },
+        {
+         "slug": "de-sprachgefuehl",
+         "kind": "vocabulary",
+         "front": "das Sprachgefühl",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le sens de la langue"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Als Störche konnten der Kalif und sein Wesir die Sprache der Vögel verstehen.",
+         "reading": null,
+         "fr": "Changés en cigognes, le calife et son vizir pouvaient comprendre la langue des oiseaux."
+        },
+        {
+         "jp": "Wer eine Sprache wirklich beherrscht, liest auch zwischen den Zeilen.",
+         "reading": null,
+         "fr": "Qui maîtrise vraiment une langue lit aussi entre les lignes."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Der Satz ist ＿: Man kann ihn auf zwei Arten verstehen.",
+         "choices": [
+          "mehrdeutig",
+          "geläufig",
+          "fließend"
+         ],
+         "answer": "mehrdeutig",
+         "explanation": "À plusieurs sens : mehrdeutig.",
+         "translation": "La phrase est ambiguë : on peut la comprendre de deux manières."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Wir haben eine Stunde diskutiert und doch nur aneinander ＿.",
+         "choices": [
+          "vorbeigeredet",
+          "verständigt",
+          "beherrscht"
+         ],
+         "answer": "vorbeigeredet",
+         "explanation": "Aneinander vorbeireden.",
+         "translation": "Nous avons discuté une heure et n’avons pourtant fait que parler sans nous comprendre."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "„Ein Herz aus Stein“ ist im übertragenen Sinn gemeint.",
+         "translation": "Il s’agit d’un vrai cœur en pierre.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Im übertragenen Sinn = au sens figuré."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Tourist",
+           "jp": "Entschuldigung, ich spreche kaum Deutsch. Verstehen Sie mich?"
+          }
+         ],
+         "translation": "Un touriste s’excuse de son allemand (rassure-le : vous arrivez à vous comprendre).",
+         "choices": [
+          "Keine Sorge, wir können uns gut verständigen.",
+          "Keine Sorge, wir können uns gut vorbeireden.",
+          "Keine Sorge, wir können uns gut mehrdeutig."
+         ],
+         "answer": "Keine Sorge, wir können uns gut verständigen.",
+         "explanation": "Sich verständigen = se faire comprendre."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-w6",
+   "title": "Le procès de Michael Kohlhaas",
+   "region": "Berlin des maîtres",
+   "description": "Lire la langue des administrations, démêler une longue période à subordonnées emboîtées, parler de droit et de procédure.",
+   "boss": {
+    "name": "Michael Kohlhaas",
+    "glyph": "⚙",
+    "intro": "On a saisi sans droit les deux chevaux du maquignon, et Michael Kohlhaas réclame justice jusqu’à mettre le pays à feu. Sa plainte tient en une seule phrase d’une page : trouve le verbe principal, et tu trouveras l’issue."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w6-c1",
+     "title": "La plainte",
+     "lessons": [
+      {
+       "slug": "de-amtsdeutsch",
+       "title": "La langue administrative",
+       "objective": "Comprendre un courrier officiel et le traduire en langue courante.",
+       "minutes": 9,
+       "explanation": [
+        "Formules d’ouverture et de renvoi : hiermit (par la présente), anbei / beiliegend (ci-joint), bezugnehmend auf (en référence à), oben genannt / o. g. (susmentionné), nachstehend (ci-après), umgehend (sans délai), fristgerecht (dans les délais).",
+        "Prépositions de réserve : vorbehaltlich + génitif (sous réserve de), unbeschadet + génitif (sans préjudice de), zuzüglich (en sus), nebst (ainsi que), in Ermangelung + génitif (à défaut de). Verbes : erfolgen (avoir lieu), entfallen (être supprimé), obliegen + datif (incomber à).",
+        "Traduire en clair : Die Zahlung hat bis zum 1. Mai zu erfolgen = Sie müssen bis zum 1. Mai zahlen. Es wird um Rückmeldung gebeten = Bitte antworten Sie. Der Antrag wurde abschlägig beschieden = Der Antrag wurde abgelehnt."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-hiermit",
+         "kind": "grammar",
+         "front": "hiermit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "par la présente"
+        },
+        {
+         "slug": "gram-de-anbei",
+         "kind": "grammar",
+         "front": "anbei / beiliegend",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ci-joint (courrier)"
+        },
+        {
+         "slug": "gram-de-bezugnehmend",
+         "kind": "grammar",
+         "front": "bezugnehmend auf + Akkusativ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "en référence à"
+        },
+        {
+         "slug": "gram-de-vorbehaltlich",
+         "kind": "grammar",
+         "front": "vorbehaltlich + Genitiv",
+         "reading": null,
+         "romaji": null,
+         "meaning": "sous réserve de"
+        },
+        {
+         "slug": "gram-de-unbeschadet",
+         "kind": "grammar",
+         "front": "unbeschadet + Genitiv",
+         "reading": null,
+         "romaji": null,
+         "meaning": "sans préjudice de"
+        },
+        {
+         "slug": "gram-de-hat-zu-erfolgen",
+         "kind": "grammar",
+         "front": "hat … zu erfolgen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "doit avoir lieu (obligation administrative)"
+        },
+        {
+         "slug": "de-umgehend",
+         "kind": "vocabulary",
+         "front": "umgehend",
+         "reading": null,
+         "romaji": null,
+         "meaning": "sans délai, immédiatement"
+        },
+        {
+         "slug": "de-fristgerecht",
+         "kind": "vocabulary",
+         "front": "fristgerecht",
+         "reading": null,
+         "romaji": null,
+         "meaning": "dans les délais"
+        },
+        {
+         "slug": "de-obliegen",
+         "kind": "vocabulary",
+         "front": "obliegen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "incomber à"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Hiermit erhebe ich Beschwerde gegen die Beschlagnahme der oben genannten Pferde.",
+         "reading": null,
+         "fr": "Par la présente, je forme un recours contre la saisie des chevaux susmentionnés."
+        },
+        {
+         "jp": "Die Rückgabe hat umgehend zu erfolgen; der Nachweis des Schadens obliegt dem Kläger.",
+         "reading": null,
+         "fr": "La restitution doit avoir lieu sans délai ; la preuve du dommage incombe au plaignant."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "＿ übersende ich Ihnen die gewünschten Unterlagen.",
+         "choices": [
+          "Anbei",
+          "Umgehend",
+          "Vorbehaltlich"
+         ],
+         "answer": "Anbei",
+         "explanation": "Ci-joint : anbei.",
+         "translation": "Veuillez trouver ci-joint les documents demandés."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Die Zusage gilt vorbehaltlich ＿.",
+         "choices": [
+          "der Zustimmung des Vorstands",
+          "die Zustimmung des Vorstands",
+          "dem Vorstand zustimmt"
+         ],
+         "answer": "der Zustimmung des Vorstands",
+         "explanation": "Vorbehaltlich + génitif.",
+         "translation": "L’accord vaut sous réserve de l’approbation du directoire."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Die Anmeldung hat bis zum 15. März zu ＿.",
+         "choices": [
+          "erfolgen",
+          "erfolgt",
+          "erfolgend"
+         ],
+         "answer": "erfolgen",
+         "explanation": "Hat… zu + infinitif.",
+         "translation": "L’inscription doit avoir lieu avant le 15 mars."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ihr Antrag wurde abschlägig beschieden.",
+         "translation": "La demande a été acceptée.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Abschlägig bescheiden = refuser."
+        }
+       ]
+      },
+      {
+       "slug": "de-schachtelsatz",
+       "title": "Démêler une longue période",
+       "objective": "Repérer la principale et les subordonnées emboîtées d’une phrase à la Kleist.",
+       "minutes": 10,
+       "explanation": [
+        "Une période emboîte les subordonnées les unes dans les autres : Der Mann, der das Pferd, das ihm gehörte, zurückverlangte, wurde abgewiesen. Pour lire : repérer d’abord le sujet et le verbe de la principale (Der Mann… wurde abgewiesen), puis ouvrir chaque virgule.",
+        "Chaque subordonnée se ferme par son verbe, dans l’ordre inverse de l’ouverture : …, weil er, als er ankam, niemanden fand, … Les verbes s’accumulent donc à la fin. À l’écrit moderne, on préfère dénouer : rejet après le verbe ou deux phrases.",
+        "Repères de structure : dergestalt, dass (de telle sorte que), nachdem… und bevor…, insofern… als, je nachdem, ob (selon que), sodann (ensuite), mithin (par conséquent). Un point-virgule sépare deux principales étroitement liées."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-schachtelsatz",
+         "kind": "grammar",
+         "front": "Der Mann, der …, das …, …, wurde …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "période à subordonnées emboîtées"
+        },
+        {
+         "slug": "gram-de-dergestalt-dass",
+         "kind": "grammar",
+         "front": "dergestalt, dass",
+         "reading": null,
+         "romaji": null,
+         "meaning": "de telle sorte que"
+        },
+        {
+         "slug": "gram-de-je-nachdem-ob",
+         "kind": "grammar",
+         "front": "je nachdem, ob",
+         "reading": null,
+         "romaji": null,
+         "meaning": "selon que"
+        },
+        {
+         "slug": "gram-de-mithin",
+         "kind": "grammar",
+         "front": "mithin",
+         "reading": null,
+         "romaji": null,
+         "meaning": "par conséquent (soutenu)"
+        },
+        {
+         "slug": "gram-de-sodann",
+         "kind": "grammar",
+         "front": "sodann",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ensuite, puis (soutenu)"
+        },
+        {
+         "slug": "de-abweisen",
+         "kind": "vocabulary",
+         "front": "abweisen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "débouter, repousser"
+        },
+        {
+         "slug": "de-zurueckverlangen",
+         "kind": "vocabulary",
+         "front": "zurückverlangen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "réclamer (la restitution de)"
+        },
+        {
+         "slug": "de-rosshaendler",
+         "kind": "vocabulary",
+         "front": "der Rosshändler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le maquignon"
+        },
+        {
+         "slug": "de-unrecht",
+         "kind": "vocabulary",
+         "front": "das Unrecht",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’injustice, le tort"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Der Rosshändler, dem man die Pferde, die er als Pfand zurückgelassen hatte, verdorben zurückgab, verlangte Gerechtigkeit.",
+         "reading": null,
+         "fr": "Le maquignon, à qui l’on rendit en piteux état les chevaux qu’il avait laissés en gage, réclama justice."
+        },
+        {
+         "jp": "Je nachdem, ob das Gericht ihn anhörte oder abwies, wollte er schweigen oder zu den Waffen greifen.",
+         "reading": null,
+         "fr": "Selon que le tribunal l’entendrait ou le débouterait, il voulait se taire ou prendre les armes."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Der Bauer, der dem Ritter, der ihn betrogen hatte, nie verzieh, starb verbittert.",
+         "translation": "C’est le chevalier qui est mort amer.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Principale : Der Bauer… starb verbittert."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Die Frau, deren Sohn, der in Wien studierte, ihr selten schrieb, wartete jeden Tag auf Post.",
+         "translation": "C’est la mère qui attendait le courrier.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "Principale : Die Frau… wartete auf Post ; le fils étudiait et écrivait rarement."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Je nachdem, ＿ es regnet oder nicht, findet das Fest drinnen oder draußen statt.",
+         "choices": [
+          "ob",
+          "dass",
+          "wenn"
+         ],
+         "answer": "ob",
+         "explanation": "Je nachdem, ob…",
+         "translation": "Selon qu’il pleut ou non, la fête a lieu à l’intérieur ou dehors."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Remets dans l’ordre : « La lettre que l’homme qui habitait là a écrite est perdue. »",
+         "answer": [
+          "Der",
+          "Brief,",
+          "den",
+          "der",
+          "Mann,",
+          "der",
+          "dort",
+          "wohnte,",
+          "schrieb,",
+          "ist",
+          "verloren."
+         ],
+         "explanation": "Les subordonnées se ferment dans l’ordre inverse : wohnte, schrieb, puis ist."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w6-c2",
+     "title": "Devant les juges",
+     "lessons": [
+      {
+       "slug": "de-rechtssprache",
+       "title": "Le droit et la procédure",
+       "objective": "Parler d’un litige, d’un recours et d’un jugement.",
+       "minutes": 8,
+       "explanation": [
+        "Agir en justice : Klage erheben gegen (porter plainte contre, intenter une action), der Kläger / der Beklagte (le demandeur / le défendeur), Berufung einlegen (faire appel), Einspruch erheben (former opposition), der Rechtsstreit (le litige).",
+        "Juger : ein Urteil fällen (rendre un jugement), das Verfahren einstellen (classer l’affaire), rechtskräftig (définitif), die Entschädigung (l’indemnisation), haften für (répondre de), verjährt (prescrit), der Vergleich (la transaction).",
+        "Principes : die Gerechtigkeit (la justice), der Rechtsstaat (l’État de droit), die Selbstjustiz (la justice privée), im Recht sein (être dans son droit), sein Recht einfordern, das Maß verlieren (perdre toute mesure)."
+       ],
+       "items": [
+        {
+         "slug": "de-klage-erheben",
+         "kind": "vocabulary",
+         "front": "Klage erheben gegen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "intenter une action contre"
+        },
+        {
+         "slug": "de-berufung-einlegen",
+         "kind": "vocabulary",
+         "front": "Berufung einlegen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "faire appel"
+        },
+        {
+         "slug": "de-urteil-faellen",
+         "kind": "vocabulary",
+         "front": "ein Urteil fällen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rendre un jugement"
+        },
+        {
+         "slug": "de-rechtskraeftig",
+         "kind": "vocabulary",
+         "front": "rechtskräftig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "définitif, ayant force de chose jugée"
+        },
+        {
+         "slug": "de-entschaedigung",
+         "kind": "vocabulary",
+         "front": "die Entschädigung",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’indemnisation"
+        },
+        {
+         "slug": "de-haften",
+         "kind": "vocabulary",
+         "front": "haften für",
+         "reading": null,
+         "romaji": null,
+         "meaning": "répondre de, être responsable de"
+        },
+        {
+         "slug": "de-rechtsstaat",
+         "kind": "vocabulary",
+         "front": "der Rechtsstaat",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’État de droit"
+        },
+        {
+         "slug": "de-selbstjustiz",
+         "kind": "vocabulary",
+         "front": "die Selbstjustiz",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la justice privée"
+        },
+        {
+         "slug": "de-im-recht-sein",
+         "kind": "vocabulary",
+         "front": "im Recht sein",
+         "reading": null,
+         "romaji": null,
+         "meaning": "être dans son droit"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Kohlhaas war im Recht, doch indem er zur Selbstjustiz griff, setzte er sich selbst ins Unrecht.",
+         "reading": null,
+         "fr": "Kohlhaas était dans son droit, mais en recourant à la justice privée, il se mit lui-même dans son tort."
+        },
+        {
+         "jp": "Das Gericht fällte ein doppeltes Urteil: Entschädigung für die Pferde und Strafe für den Aufruhr.",
+         "reading": null,
+         "fr": "Le tribunal rendit un double jugement : indemnisation pour les chevaux et peine pour la sédition."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Gegen das Urteil will der Anwalt Berufung ＿.",
+         "choices": [
+          "einlegen",
+          "erheben",
+          "fällen"
+         ],
+         "answer": "einlegen",
+         "explanation": "Berufung einlegen.",
+         "translation": "L’avocat veut faire appel du jugement."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Wer haftet ＿ den Schaden?",
+         "choices": [
+          "für",
+          "auf",
+          "an"
+         ],
+         "answer": "für",
+         "explanation": "Haften für.",
+         "translation": "Qui est responsable du dommage ?"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Das Urteil ist noch nicht rechtskräftig.",
+         "translation": "Il n’y a plus aucun recours possible.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Nicht rechtskräftig = un recours reste possible."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Nachbar",
+           "jp": "Die Behörde reagiert nicht. Ich reiße den Zaun jetzt einfach selbst ab!"
+          }
+         ],
+         "translation": "Ton voisin veut se faire justice lui-même (déconseille-le-lui : il est dans son droit, mais…).",
+         "choices": [
+          "Sie mögen im Recht sein, aber Selbstjustiz schadet Ihnen nur.",
+          "Sie mögen im Recht sein, aber Rechtsstaat schadet Ihnen nur.",
+          "Sie mögen rechtskräftig sein, aber Berufung haftet Ihnen nur."
+         ],
+         "answer": "Sie mögen im Recht sein, aber Selbstjustiz schadet Ihnen nur.",
+         "explanation": "Im Recht sein ; die Selbstjustiz."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-w7",
+   "title": "La bibliothèque de l’Archiviste",
+   "region": "Berlin des maîtres",
+   "description": "Lire la langue littéraire et ses formes anciennes, employer le génitif soutenu, analyser un texte.",
+   "boss": {
+    "name": "L’Archiviste Lindhorst",
+    "glyph": "❈",
+    "intro": "À Dresde, l’étudiant Anselme copie des manuscrits pour l’Archiviste Lindhorst, qui est aussi une salamandre. Une tache d’encre, et te voilà enfermé dans une fiole : lis chaque forme ancienne comme elle veut être lue."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w7-c1",
+     "title": "Les manuscrits",
+     "lessons": [
+      {
+       "slug": "de-literarisch",
+       "title": "La langue des classiques",
+       "objective": "Reconnaître les formes et les mots anciens des textes littéraires.",
+       "minutes": 9,
+       "explanation": [
+        "Formes verbales anciennes : ward (= wurde), sprach (dit-il, en incise), hub an (= begann), frug (= fragte), stund (= stand). Le prétérit est le temps du récit ; le subjonctif en -e s’emploie plus largement : er spräche, er führe.",
+        "Mots nobles : das Antlitz (le visage), das Haupt (la tête, le chef), der Gemahl / die Gemahlin (l’époux / l’épouse), das Gemach (la chambre), der Jüngling (le jeune homme), alsbald (aussitôt), fürwahr (en vérité), gar (fort, très), einst (jadis).",
+        "Tournures : datif en -e (im Walde, zu Hause, dem Manne), génitif placé avant le nom (des Königs Tochter), adjectif après le nom sans terminaison (Röslein rot), mich dünkt / mir scheint (il me semble), es begab sich, dass… (il advint que)."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-ward",
+         "kind": "grammar",
+         "front": "ward (= wurde)",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ancien prétérit de werden"
+        },
+        {
+         "slug": "gram-de-dativ-e",
+         "kind": "grammar",
+         "front": "im Walde / dem Manne",
+         "reading": null,
+         "romaji": null,
+         "meaning": "datif ancien en -e"
+        },
+        {
+         "slug": "gram-de-genitiv-voran",
+         "kind": "grammar",
+         "front": "des Königs Tochter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "génitif placé avant le nom"
+        },
+        {
+         "slug": "gram-de-es-begab-sich",
+         "kind": "grammar",
+         "front": "Es begab sich, dass …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Il advint que…"
+        },
+        {
+         "slug": "de-antlitz",
+         "kind": "vocabulary",
+         "front": "das Antlitz",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le visage (noble)"
+        },
+        {
+         "slug": "de-haupt",
+         "kind": "vocabulary",
+         "front": "das Haupt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la tête, le chef"
+        },
+        {
+         "slug": "de-gemach",
+         "kind": "vocabulary",
+         "front": "das Gemach",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la chambre, l’appartement (ancien)"
+        },
+        {
+         "slug": "de-juengling",
+         "kind": "vocabulary",
+         "front": "der Jüngling",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le jeune homme (littéraire)"
+        },
+        {
+         "slug": "de-alsbald",
+         "kind": "vocabulary",
+         "front": "alsbald",
+         "reading": null,
+         "romaji": null,
+         "meaning": "aussitôt"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Es begab sich, dass der Jüngling am Himmelfahrtstage durchs Schwarze Tor in Dresden rannte.",
+         "reading": null,
+         "fr": "Il advint que le jeune homme, le jour de l’Ascension, franchit en courant la Porte Noire à Dresde."
+        },
+        {
+         "jp": "Alsbald ward ihm seltsam zumute, und er erblickte im Holunderbusch drei goldgrüne Schlänglein.",
+         "reading": null,
+         "fr": "Aussitôt, il se sentit étrangement troublé et aperçut dans le sureau trois petits serpents vert et or."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "„Der König ward alt und müde“ heißt in heutigem Deutsch: Der König ＿ alt und müde.",
+         "choices": [
+          "wurde",
+          "war",
+          "wäre"
+         ],
+         "answer": "wurde",
+         "explanation": "Ward = ancien prétérit de werden.",
+         "translation": "« Der König ward alt und müde » se dit en allemand d’aujourd’hui : le roi devint vieux et las."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "„Des Müllers Tochter“ heißt in heutigem Deutsch: die Tochter ＿.",
+         "choices": [
+          "des Müllers",
+          "dem Müller",
+          "der Müller"
+         ],
+         "answer": "des Müllers",
+         "explanation": "Génitif antéposé : il passe après le nom.",
+         "translation": "« Des Müllers Tochter » se dit en allemand d’aujourd’hui : la fille du meunier."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Sie verbarg ihr ＿ hinter einem Schleier.",
+         "choices": [
+          "Antlitz",
+          "Gemach",
+          "Haupt"
+         ],
+         "answer": "Antlitz",
+         "explanation": "Le visage : das Antlitz.",
+         "translation": "Elle dissimulait son visage derrière un voile."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Der Jüngling trat alsbald in das Gemach.",
+         "translation": "Le jeune homme attendit longtemps avant d’entrer.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Alsbald = aussitôt."
+        }
+       ]
+      },
+      {
+       "slug": "de-genitiv-gehoben",
+       "title": "Le génitif soutenu",
+       "objective": "Employer les verbes, adjectifs et locutions qui régissent le génitif.",
+       "minutes": 9,
+       "explanation": [
+        "Verbes au génitif (soutenus) : sich einer Sache bedienen (se servir de), bedürfen (avoir besoin de), sich enthalten (s’abstenir de), sich erfreuen (jouir de), gedenken (commémorer), jemanden einer Sache bezichtigen / beschuldigen (accuser de).",
+        "Adjectifs au génitif : sich einer Sache bewusst sein (être conscient de), mächtig (maître de), würdig (digne de), überdrüssig (las de), gewiss (certain de), fähig. Er ist des Lateinischen mächtig. Sie ist sich der Gefahr bewusst.",
+        "Génitifs adverbiaux figés : eines Tages (un jour), eines Abends, meines Erachtens (à mon avis), meines Wissens (à ma connaissance), guten Mutes (plein d’entrain), schweren Herzens (le cœur lourd), des Öfteren (à maintes reprises), letzten Endes (en fin de compte)."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-sich-bedienen",
+         "kind": "grammar",
+         "front": "sich einer Sache bedienen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "se servir de (génitif)"
+        },
+        {
+         "slug": "gram-de-beduerfen",
+         "kind": "grammar",
+         "front": "einer Sache bedürfen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "avoir besoin de, requérir (génitif)"
+        },
+        {
+         "slug": "gram-de-sich-bewusst",
+         "kind": "grammar",
+         "front": "sich einer Sache bewusst sein",
+         "reading": null,
+         "romaji": null,
+         "meaning": "être conscient de (génitif)"
+        },
+        {
+         "slug": "gram-de-maechtig-gen",
+         "kind": "grammar",
+         "front": "einer Sprache mächtig sein",
+         "reading": null,
+         "romaji": null,
+         "meaning": "maîtriser une langue (génitif)"
+        },
+        {
+         "slug": "gram-de-ueberdruessig",
+         "kind": "grammar",
+         "front": "einer Sache überdrüssig sein",
+         "reading": null,
+         "romaji": null,
+         "meaning": "être las de (génitif)"
+        },
+        {
+         "slug": "gram-de-meines-wissens",
+         "kind": "grammar",
+         "front": "meines Wissens",
+         "reading": null,
+         "romaji": null,
+         "meaning": "à ma connaissance"
+        },
+        {
+         "slug": "gram-de-schweren-herzens",
+         "kind": "grammar",
+         "front": "schweren Herzens",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le cœur lourd, à contrecœur"
+        },
+        {
+         "slug": "gram-de-letzten-endes",
+         "kind": "grammar",
+         "front": "letzten Endes",
+         "reading": null,
+         "romaji": null,
+         "meaning": "en fin de compte"
+        },
+        {
+         "slug": "gram-de-des-oefteren",
+         "kind": "grammar",
+         "front": "des Öfteren",
+         "reading": null,
+         "romaji": null,
+         "meaning": "à maintes reprises"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Der Archivarius bediente sich einer Schrift, deren niemand in Dresden mächtig war.",
+         "reading": null,
+         "fr": "L’archiviste se servait d’une écriture que personne à Dresde ne maîtrisait."
+        },
+        {
+         "jp": "Anselmus war sich der Gefahr nicht bewusst und ging guten Mutes ans Werk.",
+         "reading": null,
+         "fr": "Anselme n’avait pas conscience du danger et se mit à l’ouvrage plein d’entrain."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Diese Arbeit bedarf ＿.",
+         "choices": [
+          "großer Geduld",
+          "große Geduld",
+          "großen Geduld"
+         ],
+         "answer": "großer Geduld",
+         "explanation": "Bedürfen + génitif : großer Geduld.",
+         "translation": "Ce travail exige une grande patience."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Sie ist sich ＿ durchaus bewusst.",
+         "choices": [
+          "ihrer Verantwortung",
+          "ihre Verantwortung",
+          "ihrer Verantwortungen an"
+         ],
+         "answer": "ihrer Verantwortung",
+         "explanation": "Sich einer Sache (génitif) bewusst sein.",
+         "translation": "Elle a parfaitement conscience de sa responsabilité."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "＿ Herzens verließ er seine Heimatstadt.",
+         "choices": [
+          "Schweren",
+          "Schwerem",
+          "Schweres"
+         ],
+         "answer": "Schweren",
+         "explanation": "Génitif figé : schweren Herzens.",
+         "translation": "C’est le cœur lourd qu’il quitta sa ville natale."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Meines Wissens ist das Museum montags geschlossen.",
+         "translation": "La personne en est absolument certaine.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Meines Wissens = à ma connaissance : une réserve."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w7-c2",
+     "title": "Lire entre les lignes",
+     "lessons": [
+      {
+       "slug": "de-textanalyse",
+       "title": "Analyser un texte littéraire",
+       "objective": "Parler du narrateur, des motifs et des procédés d’un récit.",
+       "minutes": 8,
+       "explanation": [
+        "Le récit : der Erzähler (le narrateur), die Erzählperspektive (le point de vue), die Handlung (l’intrigue), der Schauplatz (le lieu de l’action), die Figur (le personnage), der Wendepunkt (le tournant), die Rahmenhandlung (le récit-cadre).",
+        "Les procédés : das Motiv (le motif), das Leitmotiv, das Sinnbild (le symbole), die Ironie, die Anspielung (l’allusion), die Vorausdeutung (l’annonce, la prolepse), mehrdeutig, verfremden (rendre étrange).",
+        "Formuler une interprétation : Der Text lässt offen, ob… Das Motiv des Auges zieht sich durch die ganze Erzählung. Dies lässt sich als Kritik an… deuten. Der Erzähler wahrt Distanz zu seiner Figur."
+       ],
+       "items": [
+        {
+         "slug": "de-erzaehler",
+         "kind": "vocabulary",
+         "front": "der Erzähler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le narrateur"
+        },
+        {
+         "slug": "de-handlung",
+         "kind": "vocabulary",
+         "front": "die Handlung",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’intrigue, l’action"
+        },
+        {
+         "slug": "de-schauplatz",
+         "kind": "vocabulary",
+         "front": "der Schauplatz",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le lieu de l’action"
+        },
+        {
+         "slug": "de-wendepunkt",
+         "kind": "vocabulary",
+         "front": "der Wendepunkt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le tournant"
+        },
+        {
+         "slug": "de-sinnbild",
+         "kind": "vocabulary",
+         "front": "das Sinnbild",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le symbole, l’emblème"
+        },
+        {
+         "slug": "de-anspielung",
+         "kind": "vocabulary",
+         "front": "die Anspielung",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’allusion"
+        },
+        {
+         "slug": "de-vorausdeutung",
+         "kind": "vocabulary",
+         "front": "die Vorausdeutung",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’annonce, la prolepse"
+        },
+        {
+         "slug": "de-offenlassen",
+         "kind": "vocabulary",
+         "front": "offenlassen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "laisser en suspens"
+        },
+        {
+         "slug": "de-sich-ziehen-durch",
+         "kind": "vocabulary",
+         "front": "sich ziehen durch",
+         "reading": null,
+         "romaji": null,
+         "meaning": "traverser (tout un texte)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Der Erzähler lässt offen, ob Anselmus die Schlangen wirklich sah oder nur träumte.",
+         "reading": null,
+         "fr": "Le narrateur laisse en suspens la question de savoir si Anselme a vraiment vu les serpents ou s’il a seulement rêvé."
+        },
+        {
+         "jp": "Das Motiv des Kristalls zieht sich als Sinnbild der Gefangenschaft durch das ganze Märchen.",
+         "reading": null,
+         "fr": "Le motif du cristal, symbole de la captivité, traverse tout le conte."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Dresden ist der ＿ der Erzählung.",
+         "choices": [
+          "Schauplatz",
+          "Erzähler",
+          "Wendepunkt"
+         ],
+         "answer": "Schauplatz",
+         "explanation": "Le lieu de l’action : der Schauplatz.",
+         "translation": "Dresde est le lieu de l’action du récit."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Der Tintenfleck ist der ＿: Von da an geht alles schief.",
+         "choices": [
+          "Wendepunkt",
+          "Schauplatz",
+          "Erzähler"
+         ],
+         "answer": "Wendepunkt",
+         "explanation": "Le tournant : der Wendepunkt.",
+         "translation": "La tache d’encre est le tournant : à partir de là, tout va de travers."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Das Ende des Romans bleibt offen.",
+         "translation": "Le roman se termine par une conclusion claire.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Offen bleiben = rester en suspens."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Dozentin",
+           "jp": "Wie deuten Sie die Schlange im Holunderbusch?"
+          }
+         ],
+         "translation": "En séminaire, on te demande d’interpréter le serpent (propose : un symbole de la poésie).",
+         "choices": [
+          "Sie lässt sich als Sinnbild der Poesie deuten.",
+          "Sie lässt als Sinnbild der Poesie gedeutet.",
+          "Sie zieht sich als Schauplatz der Poesie offen."
+         ],
+         "answer": "Sie lässt sich als Sinnbild der Poesie deuten.",
+         "explanation": "Sich deuten lassen als."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-w8",
+   "title": "Le concours de Maître Hans Sachs",
+   "region": "Berlin des maîtres",
+   "description": "Reconnaître et employer les figures de rhétorique, manier l’ironie et la litote, construire un discours.",
+   "boss": {
+    "name": "Maître Hans Sachs",
+    "glyph": "❁",
+    "intro": "À Nuremberg, le cordonnier-poète préside le concours des maîtres chanteurs, marteau à la main : un coup par faute. Maître Hans Sachs connaît toutes les règles, et sait quand les enfreindre. Montre-lui que toi aussi."
+   },
+   "chapters": [
+    {
+     "slug": "goethec2-w8-c1",
+     "title": "Les règles de l’art",
+     "lessons": [
+      {
+       "slug": "de-stilmittel",
+       "title": "Les figures de rhétorique",
+       "objective": "Nommer une figure et en dire l’effet.",
+       "minutes": 9,
+       "explanation": [
+        "Répétition et construction : die Anapher (même mot en tête : Wir fordern… Wir fordern…), der Parallelismus, die Antithese (opposition : Heiß geliebt und kalt getrunken), die Klimax (gradation : Er kam, sah und siegte), die Aufzählung.",
+        "Image et son : die Metapher, der Vergleich (avec wie), die Personifikation (Die Sonne lacht), die Alliteration (Milch macht müde Männer munter), die Hyperbel (Ich habe es dir tausendmal gesagt), das Wortspiel (le jeu de mots).",
+        "Adresse au public : die rhetorische Frage (Wer will das schon?), die Ellipse (Je früher, desto besser), der Appell, die Anrede. Dire l’effet : veranschaulichen (illustrer), hervorheben, zuspitzen (aiguiser), einprägsam (marquant)."
+       ],
+       "items": [
+        {
+         "slug": "de-anapher",
+         "kind": "vocabulary",
+         "front": "die Anapher",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’anaphore"
+        },
+        {
+         "slug": "de-antithese",
+         "kind": "vocabulary",
+         "front": "die Antithese",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’antithèse"
+        },
+        {
+         "slug": "de-klimax",
+         "kind": "vocabulary",
+         "front": "die Klimax",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la gradation"
+        },
+        {
+         "slug": "de-rhetorische-frage",
+         "kind": "vocabulary",
+         "front": "die rhetorische Frage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la question rhétorique"
+        },
+        {
+         "slug": "de-alliteration",
+         "kind": "vocabulary",
+         "front": "die Alliteration",
+         "reading": null,
+         "romaji": null,
+         "meaning": "l’allitération"
+        },
+        {
+         "slug": "de-wortspiel",
+         "kind": "vocabulary",
+         "front": "das Wortspiel",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le jeu de mots"
+        },
+        {
+         "slug": "de-veranschaulichen",
+         "kind": "vocabulary",
+         "front": "veranschaulichen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "illustrer, rendre concret"
+        },
+        {
+         "slug": "de-zuspitzen",
+         "kind": "vocabulary",
+         "front": "zuspitzen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "aiguiser, pousser à l’extrême"
+        },
+        {
+         "slug": "de-einpraegsam",
+         "kind": "vocabulary",
+         "front": "einprägsam",
+         "reading": null,
+         "romaji": null,
+         "meaning": "marquant, facile à retenir"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "„Verachtet mir die Meister nicht!“ Mit diesem Appell schließt Hans Sachs seine Rede.",
+         "reading": null,
+         "fr": "« Ne méprisez pas les maîtres ! » C’est par cet appel que Hans Sachs conclut son discours."
+        },
+        {
+         "jp": "Die Alliteration macht den Vers einprägsam, die Antithese spitzt den Gedanken zu.",
+         "reading": null,
+         "fr": "L’allitération rend le vers marquant, l’antithèse aiguise la pensée."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "„Er kam, sah und siegte“ ist ein Beispiel für eine ＿.",
+         "choices": [
+          "Klimax",
+          "Alliteration",
+          "Antithese"
+         ],
+         "answer": "Klimax",
+         "explanation": "Gradation en trois temps.",
+         "translation": "« Il vint, vit et vainquit » est un exemple de gradation."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "„Wer möchte schon für immer arbeiten?“ ist eine ＿ Frage.",
+         "choices": [
+          "rhetorische",
+          "indirekte",
+          "offene"
+         ],
+         "answer": "rhetorische",
+         "explanation": "Une question qui n’attend pas de réponse.",
+         "translation": "« Qui voudrait travailler éternellement ? » est une question rhétorique."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "„Wir wollen Frieden. Wir wollen Freiheit. Wir wollen Gerechtigkeit.“ Diese Wiederholung am Satzanfang heißt ＿.",
+         "choices": [
+          "Anapher",
+          "Hyperbel",
+          "Wortspiel"
+         ],
+         "answer": "Anapher",
+         "explanation": "Même début répété : anaphore.",
+         "translation": "« Nous voulons la paix. Nous voulons la liberté. Nous voulons la justice. » Cette répétition en début de phrase s’appelle une anaphore."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ein Beispiel veranschaulicht einen abstrakten Gedanken.",
+         "translation": "Un exemple rend une idée plus concrète.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "Veranschaulichen = rendre concret, illustrer."
+        }
+       ]
+      },
+      {
+       "slug": "de-ironie",
+       "title": "L’ironie et la litote",
+       "objective": "Comprendre ce qui est dit à demi-mot et le manier soi-même.",
+       "minutes": 9,
+       "explanation": [
+        "Litote (dire moins pour faire entendre plus) : nicht schlecht (très bien), nicht gerade billig (cher), nicht ohne (qui n’est pas rien), kein Unbekannter (quelqu’un de connu), nicht unbegabt (plutôt doué), das ist nicht von der Hand zu weisen (on ne peut pas l’écarter).",
+        "Ironie : dire le contraire de ce qu’on pense, avec des marqueurs : Na toll! Das hast du ja fein gemacht. Schöne Bescherung! (quel gâchis !) Das fehlte gerade noch (il ne manquait plus que ça). Du bist mir ja ein Held!",
+        "Euphémisme et réserve : entschlafen (s’éteindre, pour mourir), freisetzen (libérer, pour licencier), suboptimal, gewöhnungsbedürftig (qui demande un temps d’adaptation), ausbaufähig (perfectible), eigenwillig (très personnel), sozusagen, gewissermaßen (en quelque sorte)."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-litotes",
+         "kind": "grammar",
+         "front": "nicht schlecht / nicht gerade billig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "litote : dire moins pour faire entendre plus"
+        },
+        {
+         "slug": "gram-de-nicht-ohne",
+         "kind": "grammar",
+         "front": "Das ist nicht ohne.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Ce n’est pas rien."
+        },
+        {
+         "slug": "gram-de-nicht-von-der-hand",
+         "kind": "grammar",
+         "front": "Das ist nicht von der Hand zu weisen.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "On ne peut pas l’écarter d’un revers de main."
+        },
+        {
+         "slug": "gram-de-das-fehlte-noch",
+         "kind": "grammar",
+         "front": "Das fehlte gerade noch!",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Il ne manquait plus que ça !"
+        },
+        {
+         "slug": "de-schoene-bescherung",
+         "kind": "vocabulary",
+         "front": "Schöne Bescherung!",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Quel gâchis ! Nous voilà bien !"
+        },
+        {
+         "slug": "de-gewoehnungsbeduerftig",
+         "kind": "vocabulary",
+         "front": "gewöhnungsbedürftig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "qui demande un temps d’adaptation"
+        },
+        {
+         "slug": "de-ausbaufaehig",
+         "kind": "vocabulary",
+         "front": "ausbaufähig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "perfectible"
+        },
+        {
+         "slug": "de-eigenwillig",
+         "kind": "vocabulary",
+         "front": "eigenwillig",
+         "reading": null,
+         "romaji": null,
+         "meaning": "très personnel, original ; obstiné"
+        },
+        {
+         "slug": "de-gewissermassen",
+         "kind": "vocabulary",
+         "front": "gewissermaßen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "en quelque sorte"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "„Ihr Lied ist … eigenwillig“, sagte Sachs, und jeder im Saal verstand, was er meinte.",
+         "reading": null,
+         "fr": "« Votre chant est… très personnel », dit Sachs, et chacun dans la salle comprit ce qu’il voulait dire."
+        },
+        {
+         "jp": "Der junge Ritter war kein Unbekannter mehr: Sein Preislied war nicht ohne.",
+         "reading": null,
+         "fr": "Le jeune chevalier n’était plus un inconnu : son chant de concours n’était pas rien."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "„Das Hotel war nicht gerade billig.“",
+         "translation": "L’hôtel était bon marché.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Litote : nicht gerade billig = cher."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "„Na toll, jetzt ist auch noch der Akku leer!“",
+         "translation": "La personne est contente.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Ironie : Na toll! exprime l’agacement."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "Dein Entwurf ist ein guter Anfang, aber noch ＿.",
+         "choices": [
+          "ausbaufähig",
+          "einprägsam",
+          "rechtskräftig"
+         ],
+         "answer": "ausbaufähig",
+         "explanation": "Perfectible : ausbaufähig.",
+         "translation": "Ton projet est un bon début, mais encore perfectible."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Gastgeber",
+           "jp": "Wie finden Sie die neue Farbe im Wohnzimmer? Neongrün!"
+          }
+         ],
+         "translation": "Ton hôte te montre son salon vert fluo (réponds avec tact, sans mentir).",
+         "choices": [
+          "Sagen wir: Sie ist gewöhnungsbedürftig.",
+          "Sagen wir: Sie ist rechtskräftig.",
+          "Sagen wir: Sie ist nicht von der Hand ohne."
+         ],
+         "answer": "Sagen wir: Sie ist gewöhnungsbedürftig.",
+         "explanation": "Réserve polie : gewöhnungsbedürftig."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "goethec2-w8-c2",
+     "title": "Le chant du maître",
+     "lessons": [
+      {
+       "slug": "de-rede",
+       "title": "Construire un discours",
+       "objective": "Ouvrir, conduire et conclure une prise de parole devant un public.",
+       "minutes": 8,
+       "explanation": [
+        "Ouvrir : Es ist mir eine Ehre, heute vor Ihnen zu sprechen. Lassen Sie mich mit einer Frage beginnen. Annoncer : Ich werde zunächst… , sodann… und abschließend… Mein Anliegen ist es, … (mon propos est de…).",
+        "Conduire : Damit komme ich zum Kern der Sache. Erlauben Sie mir einen kurzen Exkurs. Um es auf den Punkt zu bringen (pour aller à l’essentiel). Wohlgemerkt (notez bien). Ich darf daran erinnern, dass…",
+        "Conclure : Lassen Sie mich zusammenfassen. Ich komme zum Schluss. Ich plädiere dafür, dass… (je plaide pour que). Würdigen : jemanden würdigen (rendre hommage à), jemandem Anerkennung zollen. Ich danke Ihnen für Ihre Aufmerksamkeit."
+       ],
+       "items": [
+        {
+         "slug": "gram-de-es-ist-mir-eine-ehre",
+         "kind": "grammar",
+         "front": "Es ist mir eine Ehre, …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "C’est un honneur pour moi de…"
+        },
+        {
+         "slug": "gram-de-auf-den-punkt",
+         "kind": "grammar",
+         "front": "um es auf den Punkt zu bringen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "pour aller à l’essentiel"
+        },
+        {
+         "slug": "gram-de-wohlgemerkt",
+         "kind": "grammar",
+         "front": "wohlgemerkt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "notez bien, soit dit en passant"
+        },
+        {
+         "slug": "gram-de-plaedieren",
+         "kind": "grammar",
+         "front": "Ich plädiere dafür, dass …",
+         "reading": null,
+         "romaji": null,
+         "meaning": "Je plaide pour que…"
+        },
+        {
+         "slug": "de-anliegen",
+         "kind": "vocabulary",
+         "front": "das Anliegen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la préoccupation, la requête"
+        },
+        {
+         "slug": "de-kern-der-sache",
+         "kind": "vocabulary",
+         "front": "der Kern der Sache",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le cœur du sujet"
+        },
+        {
+         "slug": "de-exkurs",
+         "kind": "vocabulary",
+         "front": "der Exkurs",
+         "reading": null,
+         "romaji": null,
+         "meaning": "la digression"
+        },
+        {
+         "slug": "de-wuerdigen",
+         "kind": "vocabulary",
+         "front": "würdigen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "rendre hommage à, apprécier à sa juste valeur"
+        },
+        {
+         "slug": "de-anerkennung-zollen",
+         "kind": "vocabulary",
+         "front": "jemandem Anerkennung zollen",
+         "reading": null,
+         "romaji": null,
+         "meaning": "témoigner sa reconnaissance à quelqu’un"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Um es auf den Punkt zu bringen: Wer die Regeln kennt, darf sie auch brechen.",
+         "reading": null,
+         "fr": "Pour aller à l’essentiel : qui connaît les règles a aussi le droit de les enfreindre."
+        },
+        {
+         "jp": "Ich plädiere dafür, das Neue zu wagen, ohne die alten Meister zu vergessen.",
+         "reading": null,
+         "fr": "Je plaide pour que l’on ose la nouveauté sans oublier les anciens maîtres."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Um es auf den Punkt zu ＿: Wir brauchen mehr Zeit.",
+         "choices": [
+          "bringen",
+          "kommen",
+          "stellen"
+         ],
+         "answer": "bringen",
+         "explanation": "Auf den Punkt bringen.",
+         "translation": "Pour aller à l’essentiel : il nous faut plus de temps."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Choisis la forme qui convient.",
+         "sentence": "Ich plädiere ＿, die Entscheidung zu vertagen.",
+         "choices": [
+          "dafür",
+          "darauf",
+          "daran"
+         ],
+         "answer": "dafür",
+         "explanation": "Plädieren für → dafür.",
+         "translation": "Je plaide pour que la décision soit reportée."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "In ihrer Rede ＿ die Präsidentin die Arbeit der Freiwilligen.",
+         "choices": [
+          "würdigte",
+          "verdrängte",
+          "umging"
+         ],
+         "answer": "würdigte",
+         "explanation": "Rendre hommage : würdigen.",
+         "translation": "Dans son discours, la présidente a rendu hommage au travail des bénévoles."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "Moderator",
+           "jp": "Sie haben das Wort. Womit möchten Sie beginnen?"
+          }
+         ],
+         "translation": "On te donne la parole devant un public (ouvre ton discours avec élégance).",
+         "choices": [
+          "Es ist mir eine Ehre, heute vor Ihnen zu sprechen.",
+          "Es ist mich eine Ehre, heute vor Ihnen sprechen.",
+          "Es ist mir ein Exkurs, heute vor Sie zu würdigen."
+         ],
+         "answer": "Es ist mir eine Ehre, heute vor Ihnen zu sprechen.",
+         "explanation": "Es ist mir eine Ehre, … zu + infinitif."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "goethec2-final",
+   "title": "Simulation Goethe C2 : le Grand Diplôme",
+   "region": "Berlin des maîtres",
+   "description": "Examen blanc au format du Goethe-Zertifikat C2, en allemand : Lesen, Hören et Schreiben (l’oral, Sprechen, n’est pas évalué). Chaque module est noté sur 100 et se valide séparément à partir de 60 points.",
+   "exam": "goethec2-official",
+   "chapters": []
+  }
+ ]
+}
