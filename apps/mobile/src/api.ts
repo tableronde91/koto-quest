@@ -1,6 +1,6 @@
 import { Platform } from 'react-native';
 import * as SecureStore from 'expo-secure-store';
-import { API_URL } from './config';
+import { API_URL, DEV_SERVER } from './config';
 import { T, translator } from './i18n';
 
 /**
@@ -68,7 +68,7 @@ async function raw<T>(path: string, init: { method?: string; body?: unknown }): 
       body: init.body === undefined ? undefined : JSON.stringify(init.body),
     });
   } catch {
-    throw new ApiError(0, `Serveur injoignable (${API_URL}). Vérifie que l’API tourne et que le téléphone est sur le même réseau.`);
+    throw new ApiError(0, DEV_SERVER ? `Serveur injoignable (${API_URL}). Vérifie que l’API tourne et que le téléphone est sur le même réseau.` : 'Serveur injoignable. Vérifie ta connexion à Internet, puis réessaie.');
   }
   if (res.status === 204) return undefined as T;
   const data = await res.json().catch(() => null);

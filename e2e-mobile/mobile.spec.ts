@@ -402,3 +402,44 @@ test('appli mobile : adresse non vérifiée rappelée à l’accueil, code refus
   await expect(card.getByRole('alert')).toContainText('Mot de passe incorrect.');
   await expect(card.getByTestId('email-status')).toHaveText('Non vérifiée');
 });
+
+test('appli mobile : mot de passe oublié, pages légales, suppression du compte confirmée par mot de passe', async ({ page }) => {
+  const email = `mobdel${Date.now()}@test.local`;
+  await page.goto('/');
+  await expect(page.getByTestId('legal-links').getByRole('link', { name: 'Confidentialité' })).toBeVisible();
+
+  // Mot de passe oublié : la réponse ne dit pas si un compte existe.
+  await page.getByRole('button', { name: 'Mot de passe oublié ?' }).click();
+  const forgot = page.getByTestId('forgot');
+  await forgot.getByLabel('Adresse e-mail du compte').fill('personne@test.local');
+  await forgot.getByRole('button', { name: 'Recevoir un lien' }).click();
+  await expect(forgot).toContainText(/Si un compte existe/);
+  await forgot.getByRole('button', { name: 'Retour à la connexion' }).click();
+
+  await page.getByRole('tab', { name: 'Créer un compte' }).click();
+  await page.getByLabel('Pseudo').fill('Adieu');
+  await page.getByLabel('Adresse e-mail').fill(email);
+  await page.getByLabel('Mot de passe').fill('motdepasse123');
+  await page.getByRole('button', { name: 'Créer mon compte' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+  await expect(page.getByTestId('verify-banner')).toBeVisible();
+
+  await page.goto('/settings');
+  await expect(page.getByTestId('legal-links').getByRole('link', { name: 'Conditions d’utilisation' })).toBeVisible();
+  await page.getByRole('button', { name: 'Supprimer mon compte' }).click();
+  const box = page.getByTestId('delete-account');
+  await expect(box).toContainText('La suppression est définitive');
+  // Un mauvais mot de passe ne supprime rien.
+  await box.getByLabel('Confirme avec ton mot de passe').fill('pas-le-bon');
+  await box.getByRole('button', { name: 'Supprimer définitivement' }).click();
+  await expect(box.getByRole('alert')).toContainText('Mot de passe incorrect.');
+  await box.getByLabel('Confirme avec ton mot de passe').fill('motdepasse123');
+  await box.getByRole('button', { name: 'Supprimer définitivement' }).click();
+  await expect(page.getByRole('heading', { name: 'Koto Quest' })).toBeVisible();
+
+  // Le compte n'existe plus : la connexion est refusée.
+  await page.getByLabel('Adresse e-mail').fill(email);
+  await page.getByLabel('Mot de passe').fill('motdepasse123');
+  await page.getByRole('button', { name: 'Se connecter' }).click();
+  await expect(page.getByText(/incorrect/i)).toBeVisible();
+});

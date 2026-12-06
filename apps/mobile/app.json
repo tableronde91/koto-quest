@@ -3,19 +3,19 @@
     "name": "Koto Quest",
     "slug": "koto-quest",
     "scheme": "kotoquest",
-    "version": "0.1.0",
+    "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "icon": "./assets/icon.png",
-    "splash": { "image": "./assets/icon.png", "resizeMode": "contain", "backgroundColor": "#EEF2F1" },
+    "splash": { "image": "./assets/splash.png", "resizeMode": "contain", "backgroundColor": "#1B2550" },
     "ios": { "bundleIdentifier": "app.kotoquest", "supportsTablet": true },
-    "android": { "package": "app.kotoquest", "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#1B2550" } },
+    "android": { "package": "app.kotoquest", "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#1B2550" } },
     "web": { "bundler": "metro", "output": "single" },
     "plugins": [
       "expo-router",
       "expo-secure-store",
       "expo-web-browser",
-      ["expo-notifications", { "color": "#C8323F" }]
+      ["expo-notifications", { "icon": "./assets/notification-icon.png", "color": "#C8323F" }]
     ],
     "experiments": { "typedRoutes": false }
   }

@@ -178,6 +178,14 @@ function privacy(): Block[] {
         p: ['Koto Quest is open to all learners. Under 15, the agreement of a parent or legal guardian is required to create an account and to turn on notifications.'],
       },
       {
+        h: 'Mobile app',
+        p: [
+          'The Koto Quest app for Android and iOS uses the same account and the same data as the website; everything above applies to it. It contains no advertising and no tracking or audience-measurement tool.',
+          'On your phone, the app keeps only your login key (in the device’s secure storage) and your language choice. Reminders are scheduled by the phone itself, after you allow notifications: no notification identifier is sent to us or to a notification service. Read-aloud uses your phone’s speech synthesis. “Continue with Google” opens your phone’s browser; the app never sees your Google password.',
+          'You can delete your account from the app: Settings → “Delete my account”. Signing out erases the login key from the phone.',
+        ],
+      },
+      {
         h: 'Offline version',
         p: ['The offline version (single HTML file) sends no data: your progress stays in your browser’s local storage, on your device.'],
       },
@@ -237,6 +245,14 @@ function privacy(): Block[] {
     {
       h: 'Mineurs',
       p: ['Koto Quest est ouvert à tous les apprenants. Avant 15 ans, l’accord d’un parent ou du titulaire de l’autorité parentale est nécessaire pour créer un compte et pour activer les notifications.'],
+    },
+    {
+      h: 'Application mobile',
+      p: [
+        'L’application Koto Quest pour Android et iOS utilise le même compte et les mêmes données que le site ; tout ce qui précède s’y applique. Elle ne contient ni publicité ni outil de pistage ou de mesure d’audience.',
+        'Sur votre téléphone, l’application ne conserve que votre clé de connexion (dans le coffre sécurisé de l’appareil) et votre choix de langue. Les rappels sont programmés par le téléphone lui-même, après votre autorisation : aucun identifiant de notification ne nous est transmis, ni à un service de notification. La lecture audio utilise la synthèse vocale du téléphone. « Continuer avec Google » ouvre le navigateur du téléphone ; l’application ne voit jamais votre mot de passe Google.',
+        'Vous pouvez supprimer votre compte depuis l’application : Réglages → « Supprimer mon compte ». Se déconnecter efface la clé de connexion du téléphone.',
+      ],
     },
     {
       h: 'Version hors ligne',

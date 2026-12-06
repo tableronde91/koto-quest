@@ -5,3 +5,6 @@ import { Platform } from 'react-native';
  * téléphone sur le même Wi-Fi). Par défaut : l'émulateur Android voit l'ordinateur en 10.0.2.2.
  */
 export const API_URL = (process.env.EXPO_PUBLIC_API_URL ?? (Platform.OS === 'android' ? 'http://10.0.2.2:3000' : 'http://localhost:3000')).replace(/\/$/, '');
+
+/** Serveur de développement (adresse en http) : on affiche alors son adresse pour aider à diagnostiquer. */
+export const DEV_SERVER = !API_URL.startsWith('https://');

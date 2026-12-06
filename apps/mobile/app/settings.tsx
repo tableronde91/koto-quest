@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
-import { Pressable, Switch, Text, View } from 'react-native';
+import { Pressable, Switch, Text, TextInput, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useQueryClient } from '@tanstack/react-query';
 import { STUDY_LANGUAGES, type MeDto, type NotificationPrefsDto, type StudyLanguage } from '@koto/shared';
-import { put } from '../src/api';
+import { api, put } from '../src/api';
 import { useAuth } from '../src/auth';
-import { API_URL } from '../src/config';
+import { API_URL, DEV_SERVER } from '../src/config';
+import { LegalLinks } from '../src/legal';
 import { useNotifPrefs } from '../src/hooks';
 import { cancelReminders, notificationsSupported, requestPermission, scheduleReminders } from '../src/notifications';
 import { C } from '../src/theme';
@@ -106,7 +107,51 @@ export default function Settings() {
       <H2>{T('Compte')}</H2>
       <P soft>{T('Connecté avec {0}', [me?.email ?? ''])}</P>
       <Button tone="quiet" label={T('Se déconnecter')} onPress={async () => { await cancelReminders(); await logout(); }} />
-      <P soft style={{ fontSize: 12, textAlign: 'center' }}>{T('Serveur : {0}', [API_URL])}</P>
+      {me && <DeleteAccount me={me} />}
+      <LegalLinks />
+      {DEV_SERVER && <P soft style={{ fontSize: 12, textAlign: 'center' }}>{T('Serveur : {0}', [API_URL])}</P>}
     </Screen>
+  );
+}
+
+/** Suppression définitive du compte, confirmée par le mot de passe (ou par l'adresse pour un compte créé avec Google). */
+function DeleteAccount({ me }: { me: MeDto }) {
+  const { forget } = useAuth();
+  const [confirming, setConfirming] = useState(false);
+  const [secret, setSecret] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  async function remove() {
+    setBusy(true);
+    setError(null);
+    try {
+      await api('/me', { method: 'DELETE', body: { password: secret } });
+      await cancelReminders().catch(() => undefined);
+      await forget();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : T('Erreur'));
+      setBusy(false);
+    }
+  }
+
+  if (!confirming) {
+    return (
+      <Pressable accessibilityRole="button" onPress={() => setConfirming(true)} style={{ minHeight: 48, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ color: C.ko, fontWeight: '800', fontSize: 16 }}>{T('Supprimer mon compte')}</Text>
+      </Pressable>
+    );
+  }
+  const label = me.hasPassword ? T('Confirme avec ton mot de passe') : T('Confirme en saisissant l’adresse e-mail du compte');
+  return (
+    <View testID="delete-account" style={{ gap: 10, borderWidth: 2, borderColor: C.ko, borderRadius: 18, padding: 14, backgroundColor: C.surface }}>
+      <Text style={{ fontWeight: '800', color: C.ink }}>{T('La suppression est définitive : progression, révisions et statistiques seront effacées.')}</Text>
+      <TextInput value={secret} onChangeText={setSecret} placeholder={label} accessibilityLabel={label} secureTextEntry={me.hasPassword} autoCapitalize="none" keyboardType={me.hasPassword ? 'default' : 'email-address'} style={{ borderWidth: 2, borderColor: C.line, borderRadius: 14, padding: 12, fontSize: 16, backgroundColor: C.surface, color: C.ink }} />
+      {error && <Text accessibilityRole="alert" style={{ color: C.ko, fontWeight: '700' }}>{error}</Text>}
+      <Pressable accessibilityRole="button" accessibilityState={{ disabled: busy || !secret }} disabled={busy || !secret} onPress={remove} style={{ minHeight: 50, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: C.ko, opacity: busy || !secret ? 0.5 : 1 }}>
+        <Text style={{ color: '#fff', fontWeight: '800', fontSize: 16 }}>{T('Supprimer définitivement')}</Text>
+      </Pressable>
+      <Button tone="quiet" label={T('Annuler')} onPress={() => { setConfirming(false); setSecret(''); setError(null); }} />
+    </View>
   );
 }

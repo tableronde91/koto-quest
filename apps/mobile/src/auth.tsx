@@ -13,6 +13,8 @@ interface AuthState {
   /** Connexion (ou création de compte) par Google. Ne fait rien si la personne referme la fenêtre. */
   loginWithGoogle: () => Promise<void>;
   logout: () => Promise<void>;
+  /** Oublie la session sur ce téléphone sans appeler le serveur (compte supprimé). */
+  forget: () => Promise<void>;
 }
 
 const Ctx = createContext<AuthState | null>(null);
@@ -72,6 +74,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     },
     logout: async () => {
       await post('/auth/logout').catch(() => undefined);
+      await saveToken(null);
+      setHasToken(false);
+      qc.clear();
+    },
+    forget: async () => {
       await saveToken(null);
       setHasToken(false);
       qc.clear();

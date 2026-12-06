@@ -312,6 +312,8 @@ cd apps/mobile
 EXPO_PUBLIC_API_URL=http://<IP-de-ton-PC>:3000 npx expo start   # puis scanner le QR code avec Expo Go
 ```
 
+Publication sur les stores : `apps/mobile/eas.json` (profils `preview` pour un `.apk` d'essai et `production`, branchés sur le serveur de production) et le guide `docs/PUBLICATION-MOBILE.md`. L'appli contient ce que les stores exigent : suppression du compte (Réglages, confirmée par mot de passe), « Mot de passe oublié » sur l'écran de connexion, liens vers les pages légales du site (`src/legal.tsx`). L'adresse du serveur n'est affichée qu'en développement.
+
 Sans variable, l'appli vise `http://10.0.2.2:3000` (émulateur Android) ou `http://localhost:3000`. Pour l'aperçu web de l'appli, ajoute son origine à l'API : `WEB_ORIGIN=http://localhost:5173,http://localhost:8081`.
 
 Tests : `npx playwright test -c playwright.mobile.config.ts` (après `EXPO_PUBLIC_API_URL=http://localhost:3000 npm run export:web -w @koto/mobile`) déroule inscription → leçon complète → parcours → kana et expressions → lecture → mini-jeu → duel d’entraînement → révisions → atelier JLPT → test de niveau → profil → personnage et boutique → succès → mon aventure → rappels → déconnexion sur un téléphone émulé, contre la vraie API.
