@@ -10,7 +10,7 @@ Navigateur ──HTTPS──▶ Caddy (ou votre Nginx/Apache) ──▶ app :300
 
 - Un serveur capable de faire tourner **Docker** : VPS chez OVH, Scaleway, Hetzner, o2switch Cloud… 1 vCPU et 1 à 2 Go de RAM suffisent pour démarrer.
   Un hébergement mutualisé classique (PHP uniquement) **ne convient pas**.
-- Le nom de domaine `koto-quest.ananda-garapati.fr` pointé (enregistrement DNS A/AAAA) vers l'IP de ce serveur.
+- Le nom de domaine `koto-quest.fr` pointé (enregistrement DNS A/AAAA) vers l'IP de ce serveur.
 - Facultatif : un compte SMTP (celui de votre hébergeur e-mail, Brevo, Mailjet…) pour les e-mails « mot de passe oublié ».
 
 ## Installation (première fois)
@@ -55,7 +55,7 @@ Exemple Nginx (le certificat est géré comme pour vos autres sites, par exemple
 
 ```nginx
 server {
-    server_name koto-quest.ananda-garapati.fr;
+    server_name koto-quest.fr;
     listen 443 ssl http2;
     # ssl_certificate … ; ssl_certificate_key … ;
     client_max_body_size 5m;

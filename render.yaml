@@ -13,7 +13,7 @@ services:
       # Chaîne de connexion Neon (connexion directe, sans « -pooler »)
       - key: DATABASE_URL
         sync: false
-      # Adresse publique du site, ex. https://koto-quest.ananda-garapati.fr
+      # Adresse publique du site, ex. https://koto-quest.fr
       - key: WEB_ORIGIN
         sync: false
       - key: COOKIE_SECURE

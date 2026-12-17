@@ -2,7 +2,7 @@
 
 - **Neon** héberge la base PostgreSQL (gratuit, 1 Go).
 - **Render** fait tourner l'application (API + site) à partir du `Dockerfile` et du fichier `render.yaml`.
-- **IONOS** garde le nom de domaine : on change juste un enregistrement DNS.
+- Le nom de domaine **koto-quest.fr** reste chez son registraire : on y règle juste deux enregistrements DNS.
 
 Il faut compter environ 45 minutes la première fois. Tout se fait dans le navigateur, avec PowerShell pour envoyer le code sur GitHub.
 
@@ -76,7 +76,7 @@ Il n'y a rien d'autre à faire dans Neon : les tables sont créées automatiquem
 | Variable | Valeur |
 |---|---|
 | `DATABASE_URL` | La chaîne Neon de l'étape 2 |
-| `WEB_ORIGIN` | `https://koto-quest.ananda-garapati.fr,https://koto-quest.onrender.com` |
+| `WEB_ORIGIN` | `https://koto-quest.fr,https://www.koto-quest.fr,https://koto-quest.onrender.com` |
 | `VAPID_PUBLIC_KEY` / `VAPID_PRIVATE_KEY` | Laisse vide pour l'instant (facultatif, voir plus bas) |
 | `SMTP_URL` | Laisse vide pour l'instant (facultatif, voir plus bas) |
 | `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Laisse vide pour l'instant (facultatif, voir plus bas) |
@@ -93,19 +93,16 @@ Si Render donne un autre nom que `koto-quest.onrender.com` (par exemple `koto-qu
 
 ---
 
-## Étape 4 — Brancher ton domaine IONOS
+## Étape 4 — Brancher le domaine koto-quest.fr
 
-1. Sur Render, dans le service, ouvre **Settings** → **Custom Domains** → **Add Custom Domain** → `koto-quest.ananda-garapati.fr`.
-   Render affiche une cible **CNAME**, du type `koto-quest.onrender.com`. Garde la page ouverte.
-2. Dans l'espace client IONOS : **Domaines & SSL** → `ananda-garapati.fr` → onglet **DNS**.
-   - Supprime les enregistrements **A** et **AAAA** existants du sous-domaine `koto-quest`. Ce sont eux qui pointent vers la version hors ligne actuelle.
-   - IONOS refuse parfois un CNAME tant que le sous-domaine est rattaché à l'hébergement web. Dans ce cas, va dans **Utilisation du domaine** et choisis « Utiliser mes propres enregistrements DNS » (le libellé varie un peu selon l'interface).
-   - **Ajouter un enregistrement** → **CNAME** :
-     - Nom d'hôte : `koto-quest`
-     - Pointe vers : la cible donnée par Render
-     - TTL : 1 heure (ou la valeur par défaut)
-3. Retourne sur Render et clique sur **Verify**. Au bout de quelques minutes (parfois jusqu'à une heure), le domaine passe en vert et Render installe le certificat HTTPS tout seul.
-4. Ouvre <https://koto-quest.ananda-garapati.fr> : c'est la version en ligne, avec les comptes.
+1. Sur Render, dans le service, ouvre **Settings** → **Custom Domains** → **Add Custom Domain** → `koto-quest.fr`.
+   Render ajoute aussi `www.koto-quest.fr` (redirigé vers l'adresse sans www) et affiche les enregistrements attendus. Garde la page ouverte.
+2. Chez le registraire du domaine, dans la **zone DNS** de `koto-quest.fr` :
+   - Supprime les enregistrements **A** et **AAAA** créés par défaut pour `@` et `www` (page de parking du registraire). Render n'utilise pas l'IPv6 : un AAAA restant empêche la vérification.
+   - **A** : nom `@` (domaine nu) → `216.24.57.1` (l'adresse de Render ; prends celle que Render affiche si elle diffère).
+   - **CNAME** : nom `www` → la cible donnée par Render, du type `koto-quest.onrender.com`.
+3. Retourne sur Render et clique sur **Verify** pour chaque nom. Au bout de quelques minutes (parfois jusqu'à une heure), le domaine passe en vert et Render installe le certificat HTTPS tout seul.
+4. Ouvre <https://koto-quest.fr> : c'est la version en ligne, avec les comptes.
 
 ---
 
@@ -170,10 +167,12 @@ Le bouton « Continuer avec Google » n'apparaît que lorsque les deux variables
 4. Dans **URI de redirection autorisés**, ajoute exactement :
 
 ```
-https://koto-quest.ananda-garapati.fr/api/auth/google/callback
+https://koto-quest.fr/api/auth/google/callback
 ```
 
 5. Google affiche un **ID client** (il finit par `.apps.googleusercontent.com`) et un **code secret du client**. Copie-les dans Render : **Environment** → `GOOGLE_CLIENT_ID` et `GOOGLE_CLIENT_SECRET`, puis **Save changes**.
+
+Si un ancien domaine reste en service (par exemple `koto-quest.ananda-garapati.fr`), garde-le à la suite dans `WEB_ORIGIN` et laisse son adresse de retour dans la liste Google le temps de la transition : le domaine principal est toujours le **premier** de `WEB_ORIGIN`.
 
 Le code secret ne doit figurer nulle part ailleurs que dans Render (ni dans le dépôt, ni dans un message). L'adresse de retour est calculée à partir de la première adresse de `WEB_ORIGIN` ; si tu en utilises une autre, renseigne `PUBLIC_URL`.
 
@@ -189,6 +188,6 @@ Un compte existant n'est relié automatiquement à Google que si son adresse a d
 |---|---|
 | Logs : `P1001 Can't reach database` | `DATABASE_URL` mal copiée, ou connexion « pooling » au lieu de directe. |
 | Logs : erreur sur `channel_binding` | Retirer `&channel_binding=require` de `DATABASE_URL`. |
-| Le site affiche encore l'ancienne version | Le DNS n'est pas encore propagé, ou les A/AAAA du sous-domaine n'ont pas été supprimés chez IONOS. Vider le cache du navigateur. |
+| Le site affiche encore l'ancienne version | Le DNS n'est pas encore propagé, ou les A/AAAA par défaut n'ont pas été supprimés chez le registraire. Vider le cache du navigateur. |
 | Inscription OK mais « Session expirée » en boucle | Le site n'est pas ouvert en `https://`. Utiliser l'adresse https. |
 | Build qui échoue sur Render | Ouvrir **Logs** du déploiement et m'envoyer les dernières lignes. |

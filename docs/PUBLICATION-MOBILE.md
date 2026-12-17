@@ -1,6 +1,6 @@
 # Publier l'application mobile (Android, puis iOS)
 
-L'application (`apps/mobile`, Expo) se construit dans le cloud avec **EAS Build** : pas besoin d'Android Studio, ni d'un Mac pour iOS. Le fichier `apps/mobile/eas.json` contient deux profils, tous deux branchés sur le serveur de production `https://koto-quest.ananda-garapati.fr` :
+L'application (`apps/mobile`, Expo) se construit dans le cloud avec **EAS Build** : pas besoin d'Android Studio, ni d'un Mac pour iOS. Le fichier `apps/mobile/eas.json` contient deux profils, tous deux branchés sur le serveur de production `https://koto-quest.fr` :
 
 | Profil | Produit | Sert à |
 |---|---|---|
@@ -45,7 +45,7 @@ eas build -p android --profile production     # produit le .aab ; le numéro de 
 ```
 
 4. Dépose le `.aab` dans la piste de test (le tout premier envoi se fait à la main dans la console ; ensuite `eas submit -p android` peut s'en charger).
-5. Remplis la fiche : description, captures d'écran, icône 512 × 512, **adresse de la politique de confidentialité** (`https://koto-quest.ananda-garapati.fr/confidentialite`), formulaire « Sécurité des données » (adresse e-mail, pseudo, progression ; identifiant Google si la connexion Google est activée), et l'adresse où demander la suppression du compte (la suppression se fait dans l'appli : Réglages → « Supprimer mon compte », et sur le site).
+5. Remplis la fiche : description, captures d'écran, icône 512 × 512, **adresse de la politique de confidentialité** (`https://koto-quest.fr/confidentialite`), formulaire « Sécurité des données » (adresse e-mail, pseudo, progression ; identifiant Google si la connexion Google est activée), et l'adresse où demander la suppression du compte (la suppression se fait dans l'appli : Réglages → « Supprimer mon compte », et sur le site).
 
 ## 4. App Store (iOS)
 
