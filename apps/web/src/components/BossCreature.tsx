@@ -546,6 +546,70 @@ const SPECIES: Record<string, Species> = {
     under: <><ellipse cx="80" cy="84" rx="14" ry="15" fill="#5E3F18" /><ellipse cx="120" cy="84" rx="14" ry="15" fill="#5E3F18" /></>,
     front: <><path d="M80 138 H120 M84 150 H116 M80 162 H120" stroke="#8A5A1E" strokeWidth="4" strokeLinecap="round" /><path d="M160 194 V70" stroke="#5E3F18" strokeWidth="5" strokeLinecap="round" /><path d="M160 44 L169 72 L160 80 L151 72Z" fill="#DDE3EA" stroke="#8A93A6" strokeWidth="1.5" /></>,
   },
+  // ───── Arabe, CIMA A2 : les contes qui ont voyagé jusqu'au Caire ─────
+  // L'Ifrit du flacon : corps de fumée, cornes de braise, flacon de cuivre à la main
+  ص: {
+    body: '#4A3F5E', belly: '#7A6A94', head: '#5E5078', eye: '#FFC24A',
+    back: <path d="M50 186 Q22 170 34 144 Q16 124 40 106 Q34 82 60 78 H140 Q166 82 160 106 Q184 124 166 144 Q178 170 150 186Z" fill="#2E2740" opacity={0.85} />,
+    top: <><path d="M66 58 Q44 46 48 16 Q60 38 84 44Z M134 58 Q156 46 152 16 Q140 38 116 44Z" fill="#D8562E" /><path d="M86 44 Q92 22 100 34 Q108 14 114 44Z" fill="#FFB04A" /></>,
+    face: <><path d="M64 70 L90 80 M136 70 L110 80" stroke="#2E2740" strokeWidth="6" strokeLinecap="round" /><path d="M86 118 L92 126 L98 118 M102 118 L108 126 L114 118" fill="#FFFFFF" stroke="#2E2740" strokeWidth="1.5" strokeLinejoin="round" /></>,
+    front: <g transform="translate(158 150)"><path d="M-4 -28 H4 V-14 Q14 -8 14 6 Q14 20 0 20 Q-14 20 -14 6 Q-14 -8 -4 -14Z" fill="#C97A3A" stroke="#8A4A1E" strokeWidth="2" /><rect x="-6" y="-34" width="12" height="7" rx="2" fill="#8A4A1E" /><path d="M-10 4 H10" stroke="#F2C98A" strokeWidth="2.5" /></g>,
+  },
+  // Le Wali du Caire : haut turban blanc, moustache fine, clé de la ville
+  و: {
+    body: '#1F6E6A', belly: '#F2E2BC', head: '#D8A070', eye: '#2A1A10',
+    top: <><path d="M52 70 Q44 44 70 34 Q100 12 130 34 Q156 44 148 70 Q124 54 100 54 Q76 54 52 70Z" fill="#FFFFFF" stroke="#D8CDB4" strokeWidth="2" /><path d="M58 56 Q100 24 142 56 M66 42 Q100 34 134 42" stroke="#D8CDB4" strokeWidth="3" fill="none" /><path d="M100 30 Q94 6 108 0 Q110 16 104 32Z" fill="#1F6E6A" /><circle cx="101" cy="36" r="6" fill="#B8402E" stroke="#E8B84A" strokeWidth="2.5" /></>,
+    face: <path d="M100 106 Q86 102 72 110 Q86 114 100 109 Q114 114 128 110 Q114 102 100 106Z" fill="#2A1A10" />,
+    front: <><path d="M62 128 Q100 146 138 128" stroke="#E8B84A" strokeWidth="6" fill="none" /><g transform="translate(158 148)" stroke="#E8B84A" strokeWidth="5" fill="none" strokeLinecap="round"><circle cx="0" cy="-16" r="9" /><path d="M0 -7 V22 M0 14 H9 M0 22 H9" /></g></>,
+  },
+  // Le Dandan : poisson géant aux yeux ronds, nageoires et dents
+  د: {
+    body: '#2F6F8F', belly: '#CFE8EC', head: '#3F87A8', eye: '#1F2433',
+    back: <path d="M60 150 Q20 130 10 160 Q30 162 24 188 Q52 184 66 172Z M140 150 Q180 130 190 160 Q170 162 176 188 Q148 184 134 172Z" fill="#24566F" />,
+    top: <path d="M70 52 Q76 16 88 38 Q96 4 104 36 Q116 10 118 40 Q128 22 132 54Z" fill="#E8A23B" stroke="#B8702A" strokeWidth="2" />,
+    under: <><circle cx="80" cy="86" r="17" fill="#F6F3E0" /><circle cx="120" cy="86" r="17" fill="#F6F3E0" /></>,
+    face: <path d="M66 112 Q100 100 134 112 L126 122 L118 113 L109 123 L100 112 L91 123 L82 113 L74 122Z" fill="#FFFFFF" stroke="#1F3A4A" strokeWidth="2" strokeLinejoin="round" />,
+    front: <path d="M80 140 q10 10 20 0 q10 10 20 0 M74 156 q13 10 26 0 q13 10 26 0" stroke="#7FB6C8" strokeWidth="3" fill="none" strokeLinecap="round" />,
+  },
+  // Abu Qir le Teinturier : calotte, mains tachées, tablier aux trois couleurs
+  غ: {
+    body: '#D8C8A0', belly: '#F2E8CE', head: '#C98A58', eye: '#2A1A10',
+    top: <><path d="M62 58 Q64 26 100 26 Q136 26 138 58 Q100 46 62 58Z" fill="#5A3F8F" /><path d="M64 54 Q100 42 136 54" stroke="#E8B84A" strokeWidth="4" fill="none" /></>,
+    face: <><path d="M68 72 L88 70 M134 68 L112 74" stroke="#2A1A10" strokeWidth="5" strokeLinecap="round" /><path d="M76 108 Q100 100 124 108 Q124 132 100 140 Q76 132 76 108Z M90 114 Q100 120 110 114 Q100 110 90 114Z" fill="#3A2418" fillRule="evenodd" /></>,
+    front: <><path d="M70 138 H130 L134 184 H66Z" fill="#FFFFFF" /><path d="M72 146 q8 -6 14 2 q2 14 -8 14 q-10 -4 -6 -16Z" fill="#2B6FB0" /><path d="M106 142 q12 -2 14 8 q-4 12 -14 8 q-6 -8 0 -16Z" fill="#B8402E" /><path d="M88 166 q12 -6 18 4 q-2 12 -14 10 q-8 -6 -4 -14Z" fill="#3F8A56" /><circle cx="50" cy="150" r="10" fill="#2B6FB0" /><circle cx="150" cy="150" r="10" fill="#B8402E" /></>,
+  },
+  // Le Calife déguisé : capuchon de marchand entrouvert sur un turban d'or
+  خ: {
+    body: '#7A5A3E', belly: '#A8845E', head: '#D8A878', eye: '#2A1A10',
+    back: <path d="M44 84 Q30 150 48 190 H152 Q170 150 156 84Z" fill="#5E432C" />,
+    top: <><path d="M46 96 Q40 26 100 22 Q160 26 154 96 Q146 58 100 54 Q54 58 46 96Z" fill="#5E432C" /><path d="M64 66 Q74 38 100 38 Q126 38 136 66 Q100 50 64 66Z" fill="#E8B84A" /><path d="M100 40 l5 7 l-5 7 l-5 -7Z" fill="#2E9A5E" stroke="#FFF3D8" strokeWidth="1.5" /></>,
+    face: <path d="M74 104 Q88 98 100 105 Q112 98 126 104 Q130 128 100 140 Q70 128 74 104Z M88 114 Q100 124 112 114 Q100 110 88 114Z" fill="#2A1A10" fillRule="evenodd" />,
+    front: <g transform="translate(156 148)"><path d="M0 -10 V-18" stroke="#5E432C" strokeWidth="3" /><path d="M-10 -8 L0 -14 L10 -8 L8 14 H-8Z" fill="#FFD978" stroke="#8A5A1E" strokeWidth="2.5" /><path d="M0 -14 V14" stroke="#8A5A1E" strokeWidth="1.5" /></g>,
+  },
+  // La Fée Pari Banou : diadème, ailes de gaze, pomme qui guérit
+  ن: {
+    body: '#C85A8A', belly: '#F6D0E0', head: '#EBC09A', eye: '#3A1F4A',
+    back: <><path d="M62 120 Q6 60 2 110 Q8 146 58 150Z M138 120 Q194 60 198 110 Q192 146 142 150Z" fill="#BFE6E8" opacity={0.85} /><path d="M52 74 Q40 130 56 164 H144 Q160 130 148 74Z" fill="#2A1A2E" /></>,
+    top: <><path d="M50 84 Q50 34 100 30 Q150 34 150 84 Q132 54 100 54 Q68 54 50 84Z" fill="#2A1A2E" /><path d="M66 58 Q100 38 134 58 L128 48 L116 50 L112 36 L104 44 L100 26 L96 44 L88 36 L84 50 L72 48Z" fill="#E8B84A" /><circle cx="100" cy="42" r="4" fill="#4FC2C8" /></>,
+    face: <><circle cx="66" cy="102" r="6" fill="#E88A9A" opacity={0.6} /><circle cx="134" cy="102" r="6" fill="#E88A9A" opacity={0.6} /></>,
+    front: <g transform="translate(156 146)"><circle cx="-4" cy="0" r="10" fill="#D8432E" /><circle cx="5" cy="0" r="10" fill="#D8432E" /><path d="M0 -8 Q2 -16 6 -18" stroke="#7A4A2A" strokeWidth="3" fill="none" /><path d="M3 -12 Q14 -18 16 -10 Q8 -6 3 -12Z" fill="#5E9A4A" /></g>,
+  },
+  // Le Vizir soupçonneux : turban prune, sourcil levé, longue barbe et registre
+  ز: {
+    body: '#5A2E52', belly: '#8F5A82', head: '#D8A878', eye: '#1F1A2A',
+    top: <><path d="M50 72 Q42 40 74 32 Q100 14 128 32 Q158 42 150 72 Q124 54 100 54 Q76 54 50 72Z" fill="#8F3A6A" /><path d="M56 60 Q104 20 140 40 M70 34 Q112 34 146 62" stroke="#C97AA0" strokeWidth="4" fill="none" /><circle cx="100" cy="46" r="6" fill="#4FC2C8" stroke="#E8B84A" strokeWidth="2.5" /></>,
+    face: <><path d="M66 74 L90 76 M112 66 Q124 58 136 68" stroke="#3A3440" strokeWidth="5" strokeLinecap="round" fill="none" /><path d="M78 106 Q100 98 122 106 L100 162Z" fill="#6A6470" /><path d="M90 112 H110" stroke="#2A1A2E" strokeWidth="3" strokeLinecap="round" /></>,
+    front: <g transform="translate(152 154) rotate(8)"><rect x="-16" y="-20" width="32" height="38" rx="3" fill="#FFF3DC" stroke="#8A5A2A" strokeWidth="3" /><path d="M-9 -11 H9 M-9 -3 H9 M-9 5 H3" stroke="#8A5A2A" strokeWidth="2.5" strokeLinecap="round" /></g>,
+  },
+  // L'Arbre qui parle : écorce, feuillage et fruits à visage des îles Waq-Waq
+  ش: {
+    body: '#7A5234', belly: '#A87A4E', head: '#8A6040', eye: '#FFE9A8',
+    back: <path d="M58 140 Q20 130 12 96 M142 140 Q180 130 188 96" stroke="#7A5234" strokeWidth="12" fill="none" strokeLinecap="round" />,
+    top: <><path d="M46 72 Q22 62 38 42 Q36 18 64 24 Q78 2 100 14 Q124 2 138 24 Q164 18 162 42 Q178 62 154 72 Q128 54 100 58 Q72 54 46 72Z" fill="#3F8A56" /><path d="M60 44 Q72 34 84 42 M112 30 Q126 26 134 38" stroke="#6AB47A" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    under: <><ellipse cx="80" cy="86" rx="14" ry="15" fill="#3E2818" /><ellipse cx="120" cy="86" rx="14" ry="15" fill="#3E2818" /></>,
+    face: <path d="M60 104 q4 10 -2 18 M140 104 q-4 10 2 18" stroke="#5E3E26" strokeWidth="3" fill="none" strokeLinecap="round" />,
+    front: <>{[[14, 104, '#E8A23B'], [186, 104, '#D8562E'], [46, 66, '#D8562E'], [154, 66, '#E8A23B']].map(([x, y, c]) => <g key={`${x}`} transform={`translate(${x} ${y})`}><circle r="12" fill={c as string} /><circle cx="-4" cy="-2" r="1.8" fill="#2A1A10" /><circle cx="4" cy="-2" r="1.8" fill="#2A1A10" /><ellipse cy="5" rx="3" ry="2.6" fill="#2A1A10" /></g>)}</>,
+  },
   // La Sorcière de pain d'épices : chapeau noir, nez crochu, bonhomme de pain d'épices
   ä: {
     body: '#4A3A5A', belly: '#7A6A8A', head: '#C8D8A8', eye: '#2A1A10',

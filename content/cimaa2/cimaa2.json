@@ -1,0 +1,4462 @@
+{
+ "contentVersion": "2026.12.22",
+ "level": {
+  "code": "CIMAA2",
+  "title": "CIMA A2 : les nuits du Caire",
+  "region": "Le Caire",
+  "order": 45
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau A2 du CECRL et préparent au CIMA (Institut du monde arabe), mais ne sont pas des listes officielles. Cet arabe littéraire sert à lire, à écrire et à suivre les médias ; au quotidien, chaque pays parle son dialecte.",
+ "worlds": [
+  {
+   "slug": "cimaa2-w1",
+   "title": "Le filet du pêcheur",
+   "region": "Le Caire",
+   "description": "Raconter ce qui s’est passé : le passé à toutes les personnes, l’ordre des événements et la négation avec لَمْ.",
+   "boss": {
+    "name": "L’Ifrit du flacon",
+    "glyph": "ص",
+    "intro": "Enfermé dix-huit siècles dans un flacon de cuivre, il est de très mauvaise humeur. Raconte-lui une histoire au passé, sans une erreur, et il oubliera sa colère."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w1-c1",
+     "title": "Quatre coups de filet",
+     "lessons": [
+      {
+       "slug": "ar2-passe-sg",
+       "title": "Le passé : je, tu, il, elle",
+       "objective": "Raconter une action terminée au singulier.",
+       "minutes": 9,
+       "explanation": [
+        "Le dictionnaire arabe donne la forme « il » du passé : فَتَحَ (il a ouvert). C’est la plus courte ; les autres personnes ajoutent une terminaison.",
+        "فَتَحْتُ (j’ai ouvert), فَتَحْتَ (tu as ouvert, à un homme), فَتَحْتِ (à une femme), فَتَحَ (il a ouvert), فَتَحَتْ (elle a ouvert).",
+        "Le verbe se place volontiers en tête de phrase : وَجَدَ الصَّيَّادُ قُمْقُمًا, « le pêcheur a trouvé un flacon »."
+       ],
+       "items": [
+        {
+         "slug": "ar-fataha",
+         "kind": "vocabulary",
+         "front": "فَتَحَ",
+         "reading": "fataḥa",
+         "romaji": null,
+         "meaning": "ouvrir (il a ouvert)"
+        },
+        {
+         "slug": "ar-wajada",
+         "kind": "vocabulary",
+         "front": "وَجَدَ",
+         "reading": "wajada",
+         "romaji": null,
+         "meaning": "trouver (il a trouvé)"
+        },
+        {
+         "slug": "ar-kharaja",
+         "kind": "vocabulary",
+         "front": "خَرَجَ",
+         "reading": "kharaja",
+         "romaji": null,
+         "meaning": "sortir (il est sorti)"
+        },
+        {
+         "slug": "ar-rajaa",
+         "kind": "vocabulary",
+         "front": "رَجَعَ",
+         "reading": "rajaʿa",
+         "romaji": null,
+         "meaning": "revenir (il est revenu)"
+        },
+        {
+         "slug": "ar-samia",
+         "kind": "vocabulary",
+         "front": "سَمِعَ",
+         "reading": "samiʿa",
+         "romaji": null,
+         "meaning": "entendre (il a entendu)"
+        },
+        {
+         "slug": "ar-sayyad",
+         "kind": "vocabulary",
+         "front": "صَيَّاد",
+         "reading": "ṣayyād",
+         "romaji": null,
+         "meaning": "pêcheur ; chasseur"
+        },
+        {
+         "slug": "ar-shabaka",
+         "kind": "vocabulary",
+         "front": "شَبَكَة",
+         "reading": "shabaka",
+         "romaji": null,
+         "meaning": "filet ; réseau"
+        },
+        {
+         "slug": "gram-ar-passe-ta",
+         "kind": "grammar",
+         "front": "ـْتَ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "tu (passé, à un homme)"
+        },
+        {
+         "slug": "gram-ar-passe-ti",
+         "kind": "grammar",
+         "front": "ـْتِ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "tu (passé, à une femme)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "خَرَجَ الصَّيَّادُ إِلَى البَحْرِ فِي الصَّبَاح.",
+         "reading": "kharaja ṣ-ṣayyādu ilā l-baḥri fī ṣ-ṣabāḥ.",
+         "fr": "Le pêcheur est sorti en mer le matin."
+        },
+        {
+         "jp": "هَلْ سَمِعْتَ هٰذِهِ القِصَّة؟",
+         "reading": "hal samiʿta hādhihi l-qiṣṣa?",
+         "fr": "As-tu entendu cette histoire ? (à un homme)"
+        },
+        {
+         "jp": "رَجَعَتْ أُمِّي مِنَ السُّوق.",
+         "reading": "rajaʿat ummī mina s-sūq.",
+         "fr": "Ma mère est revenue du marché."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا ＿ البَاب.",
+         "choices": [
+          "فَتَحْتُ",
+          "فَتَحَ",
+          "فَتَحَتْ"
+         ],
+         "answer": "فَتَحْتُ",
+         "explanation": "« Je », au passé : terminaison ـْتُ.",
+         "translation": "J’ai ouvert la porte."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ لَيْلَى مِنَ البَيْت.",
+         "choices": [
+          "خَرَجَتْ",
+          "خَرَجَ",
+          "خَرَجْتَ"
+         ],
+         "answer": "خَرَجَتْ",
+         "explanation": "Layla = elle : terminaison ـَتْ.",
+         "translation": "Layla est sortie de la maison."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "لَيْلَى",
+           "jp": "مَاذَا وَجَدْتَ يَا سَمِير؟"
+          }
+         ],
+         "translation": "Qu’as-tu trouvé, Samir ?",
+         "choices": [
+          "وَجَدْتُ مِفْتَاحًا.",
+          "وَجَدَتْ مِفْتَاحًا.",
+          "أَذْهَبُ غَدًا."
+         ],
+         "answer": "وَجَدْتُ مِفْتَاحًا.",
+         "explanation": "وَجَدْتَ (tu as trouvé) → وَجَدْتُ (j’ai trouvé)."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "رَجَعَ الصَّيَّادُ إِلَى البَيْت.",
+         "translation": "Le pêcheur est rentré chez lui.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "رَجَعَ إِلَى = revenir à, rentrer."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Raconte : « Le pêcheur a trouvé un poisson. »",
+         "answer": [
+          "وَجَدَ",
+          "الصَّيَّادُ",
+          "سَمَكَة."
+         ],
+         "explanation": "Verbe, sujet, objet : l’ordre le plus classique."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-passe-pl",
+       "title": "Nous, ils : raconter à plusieurs",
+       "objective": "Conjuguer au pluriel et enchaîner les étapes.",
+       "minutes": 9,
+       "explanation": [
+        "« Nous » : ـْنَا → وَجَدْنَا (nous avons trouvé). « Ils » : ـُوا → وَجَدُوا (ils ont trouvé). Le dernier alif de ـُوا est muet.",
+        "Attention : quand le verbe est placé avant son sujet, il reste au singulier. رَجَعَ الأَوْلَاد, mais الأَوْلَادُ رَجَعُوا : « les enfants sont rentrés ».",
+        "Pour enchaîner : أَوَّلًا (d’abord), ثُمَّ (puis), بَعْدَ ذٰلِكَ (après cela), أَخِيرًا (enfin)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-passe-na",
+         "kind": "grammar",
+         "front": "ـْنَا",
+         "reading": null,
+         "romaji": null,
+         "meaning": "nous (passé, fin du verbe arabe)"
+        },
+        {
+         "slug": "gram-ar-passe-u",
+         "kind": "grammar",
+         "front": "ـُوا",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ils (passé, fin du verbe arabe)"
+        },
+        {
+         "slug": "ar-nahnu",
+         "kind": "vocabulary",
+         "front": "نَحْنُ",
+         "reading": "naḥnu",
+         "romaji": null,
+         "meaning": "nous (en arabe)"
+        },
+        {
+         "slug": "ar-hum",
+         "kind": "vocabulary",
+         "front": "هُمْ",
+         "reading": "hum",
+         "romaji": null,
+         "meaning": "ils ; eux"
+        },
+        {
+         "slug": "ar-awwalan",
+         "kind": "vocabulary",
+         "front": "أَوَّلًا",
+         "reading": "awwalan",
+         "romaji": null,
+         "meaning": "d’abord"
+        },
+        {
+         "slug": "ar-thumma",
+         "kind": "vocabulary",
+         "front": "ثُمَّ",
+         "reading": "thumma",
+         "romaji": null,
+         "meaning": "puis"
+        },
+        {
+         "slug": "ar-baada-dhalika",
+         "kind": "vocabulary",
+         "front": "بَعْدَ ذٰلِكَ",
+         "reading": "baʿda dhālika",
+         "romaji": null,
+         "meaning": "après cela"
+        },
+        {
+         "slug": "ar-akhiran",
+         "kind": "vocabulary",
+         "front": "أَخِيرًا",
+         "reading": "akhīran",
+         "romaji": null,
+         "meaning": "enfin"
+        },
+        {
+         "slug": "ar-madi",
+         "kind": "vocabulary",
+         "front": "المَاضِي",
+         "reading": "al-māḍī",
+         "romaji": null,
+         "meaning": "dernier (la semaine dernière) ; le passé"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "ذَهَبْنَا إِلَى البَحْرِ الأُسْبُوعَ المَاضِي.",
+         "reading": "dhahabnā ilā l-baḥri l-usbūʿa l-māḍī.",
+         "fr": "Nous sommes allés à la mer la semaine dernière."
+        },
+        {
+         "jp": "أَوَّلًا أَكَلْنَا، ثُمَّ شَرِبْنَا الشَّاي.",
+         "reading": "awwalan akalnā, thumma sharibnā sh-shāy.",
+         "fr": "D’abord nous avons mangé, puis nous avons bu le thé."
+        },
+        {
+         "jp": "هُمْ رَجَعُوا أَخِيرًا.",
+         "reading": "hum rajaʿū akhīran.",
+         "fr": "Ils sont enfin rentrés."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "نَحْنُ ＿ إِلَى المَتْحَفِ أَمْسِ.",
+         "choices": [
+          "ذَهَبْنَا",
+          "ذَهَبُوا",
+          "ذَهَبْتُ"
+         ],
+         "answer": "ذَهَبْنَا",
+         "explanation": "نَحْنُ : terminaison ـْنَا.",
+         "translation": "Hier, nous sommes allés au musée."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هُمْ ＿ سَمَكًا كَثِيرًا.",
+         "choices": [
+          "أَكَلُوا",
+          "أَكَلَ",
+          "أَكَلْنَا"
+         ],
+         "answer": "أَكَلُوا",
+         "explanation": "هُمْ placé devant : le verbe prend ـُوا.",
+         "translation": "Ils ont mangé beaucoup de poisson."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَوَّلًا كَتَبْتُ الرِّسَالَة، ＿ خَرَجْتُ.",
+         "choices": [
+          "ثُمَّ",
+          "مَنْ",
+          "هَلْ"
+         ],
+         "answer": "ثُمَّ",
+         "explanation": "ثُمَّ = puis.",
+         "translation": "D’abord j’ai écrit la lettre, puis je suis sorti·e."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "خَرَجْنَا مِنَ المَطْعَمِ وَرَجَعْنَا إِلَى البَيْت.",
+         "translation": "Ils sont rentrés du restaurant.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "ـْنَا = nous : « nous sommes sortis et nous sommes rentrés »."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Raconte : « Ensuite, nous sommes rentrés à la maison. »",
+         "answer": [
+          "بَعْدَ",
+          "ذٰلِكَ",
+          "رَجَعْنَا",
+          "إِلَى",
+          "البَيْت."
+         ],
+         "explanation": "Le repère de temps ouvre la phrase."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w1-c2",
+     "title": "Le flacon scellé",
+     "lessons": [
+      {
+       "slug": "ar2-lam",
+       "title": "Dire ce qui n’a pas eu lieu : لَمْ",
+       "objective": "Nier une action passée.",
+       "minutes": 9,
+       "explanation": [
+        "Pour nier le passé, l’arabe littéraire met لَمْ devant un verbe au présent, dont la dernière voyelle tombe : يَفْتَحُ (il ouvre) → لَمْ يَفْتَحْ (il n’a pas ouvert).",
+        "لَمْ أَفْهَمْ = je n’ai pas compris. لَمْ … بَعْدُ = pas encore : لَمْ يَصِلْ بَعْدُ, il n’est pas encore arrivé.",
+        "Au présent, on garde لَا : لَا أَفْهَمُ, je ne comprends pas."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-lam",
+         "kind": "grammar",
+         "front": "لَمْ",
+         "reading": "lam",
+         "romaji": null,
+         "meaning": "ne… pas (négation du passé arabe)"
+        },
+        {
+         "slug": "gram-ar-lam-badu",
+         "kind": "grammar",
+         "front": "لَمْ … بَعْدُ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "ne… pas encore (en arabe)"
+        },
+        {
+         "slug": "ar-afhamu",
+         "kind": "vocabulary",
+         "front": "أَفْهَمُ",
+         "reading": "afhamu",
+         "romaji": null,
+         "meaning": "je comprends"
+        },
+        {
+         "slug": "ar-shay-chose",
+         "kind": "vocabulary",
+         "front": "شَيْء",
+         "reading": "shayʾ",
+         "romaji": null,
+         "meaning": "chose"
+        },
+        {
+         "slug": "ar-nuhas",
+         "kind": "vocabulary",
+         "front": "نُحَاس",
+         "reading": "nuḥās",
+         "romaji": null,
+         "meaning": "cuivre"
+        },
+        {
+         "slug": "ar-khatam",
+         "kind": "vocabulary",
+         "front": "خَاتَم",
+         "reading": "khātam",
+         "romaji": null,
+         "meaning": "bague"
+        },
+        {
+         "slug": "ar-ghadban",
+         "kind": "vocabulary",
+         "front": "غَضْبَان",
+         "reading": "ghaḍbān",
+         "romaji": null,
+         "meaning": "en colère"
+        },
+        {
+         "slug": "ar-nasiya",
+         "kind": "vocabulary",
+         "front": "نَسِيَ",
+         "reading": "nasiya",
+         "romaji": null,
+         "meaning": "oublier (il a oublié)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "لَمْ أَفْهَمِ السُّؤَال.",
+         "reading": "lam afhami s-suʾāl.",
+         "fr": "Je n’ai pas compris la question."
+        },
+        {
+         "jp": "لَمْ يَكْتُبْ سَمِيرٌ الرِّسَالَةَ بَعْدُ.",
+         "reading": "lam yaktub samīruni r-risālata baʿdu.",
+         "fr": "Samir n’a pas encore écrit la lettre."
+        },
+        {
+         "jp": "نَسِيتُ المِفْتَاحَ فِي السَّيَّارَة.",
+         "reading": "nasītu l-miftāḥa fī s-sayyāra.",
+         "fr": "J’ai oublié la clé dans la voiture."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ أَذْهَبْ إِلَى المَدْرَسَةِ أَمْسِ.",
+         "choices": [
+          "لَمْ",
+          "لَا",
+          "هَلْ"
+         ],
+         "answer": "لَمْ",
+         "explanation": "« Hier » : on nie un passé, donc لَمْ.",
+         "translation": "Je ne suis pas allé·e à l’école hier."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَمْ ＿ لَيْلَى القَهْوَة.",
+         "choices": [
+          "تَشْرَبْ",
+          "شَرِبَتْ",
+          "تَشْرَبُ"
+         ],
+         "answer": "تَشْرَبْ",
+         "explanation": "Après لَمْ : le présent sans sa dernière voyelle.",
+         "translation": "Layla n’a pas bu le café."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "المُعَلِّم",
+           "jp": "هَلْ فَهِمْتَ الدَّرْس؟"
+          }
+         ],
+         "translation": "As-tu compris la leçon ?",
+         "choices": [
+          "لَا، لَمْ أَفْهَمْ.",
+          "لَا، لَمْ يَفْهَمْ.",
+          "نَعَمْ، نَسِيَ."
+         ],
+         "answer": "لَا، لَمْ أَفْهَمْ.",
+         "explanation": "On répond à la première personne : لَمْ أَفْهَمْ."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "لَمْ يَجِدِ الصَّيَّادُ سَمَكًا.",
+         "translation": "Le pêcheur n’a pas trouvé de poisson.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "يَجِدُ est le présent de وَجَدَ, « trouver »."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Je n’ai pas ouvert la porte. »",
+         "answer": [
+          "لَمْ",
+          "أَفْتَحِ",
+          "البَاب."
+         ],
+         "explanation": "Devant l’article, un petit i relie les deux mots : أَفْتَحِ البَاب."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-w2",
+   "title": "Le rêve du Caire",
+   "region": "Le Caire",
+   "description": "Parler de l’avenir, prendre le train ou le bateau et suivre des indications dans la rue.",
+   "boss": {
+    "name": "Le Wali du Caire",
+    "glyph": "و",
+    "intro": "Il a fait le même rêve que toi : un trésor sous une fontaine de Bagdad. Mais il n’y croit pas, et il en rit ! Raconte-lui tes projets : il t’indiquera la route sans le savoir."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w2-c1",
+     "title": "Un trésor en songe",
+     "lessons": [
+      {
+       "slug": "ar2-futur",
+       "title": "Le futur : سَـ et سَوْفَ",
+       "objective": "Annoncer un projet et dire ce qu’on ne fera pas.",
+       "minutes": 8,
+       "explanation": [
+        "Pour le futur, on colle سَـ au verbe au présent : أُسَافِرُ (je voyage) → سَأُسَافِرُ (je voyagerai). سَوْفَ, écrit à part, dit la même chose, un peu plus solennellement.",
+        "Pour nier le futur : لَنْ, et le verbe finit en a : لَنْ أُسَافِرَ, je ne voyagerai pas.",
+        "القَادِم = prochain ; il s’accorde : الأُسْبُوعَ القَادِم (la semaine prochaine), السَّنَةَ القَادِمَة (l’année prochaine)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-sa",
+         "kind": "grammar",
+         "front": "سَـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "futur (collé au verbe arabe)"
+        },
+        {
+         "slug": "gram-ar-sawfa",
+         "kind": "grammar",
+         "front": "سَوْفَ",
+         "reading": "sawfa",
+         "romaji": null,
+         "meaning": "futur (mot séparé, en arabe)"
+        },
+        {
+         "slug": "gram-ar-lan",
+         "kind": "grammar",
+         "front": "لَنْ",
+         "reading": "lan",
+         "romaji": null,
+         "meaning": "ne… pas (négation du futur arabe)"
+        },
+        {
+         "slug": "ar-usafiru",
+         "kind": "vocabulary",
+         "front": "أُسَافِرُ",
+         "reading": "usāfiru",
+         "romaji": null,
+         "meaning": "je voyage"
+        },
+        {
+         "slug": "ar-hulm",
+         "kind": "vocabulary",
+         "front": "حُلْم",
+         "reading": "ḥulm",
+         "romaji": null,
+         "meaning": "rêve"
+        },
+        {
+         "slug": "ar-kanz",
+         "kind": "vocabulary",
+         "front": "كَنْز",
+         "reading": "kanz",
+         "romaji": null,
+         "meaning": "trésor"
+        },
+        {
+         "slug": "ar-qadim-next",
+         "kind": "vocabulary",
+         "front": "القَادِم",
+         "reading": "al-qādim",
+         "romaji": null,
+         "meaning": "prochain"
+        },
+        {
+         "slug": "ar-shahr",
+         "kind": "vocabulary",
+         "front": "شَهْر",
+         "reading": "shahr",
+         "romaji": null,
+         "meaning": "mois"
+        },
+        {
+         "slug": "ar-sana",
+         "kind": "vocabulary",
+         "front": "سَنَة",
+         "reading": "sana",
+         "romaji": null,
+         "meaning": "an, année"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "سَأُسَافِرُ إِلَى القَاهِرَةِ الشَّهْرَ القَادِم.",
+         "reading": "saʾusāfiru ilā l-qāhirati sh-shahra l-qādim.",
+         "fr": "Je voyagerai au Caire le mois prochain."
+        },
+        {
+         "jp": "سَوْفَ يَجِدُ الكَنْز.",
+         "reading": "sawfa yajidu l-kanz.",
+         "fr": "Il trouvera le trésor."
+        },
+        {
+         "jp": "لَنْ أَذْهَبَ إِلَى العَمَلِ غَدًا.",
+         "reading": "lan adhhaba ilā l-ʿamali ghadan.",
+         "fr": "Je n’irai pas au travail demain."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ إِلَى المَغْرِبِ السَّنَةَ القَادِمَة.",
+         "choices": [
+          "سَأُسَافِرُ",
+          "سَافَرْتُ",
+          "لَمْ أُسَافِرْ"
+         ],
+         "answer": "سَأُسَافِرُ",
+         "explanation": "« L’année prochaine » appelle le futur : سَـ.",
+         "translation": "Je voyagerai au Maroc l’année prochaine."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ أَذْهَبَ مَعَكَ غَدًا، عِنْدِي مَوْعِد.",
+         "choices": [
+          "لَنْ",
+          "لَمْ",
+          "سَوْفَ"
+         ],
+         "answer": "لَنْ",
+         "explanation": "« Demain », et le verbe finit en a : لَنْ.",
+         "translation": "Je n’irai pas avec toi demain, j’ai un rendez-vous."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "نُور",
+           "jp": "مَاذَا سَتَفْعَلُ غَدًا؟"
+          }
+         ],
+         "translation": "Que feras-tu demain ?",
+         "choices": [
+          "سَأَقْرَأُ كِتَابًا.",
+          "قَرَأْتُ كِتَابًا.",
+          "لَمْ أَقْرَأِ الكِتَاب."
+         ],
+         "answer": "سَأَقْرَأُ كِتَابًا.",
+         "explanation": "سَتَفْعَلُ (tu feras) → سَأَقْرَأُ (je lirai)."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "سَنَرْجِعُ الأُسْبُوعَ القَادِم.",
+         "translation": "Nous sommes rentrés la semaine dernière.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "سَنَرْجِعُ = nous rentrerons ; القَادِم = prochain."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-transports",
+       "title": "Partir en voyage",
+       "objective": "Acheter un billet et dire comment on voyage.",
+       "minutes": 8,
+       "explanation": [
+        "Le moyen de transport s’introduit par بِـ : بِالقِطَار (en train), بِالطَّائِرَة (en avion), بِالسَّيَّارَة (en voiture).",
+        "« De… à… » : مِنَ القَاهِرَةِ إِلَى الإِسْكَنْدَرِيَّة, du Caire à Alexandrie.",
+        "Au guichet : أُرِيدُ تَذْكِرَةً إِلَى… (je voudrais un billet pour…), ذَهَابٌ وَإِيَاب (aller et retour)."
+       ],
+       "items": [
+        {
+         "slug": "ar-qitar",
+         "kind": "vocabulary",
+         "front": "قِطَار",
+         "reading": "qiṭār",
+         "romaji": null,
+         "meaning": "train"
+        },
+        {
+         "slug": "ar-taira",
+         "kind": "vocabulary",
+         "front": "طَائِرَة",
+         "reading": "ṭāʾira",
+         "romaji": null,
+         "meaning": "avion"
+        },
+        {
+         "slug": "ar-hafila",
+         "kind": "vocabulary",
+         "front": "حَافِلَة",
+         "reading": "ḥāfila",
+         "romaji": null,
+         "meaning": "autobus ; car"
+        },
+        {
+         "slug": "ar-safina",
+         "kind": "vocabulary",
+         "front": "سَفِينَة",
+         "reading": "safīna",
+         "romaji": null,
+         "meaning": "bateau ; navire"
+        },
+        {
+         "slug": "ar-tadhkira",
+         "kind": "vocabulary",
+         "front": "تَذْكِرَة",
+         "reading": "tadhkira",
+         "romaji": null,
+         "meaning": "billet, ticket"
+        },
+        {
+         "slug": "ar-jawaz",
+         "kind": "vocabulary",
+         "front": "جَوَازُ سَفَر",
+         "reading": "jawāzu safar",
+         "romaji": null,
+         "meaning": "passeport"
+        },
+        {
+         "slug": "ar-rihla",
+         "kind": "vocabulary",
+         "front": "رِحْلَة",
+         "reading": "riḥla",
+         "romaji": null,
+         "meaning": "voyage ; excursion"
+        },
+        {
+         "slug": "ar-wasala",
+         "kind": "vocabulary",
+         "front": "وَصَلَ",
+         "reading": "waṣala",
+         "romaji": null,
+         "meaning": "arriver (il est arrivé)"
+        },
+        {
+         "slug": "gram-ar-bi",
+         "kind": "grammar",
+         "front": "بِـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "en, avec (moyen, collé au nom)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "وَصَلَ القِطَارُ فِي السَّاعَةِ التَّاسِعَة.",
+         "reading": "waṣala l-qiṭāru fī s-sāʿati t-tāsiʿa.",
+         "fr": "Le train est arrivé à neuf heures."
+        },
+        {
+         "jp": "سَنُسَافِرُ بِالطَّائِرَة.",
+         "reading": "sanusāfiru bi-ṭ-ṭāʾira.",
+         "fr": "Nous voyagerons en avion."
+        },
+        {
+         "jp": "أَيْنَ جَوَازُ سَفَرِكَ؟",
+         "reading": "ayna jawāzu safarika?",
+         "fr": "Où est ton passeport ?"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "المُوَظَّف",
+           "jp": "إِلَى أَيْنَ تُسَافِر؟"
+          }
+         ],
+         "translation": "Où allez-vous ?",
+         "choices": [
+          "أُرِيدُ تَذْكِرَةً إِلَى الإِسْكَنْدَرِيَّة.",
+          "وَصَلَ القِطَارُ أَمْسِ.",
+          "جَوَازُ السَّفَرِ جَدِيد."
+         ],
+         "answer": "أُرِيدُ تَذْكِرَةً إِلَى الإِسْكَنْدَرِيَّة.",
+         "explanation": "إِلَى أَيْنَ demande une destination."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَذْهَبُ إِلَى العَمَلِ ＿.",
+         "choices": [
+          "بِالحَافِلَة",
+          "فِي التَّذْكِرَة",
+          "عَلَى الرِّحْلَة"
+         ],
+         "answer": "بِالحَافِلَة",
+         "explanation": "Moyen de transport : بِـ + nom avec article.",
+         "translation": "Je vais au travail en bus."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "السَّفِينَةُ فِي البَحْر، وَ＿ فِي السَّمَاء.",
+         "choices": [
+          "الطَّائِرَةُ",
+          "القِطَارُ",
+          "الحَافِلَةُ"
+         ],
+         "answer": "الطَّائِرَةُ",
+         "explanation": "السَّمَاء = le ciel : c’est l’avion.",
+         "translation": "Le bateau est sur la mer, et l’avion dans le ciel."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "لَمْ تَصِلِ الحَافِلَةُ بَعْدُ.",
+         "translation": "Le bus est déjà arrivé.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "لَمْ … بَعْدُ = pas encore."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Je voudrais un billet pour Le Caire. »",
+         "answer": [
+          "أُرِيدُ",
+          "تَذْكِرَةً",
+          "إِلَى",
+          "القَاهِرَة."
+         ],
+         "explanation": "أُرِيدُ + objet en -an, puis la destination avec إِلَى."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w2-c2",
+     "title": "Sous la fontaine",
+     "lessons": [
+      {
+       "slug": "ar2-chemin",
+       "title": "Demander son chemin : l’impératif",
+       "objective": "Comprendre et donner des indications.",
+       "minutes": 9,
+       "explanation": [
+        "L’impératif part du présent sans son préfixe, avec un petit appui au début : تَذْهَبُ → اِذْهَبْ (va !), تَدْخُلُ → اُدْخُلْ (entre !). À une femme, on ajoute ـِي : اِذْهَبِي.",
+        "Quelques formes très courtes à connaître par cœur : خُذْ (prends), قِفْ (arrête-toi), كُلْ (mange).",
+        "عَلَى اليَمِين = à droite, عَلَى اليَسَار = à gauche. ثُمَّ relie les étapes."
+       ],
+       "items": [
+        {
+         "slug": "ar-yamin",
+         "kind": "vocabulary",
+         "front": "يَمِين",
+         "reading": "yamīn",
+         "romaji": null,
+         "meaning": "droite (côté)"
+        },
+        {
+         "slug": "ar-yasar",
+         "kind": "vocabulary",
+         "front": "يَسَار",
+         "reading": "yasār",
+         "romaji": null,
+         "meaning": "gauche (côté)"
+        },
+        {
+         "slug": "ar-idhhab",
+         "kind": "vocabulary",
+         "front": "اِذْهَبْ",
+         "reading": "idhhab",
+         "romaji": null,
+         "meaning": "va !"
+        },
+        {
+         "slug": "ar-khudh",
+         "kind": "vocabulary",
+         "front": "خُذْ",
+         "reading": "khudh",
+         "romaji": null,
+         "meaning": "prends !"
+        },
+        {
+         "slug": "ar-qif",
+         "kind": "vocabulary",
+         "front": "قِفْ",
+         "reading": "qif",
+         "romaji": null,
+         "meaning": "arrête-toi !"
+        },
+        {
+         "slug": "ar-jisr",
+         "kind": "vocabulary",
+         "front": "جِسْر",
+         "reading": "jisr",
+         "romaji": null,
+         "meaning": "pont"
+        },
+        {
+         "slug": "ar-maydan",
+         "kind": "vocabulary",
+         "front": "مَيْدَان",
+         "reading": "maydān",
+         "romaji": null,
+         "meaning": "grande place"
+        },
+        {
+         "slug": "ar-kharita",
+         "kind": "vocabulary",
+         "front": "خَرِيطَة",
+         "reading": "kharīṭa",
+         "romaji": null,
+         "meaning": "carte, plan"
+        },
+        {
+         "slug": "ar-baid",
+         "kind": "vocabulary",
+         "front": "بَعِيد",
+         "reading": "baʿīd",
+         "romaji": null,
+         "meaning": "loin"
+        },
+        {
+         "slug": "gram-ar-imperatif-i",
+         "kind": "grammar",
+         "front": "ـِي!",
+         "reading": null,
+         "romaji": null,
+         "meaning": "impératif, à une femme (fin du verbe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "اِذْهَبْ إِلَى المَيْدَان، ثُمَّ خُذِ الشَّارِعَ الأَوَّل.",
+         "reading": "idhhab ilā l-maydān, thumma khudhi sh-shāriʿa l-awwal.",
+         "fr": "Va jusqu’à la place, puis prends la première rue."
+        },
+        {
+         "jp": "المَكْتَبَةُ عَلَى اليَسَار.",
+         "reading": "al-maktabatu ʿalā l-yasār.",
+         "fr": "La bibliothèque est à gauche."
+        },
+        {
+         "jp": "هَلِ المَحَطَّةُ بَعِيدَة؟",
+         "reading": "hali l-maḥaṭṭatu baʿīda?",
+         "fr": "La gare est-elle loin ?"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "السَّائِح",
+           "jp": "عَفْوًا، أَيْنَ الجِسْر؟"
+          }
+         ],
+         "translation": "Excusez-moi, où est le pont ?",
+         "choices": [
+          "اِذْهَبْ إِلَى المَيْدَان، ثُمَّ عَلَى اليَمِين.",
+          "الجِسْرُ قَدِيمٌ وَجَمِيل.",
+          "سَأُسَافِرُ غَدًا."
+         ],
+         "answer": "اِذْهَبْ إِلَى المَيْدَان، ثُمَّ عَلَى اليَمِين.",
+         "explanation": "أَيْنَ demande un chemin : on répond avec un impératif et une direction."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "يَا لَيْلَى، ＿ هٰذِهِ الخَرِيطَة!",
+         "choices": [
+          "خُذِي",
+          "خُذْ",
+          "يَأْخُذُ"
+         ],
+         "answer": "خُذِي",
+         "explanation": "On parle à une femme : ـِي.",
+         "translation": "Layla, prends cette carte !"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "المَحَطَّةُ لَيْسَتْ قَرِيبَة، هِيَ ＿ جِدًّا.",
+         "choices": [
+          "بَعِيدَةٌ",
+          "صَغِيرَةٌ",
+          "جَدِيدَةٌ"
+         ],
+         "answer": "بَعِيدَةٌ",
+         "explanation": "لَيْسَتْ = n’est pas. Pas proche, donc loin.",
+         "translation": "La gare n’est pas proche, elle est très loin."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "قِفْ أَمَامَ المَتْحَف!",
+         "translation": "Arrête-toi devant le musée !",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "قِفْ est l’impératif de وَقَفَ, « s’arrêter »."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Indique : « Le restaurant est à droite, après le pont. »",
+         "answer": [
+          "المَطْعَمُ",
+          "عَلَى",
+          "اليَمِين،",
+          "بَعْدَ",
+          "الجِسْر."
+         ],
+         "explanation": "Le lieu, puis le côté, puis le repère."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-w3",
+   "title": "Le royaume sous la mer",
+   "region": "Le Caire",
+   "description": "Compter par deux et par centaines, former les pluriels et parler du temps qu’il fait.",
+   "boss": {
+    "name": "Le Dandan",
+    "glyph": "د",
+    "intro": "Le plus grand poisson de toutes les mers avalerait un chameau d’une bouchée ! Mais une seule voix humaine suffit à l’effrayer. Compte à voix haute, sans te tromper."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w3-c1",
+     "title": "Les gens de la mer",
+     "lessons": [
+      {
+       "slug": "ar2-pluriels",
+       "title": "Un livre, des livres",
+       "objective": "Reconnaître les pluriels réguliers et « brisés ».",
+       "minutes": 10,
+       "explanation": [
+        "Pluriel régulier des hommes : ـُونَ (مُعَلِّم → مُعَلِّمُونَ). Pluriel régulier féminin : ة devient ـَات (سَيَّارَة → سَيَّارَات, مُعَلِّمَة → مُعَلِّمَات).",
+        "Beaucoup de noms changent de voyelles à l’intérieur, comme en anglais « foot, feet » : كِتَاب → كُتُب, بَيْت → بُيُوت, وَلَد → أَوْلَاد. On les apprend avec le singulier.",
+        "Surprise : le pluriel des choses s’accorde comme un féminin singulier ! بُيُوتٌ كَبِيرَة (de grandes maisons), هٰذِهِ الكُتُب (ces livres)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-pl-una",
+         "kind": "grammar",
+         "front": "ـُونَ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "pluriel masculin régulier (arabe)"
+        },
+        {
+         "slug": "gram-ar-pl-at",
+         "kind": "grammar",
+         "front": "ـَات",
+         "reading": null,
+         "romaji": null,
+         "meaning": "pluriel féminin régulier (arabe)"
+        },
+        {
+         "slug": "ar-kutub",
+         "kind": "vocabulary",
+         "front": "كُتُب",
+         "reading": "kutub",
+         "romaji": null,
+         "meaning": "livres (pluriel)"
+        },
+        {
+         "slug": "ar-buyut",
+         "kind": "vocabulary",
+         "front": "بُيُوت",
+         "reading": "buyūt",
+         "romaji": null,
+         "meaning": "maisons (pluriel)"
+        },
+        {
+         "slug": "ar-awlad",
+         "kind": "vocabulary",
+         "front": "أَوْلَاد",
+         "reading": "awlād",
+         "romaji": null,
+         "meaning": "garçons ; enfants"
+        },
+        {
+         "slug": "ar-rijal",
+         "kind": "vocabulary",
+         "front": "رِجَال",
+         "reading": "rijāl",
+         "romaji": null,
+         "meaning": "hommes"
+        },
+        {
+         "slug": "ar-nisa",
+         "kind": "vocabulary",
+         "front": "نِسَاء",
+         "reading": "nisāʾ",
+         "romaji": null,
+         "meaning": "femmes"
+        },
+        {
+         "slug": "ar-asdiqa",
+         "kind": "vocabulary",
+         "front": "أَصْدِقَاء",
+         "reading": "aṣdiqāʾ",
+         "romaji": null,
+         "meaning": "amis (pluriel)"
+        },
+        {
+         "slug": "ar-nas",
+         "kind": "vocabulary",
+         "front": "نَاس",
+         "reading": "nās",
+         "romaji": null,
+         "meaning": "gens, personnes"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "فِي المَكْتَبَةِ كُتُبٌ كَثِيرَة.",
+         "reading": "fī l-maktabati kutubun kathīra.",
+         "fr": "Il y a beaucoup de livres à la bibliothèque."
+        },
+        {
+         "jp": "أَصْدِقَائِي مِنْ مِصْر.",
+         "reading": "aṣdiqāʾī min miṣr.",
+         "fr": "Mes amis sont d’Égypte."
+        },
+        {
+         "jp": "هٰذِهِ البُيُوتُ قَدِيمَةٌ جِدًّا.",
+         "reading": "hādhihi l-buyūtu qadīmatun jiddan.",
+         "fr": "Ces maisons sont très anciennes."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "عِنْدِي ثَلَاثَةُ ＿.",
+         "choices": [
+          "كُتُب",
+          "كِتَاب",
+          "كِتَابَات"
+         ],
+         "answer": "كُتُب",
+         "explanation": "De trois à dix, le nom est au pluriel : كُتُب.",
+         "translation": "J’ai trois livres."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذِهِ بُيُوتٌ ＿.",
+         "choices": [
+          "جَمِيلَة",
+          "جَمِيل",
+          "جَمِيلُونَ"
+         ],
+         "answer": "جَمِيلَة",
+         "explanation": "Un pluriel de choses s’accorde au féminin singulier.",
+         "translation": "Ce sont de belles maisons."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هُمْ ＿ فِي مَدْرَسَةٍ كَبِيرَة.",
+         "choices": [
+          "مُعَلِّمُونَ",
+          "مُعَلِّمٌ",
+          "مُعَلِّمَةٌ"
+         ],
+         "answer": "مُعَلِّمُونَ",
+         "explanation": "هُمْ = ils : pluriel en ـُونَ.",
+         "translation": "Ils sont enseignants dans une grande école."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "الأَوْلَادُ فِي الحَدِيقَة.",
+         "translation": "Un garçon est dans le jardin.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "الأَوْلَاد est le pluriel de وَلَد."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَلْمَى",
+           "jp": "مَنْ هٰؤُلَاءِ النَّاس؟"
+          }
+         ],
+         "translation": "Qui sont ces gens ?",
+         "choices": [
+          "هُمْ أَصْدِقَائِي.",
+          "هُوَ صَدِيقِي.",
+          "هٰذِهِ كُتُبِي."
+         ],
+         "answer": "هُمْ أَصْدِقَائِي.",
+         "explanation": "هٰؤُلَاءِ = ces (pour des personnes) : on répond par هُمْ."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-nombres",
+       "title": "Le duel et les nombres jusqu’à mille",
+       "objective": "Dire « deux », compter par dizaines et lire un prix.",
+       "minutes": 10,
+       "explanation": [
+        "Pour deux choses, pas besoin du mot « deux » : on ajoute ـَانِ au nom. كِتَابَانِ (deux livres), سَيَّارَتَانِ (deux voitures : ة devient ت).",
+        "De 11 à 99, le nom compté reste au singulier et finit en -an : خَمْسَةَ عَشَرَ يَوْمًا (quinze jours), عِشْرُونَ كِتَابًا (vingt livres).",
+        "On dit les unités avant les dizaines, comme en allemand : خَمْسَةٌ وَعِشْرُونَ (cinq et vingt = 25)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-duel",
+         "kind": "grammar",
+         "front": "ـَانِ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "duel : deux choses (fin du nom arabe)"
+        },
+        {
+         "slug": "ar-ahada-ashara",
+         "kind": "vocabulary",
+         "front": "أَحَدَ عَشَرَ",
+         "reading": "aḥada ʿashara",
+         "romaji": null,
+         "meaning": "onze"
+        },
+        {
+         "slug": "ar-ithna-ashara",
+         "kind": "vocabulary",
+         "front": "اِثْنَا عَشَرَ",
+         "reading": "ithnā ʿashara",
+         "romaji": null,
+         "meaning": "douze"
+        },
+        {
+         "slug": "ar-khamsata-ashara",
+         "kind": "vocabulary",
+         "front": "خَمْسَةَ عَشَرَ",
+         "reading": "khamsata ʿashara",
+         "romaji": null,
+         "meaning": "quinze"
+        },
+        {
+         "slug": "ar-ishrun",
+         "kind": "vocabulary",
+         "front": "عِشْرُونَ",
+         "reading": "ʿishrūna",
+         "romaji": null,
+         "meaning": "vingt"
+        },
+        {
+         "slug": "ar-thalathun",
+         "kind": "vocabulary",
+         "front": "ثَلَاثُونَ",
+         "reading": "thalāthūna",
+         "romaji": null,
+         "meaning": "trente"
+        },
+        {
+         "slug": "ar-arbaun",
+         "kind": "vocabulary",
+         "front": "أَرْبَعُونَ",
+         "reading": "arbaʿūna",
+         "romaji": null,
+         "meaning": "quarante"
+        },
+        {
+         "slug": "ar-khamsun",
+         "kind": "vocabulary",
+         "front": "خَمْسُونَ",
+         "reading": "khamsūna",
+         "romaji": null,
+         "meaning": "cinquante"
+        },
+        {
+         "slug": "ar-mia",
+         "kind": "vocabulary",
+         "front": "مِئَة",
+         "reading": "miʾa",
+         "romaji": null,
+         "meaning": "cent"
+        },
+        {
+         "slug": "ar-alf",
+         "kind": "vocabulary",
+         "front": "أَلْف",
+         "reading": "alf",
+         "romaji": null,
+         "meaning": "mille"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "عِنْدِي أُخْتَانِ وَأَخ.",
+         "reading": "ʿindī ukhtāni wa-akh.",
+         "fr": "J’ai deux sœurs et un frère."
+        },
+        {
+         "jp": "عُمْرُهُ ثَلَاثُونَ سَنَة.",
+         "reading": "ʿumruhu thalāthūna sana.",
+         "fr": "Il a trente ans."
+        },
+        {
+         "jp": "فِي الشَّهْرِ ثَلَاثُونَ يَوْمًا.",
+         "reading": "fī sh-shahri thalāthūna yawman.",
+         "fr": "Il y a trente jours dans le mois."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "عِنْدِي ＿: وَاحِدٌ جَدِيد، وَوَاحِدٌ قَدِيم.",
+         "choices": [
+          "هَاتِفَانِ",
+          "هَاتِف",
+          "هَوَاتِف"
+         ],
+         "answer": "هَاتِفَانِ",
+         "explanation": "Un neuf et un vieux : deux téléphones, donc le duel ـَانِ.",
+         "translation": "J’ai deux téléphones : un neuf et un vieux."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "٢٥ = خَمْسَةٌ وَ＿",
+         "choices": [
+          "عِشْرُونَ",
+          "خَمْسُونَ",
+          "ثَلَاثُونَ"
+         ],
+         "answer": "عِشْرُونَ",
+         "explanation": "« Cinq et vingt » : les unités d’abord.",
+         "translation": "25 = vingt-cinq"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "فِي السَّنَةِ ＿ شَهْرًا.",
+         "choices": [
+          "اِثْنَا عَشَرَ",
+          "أَحَدَ عَشَرَ",
+          "خَمْسَةَ عَشَرَ"
+         ],
+         "answer": "اِثْنَا عَشَرَ",
+         "explanation": "Une année compte douze mois.",
+         "translation": "Il y a douze mois dans l’année."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "٤٠ = ＿",
+         "choices": [
+          "أَرْبَعُونَ",
+          "أَرْبَعَة",
+          "خَمْسُونَ"
+         ],
+         "answer": "أَرْبَعُونَ",
+         "explanation": "Les dizaines finissent en ـُونَ : أَرْبَعَة (4) → أَرْبَعُونَ (40).",
+         "translation": "40 = quarante"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الزَّبُون",
+           "jp": "بِكَمْ هٰذِهِ السَّاعَة؟"
+          }
+         ],
+         "translation": "Combien coûte cette montre ?",
+         "choices": [
+          "بِمِئَةِ دِينَار.",
+          "السَّاعَةُ الوَاحِدَة.",
+          "عِنْدِي سَاعَتَانِ."
+         ],
+         "answer": "بِمِئَةِ دِينَار.",
+         "explanation": "بِكَمْ demande un prix, même quand on parle d’une montre."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w3-c2",
+     "title": "Vents et marées",
+     "lessons": [
+      {
+       "slug": "ar2-meteo",
+       "title": "Le temps et les saisons",
+       "objective": "Décrire le temps qu’il fait.",
+       "minutes": 8,
+       "explanation": [
+        "Le sujet est le temps lui-même : الجَوُّ جَمِيل (il fait beau), الجَوُّ بَارِد (il fait froid).",
+        "Pour la pluie et le vent, on dit « il y a » : هُنَاكَ مَطَر, هُنَاكَ رِيحٌ قَوِيَّة. هُنَاكَ signifie donc « là-bas », mais aussi « il y a ».",
+        "Les saisons : الرَّبِيع, الصَّيْف, الخَرِيف, الشِّتَاء. « En été » : فِي الصَّيْف."
+       ],
+       "items": [
+        {
+         "slug": "ar-jaww",
+         "kind": "vocabulary",
+         "front": "جَوّ",
+         "reading": "jaww",
+         "romaji": null,
+         "meaning": "temps (météo) ; atmosphère"
+        },
+        {
+         "slug": "ar-matar",
+         "kind": "vocabulary",
+         "front": "مَطَر",
+         "reading": "maṭar",
+         "romaji": null,
+         "meaning": "pluie"
+        },
+        {
+         "slug": "ar-rih",
+         "kind": "vocabulary",
+         "front": "رِيح",
+         "reading": "rīḥ",
+         "romaji": null,
+         "meaning": "vent"
+        },
+        {
+         "slug": "ar-harr",
+         "kind": "vocabulary",
+         "front": "حَارّ",
+         "reading": "ḥārr",
+         "romaji": null,
+         "meaning": "chaud"
+        },
+        {
+         "slug": "ar-barid",
+         "kind": "vocabulary",
+         "front": "بَارِد",
+         "reading": "bārid",
+         "romaji": null,
+         "meaning": "froid"
+        },
+        {
+         "slug": "ar-sama",
+         "kind": "vocabulary",
+         "front": "سَمَاء",
+         "reading": "samāʾ",
+         "romaji": null,
+         "meaning": "ciel"
+        },
+        {
+         "slug": "ar-sayf",
+         "kind": "vocabulary",
+         "front": "صَيْف",
+         "reading": "ṣayf",
+         "romaji": null,
+         "meaning": "été"
+        },
+        {
+         "slug": "ar-shita",
+         "kind": "vocabulary",
+         "front": "شِتَاء",
+         "reading": "shitāʾ",
+         "romaji": null,
+         "meaning": "hiver"
+        },
+        {
+         "slug": "ar-rabi",
+         "kind": "vocabulary",
+         "front": "رَبِيع",
+         "reading": "rabīʿ",
+         "romaji": null,
+         "meaning": "printemps"
+        },
+        {
+         "slug": "ar-kharif",
+         "kind": "vocabulary",
+         "front": "خَرِيف",
+         "reading": "kharīf",
+         "romaji": null,
+         "meaning": "automne"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "الجَوُّ حَارٌّ اليَوْم.",
+         "reading": "al-jawwu ḥārruni l-yawm.",
+         "fr": "Il fait chaud aujourd’hui."
+        },
+        {
+         "jp": "فِي الشِّتَاءِ هُنَاكَ مَطَرٌ كَثِير.",
+         "reading": "fī sh-shitāʾi hunāka maṭarun kathīr.",
+         "fr": "En hiver, il y a beaucoup de pluie."
+        },
+        {
+         "jp": "السَّمَاءُ زَرْقَاءُ فِي الرَّبِيع.",
+         "reading": "as-samāʾu zarqāʾu fī r-rabīʿ.",
+         "fr": "Le ciel est bleu au printemps."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "فِي الصَّيْفِ الجَوُّ ＿.",
+         "choices": [
+          "حَارّ",
+          "بَارِد",
+          "مَطَر"
+         ],
+         "answer": "حَارّ",
+         "explanation": "En été, il fait chaud.",
+         "translation": "En été, il fait chaud."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هُنَاكَ ＿ قَوِيَّة، وَالبَحْرُ خَطِير.",
+         "choices": [
+          "رِيحٌ",
+          "مَطَرٌ",
+          "صَيْفٌ"
+         ],
+         "answer": "رِيحٌ",
+         "explanation": "رِيح est féminin en arabe : رِيحٌ قَوِيَّة.",
+         "translation": "Il y a un vent fort, et la mer est dangereuse."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "مَرْيَم",
+           "jp": "كَيْفَ الجَوُّ اليَوْم؟"
+          }
+         ],
+         "translation": "Quel temps fait-il aujourd’hui ?",
+         "choices": [
+          "الجَوُّ بَارِد، وَهُنَاكَ مَطَر.",
+          "اليَوْمُ هُوَ السَّبْت.",
+          "أَنَا بِخَيْر، شُكْرًا."
+         ],
+         "answer": "الجَوُّ بَارِد، وَهُنَاكَ مَطَر.",
+         "explanation": "كَيْفَ الجَوُّ؟ demande le temps qu’il fait."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "الخَرِيفُ بَعْدَ الصَّيْف.",
+         "translation": "L’automne vient après l’été.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "بَعْدَ = après."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « En hiver, il fait froid. »",
+         "answer": [
+          "فِي",
+          "الشِّتَاءِ",
+          "الجَوُّ",
+          "بَارِد."
+         ],
+         "explanation": "Le moment, puis الجَوّ et l’adjectif."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-w4",
+   "title": "La teinturerie d’Alexandrie",
+   "region": "Le Caire",
+   "description": "Parler des métiers, relier deux noms, comparer et acheter des vêtements.",
+   "boss": {
+    "name": "Abu Qir le Teinturier",
+    "glyph": "غ",
+    "intro": "Il promet les plus belles couleurs du monde, prend l’argent d’avance… et ne rend jamais les tissus. Compare, vérifie et réclame ton dû !"
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w4-c1",
+     "title": "Deux artisans, une boutique",
+     "lessons": [
+      {
+       "slug": "ar2-metiers",
+       "title": "Les métiers et l’annexion",
+       "objective": "Dire « le bureau du directeur » et parler de son travail.",
+       "minutes": 9,
+       "explanation": [
+        "Pour dire « de », l’arabe met deux noms côte à côte : بَابُ البَيْت (la porte de la maison). Le premier ne prend jamais الـ ; le second finit en i.",
+        "Devant un autre nom, le ة se prononce t : مَدِينَةُ القَاهِرَة (madīnatu l-qāhira), la ville du Caire.",
+        "Beaucoup de métiers ont une consonne centrale doublée : خَبَّاز (boulanger, de خُبْز, pain), خَيَّاط (tailleur), صَبَّاغ (teinturier)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-idafa",
+         "kind": "grammar",
+         "front": "بَابُ البَيْتِ",
+         "reading": "bābu l-bayti",
+         "romaji": null,
+         "meaning": "la porte de la maison (nom + nom)"
+        },
+        {
+         "slug": "ar-amal",
+         "kind": "vocabulary",
+         "front": "عَمَل",
+         "reading": "ʿamal",
+         "romaji": null,
+         "meaning": "travail"
+        },
+        {
+         "slug": "ar-aamalu",
+         "kind": "vocabulary",
+         "front": "أَعْمَلُ",
+         "reading": "aʿmalu",
+         "romaji": null,
+         "meaning": "je travaille"
+        },
+        {
+         "slug": "ar-muhandis",
+         "kind": "vocabulary",
+         "front": "مُهَنْدِس",
+         "reading": "muhandis",
+         "romaji": null,
+         "meaning": "ingénieur"
+        },
+        {
+         "slug": "ar-khabbaz",
+         "kind": "vocabulary",
+         "front": "خَبَّاز",
+         "reading": "khabbāz",
+         "romaji": null,
+         "meaning": "boulanger"
+        },
+        {
+         "slug": "ar-khayyat",
+         "kind": "vocabulary",
+         "front": "خَيَّاط",
+         "reading": "khayyāṭ",
+         "romaji": null,
+         "meaning": "tailleur ; couturier"
+        },
+        {
+         "slug": "ar-muwazzaf",
+         "kind": "vocabulary",
+         "front": "مُوَظَّف",
+         "reading": "muwaẓẓaf",
+         "romaji": null,
+         "meaning": "employé, employée"
+        },
+        {
+         "slug": "ar-mudir",
+         "kind": "vocabulary",
+         "front": "مُدِير",
+         "reading": "mudīr",
+         "romaji": null,
+         "meaning": "directeur"
+        },
+        {
+         "slug": "ar-maktab",
+         "kind": "vocabulary",
+         "front": "مَكْتَب",
+         "reading": "maktab",
+         "romaji": null,
+         "meaning": "bureau"
+        },
+        {
+         "slug": "ar-sharika",
+         "kind": "vocabulary",
+         "front": "شَرِكَة",
+         "reading": "sharika",
+         "romaji": null,
+         "meaning": "entreprise"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أَعْمَلُ فِي شَرِكَةٍ كَبِيرَة.",
+         "reading": "aʿmalu fī sharikatin kabīra.",
+         "fr": "Je travaille dans une grande entreprise."
+        },
+        {
+         "jp": "مَكْتَبُ المُدِيرِ عَلَى اليَمِين.",
+         "reading": "maktabu l-mudīri ʿalā l-yamīn.",
+         "fr": "Le bureau du directeur est à droite."
+        },
+        {
+         "jp": "أَخِي مُهَنْدِسٌ فِي مَدِينَةِ دُبَيّ.",
+         "reading": "akhī muhandisun fī madīnati dubayy.",
+         "fr": "Mon frère est ingénieur dans la ville de Dubaï."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا ＿ المُدِير.",
+         "choices": [
+          "مَكْتَبُ",
+          "المَكْتَبُ",
+          "مَكْتَبٌ"
+         ],
+         "answer": "مَكْتَبُ",
+         "explanation": "Le premier nom de l’annexion ne prend ni الـ ni tanwīn.",
+         "translation": "C’est le bureau du directeur."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَشْتَرِي الخُبْزَ مِنَ ＿.",
+         "choices": [
+          "الخَبَّاز",
+          "الخَيَّاط",
+          "المُهَنْدِس"
+         ],
+         "answer": "الخَبَّاز",
+         "explanation": "خُبْز (pain) et خَبَّاز (boulanger) ont la même racine.",
+         "translation": "J’achète le pain chez le boulanger."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "كَرِيم",
+           "jp": "أَيْنَ تَعْمَلِينَ يَا هِنْد؟"
+          }
+         ],
+         "translation": "Où travailles-tu, Hind ?",
+         "choices": [
+          "أَعْمَلُ فِي مُسْتَشْفَى المَدِينَة.",
+          "مُدِيرُ الشَّرِكَةِ غَضْبَان.",
+          "العَمَلُ يَوْمَ الأَحَد."
+         ],
+         "answer": "أَعْمَلُ فِي مُسْتَشْفَى المَدِينَة.",
+         "explanation": "تَعْمَلِينَ : « tu travailles », à une femme."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "سَيَّارَةُ المُعَلِّمَةِ جَدِيدَة.",
+         "translation": "La voiture de l’enseignante est neuve.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "سَيَّارَةُ المُعَلِّمَة = la voiture de l’enseignante."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « La porte de l’école est fermée. »",
+         "answer": [
+          "بَابُ",
+          "المَدْرَسَةِ",
+          "مُغْلَق."
+         ],
+         "explanation": "مُغْلَق s’accorde avec بَاب, masculin."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-comparer",
+       "title": "Plus grand, le plus beau",
+       "objective": "Comparer deux choses et dire « le plus ».",
+       "minutes": 9,
+       "explanation": [
+        "Le comparatif suit le moule أَفْعَل : كَبِير → أَكْبَر (plus grand), صَغِير → أَصْغَر, جَمِيل → أَجْمَل. « Que » se dit مِنْ : أَكْبَرُ مِنْ.",
+        "Bonne nouvelle : il ne s’accorde pas. لَيْلَى أَكْبَرُ مِنْ سَمِير, Layla est plus âgée que Samir.",
+        "Pour « le plus », on place le mot devant un nom sans article : أَجْمَلُ مَدِينَة, la plus belle ville."
+       ],
+       "items": [
+        {
+         "slug": "ar-akbar",
+         "kind": "vocabulary",
+         "front": "أَكْبَر",
+         "reading": "akbar",
+         "romaji": null,
+         "meaning": "plus grand ; plus âgé"
+        },
+        {
+         "slug": "ar-asghar",
+         "kind": "vocabulary",
+         "front": "أَصْغَر",
+         "reading": "aṣghar",
+         "romaji": null,
+         "meaning": "plus petit ; plus jeune"
+        },
+        {
+         "slug": "ar-ajmal",
+         "kind": "vocabulary",
+         "front": "أَجْمَل",
+         "reading": "ajmal",
+         "romaji": null,
+         "meaning": "plus beau"
+        },
+        {
+         "slug": "ar-ahsan",
+         "kind": "vocabulary",
+         "front": "أَحْسَن",
+         "reading": "aḥsan",
+         "romaji": null,
+         "meaning": "meilleur, mieux"
+        },
+        {
+         "slug": "ar-akthar",
+         "kind": "vocabulary",
+         "front": "أَكْثَر",
+         "reading": "akthar",
+         "romaji": null,
+         "meaning": "plus ; davantage"
+        },
+        {
+         "slug": "ar-aqall",
+         "kind": "vocabulary",
+         "front": "أَقَلّ",
+         "reading": "aqall",
+         "romaji": null,
+         "meaning": "moins"
+        },
+        {
+         "slug": "ar-tawil",
+         "kind": "vocabulary",
+         "front": "طَوِيل",
+         "reading": "ṭawīl",
+         "romaji": null,
+         "meaning": "long ; grand (de taille)"
+        },
+        {
+         "slug": "ar-qasir",
+         "kind": "vocabulary",
+         "front": "قَصِير",
+         "reading": "qaṣīr",
+         "romaji": null,
+         "meaning": "court"
+        },
+        {
+         "slug": "ar-sari",
+         "kind": "vocabulary",
+         "front": "سَرِيع",
+         "reading": "sarīʿ",
+         "romaji": null,
+         "meaning": "rapide"
+        },
+        {
+         "slug": "gram-ar-min-que",
+         "kind": "grammar",
+         "front": "أَكْبَرُ مِنْ",
+         "reading": "akbaru min",
+         "romaji": null,
+         "meaning": "plus grand que (comparatif + مِنْ)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "القِطَارُ أَسْرَعُ مِنَ الحَافِلَة.",
+         "reading": "al-qiṭāru asraʿu mina l-ḥāfila.",
+         "fr": "Le train est plus rapide que le bus."
+        },
+        {
+         "jp": "أُخْتِي أَصْغَرُ مِنِّي.",
+         "reading": "ukhtī aṣgharu minnī.",
+         "fr": "Ma sœur est plus jeune que moi."
+        },
+        {
+         "jp": "القَاهِرَةُ أَكْبَرُ مَدِينَةٍ فِي مِصْر.",
+         "reading": "al-qāhiratu akbaru madīnatin fī miṣr.",
+         "fr": "Le Caire est la plus grande ville d’Égypte."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الطَّائِرَةُ أَسْرَعُ ＿ السَّيَّارَة.",
+         "choices": [
+          "مِنَ",
+          "إِلَى",
+          "عَلَى"
+         ],
+         "answer": "مِنَ",
+         "explanation": "« Plus… que » : مِنْ, qui prend un petit a devant l’article.",
+         "translation": "L’avion est plus rapide que la voiture."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا الثَّوْبُ جَمِيل، لٰكِنَّ ذٰلِكَ الثَّوْبَ ＿.",
+         "choices": [
+          "أَجْمَل",
+          "جَمِيلَة",
+          "أَقَلّ"
+         ],
+         "answer": "أَجْمَل",
+         "explanation": "جَمِيل → أَجْمَل, « plus beau ».",
+         "translation": "Ce vêtement est beau, mais celui-là est plus beau."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "سَمِيرٌ أَطْوَلُ مِنْ أَخِيه.",
+         "translation": "Samir est plus petit que son frère.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "طَوِيل → أَطْوَل : Samir est plus grand."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "هِنْد",
+           "jp": "أَيُّهُمَا أَحْسَن، الشَّايُ أَمِ القَهْوَة؟"
+          }
+         ],
+         "translation": "Lequel est meilleur, le thé ou le café ?",
+         "choices": [
+          "القَهْوَةُ أَحْسَنُ مِنَ الشَّاي.",
+          "الشَّايُ فِي المَطْبَخ.",
+          "أَنَا أَكْبَرُ مِنْ أُخْتِي."
+         ],
+         "answer": "القَهْوَةُ أَحْسَنُ مِنَ الشَّاي.",
+         "explanation": "أَمْ = ou bien, dans une question. On répond par une comparaison."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « C’est la plus belle maison de la rue. »",
+         "answer": [
+          "هٰذَا",
+          "أَجْمَلُ",
+          "بَيْتٍ",
+          "فِي",
+          "الشَّارِع."
+         ],
+         "explanation": "أَجْمَلُ se place devant le nom, sans article."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w4-c2",
+     "title": "Le tissu bleu",
+     "lessons": [
+      {
+       "slug": "ar2-vetements",
+       "title": "Acheter des vêtements",
+       "objective": "Essayer, demander une taille et payer.",
+       "minutes": 8,
+       "explanation": [
+        "« Je porte » : أَلْبَسُ. « J’achète » : أَشْتَرِي ; au passé, اِشْتَرَيْتُ (j’ai acheté).",
+        "Pour demander une autre couleur ou une autre taille : هَلْ عِنْدَكُمْ لَوْنٌ آخَر؟ (avez-vous une autre couleur ?). ـكُمْ est le « vous » pluriel ou de politesse.",
+        "وَاسِع = trop large, ضَيِّق = trop serré. Les deux mots servent aussi pour une rue !"
+       ],
+       "items": [
+        {
+         "slug": "ar-thawb",
+         "kind": "vocabulary",
+         "front": "ثَوْب",
+         "reading": "thawb",
+         "romaji": null,
+         "meaning": "vêtement ; robe longue"
+        },
+        {
+         "slug": "ar-fustan",
+         "kind": "vocabulary",
+         "front": "فُسْتَان",
+         "reading": "fustān",
+         "romaji": null,
+         "meaning": "robe"
+        },
+        {
+         "slug": "ar-mitaf",
+         "kind": "vocabulary",
+         "front": "مِعْطَف",
+         "reading": "miʿṭaf",
+         "romaji": null,
+         "meaning": "manteau"
+        },
+        {
+         "slug": "ar-ashtari",
+         "kind": "vocabulary",
+         "front": "أَشْتَرِي",
+         "reading": "ashtarī",
+         "romaji": null,
+         "meaning": "j’achète"
+        },
+        {
+         "slug": "ar-albasu",
+         "kind": "vocabulary",
+         "front": "أَلْبَسُ",
+         "reading": "albasu",
+         "romaji": null,
+         "meaning": "je porte (un vêtement) ; je m’habille"
+        },
+        {
+         "slug": "ar-maqas",
+         "kind": "vocabulary",
+         "front": "مَقَاس",
+         "reading": "maqās",
+         "romaji": null,
+         "meaning": "taille ; pointure"
+        },
+        {
+         "slug": "ar-wasi",
+         "kind": "vocabulary",
+         "front": "وَاسِع",
+         "reading": "wāsiʿ",
+         "romaji": null,
+         "meaning": "large"
+        },
+        {
+         "slug": "ar-dayyiq",
+         "kind": "vocabulary",
+         "front": "ضَيِّق",
+         "reading": "ḍayyiq",
+         "romaji": null,
+         "meaning": "étroit ; serré"
+        },
+        {
+         "slug": "ar-hadiyya",
+         "kind": "vocabulary",
+         "front": "هَدِيَّة",
+         "reading": "hadiyya",
+         "romaji": null,
+         "meaning": "cadeau"
+        },
+        {
+         "slug": "ar-akhar",
+         "kind": "vocabulary",
+         "front": "آخَر",
+         "reading": "ākhar",
+         "romaji": null,
+         "meaning": "autre"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "اِشْتَرَيْتُ هَدِيَّةً لِأُمِّي.",
+         "reading": "ishtaraytu hadiyyatan li-ummī.",
+         "fr": "J’ai acheté un cadeau pour ma mère."
+        },
+        {
+         "jp": "هٰذَا القَمِيصُ ضَيِّقٌ جِدًّا.",
+         "reading": "hādhā l-qamīṣu ḍayyiqun jiddan.",
+         "fr": "Cette chemise est trop serrée."
+        },
+        {
+         "jp": "أَلْبَسُ مِعْطَفًا فِي الشِّتَاء.",
+         "reading": "albasu miʿṭafan fī sh-shitāʾ.",
+         "fr": "Je porte un manteau en hiver."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "البَائِعَة",
+           "jp": "هَلْ هٰذَا المَقَاسُ جَيِّد؟"
+          }
+         ],
+         "translation": "Cette taille va-t-elle ?",
+         "choices": [
+          "لَا، هُوَ ضَيِّق. هَلْ عِنْدَكُمْ مَقَاسٌ آخَر؟",
+          "نَعَمْ، الجَوُّ بَارِد.",
+          "لَا، سَافَرْتُ أَمْسِ."
+         ],
+         "answer": "لَا، هُوَ ضَيِّق. هَلْ عِنْدَكُمْ مَقَاسٌ آخَر؟",
+         "explanation": "On dit ce qui ne va pas, puis on demande une autre taille."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الجَوُّ بَارِد، سَأَلْبَسُ ＿.",
+         "choices": [
+          "المِعْطَف",
+          "الهَدِيَّة",
+          "المَقَاس"
+         ],
+         "answer": "المِعْطَف",
+         "explanation": "Il fait froid : on met un manteau.",
+         "translation": "Il fait froid, je vais mettre le manteau."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذِهِ ＿ لَكَ. عِيدُ مِيلَادٍ سَعِيد!",
+         "choices": [
+          "هَدِيَّةٌ",
+          "شَرِكَةٌ",
+          "مَحَطَّةٌ"
+         ],
+         "answer": "هَدِيَّةٌ",
+         "explanation": "عِيدُ مِيلَادٍ سَعِيد = joyeux anniversaire.",
+         "translation": "C’est un cadeau pour toi. Joyeux anniversaire !"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "اِشْتَرَتْ لَيْلَى فُسْتَانًا أَحْمَر.",
+         "translation": "Layla a acheté une robe rouge.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "اِشْتَرَتْ = elle a acheté."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Demande : « Avez-vous une autre couleur ? »",
+         "answer": [
+          "هَلْ",
+          "عِنْدَكُمْ",
+          "لَوْنٌ",
+          "آخَر؟"
+         ],
+         "explanation": "آخَر suit le nom, comme tout adjectif."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-w5",
+   "title": "Le palais du dormeur éveillé",
+   "region": "Le Caire",
+   "description": "Raconter ses habitudes, décrire sa maison, dire « c’était » et remplacer un nom par un pronom.",
+   "boss": {
+    "name": "Le Calife déguisé",
+    "glyph": "خ",
+    "intro": "Chaque nuit, Haroun al-Rachid se promène en habit de marchand. Ce soir, il s’invite chez toi ! Fais-lui visiter la maison sans montrer que tu l’as reconnu."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w5-c1",
+     "title": "Calife pour un jour",
+     "lessons": [
+      {
+       "slug": "ar2-habitudes",
+       "title": "Mes habitudes",
+       "objective": "Décrire une journée ordinaire, à toutes les personnes.",
+       "minutes": 9,
+       "explanation": [
+        "Au présent, « nous » commence par نَـ : نَأْكُلُ (nous mangeons). « Ils » garde يَـ et ajoute ـُونَ : يَأْكُلُونَ (ils mangent). « Vous » : تَأْكُلُونَ.",
+        "Les mots de fréquence finissent souvent en -an : دَائِمًا (toujours), عَادَةً (d’habitude), أَحْيَانًا (parfois).",
+        "« Chaque » : كُلّ + nom sans article. كُلَّ يَوْم (chaque jour). Avec l’article, كُلّ veut dire « tout » : كُلُّ النَّاس (tous les gens)."
+       ],
+       "items": [
+        {
+         "slug": "ar-astayqizu",
+         "kind": "vocabulary",
+         "front": "أَسْتَيْقِظُ",
+         "reading": "astayqiẓu",
+         "romaji": null,
+         "meaning": "je me réveille"
+        },
+        {
+         "slug": "ar-anamu",
+         "kind": "vocabulary",
+         "front": "أَنَامُ",
+         "reading": "anāmu",
+         "romaji": null,
+         "meaning": "je dors"
+        },
+        {
+         "slug": "ar-fatur",
+         "kind": "vocabulary",
+         "front": "فَطُور",
+         "reading": "faṭūr",
+         "romaji": null,
+         "meaning": "petit déjeuner"
+        },
+        {
+         "slug": "ar-ghada",
+         "kind": "vocabulary",
+         "front": "غَدَاء",
+         "reading": "ghadāʾ",
+         "romaji": null,
+         "meaning": "déjeuner"
+        },
+        {
+         "slug": "ar-asha",
+         "kind": "vocabulary",
+         "front": "عَشَاء",
+         "reading": "ʿashāʾ",
+         "romaji": null,
+         "meaning": "le dîner"
+        },
+        {
+         "slug": "ar-daiman",
+         "kind": "vocabulary",
+         "front": "دَائِمًا",
+         "reading": "dāʾiman",
+         "romaji": null,
+         "meaning": "toujours"
+        },
+        {
+         "slug": "ar-adatan",
+         "kind": "vocabulary",
+         "front": "عَادَةً",
+         "reading": "ʿādatan",
+         "romaji": null,
+         "meaning": "d’habitude"
+        },
+        {
+         "slug": "ar-ahyanan",
+         "kind": "vocabulary",
+         "front": "أَحْيَانًا",
+         "reading": "aḥyānan",
+         "romaji": null,
+         "meaning": "parfois"
+        },
+        {
+         "slug": "ar-kull",
+         "kind": "vocabulary",
+         "front": "كُلّ",
+         "reading": "kull",
+         "romaji": null,
+         "meaning": "chaque ; tout"
+        },
+        {
+         "slug": "gram-ar-na",
+         "kind": "grammar",
+         "front": "نَكْتُبُ",
+         "reading": "naktubu",
+         "romaji": null,
+         "meaning": "nous écrivons (نَـ = nous)"
+        },
+        {
+         "slug": "gram-ar-yuna",
+         "kind": "grammar",
+         "front": "يَكْتُبُونَ",
+         "reading": "yaktubūna",
+         "romaji": null,
+         "meaning": "ils écrivent (يَـ … ـُونَ)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أَسْتَيْقِظُ عَادَةً فِي السَّاعَةِ السَّابِعَة.",
+         "reading": "astayqiẓu ʿādatan fī s-sāʿati s-sābiʿa.",
+         "fr": "Je me réveille d’habitude à sept heures."
+        },
+        {
+         "jp": "نَأْكُلُ العَشَاءَ مَعَ الأُسْرَةِ كُلَّ يَوْم.",
+         "reading": "naʾkulu l-ʿashāʾa maʿa l-usrati kulla yawm.",
+         "fr": "Nous dînons en famille chaque jour."
+        },
+        {
+         "jp": "أَصْدِقَائِي يَدْرُسُونَ العَرَبِيَّة.",
+         "reading": "aṣdiqāʾī yadrusūna l-ʿarabiyya.",
+         "fr": "Mes amis étudient l’arabe."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "نَحْنُ ＿ الفَطُورَ فِي المَطْبَخ.",
+         "choices": [
+          "نَأْكُلُ",
+          "يَأْكُلُونَ",
+          "آكُلُ"
+         ],
+         "answer": "نَأْكُلُ",
+         "explanation": "نَحْنُ : le verbe commence par نَـ.",
+         "translation": "Nous prenons le petit déjeuner dans la cuisine."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هُمْ ＿ فِي شَرِكَةٍ صَغِيرَة.",
+         "choices": [
+          "يَعْمَلُونَ",
+          "يَعْمَلُ",
+          "نَعْمَلُ"
+         ],
+         "answer": "يَعْمَلُونَ",
+         "explanation": "هُمْ : يَـ au début, ـُونَ à la fin.",
+         "translation": "Ils travaillent dans une petite entreprise."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الطَّبِيبَة",
+           "jp": "مَتَى تَنَامُ عَادَةً؟"
+          }
+         ],
+         "translation": "À quelle heure dormez-vous d’habitude ?",
+         "choices": [
+          "أَنَامُ فِي السَّاعَةِ العَاشِرَة.",
+          "نِمْتُ فِي بَيْتِ صَدِيقِي.",
+          "أَسْتَيْقِظُ فِي الصَّبَاح."
+         ],
+         "answer": "أَنَامُ فِي السَّاعَةِ العَاشِرَة.",
+         "explanation": "مَتَى = quand ; on répond par une heure, au présent."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "لَا يَشْرَبُ أَبِي القَهْوَةَ أَبَدًا.",
+         "translation": "Mon père boit parfois du café.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "لَا … أَبَدًا = ne… jamais."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Je lis un livre chaque semaine. »",
+         "answer": [
+          "أَقْرَأُ",
+          "كِتَابًا",
+          "كُلَّ",
+          "أُسْبُوع."
+         ],
+         "explanation": "كُلَّ + nom sans article = chaque."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-maison",
+       "title": "Ma maison, et كَانَ",
+       "objective": "Décrire un logement, aujourd’hui et autrefois.",
+       "minutes": 9,
+       "explanation": [
+        "Au présent, « être » ne se dit pas ; au passé, il apparaît : كَانَ (il était), كَانَتْ (elle était), كُنْتُ (j’étais).",
+        "Après كَانَ, l’attribut finit en -an : كَانَ البَيْتُ كَبِيرًا, la maison était grande.",
+        "« J’avais » : كَانَ عِنْدِي. Pour situer : فَوْقَ (au-dessus), تَحْتَ (sous), بَيْنَ (entre), بِجَانِبِ (à côté de)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-kana",
+         "kind": "grammar",
+         "front": "كَانَ",
+         "reading": "kāna",
+         "romaji": null,
+         "meaning": "il était (en arabe)"
+        },
+        {
+         "slug": "gram-ar-kuntu",
+         "kind": "grammar",
+         "front": "كُنْتُ",
+         "reading": "kuntu",
+         "romaji": null,
+         "meaning": "j’étais (en arabe)"
+        },
+        {
+         "slug": "ar-matbakh",
+         "kind": "vocabulary",
+         "front": "مَطْبَخ",
+         "reading": "maṭbakh",
+         "romaji": null,
+         "meaning": "cuisine (pièce)"
+        },
+        {
+         "slug": "ar-sarir",
+         "kind": "vocabulary",
+         "front": "سَرِير",
+         "reading": "sarīr",
+         "romaji": null,
+         "meaning": "lit"
+        },
+        {
+         "slug": "ar-nafidha",
+         "kind": "vocabulary",
+         "front": "نَافِذَة",
+         "reading": "nāfidha",
+         "romaji": null,
+         "meaning": "fenêtre"
+        },
+        {
+         "slug": "ar-hadiqa",
+         "kind": "vocabulary",
+         "front": "حَدِيقَة",
+         "reading": "ḥadīqa",
+         "romaji": null,
+         "meaning": "jardin ; parc"
+        },
+        {
+         "slug": "ar-tabiq",
+         "kind": "vocabulary",
+         "front": "طَابِق",
+         "reading": "ṭābiq",
+         "romaji": null,
+         "meaning": "étage"
+        },
+        {
+         "slug": "ar-tahta",
+         "kind": "vocabulary",
+         "front": "تَحْتَ",
+         "reading": "taḥta",
+         "romaji": null,
+         "meaning": "sous"
+        },
+        {
+         "slug": "ar-fawqa",
+         "kind": "vocabulary",
+         "front": "فَوْقَ",
+         "reading": "fawqa",
+         "romaji": null,
+         "meaning": "au-dessus de"
+        },
+        {
+         "slug": "ar-bayna",
+         "kind": "vocabulary",
+         "front": "بَيْنَ",
+         "reading": "bayna",
+         "romaji": null,
+         "meaning": "entre"
+        },
+        {
+         "slug": "ar-bijanib",
+         "kind": "vocabulary",
+         "front": "بِجَانِبِ",
+         "reading": "bi-jānibi",
+         "romaji": null,
+         "meaning": "à côté de"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "كَانَ بَيْتُ جَدِّي قَدِيمًا.",
+         "reading": "kāna baytu jaddī qadīman.",
+         "fr": "La maison de mon grand-père était ancienne."
+        },
+        {
+         "jp": "الحَدِيقَةُ بِجَانِبِ البَيْت.",
+         "reading": "al-ḥadīqatu bi-jānibi l-bayt.",
+         "fr": "Le jardin est à côté de la maison."
+        },
+        {
+         "jp": "أَسْكُنُ فِي الطَّابِقِ الثَّالِث.",
+         "reading": "askunu fī ṭ-ṭābiqi th-thālith.",
+         "fr": "J’habite au troisième étage."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَمْسِ ＿ الجَوُّ بَارِدًا.",
+         "choices": [
+          "كَانَ",
+          "كَانَتْ",
+          "سَـ"
+         ],
+         "answer": "كَانَ",
+         "explanation": "الجَوّ est masculin : كَانَ. « Hier » demande le passé.",
+         "translation": "Hier, il faisait froid."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا ＿ فِي البَيْتِ أَمْسِ.",
+         "choices": [
+          "كُنْتُ",
+          "كَانَ",
+          "كَانَتْ"
+         ],
+         "answer": "كُنْتُ",
+         "explanation": "« J’étais » : كُنْتُ.",
+         "translation": "J’étais à la maison hier."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "السَّيَّارَةُ ＿ المَدْرَسَةِ وَالمَتْحَف.",
+         "choices": [
+          "بَيْنَ",
+          "تَحْتَ",
+          "فَوْقَ"
+         ],
+         "answer": "بَيْنَ",
+         "explanation": "« Entre l’école et le musée » : بَيْنَ… وَ…",
+         "translation": "La voiture est entre l’école et le musée."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "القِطَّةُ تَحْتَ السَّرِير.",
+         "translation": "Le chat est sur le lit.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "تَحْتَ = sous ; قِطَّة = chat, chatte."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الضَّيْف",
+           "jp": "أَيْنَ كُنْتَ أَمْسِ؟"
+          }
+         ],
+         "translation": "Où étais-tu hier ?",
+         "choices": [
+          "كُنْتُ عِنْدَ جَدَّتِي.",
+          "كَانَ فِي المَطْبَخ.",
+          "سَأَكُونُ فِي البَيْت."
+         ],
+         "answer": "كُنْتُ عِنْدَ جَدَّتِي.",
+         "explanation": "كُنْتَ (tu étais) → كُنْتُ (j’étais)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w5-c2",
+     "title": "L’invité inconnu",
+     "lessons": [
+      {
+       "slug": "ar2-pronoms",
+       "title": "Le, la, me, te : les pronoms objets",
+       "objective": "Remplacer un nom par un pronom collé au verbe.",
+       "minutes": 9,
+       "explanation": [
+        "Les terminaisons de « mon, ton, son » servent aussi après un verbe : أَعْرِفُهُ (je le connais), أَعْرِفُهَا (je la connais), أَعْرِفُكَ (je te connais).",
+        "Une seule exception : « me » se dit ـنِي, avec un n. يَعْرِفُنِي (il me connaît), سَاعِدْنِي! (aide-moi !).",
+        "Comme les choses au pluriel sont traitées au féminin singulier, « je les ai lus » (les livres) se dit قَرَأْتُهَا."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-ni",
+         "kind": "grammar",
+         "front": "ـنِي",
+         "reading": null,
+         "romaji": null,
+         "meaning": "me, moi (collé au verbe arabe)"
+        },
+        {
+         "slug": "gram-ar-hum-obj",
+         "kind": "grammar",
+         "front": "ـهُمْ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "les ; leur (collé au mot arabe)"
+        },
+        {
+         "slug": "gram-ar-na-obj",
+         "kind": "grammar",
+         "front": "ـنَا",
+         "reading": null,
+         "romaji": null,
+         "meaning": "nous ; notre (collé au mot arabe)"
+        },
+        {
+         "slug": "ar-arifu",
+         "kind": "vocabulary",
+         "front": "أَعْرِفُ",
+         "reading": "aʿrifu",
+         "romaji": null,
+         "meaning": "je sais ; je connais"
+        },
+        {
+         "slug": "ar-usaidu",
+         "kind": "vocabulary",
+         "front": "أُسَاعِدُ",
+         "reading": "usāʿidu",
+         "romaji": null,
+         "meaning": "j’aide"
+        },
+        {
+         "slug": "ar-antaziru",
+         "kind": "vocabulary",
+         "front": "أَنْتَظِرُ",
+         "reading": "antaẓiru",
+         "romaji": null,
+         "meaning": "j’attends"
+        },
+        {
+         "slug": "ar-dayf",
+         "kind": "vocabulary",
+         "front": "ضَيْف",
+         "reading": "ḍayf",
+         "romaji": null,
+         "meaning": "invité"
+        },
+        {
+         "slug": "ar-khalifa",
+         "kind": "vocabulary",
+         "front": "خَلِيفَة",
+         "reading": "khalīfa",
+         "romaji": null,
+         "meaning": "calife"
+        },
+        {
+         "slug": "ar-qasr",
+         "kind": "vocabulary",
+         "front": "قَصْر",
+         "reading": "qaṣr",
+         "romaji": null,
+         "meaning": "palais"
+        },
+        {
+         "slug": "ar-nawm",
+         "kind": "vocabulary",
+         "front": "نَوْم",
+         "reading": "nawm",
+         "romaji": null,
+         "meaning": "le sommeil"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "هٰذَا الرَّجُلُ... هَلْ تَعْرِفُهُ؟",
+         "reading": "hādhā r-rajulu... hal taʿrifuhu?",
+         "fr": "Cet homme… le connais-tu ?"
+        },
+        {
+         "jp": "أَنْتَظِرُكَ أَمَامَ القَصْر.",
+         "reading": "antaẓiruka amāma l-qaṣr.",
+         "fr": "Je t’attends devant le palais."
+        },
+        {
+         "jp": "هَلْ يُمْكِنُ أَنْ تُسَاعِدَنِي؟",
+         "reading": "hal yumkinu an tusāʿidanī?",
+         "fr": "Peux-tu m’aider ?"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَيْنَ لَيْلَى؟ لَمْ ＿ اليَوْم.",
+         "choices": [
+          "أُشَاهِدْهَا",
+          "أُشَاهِدْهُ",
+          "أُشَاهِدْكَ"
+         ],
+         "answer": "أُشَاهِدْهَا",
+         "explanation": "Layla → « la » : ـهَا.",
+         "translation": "Où est Layla ? Je ne l’ai pas vue aujourd’hui."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذِهِ الكُتُبُ جَمِيلَة، قَرَأْتُ＿ كُلَّهَا.",
+         "choices": [
+          "هَا",
+          "هُ",
+          "نِي"
+         ],
+         "answer": "هَا",
+         "explanation": "Des choses au pluriel : le pronom est ـهَا.",
+         "translation": "Ces livres sont beaux, je les ai tous lus."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَمِير",
+           "jp": "هَلْ تَعْرِفُ هٰذَا الضَّيْف؟"
+          }
+         ],
+         "translation": "Connais-tu cet invité ?",
+         "choices": [
+          "نَعَمْ، أَعْرِفُهُ.",
+          "نَعَمْ، أَعْرِفُهَا.",
+          "نَعَمْ، يَعْرِفُ."
+         ],
+         "answer": "نَعَمْ، أَعْرِفُهُ.",
+         "explanation": "ضَيْف est masculin : ـهُ."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "الخَلِيفَةُ يَنْتَظِرُنَا فِي القَصْر.",
+         "translation": "Le calife nous attend au palais.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "ـنَا après un verbe = nous."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « J’aide ma mère à la cuisine. »",
+         "answer": [
+          "أُسَاعِدُ",
+          "أُمِّي",
+          "فِي",
+          "المَطْبَخ."
+         ],
+         "explanation": "أُسَاعِدُ se construit directement avec la personne aidée."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-w6",
+   "title": "La pomme qui guérit",
+   "region": "Le Caire",
+   "description": "Le corps, les petits maux et les conseils : il faut, on peut, ne fais pas.",
+   "boss": {
+    "name": "La Fée Pari Banou",
+    "glyph": "ن",
+    "intro": "Un tapis qui vole, une lunette qui voit tout, une pomme qui guérit : elle a mis trois princes à l’épreuve. À toi de dire ce qu’il faut faire, et ce qu’il ne faut pas."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w6-c1",
+     "title": "Trois princes, trois cadeaux",
+     "lessons": [
+      {
+       "slug": "ar2-corps",
+       "title": "Le corps",
+       "objective": "Nommer les parties du corps et dire où l’on a mal.",
+       "minutes": 9,
+       "explanation": [
+        "Les parties du corps qui vont par deux sont féminines : يَد (main), عَيْن (œil), أُذُن (oreille), رِجْل (jambe). عَيْنٌ زَرْقَاء, un œil bleu.",
+        "Le duel est ici très naturel : عَيْنَانِ (deux yeux), يَدَانِ (deux mains).",
+        "« J’ai mal à la tête » : رَأْسِي يُؤْلِمُنِي, « ma tête me fait mal ». Avec un féminin : عَيْنِي تُؤْلِمُنِي."
+       ],
+       "items": [
+        {
+         "slug": "ar-ras-tete",
+         "kind": "vocabulary",
+         "front": "رَأْس",
+         "reading": "raʾs",
+         "romaji": null,
+         "meaning": "tête"
+        },
+        {
+         "slug": "ar-wajh",
+         "kind": "vocabulary",
+         "front": "وَجْه",
+         "reading": "wajh",
+         "romaji": null,
+         "meaning": "visage"
+        },
+        {
+         "slug": "ar-ayn-oeil",
+         "kind": "vocabulary",
+         "front": "عَيْن",
+         "reading": "ʿayn",
+         "romaji": null,
+         "meaning": "œil"
+        },
+        {
+         "slug": "ar-udhun",
+         "kind": "vocabulary",
+         "front": "أُذُن",
+         "reading": "udhun",
+         "romaji": null,
+         "meaning": "oreille"
+        },
+        {
+         "slug": "ar-fam",
+         "kind": "vocabulary",
+         "front": "فَم",
+         "reading": "fam",
+         "romaji": null,
+         "meaning": "bouche"
+        },
+        {
+         "slug": "ar-yad",
+         "kind": "vocabulary",
+         "front": "يَد",
+         "reading": "yad",
+         "romaji": null,
+         "meaning": "main"
+        },
+        {
+         "slug": "ar-rijl",
+         "kind": "vocabulary",
+         "front": "رِجْل",
+         "reading": "rijl",
+         "romaji": null,
+         "meaning": "jambe ; pied"
+        },
+        {
+         "slug": "ar-batn",
+         "kind": "vocabulary",
+         "front": "بَطْن",
+         "reading": "baṭn",
+         "romaji": null,
+         "meaning": "ventre"
+        },
+        {
+         "slug": "ar-zahr",
+         "kind": "vocabulary",
+         "front": "ظَهْر",
+         "reading": "ẓahr",
+         "romaji": null,
+         "meaning": "dos"
+        },
+        {
+         "slug": "ar-qalb",
+         "kind": "vocabulary",
+         "front": "قَلْب",
+         "reading": "qalb",
+         "romaji": null,
+         "meaning": "cœur"
+        },
+        {
+         "slug": "gram-ar-yulimuni",
+         "kind": "grammar",
+         "front": "يُؤْلِمُنِي",
+         "reading": "yuʾlimunī",
+         "romaji": null,
+         "meaning": "… me fait mal (en arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "رَأْسِي يُؤْلِمُنِي اليَوْم.",
+         "reading": "raʾsī yuʾlimunī l-yawm.",
+         "fr": "J’ai mal à la tête aujourd’hui."
+        },
+        {
+         "jp": "يَدُهَا صَغِيرَة.",
+         "reading": "yaduhā ṣaghīra.",
+         "fr": "Sa main est petite."
+        },
+        {
+         "jp": "عَيْنَاهُ خَضْرَاوَانِ.",
+         "reading": "ʿaynāhu khaḍrāwāni.",
+         "fr": "Il a les yeux verts."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الطَّبِيب",
+           "jp": "مَاذَا يُؤْلِمُكَ؟"
+          }
+         ],
+         "translation": "Où avez-vous mal ?",
+         "choices": [
+          "ظَهْرِي يُؤْلِمُنِي.",
+          "أَلْبَسُ قَمِيصًا.",
+          "وَجْهُهُ جَمِيل."
+         ],
+         "answer": "ظَهْرِي يُؤْلِمُنِي.",
+         "explanation": "يُؤْلِمُكَ (te fait mal) → يُؤْلِمُنِي (me fait mal)."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "نَسْمَعُ ＿.",
+         "choices": [
+          "بِالأُذُن",
+          "بِالعَيْن",
+          "بِالفَم"
+         ],
+         "answer": "بِالأُذُن",
+         "explanation": "On entend avec l’oreille.",
+         "translation": "Nous entendons avec l’oreille."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَكَلْتُ كَثِيرًا، وَالآنَ ＿ يُؤْلِمُنِي.",
+         "choices": [
+          "بَطْنِي",
+          "يَدِي",
+          "أُذُنِي"
+         ],
+         "answer": "بَطْنِي",
+         "explanation": "Trop mangé : c’est le ventre. Et بَطْن est masculin, d’où يُؤْلِمُنِي.",
+         "translation": "J’ai beaucoup mangé, et maintenant j’ai mal au ventre."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "رِجْلِي تُؤْلِمُنِي.",
+         "translation": "J’ai mal à la main.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "رِجْل = jambe, pied ; la main se dit يَد."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-medecin",
+       "title": "Chez le médecin",
+       "objective": "Dire qu’on est malade et comprendre une ordonnance.",
+       "minutes": 9,
+       "explanation": [
+        "« Je me sens » : أَشْعُرُ بِـ + nom : أَشْعُرُ بِأَلَم (je ressens une douleur), أَشْعُرُ بِالبَرْد (j’ai froid).",
+        "« Je ne suis pas » : لَسْتُ ; « il n’est pas » : لَيْسَ ; « elle n’est pas » : لَيْسَتْ. L’attribut finit en -an : لَسْتُ مَرِيضًا.",
+        "Combien de fois ? مَرَّة (une fois), مَرَّتَانِ (deux fois), ثَلَاثَ مَرَّات (trois fois) فِي اليَوْم (par jour)."
+       ],
+       "items": [
+        {
+         "slug": "ar-marid",
+         "kind": "vocabulary",
+         "front": "مَرِيض",
+         "reading": "marīḍ",
+         "romaji": null,
+         "meaning": "malade"
+        },
+        {
+         "slug": "ar-alam",
+         "kind": "vocabulary",
+         "front": "أَلَم",
+         "reading": "alam",
+         "romaji": null,
+         "meaning": "douleur"
+        },
+        {
+         "slug": "ar-dawa",
+         "kind": "vocabulary",
+         "front": "دَوَاء",
+         "reading": "dawāʾ",
+         "romaji": null,
+         "meaning": "médicament"
+        },
+        {
+         "slug": "ar-saydaliyya",
+         "kind": "vocabulary",
+         "front": "صَيْدَلِيَّة",
+         "reading": "ṣaydaliyya",
+         "romaji": null,
+         "meaning": "pharmacie"
+        },
+        {
+         "slug": "ar-humma",
+         "kind": "vocabulary",
+         "front": "حُمَّى",
+         "reading": "ḥummā",
+         "romaji": null,
+         "meaning": "fièvre"
+        },
+        {
+         "slug": "ar-sihha",
+         "kind": "vocabulary",
+         "front": "صِحَّة",
+         "reading": "ṣiḥḥa",
+         "romaji": null,
+         "meaning": "santé"
+        },
+        {
+         "slug": "ar-marra",
+         "kind": "vocabulary",
+         "front": "مَرَّة",
+         "reading": "marra",
+         "romaji": null,
+         "meaning": "une fois"
+        },
+        {
+         "slug": "ar-ashuru",
+         "kind": "vocabulary",
+         "front": "أَشْعُرُ",
+         "reading": "ashʿuru",
+         "romaji": null,
+         "meaning": "je ressens ; je me sens"
+        },
+        {
+         "slug": "gram-ar-laysa",
+         "kind": "grammar",
+         "front": "لَيْسَ",
+         "reading": "laysa",
+         "romaji": null,
+         "meaning": "il n’est pas (en arabe)"
+        },
+        {
+         "slug": "gram-ar-lastu",
+         "kind": "grammar",
+         "front": "لَسْتُ",
+         "reading": "lastu",
+         "romaji": null,
+         "meaning": "je ne suis pas (en arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أَنَا مَرِيض، وَعِنْدِي حُمَّى.",
+         "reading": "anā marīḍ, wa-ʿindī ḥummā.",
+         "fr": "Je suis malade et j’ai de la fièvre."
+        },
+        {
+         "jp": "الصَّيْدَلِيَّةُ لَيْسَتْ مَفْتُوحَة.",
+         "reading": "aṣ-ṣaydaliyyatu laysat maftūḥa.",
+         "fr": "La pharmacie n’est pas ouverte."
+        },
+        {
+         "jp": "خُذْ هٰذَا الدَّوَاءَ ثَلَاثَ مَرَّاتٍ فِي اليَوْم.",
+         "reading": "khudh hādhā d-dawāʾa thalātha marrātin fī l-yawm.",
+         "fr": "Prends ce médicament trois fois par jour."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا ＿ مَرِيضًا، أَنَا بِخَيْر.",
+         "choices": [
+          "لَسْتُ",
+          "لَيْسَ",
+          "لَمْ"
+         ],
+         "answer": "لَسْتُ",
+         "explanation": "« Je ne suis pas » : لَسْتُ. لَمْ ne s’emploie qu’avec un verbe.",
+         "translation": "Je ne suis pas malade, je vais bien."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَشْتَرِي الدَّوَاءَ مِنَ ＿.",
+         "choices": [
+          "الصَّيْدَلِيَّة",
+          "المَكْتَبَة",
+          "المَطْبَخ"
+         ],
+         "answer": "الصَّيْدَلِيَّة",
+         "explanation": "Le médicament s’achète à la pharmacie.",
+         "translation": "J’achète le médicament à la pharmacie."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الطَّبِيبَة",
+           "jp": "بِمَاذَا تَشْعُر؟"
+          }
+         ],
+         "translation": "Que ressentez-vous ?",
+         "choices": [
+          "أَشْعُرُ بِأَلَمٍ فِي بَطْنِي.",
+          "أَعْمَلُ فِي صَيْدَلِيَّة.",
+          "لَيْسَ عِنْدِي سَيَّارَة."
+         ],
+         "answer": "أَشْعُرُ بِأَلَمٍ فِي بَطْنِي.",
+         "explanation": "تَشْعُرُ بِـ → أَشْعُرُ بِـ + ce qu’on ressent."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "خُذِ الدَّوَاءَ مَرَّتَيْنِ فِي اليَوْم.",
+         "translation": "Il faut prendre le médicament deux fois par jour.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "مَرَّتَيْنِ est le duel de مَرَّة : deux fois."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w6-c2",
+     "title": "Le bon conseil",
+     "lessons": [
+      {
+       "slug": "ar2-conseils",
+       "title": "Il faut, on peut, ne fais pas",
+       "objective": "Donner un conseil avec أَنْ et interdire avec لَا.",
+       "minutes": 10,
+       "explanation": [
+        "أَنْ relie deux verbes, comme « que » ou « de ». Le second est au présent et finit en a : أُرِيدُ أَنْ أَنَامَ, je veux dormir.",
+        "يَجِبُ أَنْ = il faut que ; يُمْكِنُ أَنْ = il est possible de. Ces deux tournures ne changent jamais : seul le second verbe se conjugue.",
+        "Pour interdire : لَا + présent sans voyelle finale. لَا تَشْرَبْ! (ne bois pas !), à une femme لَا تَشْرَبِي!"
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-an",
+         "kind": "grammar",
+         "front": "أَنْ",
+         "reading": "an",
+         "romaji": null,
+         "meaning": "que, de (relie deux verbes arabes)"
+        },
+        {
+         "slug": "gram-ar-yajibu",
+         "kind": "grammar",
+         "front": "يَجِبُ أَنْ",
+         "reading": "yajibu an",
+         "romaji": null,
+         "meaning": "il faut (que)"
+        },
+        {
+         "slug": "gram-ar-yumkinu",
+         "kind": "grammar",
+         "front": "يُمْكِنُ أَنْ",
+         "reading": "yumkinu an",
+         "romaji": null,
+         "meaning": "il est possible de"
+        },
+        {
+         "slug": "gram-ar-la-imp",
+         "kind": "grammar",
+         "front": "لَا تَشْرَبْ!",
+         "reading": "lā tashrab!",
+         "romaji": null,
+         "meaning": "ne bois pas ! (لَا + verbe : interdiction)"
+        },
+        {
+         "slug": "ar-nasiha",
+         "kind": "vocabulary",
+         "front": "نَصِيحَة",
+         "reading": "naṣīḥa",
+         "romaji": null,
+         "meaning": "conseil(s)"
+        },
+        {
+         "slug": "ar-raha",
+         "kind": "vocabulary",
+         "front": "رَاحَة",
+         "reading": "rāḥa",
+         "romaji": null,
+         "meaning": "repos"
+        },
+        {
+         "slug": "ar-qalil",
+         "kind": "vocabulary",
+         "front": "قَلِيل",
+         "reading": "qalīl",
+         "romaji": null,
+         "meaning": "peu ; un peu"
+        },
+        {
+         "slug": "ar-kathir",
+         "kind": "vocabulary",
+         "front": "كَثِير",
+         "reading": "kathīr",
+         "romaji": null,
+         "meaning": "beaucoup ; nombreux"
+        },
+        {
+         "slug": "ar-taban",
+         "kind": "vocabulary",
+         "front": "تَعْبَان",
+         "reading": "taʿbān",
+         "romaji": null,
+         "meaning": "fatigué"
+        },
+        {
+         "slug": "ar-mashy",
+         "kind": "vocabulary",
+         "front": "مَشْي",
+         "reading": "mashy",
+         "romaji": null,
+         "meaning": "marche (à pied)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "يَجِبُ أَنْ تَشْرَبَ مَاءً كَثِيرًا.",
+         "reading": "yajibu an tashraba māʾan kathīran.",
+         "fr": "Il faut que tu boives beaucoup d’eau."
+        },
+        {
+         "jp": "لَا تَخْرُجْ، الجَوُّ بَارِد!",
+         "reading": "lā takhruj, al-jawwu bārid!",
+         "fr": "Ne sors pas, il fait froid !"
+        },
+        {
+         "jp": "المَشْيُ مُفِيدٌ لِلصِّحَّة.",
+         "reading": "al-mashyu mufīdun li-ṣ-ṣiḥḥa.",
+         "fr": "La marche est bonne pour la santé."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "يَجِبُ أَنْ ＿ إِلَى الطَّبِيب.",
+         "choices": [
+          "تَذْهَبَ",
+          "ذَهَبْتَ",
+          "اِذْهَبْ"
+         ],
+         "answer": "تَذْهَبَ",
+         "explanation": "Après أَنْ : le présent, avec un a final.",
+         "translation": "Il faut que tu ailles chez le médecin."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ تَأْكُلْ هٰذَا، هُوَ قَدِيم!",
+         "choices": [
+          "لَا",
+          "لَمْ",
+          "أَنْ"
+         ],
+         "answer": "لَا",
+         "explanation": "Une interdiction : لَا + présent sans voyelle finale.",
+         "translation": "Ne mange pas ça, c’est vieux !"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "هِنْد",
+           "jp": "أَنَا تَعْبَانَةٌ جِدًّا."
+          }
+         ],
+         "translation": "Je suis très fatiguée.",
+         "choices": [
+          "يَجِبُ أَنْ تَنَامِي قَلِيلًا.",
+          "يَجِبُ أَنْ تَخْرُجِي الآن.",
+          "لَا تَنَامِي!"
+         ],
+         "answer": "يَجِبُ أَنْ تَنَامِي قَلِيلًا.",
+         "explanation": "Le bon conseil : dormir un peu. À une femme, le verbe finit en ـِي."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "يُمْكِنُ أَنْ تَخْرُجَ غَدًا.",
+         "translation": "Tu pourras sortir demain.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "يُمْكِنُ أَنْ = il est possible que."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Je veux apprendre l’arabe. »",
+         "answer": [
+          "أُرِيدُ",
+          "أَنْ",
+          "أَتَعَلَّمَ",
+          "العَرَبِيَّة."
+         ],
+         "explanation": "أُرِيدُ + أَنْ + verbe à la même personne."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-w7",
+   "title": "Le festin de Maarouf",
+   "region": "Le Caire",
+   "description": "Inviter, accepter ou refuser, commander un repas et décrire un caractère.",
+   "boss": {
+    "name": "Le Vizir soupçonneux",
+    "glyph": "ز",
+    "intro": "Maarouf le savetier se dit riche marchand : sa caravane arrive demain, promis ! Le Vizir n’en croit pas un mot. Donne-lui de bonnes raisons, avec لِأَنَّ."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w7-c1",
+     "title": "La table est mise",
+     "lessons": [
+      {
+       "slug": "ar2-inviter",
+       "title": "Inviter et répondre",
+       "objective": "Proposer une sortie, accepter ou s’excuser.",
+       "minutes": 9,
+       "explanation": [
+        "Inviter : هَلْ تُرِيدُ أَنْ تَأْتِيَ إِلَى الحَفْلَة؟ (veux-tu venir à la fête ?).",
+        "Accepter : بِكُلِّ سُرُور! (« avec toute la joie »). Refuser poliment : أَنَا آسِف (un homme) ou آسِفَة (une femme), عِنْدِي مَوْعِد.",
+        "L’hospitalité arabe est légendaire : on refuse rarement un café, et l’hôte insiste volontiers."
+       ],
+       "items": [
+        {
+         "slug": "ar-hafla",
+         "kind": "vocabulary",
+         "front": "حَفْلَة",
+         "reading": "ḥafla",
+         "romaji": null,
+         "meaning": "fête entre amis, soirée"
+        },
+        {
+         "slug": "ar-dawa-invitation",
+         "kind": "vocabulary",
+         "front": "دَعْوَة",
+         "reading": "daʿwa",
+         "romaji": null,
+         "meaning": "invitation"
+        },
+        {
+         "slug": "ar-id",
+         "kind": "vocabulary",
+         "front": "عِيد",
+         "reading": "ʿīd",
+         "romaji": null,
+         "meaning": "fête (religieuse ou nationale)"
+        },
+        {
+         "slug": "ar-urs",
+         "kind": "vocabulary",
+         "front": "عُرْس",
+         "reading": "ʿurs",
+         "romaji": null,
+         "meaning": "mariage (la fête)"
+        },
+        {
+         "slug": "ar-bikull-surur",
+         "kind": "vocabulary",
+         "front": "بِكُلِّ سُرُور",
+         "reading": "bi-kulli surūr",
+         "romaji": null,
+         "meaning": "avec grand plaisir"
+        },
+        {
+         "slug": "ar-asif",
+         "kind": "vocabulary",
+         "front": "آسِف",
+         "reading": "āsif",
+         "romaji": null,
+         "meaning": "pardon, désolé"
+        },
+        {
+         "slug": "ar-mashghul",
+         "kind": "vocabulary",
+         "front": "مَشْغُول",
+         "reading": "mashghūl",
+         "romaji": null,
+         "meaning": "occupé"
+        },
+        {
+         "slug": "ar-mabruk",
+         "kind": "vocabulary",
+         "front": "مَبْرُوك",
+         "reading": "mabrūk",
+         "romaji": null,
+         "meaning": "félicitations !"
+        },
+        {
+         "slug": "ar-maan",
+         "kind": "vocabulary",
+         "front": "مَعًا",
+         "reading": "maʿan",
+         "romaji": null,
+         "meaning": "ensemble"
+        },
+        {
+         "slug": "ar-surur",
+         "kind": "vocabulary",
+         "front": "سُرُور",
+         "reading": "surūr",
+         "romaji": null,
+         "meaning": "joie"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "شُكْرًا عَلَى الدَّعْوَة!",
+         "reading": "shukran ʿalā d-daʿwa!",
+         "fr": "Merci pour l’invitation !"
+        },
+        {
+         "jp": "أَنَا آسِف، أَنَا مَشْغُولٌ غَدًا.",
+         "reading": "anā āsif, anā mashghūlun ghadan.",
+         "fr": "Je suis désolé, je suis occupé demain."
+        },
+        {
+         "jp": "سَنَذْهَبُ مَعًا إِلَى العُرْس.",
+         "reading": "sanadhhabu maʿan ilā l-ʿurs.",
+         "fr": "Nous irons ensemble au mariage."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "كَرِيم",
+           "jp": "هَلْ تُرِيدُ أَنْ تَشْرَبَ القَهْوَةَ مَعِي؟"
+          }
+         ],
+         "translation": "Veux-tu prendre un café avec moi ?",
+         "choices": [
+          "بِكُلِّ سُرُور!",
+          "مَبْرُوك!",
+          "خُذِ القِطَار!"
+         ],
+         "answer": "بِكُلِّ سُرُور!",
+         "explanation": "On accepte avec plaisir."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَلْمَى",
+           "jp": "سَتَكُونُ الحَفْلَةُ يَوْمَ الخَمِيس."
+          }
+         ],
+         "translation": "La fête aura lieu jeudi. (Tu n’es pas libre.)",
+         "choices": [
+          "آسِف، عِنْدِي مَوْعِدٌ يَوْمَ الخَمِيس.",
+          "بِكُلِّ سُرُور!",
+          "الخَمِيسُ بَعْدَ الأَرْبِعَاء."
+         ],
+         "answer": "آسِف، عِنْدِي مَوْعِدٌ يَوْمَ الخَمِيس.",
+         "explanation": "On s’excuse, puis on donne la raison."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "تَزَوَّجَ أَخُوكَ؟ ＿!",
+         "choices": [
+          "مَبْرُوك",
+          "آسِف",
+          "عَفْوًا"
+         ],
+         "answer": "مَبْرُوك",
+         "explanation": "تَزَوَّجَ = il s’est marié : on félicite.",
+         "translation": "Ton frère s’est marié ? Félicitations !"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أَنَا مَشْغُولَةٌ اليَوْم، لٰكِنْ يُمْكِنُ أَنْ نَخْرُجَ غَدًا.",
+         "translation": "Cette femme est libre aujourd’hui.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "مَشْغُولَة = occupée ; elle propose demain."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Nous mangerons ensemble demain. »",
+         "answer": [
+          "سَنَأْكُلُ",
+          "مَعًا",
+          "غَدًا."
+         ],
+         "explanation": "سَـ + نَأْكُلُ : nous mangerons."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-restaurant",
+       "title": "Au restaurant",
+       "objective": "Commander, apprécier et demander l’addition.",
+       "minutes": 9,
+       "explanation": [
+        "Au serveur : أُرِيدُ دَجَاجًا وَأَرُزًّا، مِنْ فَضْلِكَ. Pour l’addition : الحِسَاب، مِنْ فَضْلِكَ.",
+        "Avant de manger, on se souhaite صَحْتَيْن au Levant, ou بِالهَنَاءِ وَالشِّفَاء : « joie et santé ».",
+        "« Sans » se dit بِدُونِ : قَهْوَةٌ بِدُونِ سُكَّر, un café sans sucre. « Avec du lait » : مَعَ حَلِيب."
+       ],
+       "items": [
+        {
+         "slug": "ar-aruzz",
+         "kind": "vocabulary",
+         "front": "أَرُزّ",
+         "reading": "aruzz",
+         "romaji": null,
+         "meaning": "riz"
+        },
+        {
+         "slug": "ar-lahm",
+         "kind": "vocabulary",
+         "front": "لَحْم",
+         "reading": "laḥm",
+         "romaji": null,
+         "meaning": "viande"
+        },
+        {
+         "slug": "ar-dajaj",
+         "kind": "vocabulary",
+         "front": "دَجَاج",
+         "reading": "dajāj",
+         "romaji": null,
+         "meaning": "poulet"
+        },
+        {
+         "slug": "ar-khudar",
+         "kind": "vocabulary",
+         "front": "خُضَر",
+         "reading": "khuḍar",
+         "romaji": null,
+         "meaning": "légumes"
+        },
+        {
+         "slug": "ar-fakiha",
+         "kind": "vocabulary",
+         "front": "فَاكِهَة",
+         "reading": "fākiha",
+         "romaji": null,
+         "meaning": "fruit"
+        },
+        {
+         "slug": "ar-asal",
+         "kind": "vocabulary",
+         "front": "عَسَل",
+         "reading": "ʿasal",
+         "romaji": null,
+         "meaning": "miel"
+        },
+        {
+         "slug": "ar-sukkar",
+         "kind": "vocabulary",
+         "front": "سُكَّر",
+         "reading": "sukkar",
+         "romaji": null,
+         "meaning": "sucre"
+        },
+        {
+         "slug": "ar-ladhidh",
+         "kind": "vocabulary",
+         "front": "لَذِيذ",
+         "reading": "ladhīdh",
+         "romaji": null,
+         "meaning": "délicieux"
+        },
+        {
+         "slug": "ar-jawan",
+         "kind": "vocabulary",
+         "front": "جَوْعَان",
+         "reading": "jawʿān",
+         "romaji": null,
+         "meaning": "affamé ; qui a faim"
+        },
+        {
+         "slug": "ar-hisab",
+         "kind": "vocabulary",
+         "front": "حِسَاب",
+         "reading": "ḥisāb",
+         "romaji": null,
+         "meaning": "addition ; compte"
+        },
+        {
+         "slug": "gram-ar-bidun",
+         "kind": "grammar",
+         "front": "بِدُونِ",
+         "reading": "bi-dūni",
+         "romaji": null,
+         "meaning": "sans (en arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "هٰذَا الدَّجَاجُ لَذِيذٌ جِدًّا!",
+         "reading": "hādhā d-dajāju ladhīdhun jiddan!",
+         "fr": "Ce poulet est délicieux !"
+        },
+        {
+         "jp": "أُرِيدُ شَايًا بِدُونِ سُكَّر.",
+         "reading": "urīdu shāyan bi-dūni sukkar.",
+         "fr": "Je voudrais un thé sans sucre."
+        },
+        {
+         "jp": "الحِسَاب، مِنْ فَضْلِكَ.",
+         "reading": "al-ḥisāb, min faḍlika.",
+         "fr": "L’addition, s’il vous plaît."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "النَّادِل",
+           "jp": "مَاذَا تُرِيدُونَ أَنْ تَأْكُلُوا؟"
+          }
+         ],
+         "translation": "Que désirez-vous manger ?",
+         "choices": [
+          "نُرِيدُ سَمَكًا وَأَرُزًّا.",
+          "نُرِيدُ أَنْ نَنَام.",
+          "الأَكْلُ كَانَ لَذِيذًا."
+         ],
+         "answer": "نُرِيدُ سَمَكًا وَأَرُزًّا.",
+         "explanation": "تُرِيدُونَ (vous voulez) → نُرِيدُ (nous voulons)."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَا آكُلُ اللَّحْم. هَلْ عِنْدَكُمْ ＿؟",
+         "choices": [
+          "خُضَر",
+          "دَجَاج",
+          "حِسَاب"
+         ],
+         "answer": "خُضَر",
+         "explanation": "Sans viande : des légumes.",
+         "translation": "Je ne mange pas de viande. Avez-vous des légumes ?"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا ＿! أَيْنَ المَطْعَم؟",
+         "choices": [
+          "جَوْعَان",
+          "لَذِيذ",
+          "مَشْغُول"
+         ],
+         "answer": "جَوْعَان",
+         "explanation": "On cherche un restaurant quand on a faim.",
+         "translation": "J’ai faim ! Où est le restaurant ?"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أَشْرَبُ القَهْوَةَ بِدُونِ حَلِيب.",
+         "translation": "Je bois mon café avec du lait.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "بِدُونِ = sans."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w7-c2",
+     "title": "La caravane arrive",
+     "lessons": [
+      {
+       "slug": "ar2-caractere",
+       "title": "Les gens, et pourquoi",
+       "objective": "Décrire un caractère, une émotion, et donner une raison.",
+       "minutes": 10,
+       "explanation": [
+        "لِمَاذَا؟ = pourquoi ? On répond par لِأَنَّ (parce que), qui se colle aux pronoms : لِأَنَّنِي (parce que je), لِأَنَّهُ (parce qu’il), لِأَنَّهَا (parce qu’elle).",
+        "لِذٰلِكَ = c’est pourquoi : كَانَ جَوْعَان، لِذٰلِكَ أَكَلَ كَثِيرًا.",
+        "Le portrait en miroir est un jeu classique : كَرِيم وَبَخِيل (généreux et avare), شُجَاع وَجَبَان (courageux et peureux)."
+       ],
+       "items": [
+        {
+         "slug": "ar-limadha",
+         "kind": "vocabulary",
+         "front": "لِمَاذَا",
+         "reading": "limādhā",
+         "romaji": null,
+         "meaning": "pourquoi"
+        },
+        {
+         "slug": "gram-ar-lianna",
+         "kind": "grammar",
+         "front": "لِأَنَّ",
+         "reading": "li-anna",
+         "romaji": null,
+         "meaning": "parce que (en arabe)"
+        },
+        {
+         "slug": "ar-lidhalika",
+         "kind": "vocabulary",
+         "front": "لِذٰلِكَ",
+         "reading": "li-dhālika",
+         "romaji": null,
+         "meaning": "c’est pourquoi"
+        },
+        {
+         "slug": "ar-karim",
+         "kind": "vocabulary",
+         "front": "كَرِيم",
+         "reading": "karīm",
+         "romaji": null,
+         "meaning": "généreux"
+        },
+        {
+         "slug": "ar-bakhil",
+         "kind": "vocabulary",
+         "front": "بَخِيل",
+         "reading": "bakhīl",
+         "romaji": null,
+         "meaning": "avare"
+        },
+        {
+         "slug": "ar-dhaki",
+         "kind": "vocabulary",
+         "front": "ذَكِيّ",
+         "reading": "dhakiyy",
+         "romaji": null,
+         "meaning": "intelligent"
+        },
+        {
+         "slug": "ar-latif",
+         "kind": "vocabulary",
+         "front": "لَطِيف",
+         "reading": "laṭīf",
+         "romaji": null,
+         "meaning": "gentil"
+        },
+        {
+         "slug": "ar-shuja",
+         "kind": "vocabulary",
+         "front": "شُجَاع",
+         "reading": "shujāʿ",
+         "romaji": null,
+         "meaning": "courageux"
+        },
+        {
+         "slug": "ar-said",
+         "kind": "vocabulary",
+         "front": "سَعِيد",
+         "reading": "saʿīd",
+         "romaji": null,
+         "meaning": "heureux"
+        },
+        {
+         "slug": "ar-hazin",
+         "kind": "vocabulary",
+         "front": "حَزِين",
+         "reading": "ḥazīn",
+         "romaji": null,
+         "meaning": "triste"
+        },
+        {
+         "slug": "ar-khaif",
+         "kind": "vocabulary",
+         "front": "خَائِف",
+         "reading": "khāʾif",
+         "romaji": null,
+         "meaning": "effrayé ; qui a peur"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أَنَا سَعِيدٌ لِأَنَّ أَخِي وَصَل.",
+         "reading": "anā saʿīdun li-anna akhī waṣal.",
+         "fr": "Je suis heureux parce que mon frère est arrivé."
+        },
+        {
+         "jp": "لِمَاذَا أَنْتِ حَزِينَة؟",
+         "reading": "limādhā anti ḥazīna?",
+         "fr": "Pourquoi es-tu triste ? (à une femme)"
+        },
+        {
+         "jp": "جَارُنَا لَطِيفٌ وَكَرِيم.",
+         "reading": "jārunā laṭīfun wa-karīm.",
+         "fr": "Notre voisin est gentil et généreux."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَمْ أَخْرُجْ ＿ الجَوَّ بَارِد.",
+         "choices": [
+          "لِأَنَّ",
+          "لِمَاذَا",
+          "لِذٰلِكَ"
+         ],
+         "answer": "لِأَنَّ",
+         "explanation": "On donne la raison : « parce qu’il fait froid ».",
+         "translation": "Je ne suis pas sorti·e parce qu’il fait froid."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هُوَ ＿: يُعْطِي مَالَهُ لِلنَّاس.",
+         "choices": [
+          "كَرِيم",
+          "بَخِيل",
+          "خَائِف"
+         ],
+         "answer": "كَرِيم",
+         "explanation": "يُعْطِي مَالَهُ = il donne son argent : il est généreux.",
+         "translation": "Il est généreux : il donne son argent aux gens."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الوَزِير",
+           "jp": "لِمَاذَا أَنْتَ سَعِيد؟"
+          }
+         ],
+         "translation": "Pourquoi es-tu heureux ?",
+         "choices": [
+          "لِأَنَّ القَافِلَةَ وَصَلَتْ!",
+          "لِذٰلِكَ أَنَا سَعِيد.",
+          "لِأَنَّنِي حَزِين."
+         ],
+         "answer": "لِأَنَّ القَافِلَةَ وَصَلَتْ!",
+         "explanation": "لِمَاذَا → لِأَنَّ. القَافِلَة = la caravane."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "الوَزِيرُ بَخِيل، لٰكِنَّهُ ذَكِيّ.",
+         "translation": "Le vizir est avare et bête.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "لٰكِنَّهُ ذَكِيّ = mais il est intelligent."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Elle est triste parce qu’elle est malade. »",
+         "answer": [
+          "هِيَ",
+          "حَزِينَةٌ",
+          "لِأَنَّهَا",
+          "مَرِيضَة."
+         ],
+         "explanation": "لِأَنَّ + ـهَا = parce qu’elle."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-w8",
+   "title": "Les îles Waq-Waq",
+   "region": "Le Caire",
+   "description": "Relier deux phrases, lire des messages et de courts articles sans voyelles, et donner son avis.",
+   "boss": {
+    "name": "L’Arbre qui parle",
+    "glyph": "ش",
+    "intro": "Aux confins du monde pousse un arbre dont les fruits crient « Waq ! Waq ! » au lever du soleil. Il ne laisse passer que ceux qui savent lire sans voyelles et dire ce qu’ils pensent."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa2-w8-c1",
+     "title": "Le manteau de plumes",
+     "lessons": [
+      {
+       "slug": "ar2-relatifs",
+       "title": "Celui qui, celle qui",
+       "objective": "Préciser de qui ou de quoi l’on parle.",
+       "minutes": 10,
+       "explanation": [
+        "« Qui, que » : الَّذِي pour un masculin, الَّتِي pour un féminin. الرَّجُلُ الَّذِي يَعْمَلُ هُنَا (l’homme qui travaille ici), المَدِينَةُ الَّتِي أُحِبُّهَا (la ville que j’aime).",
+        "Quand le relatif est l’objet, l’arabe le rappelle par un pronom : الكِتَابُ الَّذِي قَرَأْتُهُ, « le livre que j’ai lu », mot à mot « que je l’ai lu ».",
+        "Après un nom sans article, on ne met rien : عِنْدِي صَدِيقٌ يَسْكُنُ فِي دِمَشْق, j’ai un ami qui habite à Damas."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-alladhi",
+         "kind": "grammar",
+         "front": "الَّذِي",
+         "reading": "alladhī",
+         "romaji": null,
+         "meaning": "qui, que (masculin, en arabe)"
+        },
+        {
+         "slug": "gram-ar-allati",
+         "kind": "grammar",
+         "front": "الَّتِي",
+         "reading": "allatī",
+         "romaji": null,
+         "meaning": "qui, que (féminin, en arabe)"
+        },
+        {
+         "slug": "ar-jazira",
+         "kind": "vocabulary",
+         "front": "جَزِيرَة",
+         "reading": "jazīra",
+         "romaji": null,
+         "meaning": "île"
+        },
+        {
+         "slug": "ar-shajara",
+         "kind": "vocabulary",
+         "front": "شَجَرَة",
+         "reading": "shajara",
+         "romaji": null,
+         "meaning": "arbre"
+        },
+        {
+         "slug": "ar-tair",
+         "kind": "vocabulary",
+         "front": "طَائِر",
+         "reading": "ṭāʾir",
+         "romaji": null,
+         "meaning": "oiseau"
+        },
+        {
+         "slug": "ar-rish",
+         "kind": "vocabulary",
+         "front": "رِيش",
+         "reading": "rīsh",
+         "romaji": null,
+         "meaning": "plumes"
+        },
+        {
+         "slug": "ar-jabal",
+         "kind": "vocabulary",
+         "front": "جَبَل",
+         "reading": "jabal",
+         "romaji": null,
+         "meaning": "montagne"
+        },
+        {
+         "slug": "ar-nahr",
+         "kind": "vocabulary",
+         "front": "نَهْر",
+         "reading": "nahr",
+         "romaji": null,
+         "meaning": "rivière, fleuve"
+        },
+        {
+         "slug": "ar-gharib",
+         "kind": "vocabulary",
+         "front": "غَرِيب",
+         "reading": "gharīb",
+         "romaji": null,
+         "meaning": "étrange ; étranger"
+        },
+        {
+         "slug": "ar-makan",
+         "kind": "vocabulary",
+         "front": "مَكَان",
+         "reading": "makān",
+         "romaji": null,
+         "meaning": "endroit, lieu"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "هٰذِهِ هِيَ الجَزِيرَةُ الَّتِي وَجَدَهَا حَسَن.",
+         "reading": "hādhihi hiya l-jazīratu llatī wajadahā ḥasan.",
+         "fr": "Voici l’île que Hasan a trouvée."
+        },
+        {
+         "jp": "الطَّائِرُ الَّذِي عَلَى الشَّجَرَةِ جَمِيل.",
+         "reading": "aṭ-ṭāʾiru lladhī ʿalā sh-shajarati jamīl.",
+         "fr": "L’oiseau qui est sur l’arbre est beau."
+        },
+        {
+         "jp": "عِنْدِي صَدِيقٌ يَتَكَلَّمُ أَرْبَعَ لُغَات.",
+         "reading": "ʿindī ṣadīqun yatakallamu arbaʿa lughāt.",
+         "fr": "J’ai un ami qui parle quatre langues."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَيْنَ المِفْتَاحُ ＿ كَانَ هُنَا؟",
+         "choices": [
+          "الَّذِي",
+          "الَّتِي",
+          "أَنْ"
+         ],
+         "answer": "الَّذِي",
+         "explanation": "مِفْتَاح est masculin : الَّذِي.",
+         "translation": "Où est la clé qui était ici ?"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "السَّيَّارَةُ ＿ اِشْتَرَيْتُهَا زَرْقَاء.",
+         "choices": [
+          "الَّتِي",
+          "الَّذِي",
+          "لِأَنَّ"
+         ],
+         "answer": "الَّتِي",
+         "explanation": "سَيَّارَة est féminin : الَّتِي, rappelé par ـهَا.",
+         "translation": "La voiture que j’ai achetée est bleue."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا هُوَ الفِيلْمُ الَّذِي ＿ أَمْسِ.",
+         "choices": [
+          "شَاهَدْتُهُ",
+          "شَاهَدْتُهَا",
+          "سَأُشَاهِدُهُ"
+         ],
+         "answer": "شَاهَدْتُهُ",
+         "explanation": "Le film, masculin : ـهُ. Et « hier » demande le passé.",
+         "translation": "C’est le film que j’ai vu hier."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "المَرْأَةُ الَّتِي تَعْمَلُ هُنَا مُهَنْدِسَة.",
+         "translation": "La femme qui travaille ici est ingénieure.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "المَرْأَة = la femme ; الَّتِي = qui (féminin)."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « L’homme qui habite ici est mon ami. »",
+         "answer": [
+          "الرَّجُلُ",
+          "الَّذِي",
+          "يَسْكُنُ",
+          "هُنَا",
+          "صَدِيقِي."
+         ],
+         "explanation": "الَّذِي ouvre la relative ; aucun « est » avant صَدِيقِي."
+        }
+       ]
+      },
+      {
+       "slug": "ar2-messages",
+       "title": "Messages, annonces et nouvelles",
+       "objective": "Lire sans voyelles des textes de tous les jours.",
+       "minutes": 10,
+       "explanation": [
+        "Dans un titre de journal, on reconnaît d’abord les racines : سافر, مسافر, سفر parlent tous de voyage ; عمل, عامل, معمل de travail.",
+        "Un courriel commence par عزيزي (cher) ou عزيزتي (chère) et se termine par مع تحياتي (avec mes salutations).",
+        "Sans voyelles, une petite lettre change tout : يكتب (il écrit), كتب (il a écrit, ou des livres), سيكتب (il écrira)."
+       ],
+       "items": [
+        {
+         "slug": "ar-khabar",
+         "kind": "vocabulary",
+         "front": "خَبَر",
+         "reading": "khabar",
+         "romaji": null,
+         "meaning": "nouvelle ; information"
+        },
+        {
+         "slug": "ar-jarida",
+         "kind": "vocabulary",
+         "front": "جَرِيدَة",
+         "reading": "jarīda",
+         "romaji": null,
+         "meaning": "journal"
+        },
+        {
+         "slug": "ar-ilan",
+         "kind": "vocabulary",
+         "front": "إِعْلَان",
+         "reading": "iʿlān",
+         "romaji": null,
+         "meaning": "publicité"
+        },
+        {
+         "slug": "ar-barid-poste",
+         "kind": "vocabulary",
+         "front": "بَرِيد",
+         "reading": "barīd",
+         "romaji": null,
+         "meaning": "courrier ; poste"
+        },
+        {
+         "slug": "ar-aziz",
+         "kind": "vocabulary",
+         "front": "عَزِيز",
+         "reading": "ʿazīz",
+         "romaji": null,
+         "meaning": "cher (affectueux)"
+        },
+        {
+         "slug": "ar-tahiyya",
+         "kind": "vocabulary",
+         "front": "تَحِيَّة",
+         "reading": "taḥiyya",
+         "romaji": null,
+         "meaning": "salutation"
+        },
+        {
+         "slug": "ar-wazifa",
+         "kind": "vocabulary",
+         "front": "وَظِيفَة",
+         "reading": "waẓīfa",
+         "romaji": null,
+         "meaning": "emploi ; poste"
+        },
+        {
+         "slug": "ar-malumat",
+         "kind": "vocabulary",
+         "front": "مَعْلُومَات",
+         "reading": "maʿlūmāt",
+         "romaji": null,
+         "meaning": "informations, renseignements"
+        },
+        {
+         "slug": "ar-majjanan",
+         "kind": "vocabulary",
+         "front": "مَجَّانًا",
+         "reading": "majjānan",
+         "romaji": null,
+         "meaning": "gratuitement"
+        },
+        {
+         "slug": "ar-raqm",
+         "kind": "vocabulary",
+         "front": "رَقْم",
+         "reading": "raqm",
+         "romaji": null,
+         "meaning": "numéro"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "قَرَأْتُ الخَبَرَ فِي الجَرِيدَة.",
+         "reading": "qaraʾtu l-khabara fī l-jarīda.",
+         "fr": "J’ai lu la nouvelle dans le journal."
+        },
+        {
+         "jp": "عَزِيزَتِي سَلْمَى، كَيْفَ حَالُكِ؟",
+         "reading": "ʿazīzatī salmā, kayfa ḥāluki?",
+         "fr": "Chère Salma, comment vas-tu ?"
+        },
+        {
+         "jp": "هٰذَا إِعْلَانٌ عَنْ وَظِيفَةٍ جَدِيدَة.",
+         "reading": "hādhā iʿlānun ʿan waẓīfatin jadīda.",
+         "fr": "C’est une annonce pour un nouvel emploi."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "الدخول إلى المتحف ＿ يوم الأحد.",
+         "choices": [
+          "مجانا",
+          "أمس",
+          "بريدا"
+         ],
+         "answer": "مجانا",
+         "explanation": "مجانا = gratuitement.",
+         "translation": "L’entrée au musée est gratuite le dimanche."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "شركة كبيرة تبحث عن مهندسين.",
+         "translation": "Une grande entreprise cherche des ingénieurs.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "تبحث عن = cherche ; مهندسين = des ingénieurs."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "عزيزي كريم، ＿ إلى القاهرة أمس.",
+         "choices": [
+          "وصلت",
+          "سأصل",
+          "أصل"
+         ],
+         "answer": "وصلت",
+         "explanation": "أمس = hier : وصلت, « je suis arrivé·e ».",
+         "translation": "Cher Karim, je suis arrivé·e au Caire hier."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "للمعلومات، اتصل بالرقم ٠١٢٣٤٥.",
+         "translation": "Pour les renseignements, il faut écrire une lettre.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "اتصل بالرقم = appelle le numéro."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "لم أقرأ ＿ اليوم، ما هي الأخبار؟",
+         "choices": [
+          "الجريدة",
+          "الشجرة",
+          "الجزيرة"
+         ],
+         "answer": "الجريدة",
+         "explanation": "الأخبار = les nouvelles : on les lit dans le journal. Attention à الجزيرة (l’île), très proche !",
+         "translation": "Je n’ai pas lu le journal aujourd’hui, quelles sont les nouvelles ?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa2-w8-c2",
+     "title": "Au bout du monde",
+     "lessons": [
+      {
+       "slug": "ar2-avis",
+       "title": "Donner son avis",
+       "objective": "Dire ce qu’on pense et l’expliquer en deux phrases.",
+       "minutes": 10,
+       "explanation": [
+        "فِي رَأْيِي = à mon avis. أَظُنُّ أَنَّ = je pense que ; après أَنَّ vient toujours un nom ou un pronom : أَظُنُّ أَنَّ العَرَبِيَّةَ جَمِيلَة, أَظُنُّ أَنَّهُ مَرِيض.",
+        "Ne confonds pas أَنْ (+ verbe : أُرِيدُ أَنْ أَذْهَبَ) et أَنَّ (+ nom : أَظُنُّ أَنَّ البَيْتَ كَبِير).",
+        "عِنْدَمَا = quand, dans un récit : عِنْدَمَا كُنْتُ صَغِيرًا, quand j’étais petit."
+       ],
+       "items": [
+        {
+         "slug": "ar-ray",
+         "kind": "vocabulary",
+         "front": "رَأْي",
+         "reading": "raʾy",
+         "romaji": null,
+         "meaning": "opinion, avis"
+        },
+        {
+         "slug": "gram-ar-azunnu",
+         "kind": "grammar",
+         "front": "أَظُنُّ أَنَّ",
+         "reading": "aẓunnu anna",
+         "romaji": null,
+         "meaning": "je pense que"
+        },
+        {
+         "slug": "gram-ar-indama",
+         "kind": "grammar",
+         "front": "عِنْدَمَا",
+         "reading": "ʿindamā",
+         "romaji": null,
+         "meaning": "quand (dans un récit arabe)"
+        },
+        {
+         "slug": "ar-muhimm",
+         "kind": "vocabulary",
+         "front": "مُهِمّ",
+         "reading": "muhimm",
+         "romaji": null,
+         "meaning": "important"
+        },
+        {
+         "slug": "ar-sahl",
+         "kind": "vocabulary",
+         "front": "سَهْل",
+         "reading": "sahl",
+         "romaji": null,
+         "meaning": "facile"
+        },
+        {
+         "slug": "ar-sab-difficile",
+         "kind": "vocabulary",
+         "front": "صَعْب",
+         "reading": "ṣaʿb",
+         "romaji": null,
+         "meaning": "difficile"
+        },
+        {
+         "slug": "ar-mufid",
+         "kind": "vocabulary",
+         "front": "مُفِيد",
+         "reading": "mufīd",
+         "romaji": null,
+         "meaning": "utile"
+        },
+        {
+         "slug": "ar-mumti",
+         "kind": "vocabulary",
+         "front": "مُمْتِع",
+         "reading": "mumtiʿ",
+         "romaji": null,
+         "meaning": "agréable ; passionnant"
+        },
+        {
+         "slug": "ar-hayat",
+         "kind": "vocabulary",
+         "front": "حَيَاة",
+         "reading": "ḥayāh",
+         "romaji": null,
+         "meaning": "vie"
+        },
+        {
+         "slug": "ar-alam-monde",
+         "kind": "vocabulary",
+         "front": "عَالَم",
+         "reading": "ʿālam",
+         "romaji": null,
+         "meaning": "monde"
+        },
+        {
+         "slug": "ar-taallum",
+         "kind": "vocabulary",
+         "front": "تَعَلُّم",
+         "reading": "taʿallum",
+         "romaji": null,
+         "meaning": "apprentissage"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "فِي رَأْيِي، السَّفَرُ مُفِيدٌ وَمُمْتِع.",
+         "reading": "fī raʾyī, as-safaru mufīdun wa-mumtiʿ.",
+         "fr": "À mon avis, voyager est utile et agréable."
+        },
+        {
+         "jp": "أَظُنُّ أَنَّ هٰذَا الكِتَابَ صَعْب.",
+         "reading": "aẓunnu anna hādhā l-kitāba ṣaʿb.",
+         "fr": "Je pense que ce livre est difficile."
+        },
+        {
+         "jp": "عِنْدَمَا كُنْتُ صَغِيرَة، كُنْتُ أُحِبُّ القِصَص.",
+         "reading": "ʿindamā kuntu ṣaghīra, kuntu uḥibbu l-qiṣaṣ.",
+         "fr": "Quand j’étais petite, j’aimais les histoires."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَظُنُّ ＿ الفِيلْمَ جَمِيل.",
+         "choices": [
+          "أَنَّ",
+          "أَنْ",
+          "هَلْ"
+         ],
+         "answer": "أَنَّ",
+         "explanation": "Devant un nom : أَنَّ, avec la shadda.",
+         "translation": "Je pense que le film est beau."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ وَصَلْتُ إِلَى البَيْت، كَانَ أَخِي نَائِمًا.",
+         "choices": [
+          "عِنْدَمَا",
+          "لِمَاذَا",
+          "لِأَنَّ"
+         ],
+         "answer": "عِنْدَمَا",
+         "explanation": "عِنْدَمَا + verbe au passé = quand…",
+         "translation": "Quand je suis arrivé·e à la maison, mon frère dormait."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "نُور",
+           "jp": "مَا رَأْيُكَ فِي العَرَبِيَّة؟"
+          }
+         ],
+         "translation": "Que penses-tu de l’arabe ?",
+         "choices": [
+          "أَظُنُّ أَنَّهَا لُغَةٌ جَمِيلَة.",
+          "أَظُنُّ أَنَّهُ بَعِيد.",
+          "رَأْسِي يُؤْلِمُنِي."
+         ],
+         "answer": "أَظُنُّ أَنَّهَا لُغَةٌ جَمِيلَة.",
+         "explanation": "مَا رَأْيُكَ فِي… = que penses-tu de… ? Attention à رَأْس (tête), tout proche de رَأْي."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "في رأيي، الدرس صعب، لكنه مفيد.",
+         "translation": "Pour cette personne, la leçon est facile et inutile.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "صعب = difficile ; مفيد = utile."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Je pense que le travail est important. »",
+         "answer": [
+          "أَظُنُّ",
+          "أَنَّ",
+          "العَمَلَ",
+          "مُهِمّ."
+         ],
+         "explanation": "Après أَنَّ, le nom finit en a : العَمَلَ."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa2-final",
+   "title": "Le banquet du Calife",
+   "region": "Le Caire",
+   "description": "Examen blanc d’après le format du CIMA, au niveau A2 : écoute et lecture à trois choix, documents entendus une seule fois et textes sans voyelles brèves, puis une épreuve d’écriture. Réussite à partir de 60 %.",
+   "exam": "cimaa2-official",
+   "chapters": []
+  }
+ ]
+}

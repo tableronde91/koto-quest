@@ -154,14 +154,14 @@ export function StatsPage() {
   const { data: s, isLoading, error, refetch } = useStats();
   const { data: d } = useDashboard();
   const { data: ach } = useAchievements();
-  // Gardiens de la langue étudiée : N5 et N4 en japonais, TOPIK 1 à 6 en coréen, HSK 1 à 6 en chinois, DELE A1 à C2 en espagnol, Goethe A1 à B1 en allemand.
+  // Gardiens de la langue étudiée : N5 et N4 en japonais, TOPIK 1 à 6 en coréen, HSK 1 à 6 en chinois, DELE A1 à C2 en espagnol, Goethe A1 à C2 en allemand, CIMA A1 et A2 en arabe.
   const words = useStudyLang();
   const ko = words.ko;
   const zh = words.zh;
   const { data: n5 } = usePath(words.pick('N5', 'TOPIK1', 'A1', 'HSK1', 'DELEA1', 'GOETHEA1', 'CIMAA1'));
-  const { data: n4Raw } = usePath(ko ? 'TOPIK2' : zh ? 'HSK2' : words.es ? 'DELEA2' : words.de ? 'GOETHEA2' : 'N4');
-  // Anglais et arabe (A1 seul pour l'instant) : un seul parcours affiché.
-  const n4 = words.en || words.ar ? undefined : n4Raw;
+  const { data: n4Raw } = usePath(ko ? 'TOPIK2' : zh ? 'HSK2' : words.es ? 'DELEA2' : words.de ? 'GOETHEA2' : words.ar ? 'CIMAA2' : 'N4');
+  // Anglais : un seul parcours affiché.
+  const n4 = words.en ? undefined : n4Raw;
   const { data: topik3 } = usePath(zh ? 'HSK3' : words.es ? 'DELEB1' : words.de ? 'GOETHEB1' : 'TOPIK3');
   const { data: topik4 } = usePath(zh ? 'HSK4' : words.es ? 'DELEB2' : words.de ? 'GOETHEB2' : 'TOPIK4');
   const third = ko || zh || words.es || words.de ? topik3 : undefined;

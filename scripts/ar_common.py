@@ -30,7 +30,7 @@ def _units(word):
     return out
 
 # Petits mots collés au suivant, séparés par un trait d'union (وَمَال → wa-māl), sauf quand la lettre appartient au mot (وَلَد).
-GLUED = {'وَ': ('ولد', 'وجد', 'واحد', 'واد', 'وقت', 'وسخ', 'وحيد', 'وضع'), 'لِ': ('لص', 'لماذا', 'لسان'), 'بِ': ('بنت', 'بنا', 'بلا', 'بكم')}
+GLUED = {'وَ': ('ولد', 'وجد', 'واحد', 'واد', 'واسع', 'وقت', 'وسخ', 'وحيد', 'وضع', 'وصل', 'وقف', 'وزير', 'وجه', 'وطن', 'ورد', 'وظيف', 'ورق'), 'لِ': ('لص', 'لماذا', 'لسان', 'لحم', 'لذيذ'), 'بِ': ('بنت', 'بنا', 'بلا', 'بكم', 'بطاق', 'بداي', 'بركة')}
 
 def _word(word, after_vowel):
     if word[:2] in GLUED and len(bare(word)) > 2 and not bare(word).startswith(GLUED[word[:2]]):
@@ -66,6 +66,7 @@ def _word(word, after_vowel):
         if ch == 'ا':
             if i == start:
                 if v: s += MARKS[v]
+                elif u[i + 1][0] == 'ل' and u[i + 1][1]: s += '' if after_vowel or s else 'a'  # الَّذِي
                 elif not (after_vowel or s): _fail(word, 'alif initial sans voyelle')
             elif prev == FATHATAN: pass
             elif prev == FATHA: s = s[:-1] + 'ā'
@@ -78,7 +79,7 @@ def _word(word, after_vowel):
             elif prev == FATHA: s = s[:-1] + 'ā'
             else: _fail(word, 'ى')
         elif ch == 'ة':
-            if v is None or v == SUKUN: pass  # à la pause : le a de la lettre précédente suffit
+            if v is None or v == SUKUN: s += 'h' if s.endswith('ā') else ''  # à la pause : le a de la lettre précédente suffit ; حَيَاة → ḥayāh
             else: s += 't' + MARKS[v]
         elif ch == 'و' and v is None and not dbl and prev == DAMMA: s = s[:-1] + 'ū'
         elif ch == 'ي' and v is None and not dbl and prev == KASRA: s = s[:-1] + 'ī'
@@ -94,16 +95,19 @@ def _word(word, after_vowel):
 def _fail(word, why): raise SystemExit(f'Vocalisation : {word} — {why}')
 
 def translit(text):
-    out, after = [], False
+    out, after, tanwin = [], False, False
     for tok in re.split(r'(\s+)', text):
         if not tok.strip(): out.append(tok); continue
         m = re.match(r'^([«(]*)(.*?)([»).،؟!:؛…]*)$', tok)
         a, w, z = m.groups()
         if '＿' in w or not re.search('[\u0621-\u064a]', w): r = w.translate(DIGITS); after = False
         else:
+            if tanwin and re.match('ا[^\u064b-\u0652]', w):  # voyelle de liaison : حَارٌّ اليَوْم → ḥārruni l-yawm
+                out[-2] += 'i'; after = True
             r = _word(w, after)
             after = r[-1] in 'aiuāīū'
             if z: after = False
+            tanwin = not z and w.rstrip(SHADDA)[-1] in FATHATAN + DAMMATAN + KASRATAN or not z and w.endswith(FATHATAN + 'ا')
         out.append(''.join(PUNCT.get(c, c) for c in a) + r + ''.join(PUNCT.get(c, c) for c in z))
     return ''.join(out)
 
@@ -142,7 +146,13 @@ def YN(sentence, claim, answer, expl):
     if '\u064e' in sentence: translit(sentence)
     return TF(sentence, claim, answer, expl)
 
-def begin(code): _load_taken(f'content/{code.lower()}/{code.lower()}.json')
+def begin(code):
+    path = f'content/{code.lower()}/{code.lower()}.json'
+    _load_taken(path)
+    # Les sens des niveaux arabes précédents gardent aussi leur libellé.
+    for p in CIMA_PATHS[:CIMA_PATHS.index(path)]:
+        for it in items_of(json.load(open(os.path.join(ROOT, p), encoding='utf-8'))):
+            de_common._TAKEN.setdefault(DICO.get(it['meaning'], it['meaning']), it['meaning'])
 
 def FINAL(code, region, title):
     cefr = code[4:]
@@ -165,6 +175,6 @@ def write_level(code, title, region, region_en, order_, worlds):
     t((region, region_en))
     path = f'content/{code.lower()}/{code.lower()}.json'
     os.makedirs(os.path.join(ROOT, f'content/{code.lower()}'), exist_ok=True)
-    earlier = [p for p in CIMA_PATHS if p != path and os.path.exists(os.path.join(ROOT, p))]
+    earlier = CIMA_PATHS[:CIMA_PATHS.index(path)]
     for a in ADOPTED: print(' ·', a)
     check_and_write(level, path, OTHER_LEVELS + GOETHE_PATHS + earlier, earlier)

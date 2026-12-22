@@ -131,7 +131,7 @@ export function ExamPage() {
         <ul className="grid w-full max-w-xl gap-2 text-left text-sm sm:grid-cols-3">
           <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Tout en arabe")}</strong>{T("Trois choix par question, et des textes sans voyelles brèves, comme le jour J.")}</li>
           <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Une seule écoute")}</strong>{T("Au CIMA, chaque document ne s’entend qu’une fois : lis la question avant.")}</li>
-          <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Pas de réussite ni d’échec")}</strong>{T("Le vrai CIMA est une épreuve unique qui te donne un niveau. Ici, l’examen est réduit au A1 et le seuil de 60 % est celui de Koto Quest. L’oral n’est pas évalué.")}</li>
+          <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Pas de réussite ni d’échec")}</strong>{T("Le vrai CIMA est une épreuve unique qui te donne un niveau. Ici, l’examen est réduit au niveau {0} et le seuil de 60 % est celui de Koto Quest. L’oral n’est pas évalué.", [def.level.slice(4)])}</li>
         </ul>
       )}
       {cima && (

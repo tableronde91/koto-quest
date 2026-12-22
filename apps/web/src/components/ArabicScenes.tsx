@@ -4,6 +4,8 @@ import type { ReactNode } from 'react';
  * Mode histoire arabe (l'apprenti·e de Shéhérazade) : le décor de chaque île raconte son conte des Mille et Une Nuits.
  * CIMA A1 : maison du marchand au Perroquet, terrasse du Cheval d'ébène, échoppe à la lampe, caverne des quarante voleurs,
  * œuf du Rukh, souk aux épices, échoppe du Barbier, ville d'airain et palais de Shahrayar.
+ * CIMA A2 : filet et flacon de l'Ifrit, fontaine au trésor, cité sous la mer, teinturerie d'Alexandrie, chambre du Calife
+ * d'un jour, jardin de la pomme, festin et caravane de Maarouf, Arbre des îles Waq-Waq, banquet du Calife.
  * Dessins originaux, centrés sur (0, 0).
  */
 const CLAY = '#E3BE8A';
@@ -221,6 +223,146 @@ function Lanterns({ calm = false, ...p }: P & { calm?: boolean }) {
   );
 }
 
+/** Filet du pêcheur qui sèche ; le flacon de cuivre fume tant que l'Ifrit est dehors. */
+function NetAndFlask({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-26 0 V-18 M-4 0 V-18" stroke={WOOD} strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M-26 -17 Q-15 -11 -4 -17 L-6 -3 Q-15 1 -24 -3Z" fill={LIME} opacity="0.35" />
+      <path d="M-26 -17 Q-15 -11 -4 -17 M-25 -12 Q-15 -6 -5 -12 M-24 -7 Q-15 -1 -6 -7 M-20 -14 L-19 -1 M-15 -13.6 V-0.4 M-10 -14 L-11 -1" fill="none" stroke={LIME} strokeWidth="0.9" />
+      {!calm && <path d="M13 -17 Q5 -24 13 -29 Q22 -34 13 -41" fill="none" stroke="#5E5078" strokeWidth="5" strokeLinecap="round" opacity="0.85" />}
+      <path d="M11 -15 H15 V-10 Q21 -8 21 -3 Q21 2 13 2 Q5 2 5 -3 Q5 -8 11 -10Z" fill={BRASS} />
+      <path d="M7 -4 H19" stroke={GOLD} strokeWidth="1.2" />
+      {calm && <rect x="10" y="-18" width="6" height="3.4" rx="1" fill={RED} />}
+    </g>
+  );
+}
+
+/** Fontaine du jardin ; le trésor apparaît à son pied quand le rêve est compris. */
+function Fountain({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M0 -14 Q-7 -22 -10 -11 M0 -14 Q7 -22 10 -11 M0 -14 V-21" fill="none" stroke="#9AD6EC" strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M-7 -13 H7 L4 -9 H-4Z" fill={LIME} />
+      <rect x="-1.6" y="-10" width="3.2" height="6" fill={LIME} />
+      <path d="M-15 -5 H15 L13 2 H-13Z" fill={TILE} />
+      <ellipse cx="0" cy="-5" rx="15" ry="2.6" fill="#9AD6EC" />
+      {calm && <><path d="M12 4 V-1 Q12 -5 18 -5 Q24 -5 24 -1 V4Z" fill={WOOD} /><path d="M12 0 H24" stroke={GOLD} strokeWidth="1.4" /><circle cx="15" cy="-5" r="1.7" fill={GOLD} /><circle cx="19" cy="-6" r="1.9" fill="#FFE9A8" /></>}
+    </g>
+  );
+}
+
+/** Minaret du Caire, trois étages et croissant. */
+function Minaret({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-4.5" y="-18" width="9" height="18" fill={CLAY} />
+      <rect x="-6" y="-20" width="12" height="2.4" fill={CLAY_DARK} />
+      <rect x="-3.2" y="-31" width="6.4" height="11" fill={LIME} />
+      <rect x="-4.6" y="-32.4" width="9.2" height="2" fill={CLAY_DARK} />
+      <path d="M-2.6 -32 Q-4 -38 0 -42 Q4 -38 2.6 -32Z" fill={TILE} />
+      <circle cx="0" cy="-44" r="1.5" fill={GOLD} />
+      <path d="M-1.6 0 V-6 Q0 -10 1.6 -6 V0Z M-1 -24 V-27 Q0 -29.4 1 -27 V-24Z" fill={NIGHT} />
+    </g>
+  );
+}
+
+/** Cité du peuple de la mer : coupoles de nacre, algues et bulles. */
+function SeaCity({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <ellipse cx="0" cy="-6" rx="30" ry="21" fill="#7FC6DA" opacity="0.4" />
+      <path d="M-14 4 V-7 Q-14 -16 -6 -16 Q2 -16 2 -7 V4Z M4 4 V-3 Q4 -10 11 -10 Q18 -10 18 -3 V4Z" fill="#F3DDE8" />
+      <path d="M-6 -16 L-14 -8 M-6 -16 V-7 M-6 -16 L2 -8 M11 -10 L5 -3 M11 -10 L17 -3" stroke="#D89AB4" strokeWidth="1" />
+      <path d="M-8.6 4 V-1 Q-6 -5 -3.4 -1 V4Z M9 4 V1 Q11 -2 13 1 V4Z" fill={calm ? '#FFE9A8' : NIGHT} />
+      <path d="M-22 5 Q-26 -2 -21 -7 Q-18 -12 -22 -17 M23 5 Q27 -1 22 -6 Q20 -10 24 -14" fill="none" stroke={PALM} strokeWidth="2.4" strokeLinecap="round" />
+      {[[-1, -22, 1.6], [6, -18, 1.2], [16, -20, 2]].map(([x, y, r]) => <circle key={x} cx={x} cy={y} r={r} fill="none" stroke="#FFFFFF" strokeWidth="0.8" />)}
+      {calm && [-2, 1.5, 5].map((x) => <circle key={x} cx={x} cy="5" r="1.7" fill="#FFFFFF" />)}
+    </g>
+  );
+}
+
+/** Teinturerie : trois cuves et la corde où sèchent les étoffes rendues. */
+function DyeWorks({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-24 0 V-26 M24 0 V-26" stroke={WOOD} strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M-24 -25 Q0 -20 24 -25" fill="none" stroke={WOOD} strokeWidth="0.9" />
+      {([[-19, TILE], [-6, RED], [7, PALM]] as const).map(([x, c]) => <path key={x} d={`M${x} -23 h11 v13 q-3 2 -5.5 0 q-3 -2 -5.5 0Z`} fill={calm ? c : LIME} />)}
+      {([[-15, TILE], [0, RED], [15, PALM]] as const).map(([x, c]) => <g key={x}><path d={`M${x - 6} -4 H${x + 6} L${x + 5} 3 H${x - 5}Z`} fill={CLAY_DARK} /><ellipse cx={x} cy="-4" rx="6" ry="2" fill={c} /></g>)}
+    </g>
+  );
+}
+
+/** Lit à baldaquin du Calife d'un jour. */
+function RoyalBed({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-17 0 V-22 M17 0 V-22" stroke={GOLD} strokeWidth="1.8" />
+      <path d="M-20 -21 Q0 -34 20 -21 Q15 -17 10 -21 Q5 -17 0 -21 Q-5 -17 -10 -21 Q-15 -17 -20 -21Z" fill="#8F3A6A" />
+      <path d="M-17 -20 Q-10 -12 -16 -4Z M17 -20 Q10 -12 16 -4Z" fill="#C97AA0" />
+      <rect x="-17" y="-7" width="34" height="7" rx="1.5" fill={GOLD} />
+      <path d="M-8 -7 Q2 -13 16 -7Z" fill={TILE} />
+      <ellipse cx="-11" cy="-8" rx="4.6" ry="2.6" fill={LIME} />
+      {!calm && <><circle cx="-9" cy="-10" r="2.8" fill="#D8A878" /><text x="-3" y="-13" fontSize="6" fontWeight="800" fill={LIME}>z</text></>}
+      {calm && <path d="M-5 -14 l1.6 -4 l2.6 2.6 l2.6 -3.6 l2.6 3.6 l2.6 -2.6 l1.6 4Z" fill={GOLD} />}
+    </g>
+  );
+}
+
+/** Pommier de Samarcande, chargé de fruits une fois la princesse guérie. */
+function AppleTree({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-2 1 Q-1 -8 -3 -13 H4 Q2 -8 3 1Z" fill={WOOD} />
+      <path d="M-15 -13 Q-20 -23 -10 -26 Q-6 -35 3 -31 Q14 -34 15 -24 Q21 -16 12 -12 Q0 -8 -15 -13Z" fill={PALM} />
+      {(calm ? [[-9, -18], [-2, -25], [6, -17], [11, -23], [1, -14]] : [[1, -21]]).map(([x, y]) => <circle key={x} cx={x} cy={y} r="2.4" fill={RED} />)}
+    </g>
+  );
+}
+
+/** Chameau de caravane avec son ballot. */
+function Camel({ load = RED, ...p }: P & { load?: string }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-9 0 V-9 M-6 0 V-9 M5 0 V-9 M8 0 V-9" stroke={CLAY_DARK} strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M-11 -8 Q-11 -14 -5 -14 Q-1 -21 4 -14 Q9 -13 11 -10 Q14 -12 14 -18 Q14 -21 18 -21 Q22 -20 21 -18 L17 -17 Q17 -8 9 -7 H-9Z" fill="#D8A860" />
+      <path d="M-5 -14 Q0 -20 5 -14 L6 -9 H-6Z" fill={load} />
+      <path d="M-5.6 -11 H5.6" stroke={GOLD} strokeWidth="1.2" />
+    </g>
+  );
+}
+
+/** Table basse du festin : plateau de cuivre, riz, gâteaux et théière. */
+function FeastTable({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-10 1 L-8 -5 M10 1 L8 -5" stroke={WOOD} strokeWidth="2" />
+      <ellipse cx="0" cy="-6" rx="15" ry="3.6" fill={BRASS} />
+      <path d="M-11 -7 Q-7 -14 -3 -7Z" fill={LIME} />
+      <path d="M-1 -7 h5 l-2.5 -4Z M4 -7 h5 l-2.5 -4Z" fill={GOLD} />
+      <path d="M8 -8 Q8 -13 11 -13 Q14 -13 14 -8Z M14 -11 l3 -2" fill={TILE} stroke={TILE} strokeWidth="1" />
+    </g>
+  );
+}
+
+/** Arbre des îles Waq-Waq : ses fruits ont un visage, les yeux clos quand il est apaisé. */
+function WaqTree({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-4 2 Q-2 -9 -11 -17 M4 2 Q2 -9 12 -17 M0 2 V-18" stroke={WOOD} strokeWidth="4" fill="none" strokeLinecap="round" />
+      <path d="M-22 -16 Q-28 -27 -16 -30 Q-10 -41 1 -36 Q14 -41 18 -29 Q28 -26 22 -16 Q10 -11 0 -16 Q-10 -11 -22 -16Z" fill={PALM_DARK} />
+      {[[-15, -13, GOLD], [-5, -10, RED], [6, -11, GOLD], [16, -13, RED]].map(([x, y, c]) => (
+        <g key={x} transform={`translate(${x} ${y})`}>
+          <path d="M0 -8 V-3" stroke={PALM} strokeWidth="1" />
+          <circle r="3.8" fill={c as string} />
+          {calm ? <path d="M-2.2 -0.6 q0.9 0.8 1.6 0 M0.6 -0.6 q0.9 0.8 1.6 0" stroke={NIGHT} strokeWidth="0.6" fill="none" /> : <><circle cx="-1.4" cy="-0.8" r="0.7" fill={NIGHT} /><circle cx="1.4" cy="-0.8" r="0.7" fill={NIGHT} /><ellipse cy="1.5" rx="1" ry="0.9" fill={NIGHT} /></>}
+        </g>
+      ))}
+    </g>
+  );
+}
+
 export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Bagdad : la maison du marchand et la cage du Perroquet
   'cimaa1-w1': (calm) => (<><ClayHouse x={-14} y={12} s={1.1} /><Cage x={11} y={14} calm={calm} /><DatePalm x={28} y={12} s={0.8} /></>),
@@ -240,4 +382,22 @@ export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'cimaa1-w8': (calm) => (<><Dunes x={-26} y={10} /><BrassCity x={0} y={12} calm={calm} /><Dunes x={28} y={13} s={0.8} /></>),
   // Le palais de Shahrayar et les lanternes de Shéhérazade
   'cimaa1-final': (calm) => (<><Palace x={0} y={12} /><Lanterns x={0} y={15} calm={calm} /></>),
+  // ── CIMA A2 ── Le rivage du pêcheur et le flacon de l'Ifrit
+  'cimaa2-w1': (calm) => (<><NetAndFlask x={-4} y={13} calm={calm} /><Dhow x={29} y={14} s={0.7} /></>),
+  // Le Caire, sa fontaine et ses minarets
+  'cimaa2-w2': (calm) => (<><Minaret x={-24} y={11} s={0.95} /><Fountain x={0} y={13} calm={calm} /><DatePalm x={32} y={10} s={0.7} /></>),
+  // Le royaume sous la mer
+  'cimaa2-w3': (calm) => (<SeaCity x={0} y={11} calm={calm} />),
+  // La teinturerie d'Alexandrie
+  'cimaa2-w4': (calm) => (<><DyeWorks x={-4} y={12} calm={calm} /><DatePalm x={33} y={10} s={0.65} /></>),
+  // La chambre du Calife d'un jour
+  'cimaa2-w5': (calm) => (<><Palace x={-20} y={8} s={0.6} /><RoyalBed x={11} y={14} calm={calm} /></>),
+  // Le jardin de la pomme qui guérit, survolé par le tapis
+  'cimaa2-w6': (calm) => (<><AppleTree x={-8} y={13} calm={calm} /><Carpet x={22} y={-12} s={0.9} /></>),
+  // Le festin de Maarouf ; la caravane arrive quand le Vizir est convaincu
+  'cimaa2-w7': (calm) => (<><FeastTable x={-19} y={14} />{calm ? <><Camel x={8} y={12} s={0.85} /><Camel x={31} y={13} s={0.75} load={TILE} /></> : <><Dunes x={12} y={12} /><DatePalm x={32} y={11} s={0.65} /></>}</>),
+  // L'Arbre des îles Waq-Waq
+  'cimaa2-w8': (calm) => (<WaqTree x={0} y={12} calm={calm} />),
+  // Le banquet du Calife
+  'cimaa2-final': (calm) => (<><Minaret x={-31} y={11} s={0.8} /><Palace x={2} y={11} s={0.9} /><FeastTable x={2} y={16} s={0.8} /><Lanterns x={2} y={-2} calm={calm} /></>),
 };

@@ -594,6 +594,8 @@ const CIMA_MOCK = (level: string): ExamDef => ({
 });
 export const EXAM_CIMAA1 = CIMA_OFFICIAL('CIMAA1', 60, 20, 20, 5);
 export const EXAM_CIMAA1_MOCK = CIMA_MOCK('CIMAA1');
+export const EXAM_CIMAA2 = CIMA_OFFICIAL('CIMAA2', 75, 22, 22, 6);
+export const EXAM_CIMAA2_MOCK = CIMA_MOCK('CIMAA2');
 export const EXAM_GOETHEA1 = GOETHE_OFFICIAL('GOETHEA1', 65, 15, 15, 5);
 export const EXAM_GOETHEA1_MOCK = GOETHE_MOCK('GOETHEA1');
 export const EXAM_GOETHEA2 = GOETHE_OFFICIAL('GOETHEA2', 90, 20, 20, 5);
@@ -635,6 +637,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_HSK6.slug]: EXAM_HSK6,
   [EXAM_CIMAA1_MOCK.slug]: EXAM_CIMAA1_MOCK,
   [EXAM_CIMAA1.slug]: EXAM_CIMAA1,
+  [EXAM_CIMAA2_MOCK.slug]: EXAM_CIMAA2_MOCK,
+  [EXAM_CIMAA2.slug]: EXAM_CIMAA2,
   [EXAM_GOETHEA1_MOCK.slug]: EXAM_GOETHEA1_MOCK,
   [EXAM_GOETHEA1.slug]: EXAM_GOETHEA1,
   [EXAM_GOETHEA2_MOCK.slug]: EXAM_GOETHEA2_MOCK,
@@ -1006,6 +1010,12 @@ const TIPS_CIMA: Partial<Record<ExamSectionId, string>> = {
   writing: 'Expression écrite : relis les leçons sur se présenter, la famille et les activités, et recopie des phrases à la main, de droite à gauche.',
 };
 
+/** Conseils propres au CIMA A2 : raconter, prévoir, relier, conseiller. */
+const TIPS_CIMA_A2: Partial<Record<ExamSectionId, string>> = {
+  grammar: 'Grammaire : reprends les leçons sur le passé et sa négation (لَمْ), le futur (سَـ), les pluriels, le comparatif, أَنْ et أَنَّ, et les relatifs الَّذِي et الَّتِي, puis entraîne-toi dans l’atelier CIMA.',
+  writing: 'Expression écrite : relis les leçons sur inviter, conseiller et donner son avis, puis écris de courts messages avec لِأَنَّ, لِذٰلِكَ et عِنْدَمَا, sans voyelles.',
+};
+
 /** Conseils Goethe-Zertifikat (communs aux niveaux : les leçons et contes du niveau étudié). */
 const TIPS_GOETHE: Partial<Record<ExamSectionId, string>> = {
   vocab: 'Vocabulaire : refais les leçons du niveau et joue à Word Rush ; apprends chaque nom avec son article (der, die, das) et son pluriel.',
@@ -1058,7 +1068,8 @@ export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
   if (/^CIMA[ABC][12]$/.test(level)) {
     const weakAr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakAr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
-    return weakAr.map((s) => TIPS_CIMA[s.id] ?? TIPS_CIMA.grammar!).filter(Boolean);
+    const tipsAr = level === 'CIMAA1' ? TIPS_CIMA : { ...TIPS_CIMA, ...TIPS_CIMA_A2 };
+    return weakAr.map((s) => tipsAr[s.id] ?? tipsAr.grammar!).filter(Boolean);
   }
   if (/^GOETHE[ABC][12]$/.test(level)) {
     const weakDe = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);

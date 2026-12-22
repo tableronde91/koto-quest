@@ -14,9 +14,9 @@ def Q(q, choices): return {'q': {'fr': q[0], 'en': q[1]}, 'choices': [{'fr': f, 
 def CH(slug, title, paragraphs, words, questions):
     ar, fr, en = title; translit(ar)
     return {'slug': slug, 'title': {'jp': ar, 'fr': fr, 'en': en}, 'paragraphs': paragraphs, 'words': words, 'questions': questions}
-def STORY(slug, glyph, color, title, summary, chapters):
+def STORY(slug, glyph, color, title, summary, chapters, level='CIMAA1'):
     ar, fr, en = title
-    return {'slug': slug, 'glyph': glyph, 'level': 'CIMAA1', 'color': color, 'title': {'jp': ar, 'fr': fr, 'en': en}, 'summary': {'fr': summary[0], 'en': summary[1]}, 'chapters': chapters}
+    return {'slug': slug, 'glyph': glyph, 'level': level, 'color': color, 'title': {'jp': ar, 'fr': fr, 'en': en}, 'summary': {'fr': summary[0], 'en': summary[1]}, 'chapters': chapters}
 
 # ═════════════════════════ Shéhérazade ═════════════════════════
 SHAHRAZAD = STORY('shahrazad', 'ش', '#3E2F6B', ('شَهْرَزَاد', 'Shéhérazade', 'Scheherazade'),
@@ -173,7 +173,129 @@ JUHA = STORY('juha', 'ح', '#4F7A3A', ('جُحَا وَالحِمَار', 'Juha 
     Q(('Quelle est la leçon de Juha ?', 'What is Juha’s lesson?'), [('On ne peut pas plaire à tout le monde', 'You can’t please everyone'), ('Il faut acheter un cheval', 'You should buy a horse'), ('La ville est trop loin', 'The city is too far')])]),
 ])
 
-AR_STORIES = [SHAHRAZAD, SINDIBAD, ALIBABA, ALADDIN, JUHA]
+# ─────────────────────────────── Niveau A2 : passé, futur, relatives, conseils ───────────────────────────────
+
+# ═════════════════════════ Le pêcheur et l'Ifrit ═════════════════════════
+SAYYAD = STORY('sayyad', 'ص', '#2F5E7A', ('الصَّيَّادُ وَالعِفْرِيت', 'Le pêcheur et l’Ifrit', 'The Fisherman and the Ifrit'),
+  ('Un vieux pêcheur remonte un flacon scellé. Ce qui en sort veut sa mort… mais il est moins malin que lui.', 'An old fisherman pulls up a sealed flask. What comes out wants him dead… but is not as clever as he is.'), [
+  CH('sayyad-1', ('الشَّبَكَةُ الثَّقِيلَة', 'Le filet lourd', 'The heavy net'), [
+    [S('كَانَ هُنَاكَ صَيَّادٌ فَقِيرٌ يَسْكُنُ بِجَانِبِ البَحْر.', 'Il était un pauvre pêcheur qui habitait au bord de la mer.', 'There was once a poor fisherman who lived by the sea.'),
+     S('كَانَ يَذْهَبُ إِلَى البَحْرِ كُلَّ صَبَاح، وَلَا يَرْمِي شَبَكَتَهُ أَكْثَرَ مِنْ أَرْبَعِ مَرَّات.', 'Il allait à la mer chaque matin, et ne jetait jamais son filet plus de quatre fois.', 'He went to the sea every morning, and never cast his net more than four times.'),
+     S('فِي ذٰلِكَ اليَوْمِ وَجَدَ فِي المَرَّةِ الأُولَى حِمَارًا مَيِّتًا، وَفِي الثَّانِيَةِ جَرَّةً قَدِيمَة.', 'Ce jour-là, il trouva la première fois un âne mort, et la deuxième une vieille jarre.', 'That day, the first time he found a dead donkey, and the second time an old jar.')],
+    [S('فِي المَرَّةِ الثَّالِثَةِ لَمْ يَجِدْ شَيْئًا.', 'La troisième fois, il ne trouva rien.', 'The third time he found nothing.'),
+     S('قَالَ الصَّيَّاد: «هٰذِهِ هِيَ المَرَّةُ الأَخِيرَة.»', 'Le pêcheur dit : « Voici la dernière fois. »', 'The fisherman said: “This is the last time.”'),
+     S('كَانَتِ الشَّبَكَةُ ثَقِيلَة، وَكَانَ فِيهَا قُمْقُمٌ مِنْ نُحَاس!', 'Le filet était lourd, et il contenait un flacon de cuivre !', 'The net was heavy, and in it was a copper flask!')],
+  ], [W('شَبَكَة', 'filet', 'net'), W('ثَقِيل', 'lourd', 'heavy'), W('يَرْمِي', 'il jette', 'he throws'), W('جَرَّة', 'jarre', 'jar'), W('الأَخِيرَة', 'la dernière', 'the last'), W('قُمْقُم', 'flacon au long col', 'long-necked flask'), W('نُحَاس', 'cuivre', 'copper')], [
+    Q(('Combien de fois le pêcheur jette-t-il son filet, au plus ?', 'How many times does the fisherman cast his net, at most?'), [('Quatre', 'Four'), ('Trois', 'Three'), ('Dix', 'Ten')]),
+    Q(('Que trouve-t-il la dernière fois ?', 'What does he find the last time?'), [('Un flacon de cuivre', 'A copper flask'), ('Une jarre', 'A jar'), ('Un gros poisson', 'A big fish')])]),
+  CH('sayyad-2', ('غَضَبُ العِفْرِيت', 'La colère de l’Ifrit', 'The Ifrit’s anger'), [
+    [S('فَتَحَ الصَّيَّادُ القُمْقُم، وَخَرَجَ مِنْهُ دُخَانٌ أَسْوَد.', 'Le pêcheur ouvrit le flacon, et il en sortit une fumée noire.', 'The fisherman opened the flask, and black smoke came out of it.'),
+     S('ثُمَّ أَصْبَحَ الدُّخَانُ عِفْرِيتًا، رَأْسُهُ فِي السَّمَاءِ وَرِجْلَاهُ عَلَى الأَرْض.', 'Puis la fumée devint un Ifrit, la tête dans le ciel et les pieds sur la terre.', 'Then the smoke became an Ifrit, his head in the sky and his feet on the ground.'),
+     S('قَالَ العِفْرِيت: «سَوْفَ أَقْتُلُكَ أَيُّهَا الصَّيَّاد!»', 'L’Ifrit dit : « Je vais te tuer, pêcheur ! »', 'The Ifrit said: “I am going to kill you, fisherman!”')],
+    [S('سَأَلَ الصَّيَّاد: «لِمَاذَا؟ أَنَا الَّذِي سَاعَدَكَ!»', 'Le pêcheur demanda : « Pourquoi ? C’est moi qui t’ai aidé ! »', 'The fisherman asked: “Why? I am the one who helped you!”'),
+     S('قَالَ: «اِنْتَظَرْتُ مِئَاتِ السِّنِين، وَلَمْ يَأْتِ أَحَد.»', 'Il répondit : « J’ai attendu des centaines d’années, et personne n’est venu. »', 'He said: “I waited hundreds of years, and nobody came.”'),
+     S('«لِذٰلِكَ غَضِبْتُ، وَقُلْتُ: سَأَقْتُلُ الرَّجُلَ الَّذِي يَفْتَحُ القُمْقُم.»', '« Alors je me suis mis en colère et j’ai dit : je tuerai l’homme qui ouvrira le flacon. »', '“So I grew angry and said: I will kill the man who opens the flask.”')],
+  ], [W('دُخَان', 'fumée', 'smoke'), W('أَصْبَحَ', 'il est devenu', 'he became'), W('الأَرْض', 'la terre, le sol', 'the ground, the earth'), W('أَقْتُلُ', 'je tue', 'I kill'), W('سَأَلَ', 'il a demandé', 'he asked'), W('مِئَات', 'des centaines', 'hundreds'), W('غَضِبْتُ', 'je me suis mis en colère', 'I grew angry')], [
+    Q(('Que sort-il d’abord du flacon ?', 'What comes out of the flask first?'), [('De la fumée noire', 'Black smoke'), ('De l’eau', 'Water'), ('De l’or', 'Gold')]),
+    Q(('Pourquoi l’Ifrit est-il en colère ?', 'Why is the Ifrit angry?'), [('Il a attendu trop longtemps', 'He waited too long'), ('Le pêcheur l’a insulté', 'The fisherman insulted him'), ('Il a perdu son anneau', 'He lost his ring')])]),
+  CH('sayyad-3', ('حِيلَةُ الصَّيَّاد', 'La ruse du pêcheur', 'The fisherman’s trick'), [
+    [S('فَكَّرَ الصَّيَّادُ قَلِيلًا، ثُمَّ ضَحِك.', 'Le pêcheur réfléchit un peu, puis se mit à rire.', 'The fisherman thought for a moment, then laughed.'),
+     S('قَالَ: «أَنْتَ كَبِيرٌ جِدًّا، وَالقُمْقُمُ أَصْغَرُ مِنْ يَدِكَ.»', 'Il dit : « Tu es immense, et le flacon est plus petit que ta main. »', 'He said: “You are huge, and the flask is smaller than your hand.”'),
+     S('«أَنَا لَا أُصَدِّقُ أَنَّكَ كُنْتَ فِيه!»', '« Je ne crois pas que tu étais dedans ! »', '“I don’t believe you were in it!”')],
+    [S('غَضِبَ العِفْرِيتُ وَقَالَ: «اُنْظُرْ!» وَدَخَلَ فِي القُمْقُم.', 'L’Ifrit se fâcha et dit : « Regarde ! », puis il entra dans le flacon.', 'The Ifrit got angry and said: “Look!” and he went into the flask.'),
+     S('أَغْلَقَ الصَّيَّادُ القُمْقُمَ بِسُرْعَة.', 'Le pêcheur referma vite le flacon.', 'The fisherman quickly closed the flask.'),
+     S('قَالَ العِفْرِيتُ بِصَوْتٍ صَغِير: «اِفْتَحْ، مِنْ فَضْلِكَ... سَأَكُونُ لَطِيفًا!»', 'L’Ifrit dit d’une petite voix : « Ouvre, s’il te plaît… je serai gentil ! »', 'The Ifrit said in a small voice: “Open up, please… I will be nice!”')],
+  ], [W('حِيلَة', 'ruse', 'trick'), W('فَكَّرَ', 'il a réfléchi', 'he thought'), W('أُصَدِّقُ', 'je crois', 'I believe'), W('اُنْظُرْ', 'regarde !', 'look!'), W('أَغْلَقَ', 'il a fermé', 'he closed'), W('بِسُرْعَة', 'vite', 'quickly'), W('صَوْت', 'voix, son', 'voice, sound')], [
+    Q(('Qu’est-ce que le pêcheur prétend ne pas croire ?', 'What does the fisherman claim not to believe?'), [('Que l’Ifrit tenait dans le flacon', 'That the Ifrit fitted in the flask'), ('Que l’Ifrit sait voler', 'That the Ifrit can fly'), ('Que le flacon est en cuivre', 'That the flask is made of copper')]),
+    Q(('Comment l’histoire se termine-t-elle ?', 'How does the story end?'), [('L’Ifrit est de nouveau enfermé', 'The Ifrit is locked up again'), ('Le pêcheur s’enfuit', 'The fisherman runs away'), ('L’Ifrit devient pêcheur', 'The Ifrit becomes a fisherman')])]),
+], level='CIMAA2')
+
+# ═════════════════════════ Le rêve du Caire ═════════════════════════
+HULM = STORY('hulm', 'ق', '#A8742A', ('حُلْمُ القَاهِرَة', 'Le rêve du Caire', 'The dream of Cairo'),
+  ('Un homme de Bagdad traverse le désert pour un trésor vu en rêve. Il était plus près qu’il ne le croyait.', 'A man from Baghdad crosses the desert for a treasure seen in a dream. It was closer than he thought.'), [
+  CH('hulm-1', ('سَافِرْ إِلَى القَاهِرَة!', 'Pars pour Le Caire !', 'Travel to Cairo!'), [
+    [S('كَانَ فِي بَغْدَادَ رَجُلٌ غَنِيّ، لٰكِنَّهُ فَقَدَ كُلَّ مَالِه.', 'Il y avait à Bagdad un homme riche, mais il perdit tout son argent.', 'There was a rich man in Baghdad, but he lost all his money.'),
+     S('لَمْ يَبْقَ لَهُ إِلَّا بَيْتٌ قَدِيم، وَحَدِيقَةٌ فِيهَا نَافُورَةٌ وَشَجَرَة.', 'Il ne lui resta qu’une vieille maison et un jardin avec une fontaine et un arbre.', 'All he had left was an old house, and a garden with a fountain and a tree.'),
+     S('فِي لَيْلَةٍ سَمِعَ صَوْتًا فِي حُلْمِه: «كَنْزُكَ فِي القَاهِرَة. سَافِرْ!»', 'Une nuit, il entendit une voix dans son rêve : « Ton trésor est au Caire. Pars ! »', 'One night he heard a voice in his dream: “Your treasure is in Cairo. Travel!”')],
+    [S('سَافَرَ الرَّجُلُ أَيَّامًا كَثِيرَةً فِي الصَّحْرَاء.', 'L’homme voyagea bien des jours dans le désert.', 'The man travelled for many days in the desert.'),
+     S('وَصَلَ إِلَى القَاهِرَةِ فِي اللَّيْل، وَكَانَ تَعْبَانَ وَجَوْعَان.', 'Il arriva au Caire de nuit, fatigué et affamé.', 'He arrived in Cairo at night, tired and hungry.'),
+     S('نَامَ فِي مَسْجِد، وَفِي الصَّبَاحِ أَخَذَهُ الحُرَّاسُ إِلَى الوَالِي.', 'Il dormit dans une mosquée et, au matin, les gardes l’emmenèrent chez le Wali.', 'He slept in a mosque, and in the morning the guards took him to the Wali.')],
+  ], [W('غَنِيّ', 'riche', 'rich'), W('فَقَدَ', 'il a perdu', 'he lost'), W('نَافُورَة', 'fontaine, jet d’eau', 'fountain'), W('كَنْز', 'trésor', 'treasure'), W('صَحْرَاء', 'désert', 'desert'), W('مَسْجِد', 'mosquée', 'mosque'), W('حُرَّاس', 'gardes', 'guards')], [
+    Q(('Que reste-t-il à l’homme ?', 'What does the man have left?'), [('Une maison et un jardin', 'A house and a garden'), ('Un bateau', 'A boat'), ('Un chameau', 'A camel')]),
+    Q(('Pourquoi part-il au Caire ?', 'Why does he go to Cairo?'), [('À cause d’un rêve', 'Because of a dream'), ('Pour son travail', 'For his work'), ('Pour voir son frère', 'To see his brother')])]),
+  CH('hulm-2', ('الحُلْمُ الثَّانِي', 'Le second rêve', 'The second dream'), [
+    [S('سَأَلَهُ الوَالِي: «لِمَاذَا جِئْتَ إِلَى القَاهِرَة؟»', 'Le Wali lui demanda : « Pourquoi es-tu venu au Caire ? »', 'The Wali asked him: “Why did you come to Cairo?”'),
+     S('حَكَى الرَّجُلُ حُلْمَه، وَضَحِكَ الوَالِي كَثِيرًا.', 'L’homme raconta son rêve, et le Wali rit beaucoup.', 'The man told his dream, and the Wali laughed a lot.'),
+     S('قَالَ: «أَنَا أَيْضًا حَلَمْتُ ثَلَاثَ مَرَّاتٍ بِكَنْزٍ فِي بَغْدَاد!»', 'Il dit : « Moi aussi, j’ai rêvé trois fois d’un trésor, à Bagdad ! »', 'He said: “I too dreamt three times of a treasure in Baghdad!”')],
+    [S('«هُوَ تَحْتَ نَافُورَة، فِي حَدِيقَةِ بَيْتٍ قَدِيم. لٰكِنَّنِي لَسْتُ مَجْنُونًا، وَلَمْ أُسَافِرْ!»', '« Il est sous une fontaine, dans le jardin d’une vieille maison. Mais moi, je ne suis pas fou : je n’y suis pas allé ! »', '“It is under a fountain, in the garden of an old house. But I am not crazy, and I didn’t go!”'),
+     S('عَرَفَ الرَّجُلُ بَيْتَه! شَكَرَ الوَالِي وَرَجَعَ إِلَى بَغْدَاد.', 'L’homme reconnut sa maison ! Il remercia le Wali et rentra à Bagdad.', 'The man recognised his own house! He thanked the Wali and went back to Baghdad.'),
+     S('وَهُنَاكَ، تَحْتَ النَّافُورَة، وَجَدَ الكَنْزَ الَّذِي كَانَ يَنْتَظِرُه.', 'Et là, sous la fontaine, il trouva le trésor qui l’attendait.', 'And there, under the fountain, he found the treasure that was waiting for him.')],
+  ], [W('جِئْتَ', 'tu es venu', 'you came'), W('حَكَى', 'il a raconté', 'he told'), W('حَلَمْتُ', 'j’ai rêvé', 'I dreamt'), W('مَجْنُون', 'fou', 'crazy'), W('عَرَفَ', 'il a su, reconnu', 'he knew, recognised'), W('شَكَرَ', 'il a remercié', 'he thanked')], [
+    Q(('Pourquoi le Wali rit-il ?', 'Why does the Wali laugh?'), [('Il ne croit pas aux rêves', 'He doesn’t believe in dreams'), ('L’homme est mal habillé', 'The man is badly dressed'), ('Il a trouvé le trésor', 'He has found the treasure')]),
+    Q(('Où est le trésor ?', 'Where is the treasure?'), [('Dans le jardin de l’homme', 'In the man’s garden'), ('Au Caire', 'In Cairo'), ('Dans le désert', 'In the desert')])]),
+], level='CIMAA2')
+
+# ═════════════════════════ Le dormeur éveillé ═════════════════════════
+NAIM = STORY('naim', 'ن', '#5A3F8F', ('النَّائِمُ اليَقْظَان', 'Le dormeur éveillé', 'The Sleeper Awakened'),
+  ('Abou al-Hassan voudrait être calife pour un seul jour. Le marchand assis à sa table n’est pas celui qu’il croit.', 'Abu al-Hasan would like to be caliph for just one day. The merchant at his table is not who he thinks.'), [
+  CH('naim-1', ('ضَيْفٌ غَرِيب', 'Un étrange invité', 'A strange guest'), [
+    [S('كَانَ أَبُو الحَسَنِ يَدْعُو كُلَّ مَسَاءٍ ضَيْفًا غَرِيبًا إِلَى بَيْتِه.', 'Chaque soir, Abou al-Hassan invitait un étranger chez lui.', 'Every evening, Abu al-Hasan invited a stranger to his home.'),
+     S('كَانَ يَطْبُخُ لَهُ الأَرُزَّ وَاللَّحْم، وَيَتَكَلَّمُ مَعَهُ حَتَّى اللَّيْل.', 'Il lui préparait du riz et de la viande, et bavardait avec lui jusqu’à la nuit.', 'He cooked him rice and meat, and talked with him until night.'),
+     S('فِي مَسَاءٍ جَاءَ الخَلِيفَةُ هَارُونُ الرَّشِيد، وَكَانَ يَلْبَسُ ثَوْبَ تَاجِر.', 'Un soir vint le calife Haroun al-Rachid, vêtu en marchand.', 'One evening the caliph Harun al-Rashid came, dressed as a merchant.')],
+    [S('لَمْ يَعْرِفْهُ أَبُو الحَسَن، وَأَكَلَا مَعًا.', 'Abou al-Hassan ne le reconnut pas, et ils mangèrent ensemble.', 'Abu al-Hasan did not recognise him, and they ate together.'),
+     S('سَأَلَهُ الضَّيْف: «مَا هُوَ حُلْمُكَ؟»', 'L’invité lui demanda : « Quel est ton rêve ? »', 'The guest asked him: “What is your dream?”'),
+     S('قَالَ: «أُرِيدُ أَنْ أَكُونَ الخَلِيفَةَ لِيَوْمٍ وَاحِدٍ فَقَط!»', 'Il répondit : « Je voudrais être calife, un seul jour ! »', 'He said: “I want to be the caliph for just one day!”')],
+  ], [W('يَدْعُو', 'il invite', 'he invites'), W('يَطْبُخُ', 'il cuisine', 'he cooks'), W('خَلِيفَة', 'calife', 'caliph'), W('ثَوْب', 'vêtement, habit', 'garment, robe'), W('تَاجِر', 'marchand', 'merchant'), W('فَقَطْ', 'seulement', 'only')], [
+    Q(('Qui est vraiment l’invité ?', 'Who is the guest really?'), [('Le calife', 'The caliph'), ('Un marchand', 'A merchant'), ('Un cuisinier', 'A cook')]),
+    Q(('Que souhaite Abou al-Hassan ?', 'What does Abu al-Hasan wish for?'), [('Être calife un jour', 'To be caliph for a day'), ('Voyager loin', 'To travel far'), ('Un grand palais', 'A big palace')])]),
+  CH('naim-2', ('صَبَاحُ الخَلِيفَة', 'Le matin du calife', 'The caliph’s morning'), [
+    [S('وَضَعَ الخَلِيفَةُ دَوَاءً لِلنَّوْمِ فِي كَأْسِ أَبِي الحَسَن.', 'Le calife versa un somnifère dans la coupe d’Abou al-Hassan.', 'The caliph put a sleeping potion in Abu al-Hasan’s cup.'),
+     S('نَامَ أَبُو الحَسَن، وَحَمَلَهُ الخُدَّامُ إِلَى القَصْر.', 'Abou al-Hassan s’endormit, et les serviteurs le portèrent au palais.', 'Abu al-Hasan fell asleep, and the servants carried him to the palace.'),
+     S('فِي الصَّبَاحِ اِسْتَيْقَظَ فِي سَرِيرٍ مِنْ ذَهَب.', 'Au matin, il se réveilla dans un lit d’or.', 'In the morning he woke up in a golden bed.')],
+    [S('قَالَ لَهُ الوَزِير: «صَبَاحَ الخَيْرِ يَا مَوْلَايَ الخَلِيفَة!»', 'Le vizir lui dit : « Bonjour, mon seigneur le calife ! »', 'The vizier said to him: “Good morning, my lord caliph!”'),
+     S('نَظَرَ أَبُو الحَسَنِ إِلَى يَدَيْه: «هَلْ أَنَا نَائِمٌ أَمْ يَقْظَان؟»', 'Abou al-Hassan regarda ses mains : « Est-ce que je dors ou suis-je éveillé ? »', 'Abu al-Hasan looked at his hands: “Am I asleep or awake?”'),
+     S('وَقَالَ لِخَادِم: «عُضَّ أُذُنِي!» آه! لَمْ يَكُنْ نَائِمًا.', 'Et il dit à un serviteur : « Mords-moi l’oreille ! » Aïe ! Il ne dormait pas.', 'And he said to a servant: “Bite my ear!” Ouch! He was not asleep.')],
+  ], [W('كَأْس', 'coupe, verre', 'cup, glass'), W('حَمَلَ', 'il a porté', 'he carried'), W('خُدَّام', 'serviteurs', 'servants'), W('مَوْلَايَ', 'mon seigneur', 'my lord'), W('نَائِم', 'endormi', 'asleep'), W('يَقْظَان', 'éveillé', 'awake'), W('نَظَرَ', 'il a regardé', 'he looked')], [
+    Q(('Où Abou al-Hassan se réveille-t-il ?', 'Where does Abu al-Hasan wake up?'), [('Au palais', 'In the palace'), ('Chez lui', 'At home'), ('Au souk', 'At the souk')]),
+    Q(('Comment vérifie-t-il qu’il ne rêve pas ?', 'How does he check he isn’t dreaming?'), [('On lui mord l’oreille', 'Someone bites his ear'), ('Il boit de l’eau froide', 'He drinks cold water'), ('Il compte ses doigts', 'He counts his fingers')])]),
+  CH('naim-3', ('خَلِيفَةٌ لِيَوْمٍ وَاحِد', 'Calife d’un jour', 'Caliph for a day'), [
+    [S('جَلَسَ أَبُو الحَسَنِ عَلَى العَرْش، وَجَاءَ النَّاسُ إِلَيْه.', 'Abou al-Hassan s’assit sur le trône, et les gens vinrent à lui.', 'Abu al-Hasan sat on the throne, and people came to him.'),
+     S('أَعْطَى مَالًا لِلْفُقَرَاء، وَأَرْسَلَ مِئَةَ دِينَارٍ إِلَى أُمِّه!', 'Il donna de l’argent aux pauvres, et envoya cent dinars à sa mère !', 'He gave money to the poor, and sent a hundred dinars to his mother!'),
+     S('كَانَ الخَلِيفَةُ وَرَاءَ السِّتَارَة، يُشَاهِدُهُ وَيَضْحَك.', 'Le calife, derrière le rideau, le regardait et riait.', 'The caliph was behind the curtain, watching him and laughing.')],
+    [S('فِي اليَوْمِ التَّالِي اِسْتَيْقَظَ أَبُو الحَسَنِ فِي بَيْتِه.', 'Le lendemain, Abou al-Hassan se réveilla chez lui.', 'The next day, Abu al-Hasan woke up in his own home.'),
+     S('قَالَ: «كَانَ حُلْمًا جَمِيلًا...» لٰكِنَّ أُمَّهُ قَالَتْ: «مِنْ أَيْنَ هٰذِهِ الدَّنَانِير؟»', 'Il dit : « C’était un beau rêve… » Mais sa mère demanda : « D’où viennent ces dinars ? »', 'He said: “It was a beautiful dream…” But his mother said: “Where do these dinars come from?”'),
+     S('وَدَخَلَ هَارُونُ الرَّشِيدِ وَقَالَ: «أَنْتَ كَرِيم. سَتَكُونُ صَدِيقِي.»', 'Haroun al-Rachid entra et dit : « Tu es généreux. Tu seras mon ami. »', 'Harun al-Rashid came in and said: “You are generous. You will be my friend.”')],
+  ], [W('جَلَسَ', 'il s’est assis', 'he sat down'), W('عَرْش', 'trône', 'throne'), W('أَعْطَى', 'il a donné', 'he gave'), W('فُقَرَاء', 'pauvres', 'poor people'), W('أَرْسَلَ', 'il a envoyé', 'he sent'), W('وَرَاءَ', 'derrière', 'behind'), W('سِتَارَة', 'rideau', 'curtain')], [
+    Q(('Que fait Abou al-Hassan de son pouvoir ?', 'What does Abu al-Hasan do with his power?'), [('Il aide les pauvres et sa mère', 'He helps the poor and his mother'), ('Il achète un navire', 'He buys a ship'), ('Il dort toute la journée', 'He sleeps all day')]),
+    Q(('Qu’est-ce qui prouve que ce n’était pas un rêve ?', 'What proves it wasn’t a dream?'), [('Les dinars de sa mère', 'His mother’s dinars'), ('Le lit d’or', 'The golden bed'), ('Un anneau magique', 'A magic ring')])]),
+], level='CIMAA2')
+
+# ═════════════════════════ Maarouf le savetier ═════════════════════════
+MARUF = STORY('maruf', 'ك', '#8F4A2E', ('مَعْرُوفٌ الإِسْكَافِيّ', 'Maarouf le savetier', 'Maaruf the Cobbler'),
+  ('Un savetier sans le sou se fait passer pour un riche marchand : sa caravane arrive demain. Ou après-demain.', 'A penniless cobbler passes himself off as a rich merchant: his caravan arrives tomorrow. Or the day after.'), [
+  CH('maruf-1', ('أَيْنَ القَافِلَة؟', 'Où est la caravane ?', 'Where is the caravan?'), [
+    [S('كَانَ مَعْرُوفٌ إِسْكَافِيًّا فَقِيرًا، سَافَرَ إِلَى مَدِينَةٍ بَعِيدَة.', 'Maarouf était un pauvre savetier qui partit pour une ville lointaine.', 'Maaruf was a poor cobbler who travelled to a faraway city.'),
+     S('قَالَ لِلنَّاس: «أَنَا تَاجِرٌ غَنِيّ، وَسَتَصِلُ قَافِلَتِي غَدًا.»', 'Il dit aux gens : « Je suis un riche marchand, et ma caravane arrivera demain. »', 'He told people: “I am a rich merchant, and my caravan will arrive tomorrow.”'),
+     S('أَخَذَ مِنْهُمُ المَال، وَأَعْطَاهُ لِلْفُقَرَاءِ لِأَنَّهُ كَانَ كَرِيمًا.', 'Il leur emprunta de l’argent et le donna aux pauvres, car il était généreux.', 'He took money from them and gave it to the poor, because he was generous.')],
+    [S('سَمِعَ المَلِكُ عَنْهُ وَقَالَ: «سَيَتَزَوَّجُ هٰذَا الرَّجُلُ الأَمِيرَة!»', 'Le roi entendit parler de lui et dit : « Cet homme épousera la princesse ! »', 'The king heard about him and said: “This man will marry the princess!”'),
+     S('لٰكِنَّ الوَزِيرَ لَمْ يُصَدِّقْه: «أَيْنَ القَافِلَة؟ أَظُنُّ أَنَّهُ كَاذِب.»', 'Mais le vizir ne le crut pas : « Où est la caravane ? Je pense que c’est un menteur. »', 'But the vizier did not believe him: “Where is the caravan? I think he is a liar.”'),
+     S('قَالَ مَعْرُوف: «غَدًا... أَوْ بَعْدَ غَد!»', 'Maarouf répondit : « Demain… ou après-demain ! »', 'Maaruf said: “Tomorrow… or the day after!”')],
+  ], [W('إِسْكَافِيّ', 'savetier, cordonnier', 'cobbler'), W('قَافِلَة', 'caravane', 'caravan'), W('أَعْطَاهُ', 'il l’a donné', 'he gave it'), W('يَتَزَوَّجُ', 'il épouse, se marie', 'he marries'), W('كَاذِب', 'menteur', 'liar'), W('بَعْدَ غَد', 'après-demain', 'the day after tomorrow')], [
+    Q(('Que fait Maarouf de l’argent emprunté ?', 'What does Maaruf do with the money he borrows?'), [('Il le donne aux pauvres', 'He gives it to the poor'), ('Il le cache', 'He hides it'), ('Il achète des chaussures', 'He buys shoes')]),
+    Q(('Que pense le vizir ?', 'What does the vizier think?'), [('Que Maarouf ment', 'That Maaruf is lying'), ('Que Maarouf est roi', 'That Maaruf is a king'), ('Que la caravane est arrivée', 'That the caravan has arrived')])]),
+  CH('maruf-2', ('الخَاتَمُ العَجِيب', 'L’anneau merveilleux', 'The wonderful ring'), [
+    [S('قَالَ مَعْرُوفٌ لِلْأَمِيرَة: «لَيْسَ عِنْدِي قَافِلَة. أَنَا إِسْكَافِيّ.»', 'Maarouf dit à la princesse : « Je n’ai pas de caravane. Je suis savetier. »', 'Maaruf said to the princess: “I have no caravan. I am a cobbler.”'),
+     S('ضَحِكَتِ الأَمِيرَةُ وَقَالَتْ: «يَجِبُ أَنْ تَخْرُجَ مِنَ المَدِينَةِ هٰذِهِ اللَّيْلَة.»', 'La princesse rit et dit : « Il faut que tu quittes la ville cette nuit. »', 'The princess laughed and said: “You must leave the city tonight.”'),
+     S('فِي الطَّرِيقِ سَاعَدَ مَعْرُوفٌ فَلَّاحًا، وَوَجَدَ خَاتَمًا قَدِيمًا تَحْتَ الأَرْض.', 'En chemin, Maarouf aida un paysan et trouva un vieil anneau sous la terre.', 'On the way, Maaruf helped a farmer and found an old ring under the ground.')],
+    [S('مَسَحَ الخَاتَم، وَظَهَرَ جِنِّيّ: «مَاذَا تُرِيدُ يَا سَيِّدِي؟»', 'Il frotta l’anneau, et un génie apparut : « Que désires-tu, mon maître ? »', 'He rubbed the ring, and a genie appeared: “What do you want, my master?”'),
+     S('قَالَ مَعْرُوف: «قَافِلَةً كَبِيرَة، مِنْ فَضْلِكَ!»', 'Maarouf dit : « Une grande caravane, s’il te plaît ! »', 'Maaruf said: “A big caravan, please!”'),
+     S('وَفِي الصَّبَاحِ وَصَلَتِ القَافِلَة، وَلَمْ يَقُلِ الوَزِيرُ شَيْئًا.', 'Et au matin, la caravane arriva, et le vizir ne dit plus rien.', 'And in the morning the caravan arrived, and the vizier said nothing.')],
+  ], [W('فَلَّاح', 'paysan', 'farmer'), W('خَاتَم', 'anneau, bague', 'ring'), W('مَسَحَ', 'il a frotté, essuyé', 'he rubbed, wiped'), W('ظَهَرَ', 'il est apparu', 'he appeared'), W('سَيِّدِي', 'mon maître, monsieur', 'my master, sir'), W('شَيْئًا', 'quelque chose ; rien (après une négation)', 'something; nothing (after a negative)')], [
+    Q(('Comment réagit la princesse à la vérité ?', 'How does the princess react to the truth?'), [('Elle rit et l’aide', 'She laughs and helps him'), ('Elle appelle les gardes', 'She calls the guards'), ('Elle pleure', 'She cries')]),
+    Q(('Que demande Maarouf au génie ?', 'What does Maaruf ask the genie for?'), [('Une caravane', 'A caravan'), ('Un palais', 'A palace'), ('Un cheval', 'A horse')])]),
+], level='CIMAA2')
+
+AR_STORIES = [SHAHRAZAD, SINDIBAD, ALIBABA, ALADDIN, JUHA, SAYYAD, HULM, NAIM, MARUF]
 mix(AR_STORIES)
 data = json.load(open(P, encoding='utf-8'))
 data['stories'] = [s for s in data['stories'] if not s['level'].startswith('CIMA')] + AR_STORIES

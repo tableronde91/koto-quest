@@ -77,7 +77,7 @@ const TARGETS: Record<StudyLanguage, { code: JlptCode; hint: string }[]> = {
   ],
   de: [{ code: 'GOETHEA1', hint: 'Découverte' }, { code: 'GOETHEA2', hint: 'Survie' }, { code: 'GOETHEB1', hint: 'Seuil' }, { code: 'GOETHEB2', hint: 'Avancé' }, { code: 'GOETHEC1', hint: 'Autonome' }, { code: 'GOETHEC2', hint: 'Maîtrise' }],
   // Arabe : seul le A1 est prêt (pas encore proposé sur mobile)
-  ar: [{ code: 'CIMAA1', hint: 'Découverte' }],
+  ar: [{ code: 'CIMAA1', hint: 'Découverte' }, { code: 'CIMAA2', hint: 'Survie' }],
 };
 
 function Choice({ selected, label, hint, glyph, onPress, testID }: { selected: boolean; label: string; hint?: string; glyph?: string; onPress: () => void; testID?: string }) {

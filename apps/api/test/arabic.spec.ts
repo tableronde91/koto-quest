@@ -28,7 +28,7 @@ describe('Arabe littéraire : préparer le CIMA', () => {
     expect(me.preferences).toMatchObject({ studyLanguage: 'ar', targetLevel: 'CIMAA1' });
     const path = (await agent.get('/api/path/CIMAA1').expect(200)).body;
     expect(path.level).toMatchObject({ code: 'CIMAA1', region: 'Bagdad' });
-    expect(path.levels.map((l: any) => l.code)).toEqual(['CIMAA1']);
+    expect(path.levels.map((l: any) => l.code)).toEqual(['CIMAA1', 'CIMAA2']);
     expect(path.worlds).toHaveLength(9);
     expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['ب', 'ح', 'ج', 'ل', 'ر', 'ك', 'ق', 'ف']);
     expect(path.worlds.at(-1)).toMatchObject({ slug: 'cimaa1-final', exam: { slug: 'cimaa1-official' } });
@@ -72,7 +72,7 @@ describe('Arabe littéraire : préparer le CIMA', () => {
     expect(s.questions.length).toBeGreaterThan(5);
 
     const reading = (await agent.get('/api/reading').expect(200)).body;
-    expect(reading.stories.map((x: any) => x.slug)).toEqual(['shahrazad', 'sindibad', 'ali-baba', 'ala-ad-din', 'juha']);
+    expect(reading.stories.map((x: any) => x.slug)).toEqual(['shahrazad', 'sindibad', 'ali-baba', 'ala-ad-din', 'juha', 'sayyad', 'hulm', 'naim', 'maruf']);
     await agent.get('/api/reading/chapters/suesser-brei-1').expect(404);
     const ch = stories.stories.find((x: any) => x.slug === 'sindibad').chapters[0];
     const r = (await agent.post('/api/reading/chapters/sindibad-1/complete').send({ answers: ch.questions.map((q: any) => q.answer) }).expect(201)).body;
@@ -131,9 +131,24 @@ describe('Arabe littéraire : préparer le CIMA', () => {
     expect(result).toMatchObject({ passed: true, percent: 100, passPercent: 60, sectionMinPercent: 0 });
   });
 
+  it('CIMA A2 : 24 leçons, huit gardiens et un examen blanc de 50 questions', async () => {
+    const { agent } = await signUpArabic(ctx);
+    const path = (await agent.get('/api/path/CIMAA2').expect(200)).body;
+    expect(path.level).toMatchObject({ code: 'CIMAA2', region: 'Le Caire' });
+    expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['ص', 'و', 'د', 'غ', 'خ', 'ن', 'ز', 'ش']);
+    expect(path.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons))).toHaveLength(24);
+    expect(path.worlds.at(-1)).toMatchObject({ slug: 'cimaa2-final', exam: { slug: 'cimaa2-official' } });
+    const exam = (await agent.post('/api/exams/cimaa2-official/start').expect(201)).body;
+    const bank = json('exams/cimaa2.json').parts.flatMap((p: any) => p.questions);
+    expect(bank.length).toBeGreaterThan(70);
+    expect(exam.questions).toHaveLength(50);
+    for (const q of exam.questions) for (const t of [...q.choices, q.display?.passage, q.display?.text, q.display?.jp]) if (t) expect(t).not.toMatch(HARAKAT);
+  });
+
   it('saga : l’apprenti·e de Shéhérazade, un chapitre par île', () => {
-    const saga = json('story/story.json').levels.CIMAA1;
-    expect(saga).toMatchObject({ glyph: 'ش' });
-    expect(Object.keys(saga.chapters)).toHaveLength(9);
+    const saga = json('story/story.json').levels;
+    expect(saga.CIMAA1).toMatchObject({ glyph: 'ش' });
+    expect(saga.CIMAA2).toMatchObject({ glyph: 'ل' });
+    for (const l of ['CIMAA1', 'CIMAA2']) expect(Object.keys(saga[l].chapters)).toHaveLength(9);
   });
 });

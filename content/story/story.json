@@ -5355,6 +5355,159 @@
      }
     }
    }
+  },
+  "CIMAA2": {
+   "glyph": "ل",
+   "jp": "لَيَالِي القَاهِرَة",
+   "color": "#1F5E63",
+   "saga": {
+    "fr": "Les nuits du Caire",
+    "en": "The nights of Cairo"
+   },
+   "hero": {
+    "fr": "Apprenti·e de Shéhérazade",
+    "en": "Scheherazade’s apprentice"
+   },
+   "short": {
+    "fr": "L’apprenti·e",
+    "en": "The apprentice"
+   },
+   "prologue": {
+    "fr": "Le Caire, à l’heure où les conteurs s’installent dans les cafés. Shéhérazade t’a confié un coffret vide : « Huit histoires ont voyagé de Bagdad jusqu’au Nil, de bouche en bouche, et chacune a perdu sa fin. Rapporte-les-moi. » Pour les raconter, il te faudra dire hier et demain, expliquer pourquoi, donner un conseil. Une première barque t’attend sur le rivage, avec un vieux pêcheur.",
+    "en": "Cairo, at the hour when storytellers settle down in the cafés. Scheherazade has entrusted you with an empty casket: “Eight stories travelled from Baghdad to the Nile, by word of mouth, and each has lost its ending. Bring them back to me.” To tell them, you will need to say yesterday and tomorrow, explain why, give advice. A first boat is waiting for you on the shore, with an old fisherman."
+   },
+   "epilogue": {
+    "fr": "Le coffret est plein. Au café, le conteur se lève et te laisse sa place : les tasses se taisent, et tu racontes les huit histoires, avec leur fin. Au fond de la salle, une voyageuse voilée sourit. En partant, Shéhérazade a laissé un mot, sans une seule voyelle : tu le lis d’un trait. « La prochaine fois, c’est toi qui inventeras l’histoire. »",
+    "en": "The casket is full. At the café, the storyteller stands up and gives you his seat: the cups fall silent, and you tell the eight stories, endings and all. At the back of the room, a veiled traveller smiles. On her way out, Scheherazade left a note, without a single vowel: you read it straight through. “Next time, you will be the one to make up the story.”"
+   },
+   "chapters": {
+    "cimaa2-w1": {
+     "title": {
+      "fr": "Le flacon scellé",
+      "en": "The sealed flask"
+     },
+     "intro": {
+      "fr": "Le pêcheur a remonté dans son filet un flacon de cuivre. Une fumée noire en sort, et voilà l’Ifrit, furieux d’avoir attendu dix-huit siècles. Raconte-lui ce qui s’est passé, au passé, pour gagner du temps.",
+      "en": "The fisherman has pulled up a copper flask in his net. Black smoke comes out, and there stands the Ifrit, furious at having waited eighteen centuries. Tell him what happened, in the past tense, to gain time."
+     },
+     "outro": {
+      "fr": "« Toi, si grand, tu tenais là-dedans ? » L’Ifrit, vexé, y retourne pour le prouver, et le pêcheur remet le bouchon. Première fin retrouvée.",
+      "en": "“You, so big, fitted in there?” Offended, the Ifrit goes back in to prove it, and the fisherman puts the stopper back. The first ending is found."
+     }
+    },
+    "cimaa2-w2": {
+     "title": {
+      "fr": "Le trésor du rêve",
+      "en": "The treasure in the dream"
+     },
+     "intro": {
+      "fr": "Une voix a promis un trésor à un homme de Bagdad : il a tout quitté pour Le Caire, et c’est le Wali qui l’a reçu, en se moquant de lui. Dis où tu iras, prends ton billet et demande ton chemin.",
+      "en": "A voice promised a treasure to a man from Baghdad: he left everything for Cairo, and it was the Wali who received him, laughing at him. Say where you will go, buy your ticket and ask your way."
+     },
+     "outro": {
+      "fr": "En se moquant, le Wali a décrit sa propre vision : une fontaine, un jardin… celui du voyageur ! Le trésor était chez lui. Deuxième fin.",
+      "en": "As he mocked him, the Wali described his own vision: a fountain, a garden… the traveller’s own! The treasure was at home. The second ending."
+     }
+    },
+    "cimaa2-w3": {
+     "title": {
+      "fr": "L’ami de la mer",
+      "en": "The friend from the sea"
+     },
+     "intro": {
+      "fr": "Abdallah le pêcheur a un ami du même nom qui vit sous les vagues. Pour le suivre, il s’est enduit de graisse de Dandan, le poisson géant. Compte les cités du fond de la mer sans réveiller le Dandan qui dort en dessous.",
+      "en": "Abdallah the fisherman has a friend of the same name who lives beneath the waves. To follow him, he covered himself in fat from the Dandan, the giant fish. Count the cities on the seabed without waking the Dandan asleep below."
+     },
+     "outro": {
+      "fr": "Un seul éclat de voix, et le monstre file vers les abysses. Abdallah de la mer t’offre un panier de perles. Troisième fin.",
+      "en": "One loud shout, and the monster flees to the depths. Abdallah of the sea gives you a basket of pearls. The third ending."
+     }
+    },
+    "cimaa2-w4": {
+     "title": {
+      "fr": "Les cuves de couleur",
+      "en": "The vats of colour"
+     },
+     "intro": {
+      "fr": "À Alexandrie, Abu Sir le barbier travaille pour deux, et Abu Qir le Teinturier dort, mange et se plaint. Compare les tissus, choisis la bonne taille et fais dire la vérité au Teinturier.",
+      "en": "In Alexandria, Abu Sir the barber works for two, while Abu Qir the Dyer sleeps, eats and complains. Compare the fabrics, choose the right size and make the Dyer tell the truth."
+     },
+     "outro": {
+      "fr": "Les étoffes sèchent au soleil, bleues, rouges et vertes, et cette fois chacun récupère la sienne. Quatrième fin.",
+      "en": "The fabrics dry in the sun, blue, red and green, and this time everyone gets their own back. The fourth ending."
+     }
+    },
+    "cimaa2-w5": {
+     "title": {
+      "fr": "Calife pour un jour",
+      "en": "Caliph for a day"
+     },
+     "intro": {
+      "fr": "Abou al-Hassan invite chaque soir un inconnu à dîner. Celui de ce soir porte un habit de marchand, mais sa bague est celle du Calife. Décris la maison et tes habitudes, et surtout, ne dis pas que tu l’as reconnu !",
+      "en": "Every evening, Abu al-Hasan invites a stranger to dinner. Tonight’s guest is dressed as a merchant, but his ring is the Caliph’s. Describe the house and your habits, and above all, don’t say you have recognised him!"
+     },
+     "outro": {
+      "fr": "Abou al-Hassan se réveille au palais, règne un jour et envoie cent dinars à sa mère. Le Calife en rit encore. Cinquième fin.",
+      "en": "Abu al-Hasan wakes up in the palace, reigns for a day and sends a hundred dinars to his mother. The Caliph is still laughing about it. The fifth ending."
+     }
+    },
+    "cimaa2-w6": {
+     "title": {
+      "fr": "Le tapis, la lunette et la pomme",
+      "en": "The carpet, the spyglass and the apple"
+     },
+     "intro": {
+      "fr": "Une princesse est malade, et trois princes accourent sur un tapis volant avec une pomme qui guérit. La Fée Pari Banou les observe : à qui revient le mérite ? Dis où l’on a mal, et ce qu’il faut faire.",
+      "en": "A princess is ill, and three princes rush to her on a flying carpet with an apple that heals. The Fairy Pari Banu is watching them: who deserves the credit? Say where it hurts, and what must be done."
+     },
+     "outro": {
+      "fr": "La princesse ouvre les yeux. « Sans la lunette, rien ; sans le tapis, trop tard ; sans la pomme, inutile », sourit la Fée. Sixième fin.",
+      "en": "The princess opens her eyes. “Without the spyglass, nothing; without the carpet, too late; without the apple, useless,” smiles the Fairy. The sixth ending."
+     }
+    },
+    "cimaa2-w7": {
+     "title": {
+      "fr": "La caravane de demain",
+      "en": "Tomorrow’s caravan"
+     },
+     "intro": {
+      "fr": "Maarouf le savetier a tout promis : l’or, les soieries, mille chameaux. « Où est ta caravane ? » demande le Vizir, un peu plus fort chaque jour. Invite, commande, fais patienter les convives, et trouve de bonnes raisons.",
+      "en": "Maaruf the cobbler has promised everything: gold, silks, a thousand camels. “Where is your caravan?” asks the Vizier, a little louder each day. Invite, order, keep the guests waiting, and find good reasons."
+     },
+     "outro": {
+      "fr": "Un nuage de poussière à l’horizon : la caravane ! Le Vizir en perd son turban. Septième fin, au goût de miel.",
+      "en": "A cloud of dust on the horizon: the caravan! The Vizier’s turban falls off. The seventh ending tastes of honey."
+     }
+    },
+    "cimaa2-w8": {
+     "title": {
+      "fr": "Les îles du bout du monde",
+      "en": "The islands at the end of the world"
+     },
+     "intro": {
+      "fr": "Hasan de Bassora cherche celle qui s’est envolée avec son manteau de plumes. Aux îles Waq-Waq, un Arbre aux fruits bavards garde le passage. Lis ses messages sans voyelles et donne-lui ton avis.",
+      "en": "Hasan of Basra is looking for the one who flew away with her cloak of feathers. On the Waq-Waq Islands, a Tree with chattering fruit guards the way. Read its messages without vowels and give it your opinion."
+     },
+     "outro": {
+      "fr": "L’Arbre écarte ses branches, et Hasan retrouve les siens. La huitième fin entre dans le coffret, légère comme une plume.",
+      "en": "The Tree parts its branches, and Hasan finds his loved ones. The eighth ending slips into the casket, light as a feather."
+     }
+    },
+    "cimaa2-final": {
+     "title": {
+      "fr": "Le banquet du Calife",
+      "en": "The Caliph’s banquet"
+     },
+     "intro": {
+      "fr": "Le Calife donne un banquet, et chaque invité doit raconter. Ouvre ton coffret : on n’écoute qu’une fois, on lit sans voyelles et l’on écrit juste, comme au CIMA.",
+      "en": "The Caliph is giving a banquet, and every guest must tell a story. Open your casket: you listen only once, read without vowels and write correctly, as in the CIMA."
+     },
+     "outro": {
+      "fr": "Les convives applaudissent jusqu’à l’aube. Niveau CIMA A2 validé : tu racontes hier, tu prévois demain et tu dis pourquoi, en arabe littéraire !",
+      "en": "The guests applaud until dawn. CIMA A2 level complete: you can tell what happened yesterday, plan tomorrow and say why, in literary Arabic!"
+     }
+    }
+   }
   }
  }
 }
