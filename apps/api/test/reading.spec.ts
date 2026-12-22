@@ -1,6 +1,7 @@
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 import { stripRuby } from '@koto/learning-engine';
+import { config } from '../src/config';
 import { Ctx, createTestApp, resetUsers, setNow, signUp } from './helpers';
 
 const all = JSON.parse(readFileSync(resolve(__dirname, '../../../content/reading/stories.json'), 'utf8'));
@@ -10,6 +11,8 @@ const catalog = { ...all, stories: all.stories.filter((s: any) => /^N[1-5]$/.tes
 describe('Lecture quotidienne', () => {
   let ctx: Ctx;
   beforeAll(async () => {
+    // L'horloge est figée au 10 novembre 2026 : la session ne doit pas expirer avec le temps réel.
+    config.sessionTtlDays = 3650;
     ctx = await createTestApp();
     await resetUsers(ctx.prisma);
   });
@@ -51,8 +54,9 @@ describe('Lecture quotidienne', () => {
     expect(new Set(catalog.stories.map((s: any) => s.level))).toEqual(new Set(['N5', 'N4', 'N3', 'N2', 'N1']));
   });
 
-  it('option de lecture : chaque phrase japonaise, coréenne et chinoise a sa romanisation en lettres latines', () => {
+  it('option de lecture : chaque phrase japonaise, coréenne, chinoise et arabe a sa romanisation en lettres latines', () => {
     for (const st of all.stories) {
+      if (st.level.startsWith('CIMA')) continue; // arabe : translittération sans majuscules, contrôlée dans arabic.spec.ts
       const latin = /^(N[1-5]|TOPIK[1-6]|HSK[1-6])$/.test(st.level);
       for (const s of st.chapters.flatMap((c: any) => c.paragraphs.flat())) {
         if (!latin) {

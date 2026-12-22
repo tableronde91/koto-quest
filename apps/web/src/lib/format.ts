@@ -1,4 +1,4 @@
-import { textLanguage } from '@koto/shared';
+import { hasArabic, textLanguage } from '@koto/shared';
 import type { Mastery } from '@koto/shared';
 import { T } from '../i18n';
 
@@ -39,11 +39,15 @@ export const KIND_LABEL: Record<string, string> = { kana: T("Kana"), vocabulary:
  */
 export function kindLabelOf(item: { kind: string; front: string; reading?: string | null }): string {
   if (item.kind === 'kana' && /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]/.test(item.front)) return T("Hangeul");
+  if (item.kind === 'kana' && hasArabic(item.front)) return T("Lettre");
   if (item.kind === 'kanji' && /[a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/.test(item.reading ?? '')) return T("Hanzi");
   return KIND_LABEL[item.kind] ?? item.kind;
 }
 
 /** Attribut lang d'un texte dans la langue étudiée : coréen (hangeul), japonais (kana, kanji), chinois (caractères seuls, quand on étudie le chinois) ou anglais (alphabet latin). */
-export function langOf(text: unknown): 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' {
+export function langOf(text: unknown): 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' {
   return typeof text === 'string' ? textLanguage(text) : 'ja';
 }
+
+/** Attribut lang d'un choix de réponse : japonais, arabe (de droite à gauche), ou langue de l'interface. */
+export const choiceLang = (c: string): 'ja' | 'ar' | 'fr' => (/[぀-ヿ一-龯]/.test(c) ? 'ja' : hasArabic(c) ? 'ar' : 'fr');

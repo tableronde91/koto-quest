@@ -1,4 +1,4 @@
-import { spokenForm } from '@koto/shared';
+import { hasArabic, spokenForm } from '@koto/shared';
 import { useEffect, useRef, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router';
 import { useQueryClient } from '@tanstack/react-query';
@@ -13,6 +13,7 @@ import { Stamp } from '../components/Celebrate';
 import { T } from '../i18n';
 import { useStudyLang, useDecor } from '../components/StudyLanguage';
 import { langOf } from '../lib/format';
+import { visibleLength } from '../lib/arabic';
 
 type SectionSlug = CharacterSectionDto['slug'];
 
@@ -34,7 +35,7 @@ export function CharactersPage() {
 
   return (
     <div>
-      <PageTitle sub={words.zh ? T("Les caractères chinois (hanzi) des niveaux du HSK, avec leur pinyin, accessibles à tout moment. Chaque caractère a sa propre barre de maîtrise, partagée avec ton parcours.") : words.ko ? T("Le hangeul, l’alphabet coréen, accessible à tout moment. Chaque lettre et chaque syllabe a sa propre barre de maîtrise, partagée avec ton parcours.") : T("Les écritures japonaises, accessibles à tout moment. Chaque caractère a sa propre barre de maîtrise, partagée avec ton parcours.")}>{words.ko ? T("Hangeul") : words.zh ? T("Hanzi") : T("Caractères")}</PageTitle>
+      <PageTitle sub={words.zh ? T("Les caractères chinois (hanzi) des niveaux du HSK, avec leur pinyin, accessibles à tout moment. Chaque caractère a sa propre barre de maîtrise, partagée avec ton parcours.") : words.ko ? T("Le hangeul, l’alphabet coréen, accessible à tout moment. Chaque lettre et chaque syllabe a sa propre barre de maîtrise, partagée avec ton parcours.") : words.ar ? T("L’alphabet arabe, ses formes dans le mot et ses voyelles, accessible à tout moment. Chaque lettre a sa propre barre de maîtrise, partagée avec ton parcours.") : T("Les écritures japonaises, accessibles à tout moment. Chaque caractère a sa propre barre de maîtrise, partagée avec ton parcours.")}>{words.ko ? T("Hangeul") : words.zh ? T("Hanzi") : words.ar ? T("Alphabet arabe") : T("Caractères")}</PageTitle>
 
       <div role="tablist" aria-label={T("Écriture")} className={`mb-6 grid ${data.sections.length === 1 ? 'grid-cols-1' : data.sections.length === 2 ? 'grid-cols-2' : 'grid-cols-3'} rounded-2xl bg-surface-2 p-1`}>
         {data.sections.map((s) => (
@@ -61,7 +62,7 @@ export function CharactersPage() {
             <p className="mt-1 text-sm opacity-85">{T("{0} sur {1} vus, {2} maîtrisés", [ section.learned , section.total , section.mastered ])}</p>
           </div>
           <button className="btn btn-gold min-h-14 px-6 text-lg" onClick={() => practice(section.slug)}>
-            {section.due > 0 ? T("Réviser {0} caractère{1}", [section.due, section.due > 1 ? 's' : '']) : section.learned === 0 ? (/^HSK/.test(section.title) ? T("Apprendre les caractères du {0}", [section.title]) : T("Apprendre les {0}", [section.title.toLowerCase()])) : T("Continuer")}
+            {section.due > 0 ? T("Réviser {0} caractère{1}", [section.due, section.due > 1 ? 's' : '']) : section.learned === 0 ? (/^HSK/.test(section.title) ? T("Apprendre les caractères du {0}", [section.title]) : words.ar ? T("Apprendre : {0}", [section.title.toLowerCase()]) : T("Apprendre les {0}", [section.title.toLowerCase()])) : T("Continuer")}
           </button>
         </div>
 
@@ -93,7 +94,7 @@ function Group({ group: g, kanji, onPractice, onOpen }: { group: CharacterGroupD
     <div>
       <div className="mb-3 flex items-center justify-between gap-3">
         <h2 className="text-lg">
-          {g.title}
+          <bdi>{g.title}</bdi>
           <span className="ml-2 text-sm font-normal text-ink-soft">{learned}/{g.items.length}</span>
         </h2>
         <button className="btn btn-quiet min-h-10 px-4 text-sm" onClick={onPractice} aria-label={T("Pratiquer : {0}", [g.title])}>{T("Pratiquer")}</button>
@@ -114,7 +115,7 @@ function Group({ group: g, kanji, onPractice, onOpen }: { group: CharacterGroupD
 }
 
 function Cell({ c, kanji, onOpen }: { c: CharacterDto; kanji: boolean; onOpen: (c: CharacterDto) => void }) {
-  const label = kanji ? c.meaning : c.romaji ?? c.meaning;
+  const label = kanji || hasArabic(c.front) ? c.meaning : c.romaji ?? c.meaning;
   return (
     <button
       type="button"
@@ -125,7 +126,7 @@ function Cell({ c, kanji, onOpen }: { c: CharacterDto; kanji: boolean; onOpen: (
       aria-label={`${c.front}, ${label}${c.mastery ? `, ${MASTERY_LABEL[c.mastery]}` : ', pas encore vu'}`}
       className="flex w-full flex-col items-center gap-1 rounded-2xl border-2 border-line bg-surface px-1 pb-2 pt-3 hover:border-ink-soft"
     >
-      <span lang={langOf(c.front)} className={`jp font-bold leading-none ${c.front.length > 1 ? 'text-2xl sm:text-3xl' : 'text-3xl sm:text-4xl'}`} style={{ color: c.mastery ? 'var(--ink)' : 'var(--ink-soft)' }}>
+      <span lang={langOf(c.front)} className={`jp font-bold leading-none ${visibleLength(c.front) > 1 ? 'text-2xl sm:text-3xl' : 'text-3xl sm:text-4xl'}`} style={{ color: c.mastery ? 'var(--ink)' : 'var(--ink-soft)' }}>
         {c.front}
       </span>
       <span className="w-full truncate text-center text-xs text-ink-soft sm:text-sm">{label}</span>
@@ -153,9 +154,9 @@ function CharacterSheet({ c, onClose }: { c: CharacterDto; onClose: () => void }
             <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" /></svg>
           </button>
         </div>
-        <p className="mt-4 text-2xl font-bold">{c.kind === 'kanji' ? c.meaning : c.romaji}</p>
+        <p className="mt-4 text-2xl font-bold">{c.kind === 'kanji' ? c.meaning : hasArabic(c.front) ? c.meaning : c.romaji}</p>
         {c.kind === 'kana' && c.reading && c.reading !== c.front && (
-          <p className="mt-1 text-ink-soft">{T("Se prononce comme dans")} <span lang={langOf(c.reading)} className="jp text-xl font-bold text-ink">{c.reading}</span></p>
+          <p className="mt-1 text-ink-soft">{hasArabic(c.front) ? T("Nom de la lettre :") : T("Se prononce comme dans")} <span lang={langOf(c.reading)} className="jp text-xl font-bold text-ink">{c.reading}</span></p>
         )}
         {c.kind === 'kanji' && (
           <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
@@ -190,7 +191,7 @@ export function CharacterPracticePage({ me }: { me: MeDto }) {
   const [summary, setSummary] = useState<RunSummary | null>(null);
   const navigate = useNavigate();
   const qc = useQueryClient();
-  const sectionOf = scope.startsWith('hira') ? 'hiragana' : scope.startsWith('kata') ? 'katakana' : 'kanji';
+  const sectionOf = scope.startsWith('hira') ? 'hiragana' : scope.startsWith('kata') ? 'katakana' : scope.startsWith('ar-') ? scope.split('-').slice(0, 2).join('-') : 'kanji';
   const back = `/characters?s=${sectionOf}`;
 
   const start = () => {

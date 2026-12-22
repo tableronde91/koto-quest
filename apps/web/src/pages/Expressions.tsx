@@ -1,5 +1,5 @@
 import { useDecor, useStudyLang } from '../components/StudyLanguage';
-import { spokenForm } from '@koto/shared';
+import { hasArabic, spokenForm, stripHarakat } from '@koto/shared';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 import { motion } from 'motion/react';
@@ -13,6 +13,7 @@ import { MASTERY_COLOR, MASTERY_LABEL } from '../lib/format';
 import { speak, speechSupported } from '../lib/speech';
 import { T } from '../i18n';
 import { langOf } from '../lib/format';
+import { useArabicText } from '../lib/arabic';
 
 const REGISTER: Record<ExpressionRegister, { label: string; hint: string; color: string; bg: string }> = {
   polite: { label: T('Poli'), hint: T('Pour la plupart des situations, avec des inconnus et en public.'), color: '#1F5FA8', bg: '#E3EEFA' },
@@ -35,7 +36,7 @@ export function ExpressionsPage() {
   const results = useMemo(() => {
     if (!data || q.length < 2) return [];
     return data.themes.flatMap((t) =>
-      t.expressions.filter((e) => [e.front, e.reading ?? '', e.romaji ?? '', e.meaning].some((s) => s.toLowerCase().includes(q))).map((e) => ({ e, theme: t.title })),
+      t.expressions.filter((e) => [e.front, stripHarakat(e.front), e.reading ?? '', e.romaji ?? '', e.meaning].some((s) => s.toLowerCase().includes(q))).map((e) => ({ e, theme: t.title })),
     );
   }, [data, q]);
 
@@ -46,12 +47,12 @@ export function ExpressionsPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <PageTitle sub={words.pick(T('Les phrases toutes faites qu’on entend partout au Japon : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en Corée : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en anglais : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en Chine : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en espagnol : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en Allemagne : quand les dire, à qui, et comment les prononcer.'))}>{T('Expressions')}</PageTitle>
+      <PageTitle sub={words.pick(T('Les phrases toutes faites qu’on entend partout au Japon : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en Corée : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en anglais : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en Chine : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en espagnol : quand les dire, à qui, et comment les prononcer.'), T('Les phrases toutes faites qu’on entend partout en Allemagne : quand les dire, à qui, et comment les prononcer.'), T('Des salutations, des formules et des proverbes compris dans tout le monde arabe : quand les dire, à qui, et comment les prononcer.'))}>{T('Expressions')}</PageTitle>
 
       <label className="flex items-center gap-3 rounded-2xl border-2 border-line bg-surface px-4 focus-within:border-ink">
         <span aria-hidden="true" className="text-xl">🔎</span>
         <span className="sr-only">{T('Rechercher une expression')}</span>
-        <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={words.pick(T('Rechercher : merci, おねがい, sumimasen…'), T('Rechercher : merci, 감사, gamsa…'), T('Rechercher : merci, thank you, sorry…'), T('Rechercher : merci, 谢谢, xièxie…'), T('Rechercher : merci, gracias, perdón…'), T('Rechercher : merci, danke, bitte…'))} className="min-h-12 flex-1 bg-transparent outline-none" />
+        <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={words.pick(T('Rechercher : merci, おねがい, sumimasen…'), T('Rechercher : merci, 감사, gamsa…'), T('Rechercher : merci, thank you, sorry…'), T('Rechercher : merci, 谢谢, xièxie…'), T('Rechercher : merci, gracias, perdón…'), T('Rechercher : merci, danke, bitte…'), T('Rechercher : merci, شكرا, shukran…'))} className="min-h-12 flex-1 bg-transparent outline-none" />
         {query && (
           <button type="button" className="text-ink-soft" onClick={() => setQuery('')} aria-label={T('Effacer la recherche')}>
             ✕
@@ -156,13 +157,14 @@ function ListenButton({ text, label, small }: { text: string; label: string; sma
 
 /** Fiche d'une expression : japonais, lecture, romaji, sens, usage et exemple. */
 function ExpressionCard({ e, themeTitle }: { e: ExpressionDto; themeTitle?: string }) {
+  const shown = useArabicText();
   const speakable = spokenForm(e.front, e.reading).replace(/〜/g, '');
   return (
     <article className="flex h-full flex-col gap-3 rounded-3xl border border-line bg-surface p-5" data-testid="expression">
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
-          <p lang={langOf(e.front)} className="jp text-2xl font-bold leading-snug sm:text-3xl">{e.front}</p>
-          {e.reading && e.reading !== e.front && <p lang={langOf(e.reading)} className="jp text-ink-soft">{e.reading}</p>}
+          <p lang={langOf(e.front)} className="jp block text-2xl font-bold leading-snug sm:text-3xl">{shown(e.front)}</p>
+          {e.reading && e.reading !== e.front && <p lang={hasArabic(e.front) ? 'und-Latn' : langOf(e.reading)} className="jp text-ink-soft">{e.reading}</p>}
           {e.romaji && <p className="text-sm italic text-ink-soft">{e.romaji}</p>}
         </div>
         <ListenButton text={speakable} label={T('Écouter {0}', [e.front])} />
@@ -176,7 +178,7 @@ function ExpressionCard({ e, themeTitle }: { e: ExpressionDto; themeTitle?: stri
       {e.example && (
         <div className="mt-auto flex items-start gap-3 rounded-2xl bg-surface-2 p-3">
           <div className="flex-1">
-            <p lang={langOf(e.example.jp)} className="jp text-lg">{e.example.jp}</p>
+            <p lang={langOf(e.example.jp)} className="jp text-lg">{shown(e.example.jp)}</p>
             <p className="text-sm text-ink-soft">{e.example.fr}</p>
           </div>
           <ListenButton small text={e.example.jp} label={T('Écouter l’exemple')} />

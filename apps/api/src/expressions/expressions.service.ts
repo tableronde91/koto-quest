@@ -22,6 +22,7 @@ const CATALOG_PATHS: Record<StudyLanguage, string> = {
   zh: resolve(__dirname, '../../../../content/expressions/expressions-zh.json'),
   es: resolve(__dirname, '../../../../content/expressions/expressions-es.json'),
   de: resolve(__dirname, '../../../../content/expressions/expressions-de.json'),
+  ar: resolve(__dirname, '../../../../content/expressions/expressions-ar.json'),
 };
 
 @Injectable()

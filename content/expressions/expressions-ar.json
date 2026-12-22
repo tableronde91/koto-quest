@@ -1,0 +1,314 @@
+{
+ "contentVersion": "2026.12.22",
+ "language": "ar",
+ "notice": "Expressions sélectionnées par Koto Quest, en arabe littéraire ; beaucoup s’entendent aussi dans les dialectes, avec une autre prononciation. Le registre (poli, familier…) aide à choisir la bonne formule.",
+ "themes": [
+  {
+   "slug": "ar-politesse",
+   "glyph": "❀",
+   "title": "Politesse et souhaits",
+   "description": "En arabe, chaque politesse appelle sa réponse, souvent plus généreuse que la première.",
+   "expressions": [
+    {
+     "slug": "arx-ahlan",
+     "kind": "vocabulary",
+     "front": "أَهْلًا وَسَهْلًا!",
+     "reading": "ahlan wa-sahlan!",
+     "romaji": null,
+     "meaning": "bienvenue ! (en arabe)",
+     "note": "Mot à mot : « [tu es venu chez] les tiens, et [ta route est] facile ». Réponse : أَهْلًا بِكَ.",
+     "register": "polite",
+     "example": {
+      "jp": "أَهْلًا وَسَهْلًا فِي بَيْتِي!",
+      "reading": "ahlan wa-sahlan fī baytī!",
+      "fr": "Bienvenue chez moi !"
+     }
+    },
+    {
+     "slug": "arx-kayfa",
+     "kind": "vocabulary",
+     "front": "كَيْفَ الحَال؟",
+     "reading": "kayfa l-ḥāl?",
+     "romaji": null,
+     "meaning": "comment ça va ? (en arabe)",
+     "note": "On répond بِخَيْر (« en bien »), souvent suivi de الحَمْدُ لِلّٰه.",
+     "register": "neutral",
+     "example": {
+      "jp": "كَيْفَ الحَالُ يَا سَمِير؟",
+      "reading": "kayfa l-ḥālu yā samīr?",
+      "fr": "Comment ça va, Samir ?"
+     }
+    },
+    {
+     "slug": "arx-tasharraftu",
+     "kind": "vocabulary",
+     "front": "تَشَرَّفْنَا!",
+     "reading": "tasharrafnā!",
+     "romaji": null,
+     "meaning": "enchanté·e ! (« nous voilà honorés »)",
+     "note": "On le dit en apprenant le nom de quelqu’un, la main sur le cœur.",
+     "register": "polite"
+    },
+    {
+     "slug": "arx-hana",
+     "kind": "vocabulary",
+     "front": "بِالهَنَاءِ وَالشِّفَاء!",
+     "reading": "bi-l-hanāʾi wa-sh-shifāʾ!",
+     "romaji": null,
+     "meaning": "bon appétit ! (« joie et santé »)",
+     "note": "Se dit à ceux qui mangent ou qui viennent de manger.",
+     "register": "polite"
+    },
+    {
+     "slug": "arx-mabruk",
+     "kind": "vocabulary",
+     "front": "مَبْرُوك!",
+     "reading": "mabrūk!",
+     "romaji": null,
+     "meaning": "félicitations ! (en arabe)",
+     "note": "Pour un examen, un mariage, une voiture neuve ou même une coupe de cheveux.",
+     "register": "casual",
+     "example": {
+      "jp": "مَبْرُوك! السَّيَّارَةُ جَمِيلَةٌ جِدًّا.",
+      "reading": "mabrūk! as-sayyāratu jamīlatun jiddan.",
+      "fr": "Félicitations ! La voiture est très belle."
+     }
+    },
+    {
+     "slug": "arx-liqa",
+     "kind": "vocabulary",
+     "front": "إِلَى اللِّقَاء!",
+     "reading": "ilā l-liqāʾ!",
+     "romaji": null,
+     "meaning": "à la prochaine ! (en arabe)",
+     "note": "Mot à mot « jusqu’à la rencontre ». Plus neutre que مَعَ السَّلَامَة.",
+     "register": "neutral"
+    }
+   ]
+  },
+  {
+   "slug": "ar-quotidien",
+   "glyph": "☕",
+   "title": "Au quotidien",
+   "description": "Des mots qu’on entend dans tous les pays arabes, quel que soit le dialecte.",
+   "expressions": [
+    {
+     "slug": "arx-inshallah",
+     "kind": "vocabulary",
+     "front": "إِنْ شَاءَ اللّٰه",
+     "reading": "in shāʾa llāh",
+     "romaji": null,
+     "meaning": "si Dieu le veut ; je l’espère",
+     "note": "Accompagne tout ce qui concerne l’avenir. Selon le ton, c’est un oui sincère… ou un « on verra ».",
+     "register": "neutral",
+     "example": {
+      "jp": "غَدًا أَذْهَبُ إِلَى البَحْر، إِنْ شَاءَ اللّٰه.",
+      "reading": "ghadan adhhabu ilā l-baḥr, in shāʾa llāh.",
+      "fr": "Demain, je vais à la mer, si tout va bien."
+     }
+    },
+    {
+     "slug": "arx-hamdulillah",
+     "kind": "vocabulary",
+     "front": "الحَمْدُ لِلّٰه",
+     "reading": "al-ḥamdu lillāh",
+     "romaji": null,
+     "meaning": "Dieu merci ; tout va bien",
+     "note": "Mot à mot « louange à Dieu ». La réponse la plus courante à « comment ça va ? », quelle que soit la religion.",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-yalla",
+     "kind": "vocabulary",
+     "front": "هَيَّا بِنَا!",
+     "reading": "hayyā binā!",
+     "romaji": null,
+     "meaning": "allons-y ! (en arabe)",
+     "note": "La forme littéraire. Dans la rue, on entend plutôt « yalla ! ».",
+     "register": "casual",
+     "example": {
+      "jp": "هَيَّا بِنَا إِلَى السُّوق!",
+      "reading": "hayyā binā ilā s-sūq!",
+      "fr": "Allons au souk !"
+     }
+    },
+    {
+     "slug": "arx-tafaddal",
+     "kind": "vocabulary",
+     "front": "تَفَضَّلْ!",
+     "reading": "tafaḍḍal!",
+     "romaji": null,
+     "meaning": "je t’en prie ! ; tiens ! ; entre !",
+     "note": "Un seul mot pour inviter à entrer, à s’asseoir, à se servir ou à passer devant. À une femme : تَفَضَّلِي.",
+     "register": "polite",
+     "example": {
+      "jp": "تَفَضَّلْ، هٰذَا الشَّايُ لَكَ.",
+      "reading": "tafaḍḍal, hādhā sh-shāyu laka.",
+      "fr": "Tiens, ce thé est pour toi."
+     }
+    },
+    {
+     "slug": "arx-mumtaz",
+     "kind": "vocabulary",
+     "front": "مُمْتَاز!",
+     "reading": "mumtāz!",
+     "romaji": null,
+     "meaning": "excellent ! (en arabe)",
+     "note": "Le mot que les professeurs écrivent en haut des bonnes copies.",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-la-bas",
+     "kind": "vocabulary",
+     "front": "لَا بَأْس",
+     "reading": "lā baʾs",
+     "romaji": null,
+     "meaning": "ce n’est rien ; pas de souci",
+     "note": "Mot à mot « pas de mal ». Au Maghreb, « labas ? » sert aussi à demander comment ça va.",
+     "register": "neutral"
+    }
+   ]
+  },
+  {
+   "slug": "ar-images",
+   "glyph": "☾",
+   "title": "Expressions imagées",
+   "description": "La lune, les yeux et le cœur : l’arabe aime les images tendres.",
+   "expressions": [
+    {
+     "slug": "arx-ala-ayni",
+     "kind": "vocabulary",
+     "front": "عَلَى عَيْنِي وَرَأْسِي",
+     "reading": "ʿalā ʿaynī wa-raʾsī",
+     "romaji": null,
+     "meaning": "avec grand plaisir (« sur mon œil et ma tête »)",
+     "note": "On porte la demande sur ce qu’on a de plus précieux.",
+     "register": "polite"
+    },
+    {
+     "slug": "arx-mithl-qamar",
+     "kind": "vocabulary",
+     "front": "مِثْلُ القَمَر",
+     "reading": "mithlu l-qamar",
+     "romaji": null,
+     "meaning": "beau comme la lune",
+     "note": "Le plus grand compliment des contes : un visage rond et lumineux comme la pleine lune.",
+     "register": "neutral",
+     "example": {
+      "jp": "هِيَ جَمِيلَةٌ مِثْلُ القَمَر.",
+      "reading": "hiya jamīlatun mithlu l-qamar.",
+      "fr": "Elle est belle comme la lune."
+     }
+    },
+    {
+     "slug": "arx-qalb-abyad",
+     "kind": "vocabulary",
+     "front": "قَلْبُهُ أَبْيَض",
+     "reading": "qalbuhu abyaḍ",
+     "romaji": null,
+     "meaning": "il a bon cœur (« son cœur est blanc »)",
+     "note": "Un cœur blanc ne garde pas rancune ; un cœur noir (أَسْوَد), si.",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-ibn-battuta",
+     "kind": "vocabulary",
+     "front": "مِثْلُ ابْنِ بَطُّوطَة",
+     "reading": "mithlu bni baṭṭūṭa",
+     "romaji": null,
+     "meaning": "grand voyageur (« comme Ibn Battûta »)",
+     "note": "Parti de Tanger en 1325, Ibn Battûta voyagea près de trente ans, jusqu’en Chine.",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-alf-layla",
+     "kind": "vocabulary",
+     "front": "مِنْ أَلْفِ لَيْلَةٍ وَلَيْلَة",
+     "reading": "min alfi laylatin wa-layla",
+     "romaji": null,
+     "meaning": "digne des Mille et Une Nuits",
+     "note": "Pour un palais, un mariage ou un repas d’un luxe incroyable.",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-damuhu-khafif",
+     "kind": "vocabulary",
+     "front": "دَمُهُ خَفِيف",
+     "reading": "damuhu khafīf",
+     "romaji": null,
+     "meaning": "il est drôle (« son sang est léger »)",
+     "note": "À l’inverse, quelqu’un de lourd a « le sang pesant » : دَمُهُ ثَقِيل.",
+     "register": "casual"
+    }
+   ]
+  },
+  {
+   "slug": "ar-proverbes",
+   "glyph": "❁",
+   "title": "Proverbes (أَمْثَال)",
+   "description": "Courts et rythmés, les proverbes arabes se retiennent comme des vers.",
+   "expressions": [
+    {
+     "slug": "arx-sabr",
+     "kind": "vocabulary",
+     "front": "الصَّبْرُ مِفْتَاحُ الفَرَج",
+     "reading": "aṣ-ṣabru miftāḥu l-faraj",
+     "romaji": null,
+     "meaning": "la patience est la clé de la délivrance",
+     "note": "Le proverbe le plus cité. Tu connais déjà مِفْتَاح, la clé !",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-waqt",
+     "kind": "vocabulary",
+     "front": "الوَقْتُ مِنْ ذَهَب",
+     "reading": "al-waqtu min dhahab",
+     "romaji": null,
+     "meaning": "le temps, c’est de l’or",
+     "note": "Mot à mot « le temps est d’or ».",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-jar",
+     "kind": "vocabulary",
+     "front": "الجَارُ قَبْلَ الدَّار",
+     "reading": "al-jāru qabla d-dār",
+     "romaji": null,
+     "meaning": "le voisin compte plus que la maison",
+     "note": "« Le voisin avant la maison » : choisis d’abord tes voisins. Écoute la rime jār / dār.",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-ilm",
+     "kind": "vocabulary",
+     "front": "العِلْمُ نُور",
+     "reading": "al-ʿilmu nūr",
+     "romaji": null,
+     "meaning": "le savoir est lumière",
+     "note": "Souvent complété par : وَالجَهْلُ ظَلَام, « et l’ignorance est ténèbres ».",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-ajala",
+     "kind": "vocabulary",
+     "front": "فِي العَجَلَةِ النَّدَامَة",
+     "reading": "fī l-ʿajalati n-nadāma",
+     "romaji": null,
+     "meaning": "qui se hâte le regrette",
+     "note": "Suite : وَفِي التَّأَنِّي السَّلَامَة, « et dans la lenteur, la sécurité ».",
+     "register": "neutral"
+    },
+    {
+     "slug": "arx-man-jadda",
+     "kind": "vocabulary",
+     "front": "مَنْ جَدَّ وَجَدَ",
+     "reading": "man jadda wajada",
+     "romaji": null,
+     "meaning": "qui s’applique finit par trouver",
+     "note": "Trois mots, un jeu de sons parfait : à se répéter avant l’examen !",
+     "register": "neutral"
+    }
+   ]
+  }
+ ]
+}

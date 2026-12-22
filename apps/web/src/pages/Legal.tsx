@@ -65,13 +65,14 @@ function notice(): Block[] {
         h: 'Intellectual property',
         p: [
           `The ${site.siteName} name, design, illustrations, characters, lessons, exercises and texts are the property of ${E.owner} (${E.name}), unless stated otherwise. Any reproduction or reuse without permission is prohibited.`,
-          'Fonts: Atkinson Hyperlegible (Braille Institute of America), Zen Maru Gothic (Yoshimichi Ohira) and Gowun Dodum (Yanghee Ryu), all under the SIL Open Font License 1.1.',
+          'Fonts: Atkinson Hyperlegible (Braille Institute of America), Zen Maru Gothic (Yoshimichi Ohira), Gowun Dodum (Yanghee Ryu) and Noto Naskh Arabic (Google), all under the SIL Open Font License 1.1.',
           'JLPT (Japanese-Language Proficiency Test) is run by the Japan Foundation and Japan Educational Exchanges and Services. Koto Quest is not affiliated with them: its mock exams and lists are unofficial and do not guarantee any result.',
           'TOPIK (Test of Proficiency in Korean) is run by the National Institute for International Education (NIIED) of the Republic of Korea. Koto Quest is not affiliated with it: its TOPIK mock exams and lists are unofficial and do not guarantee any result.',
           'TOEIC is a registered trademark of ETS. Koto Quest is not affiliated with ETS: its TOEIC-format mock exams are unofficial and do not predict any score.',
           'HSK (Hanyu Shuiping Kaoshi) is run by the Centre for Language Education and Cooperation (CLEC) and Chinese Testing International. Koto Quest is not affiliated with them: its HSK mock exams and lists are unofficial and do not guarantee any result.',
           'DELE (Diplomas de Español como Lengua Extranjera) are awarded by the Instituto Cervantes on behalf of the Spanish Ministry of Education. Koto Quest is not affiliated with them: its DELE mock exams and lists are unofficial and do not guarantee any result.',
           'The Goethe-Zertifikat exams are run by the Goethe-Institut. Koto Quest is not affiliated with it: its Goethe-Zertifikat mock exams and lists are unofficial and do not guarantee any result.',
+          'The CIMA (international certificate of proficiency in Arabic) is run by the Institut du monde arabe. Koto Quest is not affiliated with it: its CIMA mock exams and lists are unofficial and do not predict the level you would obtain.',
         ],
       },
     ];
@@ -105,13 +106,14 @@ function notice(): Block[] {
       h: 'Propriété intellectuelle',
       p: [
         `Le nom ${site.siteName}, le design, les illustrations, les personnages, les leçons, les exercices et les textes sont la propriété de ${E.owner} (${E.name}), sauf mention contraire. Toute reproduction ou réutilisation sans autorisation est interdite.`,
-        'Polices de caractères : Atkinson Hyperlegible (Braille Institute of America), Zen Maru Gothic (Yoshimichi Ohira) et Gowun Dodum (Yanghee Ryu), sous licence SIL Open Font License 1.1.',
+        'Polices de caractères : Atkinson Hyperlegible (Braille Institute of America), Zen Maru Gothic (Yoshimichi Ohira), Gowun Dodum (Yanghee Ryu) et Noto Naskh Arabic (Google), sous licence SIL Open Font License 1.1.',
         'Le JLPT (Japanese-Language Proficiency Test) est organisé par la Japan Foundation et Japan Educational Exchanges and Services. Koto Quest n’est pas affilié à ces organismes : ses examens blancs et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'Le TOPIK (Test of Proficiency in Korean) est organisé par le National Institute for International Education (NIIED) de la République de Corée. Koto Quest n’est pas affilié à cet organisme : ses examens blancs TOPIK et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'TOEIC est une marque déposée d’ETS. Koto Quest n’est pas affilié à ETS : ses examens blancs au format du TOEIC ne sont pas officiels et n’en prédisent pas le score.',
         'Le HSK (Hanyu Shuiping Kaoshi) est organisé par le Centre for Language Education and Cooperation (CLEC) et Chinese Testing International. Koto Quest n’est pas affilié à ces organismes : ses examens blancs HSK et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'Les DELE (Diplomas de Español como Lengua Extranjera) sont délivrés par l’Instituto Cervantes au nom du ministère espagnol de l’Éducation. Koto Quest n’est pas affilié à ces organismes : ses examens blancs DELE et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'Les examens Goethe-Zertifikat sont organisés par le Goethe-Institut. Koto Quest n’est pas affilié à cet organisme : ses examens blancs Goethe-Zertifikat et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
+        'Le CIMA (certificat international de maîtrise en arabe) est organisé par l’Institut du monde arabe. Koto Quest n’est pas affilié à cet organisme : ses examens blancs CIMA et ses listes ne sont pas officiels et ne prédisent pas le niveau que tu obtiendrais.',
       ],
     },
   ];

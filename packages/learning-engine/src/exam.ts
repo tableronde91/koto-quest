@@ -145,6 +145,8 @@ export interface BankPart {
   prompt: string;
   count: number;
   listening?: boolean;
+  /** Nombre d'écoutes permises de chaque document (2 par défaut ; une seule au CIMA) */
+  plays?: number;
   questions: BankQuestion[];
 }
 
@@ -169,7 +171,7 @@ export function planBankExam(bank: ExamBank, rng: Rng): PlannedExamQuestion[] {
           question: {
             type: (part.listening ? 'listening_choice' : 'particle_choice') as QuestionType,
             prompt: part.prompt,
-            display: { jp: bq.jp, text: bq.text, passage: bq.passage, audioChoices: bq.audioChoices || !!bq.image, image: bq.image, part: part.jpTitle, maxPlays: part.listening ? 2 : undefined },
+            display: { jp: bq.jp, text: bq.text, passage: bq.passage, audioChoices: bq.audioChoices || !!bq.image, image: bq.image, part: part.jpTitle, maxPlays: part.listening ? (part.plays ?? 2) : undefined },
             audio,
             choices,
             answer: bq.answer,
@@ -556,6 +558,42 @@ const GOETHE_MOCK = (level: string): ExamDef => ({
   sectionMinPercent: 40,
 });
 
+/**
+ * Examen blanc CIMA (Institut du monde arabe), version abrégée et adaptée au niveau étudié : écoute et lecture à trois
+ * choix comme à l'examen (documents entendus une seule fois, textes sans voyelles brèves), et une épreuve d'écriture en
+ * format à choix. L'oral n'est pas évalué. Le vrai CIMA est une épreuve unique pour tous les niveaux, sans réussite ni
+ * échec : il attribue un niveau. Le seuil de 60 % est celui de Koto Quest. Banques content/exams/<niveau>.json, en arabe.
+ */
+const CIMA_OFFICIAL = (level: string, durationMin: number, listening: number, reading: number, writing: number): ExamDef => ({
+  slug: `${level.toLowerCase()}-official`,
+  level,
+  title: `Examen blanc CIMA ${level.slice(4)} — d’après le format officiel (abrégé)`,
+  durationMin,
+  sections: [
+    { id: 'listening', title: 'Compréhension orale', jpTitle: 'فَهْمُ المَسْمُوعِ', count: listening },
+    { id: 'reading', title: 'Compréhension écrite', jpTitle: 'فَهْمُ المَقْرُوءِ', count: reading },
+    { id: 'writing', title: 'Expression écrite', jpTitle: 'التَّعْبِيرُ الكِتَابِيُّ', count: writing },
+  ],
+  passPercent: 60,
+  sectionMinPercent: 0,
+  bank: level.toLowerCase(),
+});
+/** Entraînement généré à partir des leçons d'un niveau du CIMA. */
+const CIMA_MOCK = (level: string): ExamDef => ({
+  slug: `${level.toLowerCase()}-mock`,
+  level,
+  title: `Entraînement CIMA ${level.slice(4)}`,
+  durationMin: 25,
+  sections: [
+    { id: 'vocab', title: 'Vocabulaire', jpTitle: 'المُفْرَدَاتُ', count: 12 },
+    { id: 'grammar', title: 'Grammaire', jpTitle: 'القَوَاعِدُ', count: 10 },
+    { id: 'listening', title: 'Compréhension orale', jpTitle: 'فَهْمُ المَسْمُوعِ', count: 8 },
+  ],
+  passPercent: 60,
+  sectionMinPercent: 40,
+});
+export const EXAM_CIMAA1 = CIMA_OFFICIAL('CIMAA1', 60, 20, 20, 5);
+export const EXAM_CIMAA1_MOCK = CIMA_MOCK('CIMAA1');
 export const EXAM_GOETHEA1 = GOETHE_OFFICIAL('GOETHEA1', 65, 15, 15, 5);
 export const EXAM_GOETHEA1_MOCK = GOETHE_MOCK('GOETHEA1');
 export const EXAM_GOETHEA2 = GOETHE_OFFICIAL('GOETHEA2', 90, 20, 20, 5);
@@ -595,6 +633,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_HSK5.slug]: EXAM_HSK5,
   [EXAM_HSK6_MOCK.slug]: EXAM_HSK6_MOCK,
   [EXAM_HSK6.slug]: EXAM_HSK6,
+  [EXAM_CIMAA1_MOCK.slug]: EXAM_CIMAA1_MOCK,
+  [EXAM_CIMAA1.slug]: EXAM_CIMAA1,
   [EXAM_GOETHEA1_MOCK.slug]: EXAM_GOETHEA1_MOCK,
   [EXAM_GOETHEA1.slug]: EXAM_GOETHEA1,
   [EXAM_GOETHEA2_MOCK.slug]: EXAM_GOETHEA2_MOCK,
@@ -957,6 +997,15 @@ const TIPS_DELE_C2: Partial<Record<ExamSectionId, string>> = {
   writing: 'Expression écrite : entraîne-toi à reformuler et à synthétiser fidèlement un texte, puis à rédiger un article d’opinion nuancé (cabría objetar, ahora bien, de ahí que + subjonctif).',
 };
 
+/** Conseils CIMA : lettres et vocalisation, écoute unique, textes sans voyelles. */
+const TIPS_CIMA: Partial<Record<ExamSectionId, string>> = {
+  vocab: 'Vocabulaire : lance une séance de révision, puis relis les mots en masquant les voyelles brèves pour les reconnaître à leur silhouette.',
+  grammar: 'Grammaire : reprends les leçons sur l’article الـ, l’accord au féminin (ة), les possessifs collés au nom et le présent, puis entraîne-toi dans l’atelier CIMA.',
+  listening: 'Écoute : au CIMA, chaque document ne passe qu’une fois. Entraîne-toi avec le jeu d’écoute et lis les questions avant de lancer l’audio.',
+  reading: 'Lecture : les textes du CIMA n’ont pas de voyelles brèves. Relis les contes en les masquant et repère d’abord les mots que tu connais.',
+  writing: 'Expression écrite : relis les leçons sur se présenter, la famille et les activités, et recopie des phrases à la main, de droite à gauche.',
+};
+
 /** Conseils Goethe-Zertifikat (communs aux niveaux : les leçons et contes du niveau étudié). */
 const TIPS_GOETHE: Partial<Record<ExamSectionId, string>> = {
   vocab: 'Vocabulaire : refais les leçons du niveau et joue à Word Rush ; apprends chaque nom avec son article (der, die, das) et son pluriel.',
@@ -1006,6 +1055,11 @@ const TIPS_GOETHE_C2: Partial<Record<ExamSectionId, string>> = {
 };
 
 export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
+  if (/^CIMA[ABC][12]$/.test(level)) {
+    const weakAr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
+    if (!weakAr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
+    return weakAr.map((s) => TIPS_CIMA[s.id] ?? TIPS_CIMA.grammar!).filter(Boolean);
+  }
   if (/^GOETHE[ABC][12]$/.test(level)) {
     const weakDe = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakDe.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];

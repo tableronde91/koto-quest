@@ -1238,3 +1238,64 @@ test('hors ligne : apprendre l’allemand pour le Goethe-Zertifikat (saga des fr
   await page.getByRole('button', { name: 'Commencer l’examen' }).click();
   await expect(page.getByText('Hören — Teil 1').first()).toBeVisible();
 });
+
+test('hors ligne : apprendre l’arabe littéraire pour le CIMA (alphabet, droite à gauche, voyelles à masquer, Mille et Une Nuits, examen)', async ({ page }) => {
+  await page.goto(FILE);
+  await page.getByRole('radio', { name: /Arabe littéraire/ }).click();
+  await expect(page.getByRole('heading', { name: 'Où en es-tu en arabe ?' })).toBeVisible();
+  await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
+  await page.getByRole('button', { name: 'Suivant' }).click();
+  await expect(page.getByRole('radio', { name: /CIMA A1 — découverte/ })).toHaveAttribute('aria-checked', 'true');
+  // Les niveaux suivants sont annoncés mais pas encore ouverts
+  await expect(page.getByRole('radio', { name: /CIMA A2 — survie/ })).toBeDisabled();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+
+  // Première leçon : cinq lettres
+  await page.getByRole('link', { name: 'Commencer la leçon' }).click();
+  await expect(page.getByRole('heading', { name: 'ا ب ت ث ن : une barque et des points' })).toBeVisible();
+  await page.getByRole('button', { name: 'Passer aux exercices' }).click();
+  await answerAll(page, /Sans faute|Leçon terminée/);
+
+  // Parcours : les Mille et Une Nuits, sans japonais ni autre langue
+  await page.goto(FILE + '#/path');
+  await expect(page.getByRole('heading', { name: 'CIMA A1 : Les Mille et Une Nuits' })).toBeVisible();
+  await expect(page.locator('[data-theme-map="arabia"]')).toBeVisible();
+  await expect(page.getByText(/[぀-ヿ一-鿿]/)).toHaveCount(0);
+  await expect(page.getByText('Le Perroquet du marchand').first()).toBeVisible();
+
+  // Alphabet : lettres, formes liées, syllabes
+  await page.goto(FILE + '#/characters');
+  await expect(page.getByText('La famille de ب').first()).toBeVisible();
+
+  // Expressions et mini-jeux
+  await page.goto(FILE + '#/expressions');
+  await page.getByRole('button', { name: /Proverbes/ }).click();
+  await expect(page.getByText('la patience est la clé de la délivrance')).toBeVisible();
+  await page.goto(FILE + '#/games');
+  await expect(page.getByRole('heading', { name: 'Alif Rush' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Kana Rush' })).toHaveCount(0);
+
+  // Conte : de droite à gauche, voyelles et translittération à masquer
+  await page.goto(FILE + '#/lecture');
+  await expect(page.getByText('Sindbad le marin').first()).toBeVisible();
+  await expect(page.getByText('Die Bremer Stadtmusikanten')).toHaveCount(0);
+  await page.goto(FILE + '#/lecture/sindibad-1');
+  const sentence = page.locator('[lang="ar"]', { hasText: 'بَغْدَاد' }).first();
+  await expect(sentence).toBeVisible();
+  expect(await sentence.evaluate((e) => getComputedStyle(e).direction)).toBe('rtl');
+  await page.getByTestId('vowels-toggle').click();
+  await expect(page.getByText(/سندباد يسكن في بغداد/).first()).toBeVisible();
+  await expect(page.locator('[lang="ar"]', { hasText: 'بَغْدَاد' })).toHaveCount(0);
+  await page.getByTestId('vowels-toggle').click();
+
+  // Atelier CIMA et examen blanc
+  await page.goto(FILE + '#/prepa');
+  await expect(page.getByRole('heading', { name: 'Atelier CIMA' })).toBeVisible();
+  await page.goto(FILE + '#/exam/cimaa1-official');
+  await expect(page.getByRole('heading', { name: /Examen blanc CIMA A1/ })).toBeVisible();
+  await expect(page.getByText(/45 questions en 60 minutes/)).toBeVisible();
+  await expect(page.getByText('Une seule écoute')).toBeVisible();
+  await page.getByRole('button', { name: 'Commencer l’examen' }).click();
+  await expect(page.getByText(/فَهْمُ المَسْمُوعِ|فهم المسموع/).first()).toBeVisible();
+});

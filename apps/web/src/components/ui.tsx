@@ -2,9 +2,20 @@ import { ReactNode } from 'react';
 import { speak, speechSupported } from '../lib/speech';
 import { T } from '../i18n';
 import { langOf } from '../lib/format';
+import { hasArabic } from '@koto/shared';
+import { useArabicText } from '../lib/arabic';
 
 /** Texte japonais ou chinois avec lecture facultative (furigana, pinyin) affichée au-dessus. */
 export function Jp({ text, reading, furigana, className = '' }: { text: string; reading?: string | null; furigana: boolean; className?: string }) {
+  const shown = useArabicText();
+  // Arabe : la translittération se lit de gauche à droite, elle va donc sous le mot et non lettre à lettre au-dessus.
+  if (hasArabic(text))
+    return (
+      <span className={`inline-flex max-w-full flex-col items-center ${className}`}>
+        <span lang="ar" className="jp">{shown(text)}</span>
+        {furigana && reading && !hasArabic(reading) && <span lang="und-Latn" className="mt-1 text-[max(0.45em,0.9rem)] font-normal leading-tight text-ink-soft">{reading}</span>}
+      </span>
+    );
   // Les furigana ne servent qu'au-dessus des kanji : sur un mot en kana, ils décaleraient la ligne pour rien.
   const show = furigana && reading && reading !== text && /[\u4e00-\u9faf\u3005]/.test(text);
   if (!show) return <span lang={langOf(text)} className={`jp ${className}`}>{text}</span>;

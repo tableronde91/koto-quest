@@ -75,12 +75,12 @@ export function WelcomePage() {
       <div className="grid items-center gap-10 md:grid-cols-[1.1fr_1fr]">
         <section aria-labelledby="hero-title">
           <p className="inline-flex flex-wrap items-center gap-x-2 rounded-full bg-surface-2 px-3 py-1 text-sm font-bold">
-            <span lang="ja" className="jp">日本語</span> · <span lang="ko" className="jp">한국어</span> · <span lang="en">English</span> · <span lang="zh" className="jp">中文</span> · <span lang="es">Español</span> · <span lang="de">Deutsch</span>
+            <span lang="ja" className="jp">日本語</span> · <span lang="ko" className="jp">한국어</span> · <span lang="en">English</span> · <span lang="zh" className="jp">中文</span> · <span lang="es">Español</span> · <span lang="de">Deutsch</span> · <span lang="ar" className="jp">العربية</span>
           </p>
           <h1 id="hero-title" className="mt-4 max-w-[16ch] text-4xl sm:text-5xl">{T("Apprends une langue. Réussis ton examen.")}</h1>
           <p className="mt-4 max-w-[46ch] text-lg text-ink-soft">{T("Des leçons de 5 à 10 minutes, des révisions au bon moment et des examens blancs, du premier mot jusqu’au jour J.")}</p>
           <ul className="mt-5 flex flex-col gap-2">
-            {[T("JLPT, TOPIK, TOEIC, HSK, DELE ou Goethe-Zertifikat : un parcours par niveau officiel"), T("Gratuit, sans publicité, en français ou en anglais")].map((x) => (
+            {[T("JLPT, TOPIK, TOEIC, HSK, DELE, Goethe-Zertifikat ou CIMA : un parcours par niveau officiel"), T("Gratuit, sans publicité, en français ou en anglais")].map((x) => (
               <li key={x} className="flex items-start gap-2"><span aria-hidden="true" className="mt-0.5 font-bold text-ok">✓</span>{x}</li>
             ))}
           </ul>
@@ -125,9 +125,9 @@ export function WelcomePage() {
       </section>
       </div>
 
-      {/* Six langues : une seule visible à la fois, le détail de l'examen sur demande */}
+      {/* Sept langues : une seule visible à la fois, le détail de l'examen sur demande */}
       <section aria-labelledby="langs-title" className="flex flex-col gap-5">
-        <h2 id="langs-title" className="text-3xl">{T("Six langues, six examens")}</h2>
+        <h2 id="langs-title" className="text-3xl">{T("Sept langues, sept examens")}</h2>
         <div role="tablist" aria-label={T("Langue à découvrir")} className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
           {LANGS.map((l) => (
             <button key={l.id} role="tab" id={`lang-${l.id}`} aria-selected={lang === l.id} aria-controls="lang-panel" onClick={() => setLang(l.id)} className={`flex min-h-14 shrink-0 items-center gap-3 rounded-2xl border-2 px-4 text-left ${lang === l.id ? 'border-ink bg-ink text-paper' : 'border-line bg-surface hover:border-ink-soft'}`}>
@@ -177,7 +177,7 @@ export function WelcomePage() {
         <button className="btn btn-gold relative mt-6 min-h-14 px-6 text-lg" onClick={startNow}>{T("Commencer gratuitement")}</button>
       </section>
 
-      <p className="text-xs text-ink-soft">{T("Koto Quest n’est affilié à aucun organisateur d’examen (Japan Foundation et JEES pour le JLPT, NIIED pour le TOPIK, ETS pour le TOEIC, CLEC pour le HSK, Instituto Cervantes pour le DELE, Goethe-Institut pour le Goethe-Zertifikat). Les examens blancs sont non officiels et ne garantissent pas la réussite.")}</p>
+      <p className="text-xs text-ink-soft">{T("Koto Quest n’est affilié à aucun organisateur d’examen (Japan Foundation et JEES pour le JLPT, NIIED pour le TOPIK, ETS pour le TOEIC, CLEC pour le HSK, Instituto Cervantes pour le DELE, Goethe-Institut pour le Goethe-Zertifikat, Institut du monde arabe pour le CIMA). Les examens blancs sont non officiels et ne garantissent pas la réussite.")}</p>
     </div>
     <div className="mx-auto max-w-5xl px-5"><SiteFooter className="mt-0" /></div>
     </>
@@ -260,6 +260,14 @@ const LANGS = [
       { id: 'Goethe B2', name: () => T("Avancé") },
       { id: 'Goethe C1', name: () => T("Autonome") },
       { id: 'Goethe C2', name: () => T("Maîtrise") },
+    ],
+  },
+  {
+    id: 'ar', glyph: 'ع', exam: 'CIMA', name: () => T("Arabe littéraire"),
+    pitch: () => T("De l’alphabet au niveau A1, au fil des Mille et Une Nuits."),
+    about: () => T("Le CIMA (certificat international de maîtrise en arabe) est l’examen d’arabe littéraire de l’Institut du monde arabe, à Paris. C’est une épreuve unique pour tous : on n’y réussit ni n’échoue, on obtient un niveau du CECRL, de A1 à C2, pour l’écoute, la lecture, l’écriture et l’oral. L’arabe littéraire (fusha) est celui des livres, des journaux et des discours, compris dans tout le monde arabe ; au quotidien, chaque pays parle aussi son dialecte. Koto Quest commence par l’alphabet, puis te mène jusqu’au A1 aux côtés de Shéhérazade, de Sindbad et d’Aladin ; les niveaux suivants arrivent. L’examen blanc reprend les épreuves d’écoute, de lecture et d’écriture ; l’oral n’est pas évalué."),
+    levels: [
+      { id: 'CIMA A1', name: () => T("Découverte") },
     ],
   },
 ] as const;

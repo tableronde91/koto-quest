@@ -486,6 +486,66 @@ const SPECIES: Record<string, Species> = {
     under: <ellipse cx="100" cy="112" rx="22" ry="16" fill="#C9CCD4" />,
     face: <><ellipse cx="100" cy="102" rx="7" ry="5" fill="#1F2433" /><path d="M86 116 L91 124 L96 116 L100 124 L104 116 L109 124 L114 116" fill="#FFFFFF" stroke="#1F2433" strokeWidth="1.5" strokeLinejoin="round" /></>,
   },
+  // ───── Arabe, CIMA A1 : les personnages échappés des Mille et Une Nuits ─────
+  // Le Perroquet du marchand : bec crochu, huppe et ailes colorées
+  ب: {
+    body: '#2E9A5E', belly: '#F2D25A', head: '#D8432E', eye: '#1F2433',
+    back: <path d="M112 170 Q150 196 168 190 Q150 176 140 150Z" fill="#2B6FB0" />,
+    top: <path d="M88 48 Q78 20 92 14 Q92 32 100 42 Q100 14 114 10 Q108 32 112 46Z" fill="#F2D25A" />,
+    under: <><ellipse cx="80" cy="86" rx="17" ry="18" fill="#FFFFFF" /><ellipse cx="120" cy="86" rx="17" ry="18" fill="#FFFFFF" /></>,
+    face: <path d="M88 98 Q100 88 112 98 Q112 112 98 124 Q100 112 92 108 Q87 104 88 98Z" fill="#3A3F52" />,
+    front: <><path d="M46 118 Q30 150 52 172 Q66 150 62 122Z" fill="#2B6FB0" /><path d="M154 118 Q170 150 148 172 Q134 150 138 122Z" fill="#2B6FB0" /></>,
+  },
+  // Le Cheval d'ébène : robe noire marquetée d'or, crinière et cheville au cou
+  ح: {
+    body: '#2E2A3A', belly: '#4A4458', head: '#38334A', eye: '#F2C14E',
+    top: <><path d="M62 58 L58 22 L82 46Z M138 58 L142 22 L118 46Z" fill="#38334A" stroke="#E8B84A" strokeWidth="2.5" /><path d="M84 46 Q100 14 116 46 Q108 62 100 66 Q92 62 84 46Z" fill="#E8B84A" /></>,
+    under: <ellipse cx="100" cy="114" rx="27" ry="18" fill="#4A4458" />,
+    face: <><ellipse cx="90" cy="112" rx="3" ry="4.5" fill="#E8B84A" /><ellipse cx="110" cy="112" rx="3" ry="4.5" fill="#E8B84A" /><path d="M90 123 Q100 128 110 123" stroke="#E8B84A" strokeWidth="2.5" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M62 134 Q100 160 138 134" stroke="#E8B84A" strokeWidth="6" fill="none" /><circle cx="100" cy="150" r="8" fill="#B8402E" stroke="#E8B84A" strokeWidth="3" /><path d="M150 138 q14 -4 18 6" stroke="#E8B84A" strokeWidth="5" fill="none" strokeLinecap="round" /></>,
+  },
+  // Le Génie de la lampe : bleu, chignon, anneaux d'or, lampe à la main
+  ج: {
+    body: '#3F8FD0', belly: '#7CC4E8', head: '#4FA2E0', eye: '#1F2A5A',
+    top: <><rect x="91" y="34" width="18" height="12" rx="4" fill="#E8B84A" /><path d="M100 36 Q80 20 98 6 Q122 14 104 36Z" fill="#1F2A5A" /></>,
+    face: <><path d="M66 70 L88 74 M134 70 L112 74" stroke="#1F2A5A" strokeWidth="5" strokeLinecap="round" /><path d="M94 126 Q100 142 106 126Z" fill="#1F2A5A" /><circle cx="54" cy="104" r="6" fill="none" stroke="#E8B84A" strokeWidth="3.5" /><circle cx="146" cy="104" r="6" fill="none" stroke="#E8B84A" strokeWidth="3.5" /></>,
+    front: <><path d="M54 166 Q100 186 146 166 L144 178 Q100 196 56 178Z" fill="#B8402E" /><rect x="42" y="148" width="20" height="8" rx="3" fill="#E8B84A" transform="rotate(20 52 152)" /><g transform="translate(156 152)"><path d="M-16 0 Q-12 10 0 10 Q12 10 22 -6 Q12 -4 10 -5 H-12 Q-18 -5 -16 0Z" fill="#E8B84A" /><path d="M-6 -5 Q0 -13 6 -5Z" fill="#C98F3A" /></g></>,
+  },
+  // Le Chef des quarante voleurs : turban noir, foulard sur le nez, sabre courbe
+  ل: {
+    body: '#6A3A2E', belly: '#C98F5A', head: '#D8A87A', eye: '#2A1A10',
+    top: <><path d="M50 74 Q46 34 100 32 Q154 34 150 74 Q126 56 100 56 Q74 56 50 74Z" fill="#2A2350" /><path d="M56 60 Q100 34 146 58" stroke="#4A4078" strokeWidth="5" fill="none" /><circle cx="100" cy="48" r="7" fill="#D2526A" stroke="#E8B84A" strokeWidth="3" /></>,
+    face: <><path d="M54 100 Q100 112 146 100 Q142 134 100 138 Q58 134 54 100Z" fill="#B8402E" /><path d="M66 72 L90 78 M134 72 L110 78" stroke="#2A1A10" strokeWidth="5" strokeLinecap="round" /></>,
+    front: <g transform="translate(158 146)"><path d="M-4 0 Q20 -26 6 -62 Q4 -30 -10 -4Z" fill="#DDE3EA" stroke="#8A93A6" strokeWidth="1.5" /><path d="M-14 -4 L4 4" stroke="#E8B84A" strokeWidth="5" strokeLinecap="round" /><path d="M-6 2 L-10 16" stroke="#7A4A2A" strokeWidth="6" strokeLinecap="round" /></g>,
+  },
+  // Le Rukh : immense oiseau de nuit, ailes ouvertes et étoiles dans les plumes
+  ر: {
+    body: '#2F3E6B', belly: '#C9D2EA', head: '#F4F1E6', eye: '#B8641E',
+    back: <><path d="M60 120 Q10 70 -6 100 Q4 104 2 118 Q16 118 16 134 Q30 132 34 150 Q50 150 62 160Z" fill="#24305A" /><path d="M140 120 Q190 70 206 100 Q196 104 198 118 Q184 118 184 134 Q170 132 166 150 Q150 150 138 160Z" fill="#24305A" /><circle cx="24" cy="112" r="2.4" fill="#FFE9A8" /><circle cx="42" cy="132" r="2" fill="#FFE9A8" /><circle cx="176" cy="112" r="2.4" fill="#FFE9A8" /><circle cx="160" cy="134" r="2" fill="#FFE9A8" /></>,
+    top: <path d="M72 54 Q60 34 52 36 Q62 46 64 62Z M88 46 Q82 22 72 22 Q80 34 80 50Z M112 46 Q118 22 128 22 Q120 34 120 50Z" fill="#2F3E6B" />,
+    face: <><path d="M66 72 L90 78 M134 72 L110 78" stroke="#2F3E6B" strokeWidth="5" strokeLinecap="round" /><path d="M86 100 Q100 90 114 100 L102 126 Q100 116 96 114Z" fill="#E8A23B" /></>,
+  },
+  // Le Portefaix de Bagdad : panier débordant sur la tête, gilet et ceinture
+  ك: {
+    body: '#E8D8B8', belly: '#F6EAD2', head: '#C98F5A', eye: '#2A1A10',
+    top: <><circle cx="78" cy="26" r="11" fill="#B8402E" /><circle cx="100" cy="18" r="12" fill="#E8A23B" /><circle cx="121" cy="26" r="11" fill="#5E9A4A" /><path d="M56 30 H144 L134 58 H66Z" fill="#A8743A" /><path d="M58 38 H142 M62 48 H138 M78 30 L82 58 M100 30 V58 M122 30 L118 58" stroke="#7A4A2A" strokeWidth="2.5" /></>,
+    face: <path d="M80 104 Q90 96 100 104 Q110 96 120 104 Q110 112 100 107 Q90 112 80 104Z" fill="#3A2418" />,
+    front: <><path d="M58 122 Q54 158 66 176 Q80 156 78 122Z M142 122 Q146 158 134 176 Q120 156 122 122Z" fill="#2B7FA3" /><path d="M66 166 Q100 178 134 166 L133 176 Q100 188 67 176Z" fill="#B8402E" /></>,
+  },
+  // Le Barbier bavard : fez, moustaches en guidon, rasoir et bassin
+  ق: {
+    body: '#FFFFFF', belly: '#DDEFF5', head: '#E0B48A', eye: '#2A1A10',
+    top: <><path d="M72 54 L78 18 H122 L128 54 Q100 44 72 54Z" fill="#B8402E" /><path d="M100 18 Q128 10 138 34" stroke="#2A2350" strokeWidth="3" fill="none" /><path d="M134 32 h8 l1 14 h-10Z" fill="#2A2350" /></>,
+    face: <path d="M100 104 Q84 96 72 106 Q64 112 58 102 Q60 120 76 118 Q92 118 100 108 Q108 118 124 118 Q140 120 142 102 Q136 112 128 106 Q116 96 100 104Z" fill="#3A2418" />,
+    front: <><path d="M70 128 Q100 142 130 128 L134 182 H66Z" fill="#2B7FA3" opacity={0.85} /><g transform="translate(158 144) rotate(18)"><rect x="-4" y="-2" width="8" height="26" rx="3" fill="#7A4A2A" /><path d="M-4 0 V-34 Q8 -34 8 -26 V0Z" fill="#DDE3EA" stroke="#8A93A6" strokeWidth="1.5" /></g><ellipse cx="42" cy="156" rx="17" ry="8" fill="#C98F3A" /><ellipse cx="42" cy="153" rx="13" ry="5" fill="#FFFFFF" /></>,
+  },
+  // Le Cavalier d'airain : statue de métal poli, casque à plumet et lance
+  ف: {
+    body: '#B8802E', belly: '#E8B84A', head: '#D09A3E', eye: '#FFF1C8',
+    top: <><path d="M52 82 Q50 34 100 30 Q150 34 148 82 L136 70 Q100 52 64 70Z" fill="#8A5A1E" /><path d="M100 32 Q92 8 112 2 Q108 16 116 24 Q108 28 104 34Z" fill="#B8402E" /><path d="M94 40 H106 L103 96 H97Z" fill="#8A5A1E" /></>,
+    under: <><ellipse cx="80" cy="84" rx="14" ry="15" fill="#5E3F18" /><ellipse cx="120" cy="84" rx="14" ry="15" fill="#5E3F18" /></>,
+    front: <><path d="M80 138 H120 M84 150 H116 M80 162 H120" stroke="#8A5A1E" strokeWidth="4" strokeLinecap="round" /><path d="M160 194 V70" stroke="#5E3F18" strokeWidth="5" strokeLinecap="round" /><path d="M160 44 L169 72 L160 80 L151 72Z" fill="#DDE3EA" stroke="#8A93A6" strokeWidth="1.5" /></>,
+  },
   // La Sorcière de pain d'épices : chapeau noir, nez crochu, bonhomme de pain d'épices
   ä: {
     body: '#4A3A5A', belly: '#7A6A8A', head: '#C8D8A8', eye: '#2A1A10',
@@ -1976,7 +2036,7 @@ export function BossCreature({ glyph, mood = 'idle', size = 180, title }: { glyp
       {sp.under}
       <Eyes mood={mood} color={sp.eye ?? INK} />
       {sp.face}
-      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁'].includes(glyph) && <Mouth mood={mood} />}
+      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر'].includes(glyph) && <Mouth mood={mood} />}
       {sp.front}
     </svg>
   );

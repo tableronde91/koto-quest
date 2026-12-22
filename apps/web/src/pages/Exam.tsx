@@ -34,6 +34,7 @@ export function ExamPage() {
   const hsk = languageOfLevel(def?.level) === 'zh';
   const dele = languageOfLevel(def?.level) === 'es';
   const goethe = languageOfLevel(def?.level) === 'de';
+  const cima = languageOfLevel(def?.level) === 'ar';
 
   async function start() {
     setError(null);
@@ -69,7 +70,7 @@ export function ExamPage() {
   return (
     <div className="flex flex-col items-center gap-5 py-6 text-center">
       <Link to={`/path?niveau=${def?.level ?? 'N5'}`} className="self-start text-ink-soft underline">{T("← Parcours")}</Link>
-      <Stamp className="jp text-6xl font-black text-ko">{english ? 'Mock test' : hsk ? '模拟考试' : dele ? 'Simulacro' : goethe ? 'Modelltest' : topik ? '모의고사' : '模試'}</Stamp>
+      <Stamp className="jp text-6xl font-black text-ko">{english ? 'Mock test' : hsk ? '模拟考试' : dele ? 'Simulacro' : goethe ? 'Modelltest' : cima ? 'امتحان تجريبي' : topik ? '모의고사' : '模試'}</Stamp>
       <h1 className="text-4xl">{def?.title ?? T("Examen blanc")}</h1>
       {english ? (
         <p className="max-w-[52ch] text-lg">{def?.scoring === 'toeic' ? T("{0} questions en {1} minutes, réparties comme au TOEIC : écoute (photos, questions-réponses, conversations, annonces, avec des accents américain, britannique, australien et canadien), phrases et textes à compléter, compréhension écrite. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def.sections.reduce((n, x) => n + x.count, 0), def.durationMin]) : T("{0} questions en {1} minutes sur les leçons du niveau : vocabulaire, grammaire et écoute. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25])}</p>
@@ -79,6 +80,8 @@ export function ExamPage() {
         <p className="max-w-[52ch] text-lg">{def?.bank ? T("{0} questions en {1} minutes, réparties comme au DELE : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def.sections.reduce((n, x) => n + x.count, 0), def.durationMin, def.sections.map((x) => `${x.title.toLowerCase()} (${x.jpTitle})`).join(', ')]) : T("{0} questions en {1} minutes, tirées des leçons du niveau : vocabulaire, grammaire et écoute.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25])}</p>
       ) : goethe ? (
         <p className="max-w-[52ch] text-lg">{def?.bank ? T("{0} questions en {1} minutes, réparties comme au Goethe-Zertifikat : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def.sections.reduce((n, x) => n + x.count, 0), def.durationMin, def.sections.map((x) => `${x.title.toLowerCase()} (${x.jpTitle})`).join(', ')]) : T("{0} questions en {1} minutes, tirées des leçons du niveau : vocabulaire, grammaire et écoute.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25])}</p>
+      ) : cima ? (
+        <p className="max-w-[52ch] text-lg">{def?.bank ? T("{0} questions en {1} minutes, d’après les épreuves du CIMA : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def.sections.reduce((n, x) => n + x.count, 0), def.durationMin, def.sections.map((x) => x.title.toLowerCase()).join(', ')]) : T("{0} questions en {1} minutes, tirées des leçons du niveau : vocabulaire, grammaire et écoute.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25])}</p>
       ) : topik ? (
         <p className="max-w-[52ch] text-lg">{T("{0} questions en {1} minutes, réparties comme au TOPIK : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25, def?.sections.map((x) => `${x.title.toLowerCase()} (${x.jpTitle})`).join(', ') ?? ''])}</p>
       ) : (
@@ -124,6 +127,16 @@ export function ExamPage() {
       {goethe && (
         <p className="text-sm text-ink-soft">{T("Pas encore prêt·e ?")}{' '}<Link to="/prepa" className="underline">{T("Atelier Goethe")}</Link>{' '}{T("(épreuve par épreuve) ·")}{' '}<Link to={def?.bank ? `/exam/${def.level.toLowerCase()}-mock` : `/exam/${(def?.level ?? 'GOETHEA1').toLowerCase()}-official`} className="underline">{def?.bank ? T("Entraînement sur les leçons") : T("Examen blanc au format officiel")}</Link></p>
       )}
+      {cima && def?.bank && (
+        <ul className="grid w-full max-w-xl gap-2 text-left text-sm sm:grid-cols-3">
+          <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Tout en arabe")}</strong>{T("Trois choix par question, et des textes sans voyelles brèves, comme le jour J.")}</li>
+          <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Une seule écoute")}</strong>{T("Au CIMA, chaque document ne s’entend qu’une fois : lis la question avant.")}</li>
+          <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Pas de réussite ni d’échec")}</strong>{T("Le vrai CIMA est une épreuve unique qui te donne un niveau. Ici, l’examen est réduit au A1 et le seuil de 60 % est celui de Koto Quest. L’oral n’est pas évalué.")}</li>
+        </ul>
+      )}
+      {cima && (
+        <p className="text-sm text-ink-soft">{T("Pas encore prêt·e ?")}{' '}<Link to="/prepa" className="underline">{T("Atelier CIMA")}</Link>{' '}{T("(épreuve par épreuve) ·")}{' '}<Link to={def?.bank ? `/exam/${def.level.toLowerCase()}-mock` : `/exam/${(def?.level ?? 'CIMAA1').toLowerCase()}-official`} className="underline">{def?.bank ? T("Entraînement sur les leçons") : T("Examen blanc au format officiel")}</Link></p>
+      )}
       {def?.scoring === 'toeic' && (
         <ul className="grid w-full max-w-xl gap-2 text-left text-sm sm:grid-cols-3">
           <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Tout en anglais")}</strong>{T("Consignes, questions et réponses, comme le jour J.")}</li>
@@ -144,7 +157,7 @@ export function ExamPage() {
       {(def?.scoring === 'jlpt' || def?.scoring === 'jlpt3') && (
         <p className="text-sm text-ink-soft">{T("Pas encore prêt·e ?")}{' '}<Link to="/prepa" className="underline">{T("Atelier JLPT")}</Link>{' '}{T("(épreuve par épreuve) ·")}{' '}<Link to={`/exam/${def.level.toLowerCase()}-mock`} className="underline">{T("version entraînement")}</Link>{' '}{T("(plus facile)")}</p>
       )}
-      <p className="max-w-[52ch] rounded-2xl bg-surface-2 p-4 text-sm">{english ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas le TOEIC d’ETS et son résultat n’en prédit pas le score.") : hsk ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas la certification du HSK et son résultat n’en prédit pas la réussite.") : dele ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas le DELE de l’Instituto Cervantes et son résultat n’en prédit pas la réussite.") : goethe ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas le Goethe-Zertifikat du Goethe-Institut et son résultat n’en prédit pas la réussite.") : topik ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas la certification du TOPIK et son résultat n’en prédit pas la réussite.") : T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas la certification du JLPT et son résultat n’en prédit pas la réussite.")}</p>
+      <p className="max-w-[52ch] rounded-2xl bg-surface-2 p-4 text-sm">{english ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas le TOEIC d’ETS et son résultat n’en prédit pas le score.") : hsk ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas la certification du HSK et son résultat n’en prédit pas la réussite.") : dele ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas le DELE de l’Instituto Cervantes et son résultat n’en prédit pas la réussite.") : goethe ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas le Goethe-Zertifikat du Goethe-Institut et son résultat n’en prédit pas la réussite.") : cima ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas le CIMA de l’Institut du monde arabe et son résultat ne prédit pas le niveau que tu y obtiendrais.") : topik ? T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas la certification du TOPIK et son résultat n’en prédit pas la réussite.") : T("Examen blanc non officiel, conçu par Koto Quest : il ne remplace pas la certification du JLPT et son résultat n’en prédit pas la réussite.")}</p>
       {info && info.attempts > 0 && <p>{T("Meilleur score :")}{' '}<strong>{info.bestPercent} %</strong> ({info.attempts}{' '}{T("tentative")}{info.attempts > 1 ? 's' : ''})</p>}
       <button className="btn btn-gold min-h-14 px-10 text-lg" onClick={start}>{T("Commencer l’examen")}</button>
     </div>
@@ -275,6 +288,8 @@ function ExamResult({ result, onAgain }: { result: ExamResultDto; onAgain: () =>
             ? T("Barème du JLPT : réussite à {0}/{1}, avec au moins {2}/{3} en connaissances de la langue, en lecture et en écoute. Version abrégée ; questions rédigées par Koto Quest, non officielles.", [result.scaled.max.passTotal, result.scaled.max.total, result.scaled.max.passLanguage, result.scaled.max.language])
             : result.scaled
             ? T("Barème du JLPT : réussite à {0}/{1}, avec au moins {2}/{3} en langue et lecture et {4}/{5} en écoute. Questions rédigées par Koto Quest, non officielles.", [result.scaled.max.passTotal, result.scaled.max.total, result.scaled.max.passLanguage, result.scaled.max.language, result.scaled.max.passListening, result.scaled.max.listening])
+            : study.ar && result.sectionMinPercent === 0
+            ? T("Seuil Koto Quest : {0} % au total. Le vrai CIMA ne se réussit ni ne se rate : il attribue un niveau par compétence. L’oral n’est pas évalué ici. Questions rédigées par Koto Quest, non officielles.", [result.passPercent])
             : T("Seuil Koto Quest : {0} % au total et au moins {1} % dans chaque section. Examen blanc non officiel.", [result.passPercent, result.sectionMinPercent])}
         </p>
       </header>
@@ -427,7 +442,7 @@ export function PlacementPage() {
     return (
       <div className="flex flex-col items-center gap-5 py-6 text-center">
         <Link to="/" className="self-start text-ink-soft underline">{T("← Accueil")}</Link>
-        <Stamp className="jp text-6xl font-black text-ko">{study.pick('診断', '진단', 'Test', '测试', 'Prueba', 'Einstufung')}</Stamp>
+        <Stamp className="jp text-6xl font-black text-ko">{study.pick('診断', '진단', 'Test', '测试', 'Prueba', 'Einstufung', 'اختبار')}</Stamp>
         <h1 className="text-4xl">{T("Test de positionnement")}</h1>
         <p className="max-w-[52ch] text-lg">{T("Trois questions par monde, dans l’ordre du parcours. Chaque monde réussi (2 bonnes réponses sur 3) est validé et tu passes au suivant ; le test s’arrête au premier monde à travailler.")}</p>
         <p className="max-w-[52ch] text-ink-soft">{T("Les notions des mondes validés reviendront en révision dans quelques jours pour vérifier qu’elles sont bien acquises. Réponds sans deviner : « je ne sais pas » vaut mieux qu’un coup de chance.")}</p>

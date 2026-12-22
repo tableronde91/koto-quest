@@ -9,13 +9,14 @@ import { useStudyLang, useDecor } from '../../src/study';
 import { useAuth } from '../../src/auth';
 import { VerifyEmailBanner } from '../../src/security';
 
-function greeting(lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de', name: string) {
+function greeting(lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar', name: string) {
   const h = new Date().getHours();
   if (lang === 'ko') return `${name} 님, 안녕하세요`;
   if (lang === 'zh') return `${name}，${h < 11 ? '早上好' : h < 18 ? '你好' : '晚上好'}`;
   if (lang === 'en') return `${h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'}, ${name}!`;
   if (lang === 'es') return `¡${h < 13 ? 'Buenos días' : h < 20 ? 'Buenas tardes' : 'Buenas noches'}, ${name}!`;
   if (lang === 'de') return `${h < 11 ? 'Guten Morgen' : h < 18 ? 'Guten Tag' : 'Guten Abend'}, ${name}!`;
+  if (lang === 'ar') return `${h < 12 ? 'صباح الخير' : 'مساء الخير'}، ${name}`;
   return `${h < 11 ? 'おはよう' : h < 18 ? 'こんにちは' : 'こんばんは'}、${name}`;
 }
 

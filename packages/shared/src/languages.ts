@@ -1,9 +1,9 @@
-/** Langues étudiées et niveaux (JLPT, TOPIK, TOEIC/CECRL, HSK, DELE, Goethe-Zertifikat). Sans dépendance : importé par index et reading. */
+/** Langues étudiées et niveaux (JLPT, TOPIK, TOEIC/CECRL, HSK, DELE, Goethe-Zertifikat, CIMA). Sans dépendance : importé par index et reading. */
 
 // ───────────────────────── Langues étudiées ─────────────────────────
 
-/** Langue étudiée : japonais (JLPT), coréen (TOPIK), anglais (TOEIC, niveaux du CECRL), chinois (HSK), espagnol (DELE) ou allemand (Goethe-Zertifikat). */
-export type StudyLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de';
+/** Langue étudiée : japonais (JLPT), coréen (TOPIK), anglais (TOEIC, niveaux du CECRL), chinois (HSK), espagnol (DELE), allemand (Goethe-Zertifikat) ou arabe littéraire (CIMA). */
+export type StudyLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar';
 
 export type JlptLevelCode = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 export type TopikCode = 'TOPIK1' | 'TOPIK2' | 'TOPIK3' | 'TOPIK4' | 'TOPIK5' | 'TOPIK6';
@@ -16,7 +16,9 @@ export type DeleCode = 'DELEA1' | 'DELEA2' | 'DELEB1' | 'DELEB2' | 'DELEC1' | 'D
 /** Code d'un niveau du parcours, toutes langues confondues (le nom est historique). */
 /** Niveaux du Goethe-Zertifikat (allemand, Goethe-Institut), alignés sur le CECRL. */
 export type GoetheCode = 'GOETHEA1' | 'GOETHEA2' | 'GOETHEB1' | 'GOETHEB2' | 'GOETHEC1' | 'GOETHEC2';
-export type JlptCode = JlptLevelCode | TopikCode | CefrCode | HskCode | DeleCode | GoetheCode;
+/** Niveaux du CIMA (arabe littéraire, Institut du monde arabe), alignés sur le CECRL. */
+export type CimaCode = 'CIMAA1' | 'CIMAA2' | 'CIMAB1' | 'CIMAB2' | 'CIMAC1' | 'CIMAC2';
+export type JlptCode = JlptLevelCode | TopikCode | CefrCode | HskCode | DeleCode | GoetheCode | CimaCode;
 export type LevelCode = JlptCode;
 
 /** Niveaux du JLPT, du plus facile au plus difficile. */
@@ -33,8 +35,10 @@ export const HSK_LEVELS: HskCode[] = ['HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'H
 export const DELE_LEVELS: DeleCode[] = ['DELEA1', 'DELEA2', 'DELEB1', 'DELEB2', 'DELEC1', 'DELEC2'];
 /** Niveaux du Goethe-Zertifikat, du plus facile au plus difficile. */
 export const GOETHE_LEVELS: GoetheCode[] = ['GOETHEA1', 'GOETHEA2', 'GOETHEB1', 'GOETHEB2', 'GOETHEC1', 'GOETHEC2'];
+/** Niveaux du CIMA, du plus facile au plus difficile. */
+export const CIMA_LEVELS: CimaCode[] = ['CIMAA1', 'CIMAA2', 'CIMAB1', 'CIMAB2', 'CIMAC1', 'CIMAC2'];
 /** Tous les niveaux acceptés par l'API (le nom est historique). */
-export const JLPT_LEVELS: JlptCode[] = [...JLPT_ONLY_LEVELS, ...TOPIK_LEVELS, ...CEFR_LEVELS, ...HSK_LEVELS, ...DELE_LEVELS, ...GOETHE_LEVELS];
+export const JLPT_LEVELS: JlptCode[] = [...JLPT_ONLY_LEVELS, ...TOPIK_LEVELS, ...CEFR_LEVELS, ...HSK_LEVELS, ...DELE_LEVELS, ...GOETHE_LEVELS, ...CIMA_LEVELS];
 export const ALL_LEVELS = JLPT_LEVELS;
 
 export interface StudyLanguageInfo {
@@ -46,7 +50,7 @@ export interface StudyLanguageInfo {
   /** Glyphe emblème */
   glyph: string;
   /** Examen préparé */
-  exam: 'JLPT' | 'TOPIK' | 'TOEIC' | 'HSK' | 'DELE' | 'Goethe';
+  exam: 'JLPT' | 'TOPIK' | 'TOEIC' | 'HSK' | 'DELE' | 'Goethe' | 'CIMA';
   /** Code BCP 47 pour la synthèse vocale */
   speech: string;
   levels: JlptCode[];
@@ -61,6 +65,7 @@ export const STUDY_LANGUAGES: StudyLanguageInfo[] = [
   { code: 'zh', name: 'Chinois', native: '中文', glyph: '中', exam: 'HSK', speech: 'zh-CN', levels: HSK_LEVELS, firstLevel: 'HSK1' },
   { code: 'es', name: 'Espagnol', native: 'Español', glyph: 'Ñ', exam: 'DELE', speech: 'es-ES', levels: DELE_LEVELS, firstLevel: 'DELEA1' },
   { code: 'de', name: 'Allemand', native: 'Deutsch', glyph: 'ß', exam: 'Goethe', speech: 'de-DE', levels: GOETHE_LEVELS, firstLevel: 'GOETHEA1' },
+  { code: 'ar', name: 'Arabe littéraire', native: 'العربية', glyph: 'ع', exam: 'CIMA', speech: 'ar-SA', levels: CIMA_LEVELS, firstLevel: 'CIMAA1' },
 ];
 export const STUDY_LANGUAGE_CODES: StudyLanguage[] = STUDY_LANGUAGES.map((l) => l.code);
 
@@ -80,12 +85,16 @@ export const isDele = (code: string | null | undefined): code is DeleCode => !!c
 /** Vrai pour un niveau du Goethe-Zertifikat (allemand) : GOETHEA1…GOETHEC2. */
 export const isGoethe = (code: string | null | undefined): code is GoetheCode => !!code && /^GOETHE[ABC][12]$/.test(code);
 
-/** Langue d'un niveau : Goethe → allemand, TOPIK → coréen, A1…C1 → anglais, HSK → chinois, DELE → espagnol, les autres (N5…N1) → japonais. */
+/** Vrai pour un niveau du CIMA (arabe littéraire) : CIMAA1…CIMAC2. */
+export const isCima = (code: string | null | undefined): code is CimaCode => !!code && /^CIMA[ABC][12]$/.test(code);
+
+/** Langue d'un niveau : CIMA → arabe, Goethe → allemand, TOPIK → coréen, A1…C1 → anglais, HSK → chinois, DELE → espagnol, les autres (N5…N1) → japonais. */
 export function languageOfLevel(code: string | null | undefined): StudyLanguage {
   if (code && code.startsWith('TOPIK')) return 'ko';
   if (isHsk(code)) return 'zh';
   if (isDele(code)) return 'es';
   if (isGoethe(code)) return 'de';
+  if (isCima(code)) return 'ar';
   return isCefr(code) ? 'en' : 'ja';
 }
 
@@ -94,6 +103,7 @@ export function levelLabel(code: string): string {
   if (isHsk(code)) return `HSK ${code.slice(3)}`;
   if (isDele(code)) return `DELE ${code.slice(4)}`;
   if (isGoethe(code)) return `Goethe ${code.slice(6)}`;
+  if (isCima(code)) return `CIMA ${code.slice(4)}`;
   return code.startsWith('TOPIK') ? `TOPIK ${code.slice(5)}` : code;
 }
 
@@ -103,6 +113,7 @@ export function examLevelLabel(code: string): string {
   if (isHsk(code)) return `HSK ${code.slice(3)}`;
   if (isDele(code)) return `DELE ${code.slice(4)}`;
   if (isGoethe(code)) return `Goethe ${code.slice(6)}`;
+  if (isCima(code)) return `CIMA ${code.slice(4)}`;
   return isCefr(code) ? `TOEIC ${code}` : `JLPT ${code}`;
 }
 
@@ -110,6 +121,17 @@ export function examLevelLabel(code: string): string {
 export function hasHangul(s: string): boolean {
   return /[ᄀ-ᇿ㄰-㆏가-힯]/.test(s);
 }
+
+/** Vrai si le texte contient des lettres arabes : il s'écrit alors de droite à gauche. */
+export const hasArabic = (s: string) => /[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufeff]/.test(s);
+
+/** Signes de vocalisation : voyelles brèves, tanwīn, sukūn, shadda (U+064B–0652) et alif suscrit (U+0670). */
+const HARAKAT = /[\u064b-\u0652\u0670]/g;
+/**
+ * Texte arabe sans ses voyelles brèves, comme dans un livre ou un journal (كِتَاب → كتاب).
+ * Le reste du texte (français, translittération) ne change pas.
+ */
+export const stripHarakat = (s: string) => s.replace(HARAKAT, '');
 
 /** Vrai si le texte contient des kana (hiragana, katakana) : il est alors japonais. */
 export const hasKana = (s: string) => /[\u3040-\u30ff々〆]/.test(s);
@@ -130,9 +152,10 @@ export function setHanLanguage(lang: StudyLanguage | null | undefined) {
 export const currentLatinLanguage = () => latinLanguage;
 export const currentHanLanguage = () => hanLanguage;
 
-/** Langue d'un texte à lire à voix haute : hangeul → coréen, kana → japonais, caractères chinois seuls → chinois ou japonais (selon la langue étudiée), lettres latines seules → espagnol (ñ, ¿, ¡ ou langue étudiée) ou anglais. */
+/** Langue d'un texte à lire à voix haute : hangeul → coréen, lettres arabes → arabe, kana → japonais, caractères chinois seuls → chinois ou japonais (selon la langue étudiée), lettres latines seules → espagnol (ñ, ¿, ¡ ou langue étudiée) ou anglais. */
 export function textLanguage(s: string): StudyLanguage {
   if (hasHangul(s)) return 'ko';
+  if (hasArabic(s)) return 'ar';
   if (hasKana(s)) return 'ja';
   if (hasHan(s)) return hanLanguage;
   if (/[ñÑ¿¡]/.test(s)) return 'es';
@@ -173,9 +196,9 @@ export function levelsOfLanguage(lang: StudyLanguage): JlptCode[] {
 
 /**
  * Texte à faire lire par la synthèse vocale : la lecture en kana quand il y en a une (japonais),
- * mais jamais le pinyin (lettres latines), qu'une voix chinoise lirait mal : on lit alors les caractères.
+ * mais jamais le pinyin ni la translittération de l'arabe (lettres latines), qu'une voix lirait mal : on lit alors l'écriture d'origine.
  */
 export function spokenForm(text: string, reading?: string | null): string {
   // Lecture d'un kanji seul : « なが(い) » se dit « ながい » (les parenthèses marquent l'okurigana).
-  return reading && !/[A-Za-zÀ-ɏ]/.test(reading) ? reading.replace(/[()（）]/g, '') : text;
+  return reading && !/[A-Za-zÀ-ɏʾʿ\u1e00-\u1eff]/.test(reading) ? reading.replace(/[()（）]/g, '') : text;
 }

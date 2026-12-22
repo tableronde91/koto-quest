@@ -152,7 +152,15 @@ const MESSAGES_DE = [
   'Il était une fois… une révision express : weißt du noch? 📚',
 ];
 
-export function reminderMessage(seed: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' = 'ja'): string {
-  const list = lang === 'ko' ? MESSAGES_KO : lang === 'en' ? MESSAGES_EN : lang === 'zh' ? MESSAGES_ZH : lang === 'es' ? MESSAGES_ES : lang === 'de' ? MESSAGES_DE : MESSAGES;
+const MESSAGES_AR = [
+  'Un petit défi d’arabe t’attend ! 🐪',
+  'Trente secondes pour réveiller ta mémoire ? 🧠',
+  'Un mot veut te dire bonjour… مَرْحَبًا ! 👋',
+  'Shéhérazade a une histoire pour toi ce soir 🌙',
+  'Sésame, ouvre-toi ! Une révision express ? 🪔',
+];
+
+export function reminderMessage(seed: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' = 'ja'): string {
+  const list = lang === 'ko' ? MESSAGES_KO : lang === 'en' ? MESSAGES_EN : lang === 'zh' ? MESSAGES_ZH : lang === 'es' ? MESSAGES_ES : lang === 'de' ? MESSAGES_DE : lang === 'ar' ? MESSAGES_AR : MESSAGES;
   return list[Math.abs(seed) % list.length];
 }

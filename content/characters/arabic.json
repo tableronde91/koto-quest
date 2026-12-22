@@ -1,0 +1,1333 @@
+{
+ "contentVersion": "2026.12.22",
+ "language": "ar",
+ "notice": "L’arabe se lit de droite à gauche et toutes ses lettres sont des consonnes ou des voyelles longues ; les voyelles brèves sont de petits signes posés dessus ou dessous. La translittération note les sons sans équivalent en français : ḥ, ʿ, ṣ…",
+ "sections": [
+  {
+   "slug": "ar-lettres",
+   "glyph": "ا",
+   "title": "Lettres",
+   "description": "Les 28 lettres de l’alphabet, rangées par silhouette : beaucoup ne se distinguent que par leurs points. La voix lit leur nom.",
+   "groups": [
+    {
+     "slug": "ar-lettres-1",
+     "title": "La famille de ب",
+     "items": [
+      {
+       "slug": "al-alif",
+       "kind": "kana",
+       "front": "ا",
+       "reading": "أَلِف",
+       "romaji": "alif",
+       "meaning": "ā"
+      },
+      {
+       "slug": "al-ba",
+       "kind": "kana",
+       "front": "ب",
+       "reading": "بَاء",
+       "romaji": "bāʾ",
+       "meaning": "b"
+      },
+      {
+       "slug": "al-ta",
+       "kind": "kana",
+       "front": "ت",
+       "reading": "تَاء",
+       "romaji": "tāʾ",
+       "meaning": "t"
+      },
+      {
+       "slug": "al-tha",
+       "kind": "kana",
+       "front": "ث",
+       "reading": "ثَاء",
+       "romaji": "thāʾ",
+       "meaning": "th (think)"
+      },
+      {
+       "slug": "al-nun",
+       "kind": "kana",
+       "front": "ن",
+       "reading": "نُون",
+       "romaji": "nūn",
+       "meaning": "n"
+      }
+     ]
+    },
+    {
+     "slug": "ar-lettres-2",
+     "title": "La famille de ج, et ه",
+     "items": [
+      {
+       "slug": "al-jim",
+       "kind": "kana",
+       "front": "ج",
+       "reading": "جِيم",
+       "romaji": "jīm",
+       "meaning": "j"
+      },
+      {
+       "slug": "al-hha",
+       "kind": "kana",
+       "front": "ح",
+       "reading": "حَاء",
+       "romaji": "ḥāʾ",
+       "meaning": "ḥ (h soufflé)"
+      },
+      {
+       "slug": "al-kha",
+       "kind": "kana",
+       "front": "خ",
+       "reading": "خَاء",
+       "romaji": "khāʾ",
+       "meaning": "kh (jota)"
+      },
+      {
+       "slug": "al-ha",
+       "kind": "kana",
+       "front": "ه",
+       "reading": "هَاء",
+       "romaji": "hāʾ",
+       "meaning": "h"
+      }
+     ]
+    },
+    {
+     "slug": "ar-lettres-3",
+     "title": "Celles qui ne s’attachent pas à gauche",
+     "items": [
+      {
+       "slug": "al-dal",
+       "kind": "kana",
+       "front": "د",
+       "reading": "دَال",
+       "romaji": "dāl",
+       "meaning": "d"
+      },
+      {
+       "slug": "al-dhal",
+       "kind": "kana",
+       "front": "ذ",
+       "reading": "ذَال",
+       "romaji": "dhāl",
+       "meaning": "dh (this)"
+      },
+      {
+       "slug": "al-ra",
+       "kind": "kana",
+       "front": "ر",
+       "reading": "رَاء",
+       "romaji": "rāʾ",
+       "meaning": "r (roulé)"
+      },
+      {
+       "slug": "al-zay",
+       "kind": "kana",
+       "front": "ز",
+       "reading": "زَاي",
+       "romaji": "zāy",
+       "meaning": "z"
+      },
+      {
+       "slug": "al-waw",
+       "kind": "kana",
+       "front": "و",
+       "reading": "وَاو",
+       "romaji": "wāw",
+       "meaning": "w / ū"
+      }
+     ]
+    },
+    {
+     "slug": "ar-lettres-4",
+     "title": "Les dents : س et ص",
+     "items": [
+      {
+       "slug": "al-sin",
+       "kind": "kana",
+       "front": "س",
+       "reading": "سِين",
+       "romaji": "sīn",
+       "meaning": "s"
+      },
+      {
+       "slug": "al-shin",
+       "kind": "kana",
+       "front": "ش",
+       "reading": "شِين",
+       "romaji": "shīn",
+       "meaning": "sh (chat)"
+      },
+      {
+       "slug": "al-sad",
+       "kind": "kana",
+       "front": "ص",
+       "reading": "صَاد",
+       "romaji": "ṣād",
+       "meaning": "ṣ (s emphatique)"
+      },
+      {
+       "slug": "al-dad",
+       "kind": "kana",
+       "front": "ض",
+       "reading": "ضَاد",
+       "romaji": "ḍād",
+       "meaning": "ḍ (d emphatique)"
+      }
+     ]
+    },
+    {
+     "slug": "ar-lettres-5",
+     "title": "Les sons de gorge",
+     "items": [
+      {
+       "slug": "al-tta",
+       "kind": "kana",
+       "front": "ط",
+       "reading": "طَاء",
+       "romaji": "ṭāʾ",
+       "meaning": "ṭ (t emphatique)"
+      },
+      {
+       "slug": "al-zza",
+       "kind": "kana",
+       "front": "ظ",
+       "reading": "ظَاء",
+       "romaji": "ẓāʾ",
+       "meaning": "ẓ (dh emphatique)"
+      },
+      {
+       "slug": "al-ayn",
+       "kind": "kana",
+       "front": "ع",
+       "reading": "عَيْن",
+       "romaji": "ʿayn",
+       "meaning": "ʿ (gorge serrée)"
+      },
+      {
+       "slug": "al-ghayn",
+       "kind": "kana",
+       "front": "غ",
+       "reading": "غَيْن",
+       "romaji": "ghayn",
+       "meaning": "gh (r de Paris)"
+      }
+     ]
+    },
+    {
+     "slug": "ar-lettres-6",
+     "title": "Les dernières lettres",
+     "items": [
+      {
+       "slug": "al-fa",
+       "kind": "kana",
+       "front": "ف",
+       "reading": "فَاء",
+       "romaji": "fāʾ",
+       "meaning": "f"
+      },
+      {
+       "slug": "al-qaf",
+       "kind": "kana",
+       "front": "ق",
+       "reading": "قَاف",
+       "romaji": "qāf",
+       "meaning": "q (k guttural)"
+      },
+      {
+       "slug": "al-kaf",
+       "kind": "kana",
+       "front": "ك",
+       "reading": "كَاف",
+       "romaji": "kāf",
+       "meaning": "k"
+      },
+      {
+       "slug": "al-lam",
+       "kind": "kana",
+       "front": "ل",
+       "reading": "لَام",
+       "romaji": "lām",
+       "meaning": "l"
+      },
+      {
+       "slug": "al-mim",
+       "kind": "kana",
+       "front": "م",
+       "reading": "مِيم",
+       "romaji": "mīm",
+       "meaning": "m"
+      },
+      {
+       "slug": "al-ya",
+       "kind": "kana",
+       "front": "ي",
+       "reading": "يَاء",
+       "romaji": "yāʾ",
+       "meaning": "y / ī"
+      }
+     ]
+    },
+    {
+     "slug": "ar-lettres-7",
+     "title": "Signes spéciaux",
+     "items": [
+      {
+       "slug": "al-hamza",
+       "kind": "kana",
+       "front": "ء",
+       "reading": "هَمْزَة",
+       "romaji": "hamza",
+       "meaning": "ʾ (coup de glotte)"
+      },
+      {
+       "slug": "al-marbuta",
+       "kind": "kana",
+       "front": "ة",
+       "reading": "تَاء مَرْبُوطَة",
+       "romaji": "tāʾ marbūṭa",
+       "meaning": "a (féminin)"
+      },
+      {
+       "slug": "al-maqsura",
+       "kind": "kana",
+       "front": "ى",
+       "reading": "أَلِف مَقْصُورَة",
+       "romaji": "alif maqṣūra",
+       "meaning": "ā (en fin de mot)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ar-formes",
+   "glyph": "ـع",
+   "title": "Formes liées",
+   "description": "Dans un mot, les lettres se tiennent par la main : la même lettre change un peu de forme au début, au milieu et à la fin.",
+   "groups": [
+    {
+     "slug": "ar-formes-1",
+     "title": "Formes de la famille de ب",
+     "items": [
+      {
+       "slug": "al-alif-f",
+       "kind": "kana",
+       "front": "ـا",
+       "reading": "ـا",
+       "romaji": "alif",
+       "meaning": "ā après une lettre liée"
+      },
+      {
+       "slug": "al-ba-i",
+       "kind": "kana",
+       "front": "بـ",
+       "reading": "بـ",
+       "romaji": "bāʾ",
+       "meaning": "b au début d’un mot"
+      },
+      {
+       "slug": "al-ba-m",
+       "kind": "kana",
+       "front": "ـبـ",
+       "reading": "ـبـ",
+       "romaji": "bāʾ",
+       "meaning": "b au milieu d’un mot"
+      },
+      {
+       "slug": "al-ba-f",
+       "kind": "kana",
+       "front": "ـب",
+       "reading": "ـب",
+       "romaji": "bāʾ",
+       "meaning": "b à la fin d’un mot"
+      },
+      {
+       "slug": "al-ta-i",
+       "kind": "kana",
+       "front": "تـ",
+       "reading": "تـ",
+       "romaji": "tāʾ",
+       "meaning": "t au début d’un mot"
+      },
+      {
+       "slug": "al-ta-m",
+       "kind": "kana",
+       "front": "ـتـ",
+       "reading": "ـتـ",
+       "romaji": "tāʾ",
+       "meaning": "t au milieu d’un mot"
+      },
+      {
+       "slug": "al-ta-f",
+       "kind": "kana",
+       "front": "ـت",
+       "reading": "ـت",
+       "romaji": "tāʾ",
+       "meaning": "t à la fin d’un mot"
+      },
+      {
+       "slug": "al-tha-i",
+       "kind": "kana",
+       "front": "ثـ",
+       "reading": "ثـ",
+       "romaji": "thāʾ",
+       "meaning": "th au début d’un mot"
+      },
+      {
+       "slug": "al-tha-m",
+       "kind": "kana",
+       "front": "ـثـ",
+       "reading": "ـثـ",
+       "romaji": "thāʾ",
+       "meaning": "th au milieu d’un mot"
+      },
+      {
+       "slug": "al-tha-f",
+       "kind": "kana",
+       "front": "ـث",
+       "reading": "ـث",
+       "romaji": "thāʾ",
+       "meaning": "th à la fin d’un mot"
+      },
+      {
+       "slug": "al-nun-i",
+       "kind": "kana",
+       "front": "نـ",
+       "reading": "نـ",
+       "romaji": "nūn",
+       "meaning": "n au début d’un mot"
+      },
+      {
+       "slug": "al-nun-m",
+       "kind": "kana",
+       "front": "ـنـ",
+       "reading": "ـنـ",
+       "romaji": "nūn",
+       "meaning": "n au milieu d’un mot"
+      },
+      {
+       "slug": "al-nun-f",
+       "kind": "kana",
+       "front": "ـن",
+       "reading": "ـن",
+       "romaji": "nūn",
+       "meaning": "n à la fin d’un mot"
+      }
+     ]
+    },
+    {
+     "slug": "ar-formes-2",
+     "title": "Formes de la famille de ج, et de ه",
+     "items": [
+      {
+       "slug": "al-jim-i",
+       "kind": "kana",
+       "front": "جـ",
+       "reading": "جـ",
+       "romaji": "jīm",
+       "meaning": "j au début d’un mot"
+      },
+      {
+       "slug": "al-jim-m",
+       "kind": "kana",
+       "front": "ـجـ",
+       "reading": "ـجـ",
+       "romaji": "jīm",
+       "meaning": "j au milieu d’un mot"
+      },
+      {
+       "slug": "al-jim-f",
+       "kind": "kana",
+       "front": "ـج",
+       "reading": "ـج",
+       "romaji": "jīm",
+       "meaning": "j à la fin d’un mot"
+      },
+      {
+       "slug": "al-hha-i",
+       "kind": "kana",
+       "front": "حـ",
+       "reading": "حـ",
+       "romaji": "ḥāʾ",
+       "meaning": "ḥ au début d’un mot"
+      },
+      {
+       "slug": "al-hha-m",
+       "kind": "kana",
+       "front": "ـحـ",
+       "reading": "ـحـ",
+       "romaji": "ḥāʾ",
+       "meaning": "ḥ au milieu d’un mot"
+      },
+      {
+       "slug": "al-hha-f",
+       "kind": "kana",
+       "front": "ـح",
+       "reading": "ـح",
+       "romaji": "ḥāʾ",
+       "meaning": "ḥ à la fin d’un mot"
+      },
+      {
+       "slug": "al-kha-i",
+       "kind": "kana",
+       "front": "خـ",
+       "reading": "خـ",
+       "romaji": "khāʾ",
+       "meaning": "kh au début d’un mot"
+      },
+      {
+       "slug": "al-kha-m",
+       "kind": "kana",
+       "front": "ـخـ",
+       "reading": "ـخـ",
+       "romaji": "khāʾ",
+       "meaning": "kh au milieu d’un mot"
+      },
+      {
+       "slug": "al-kha-f",
+       "kind": "kana",
+       "front": "ـخ",
+       "reading": "ـخ",
+       "romaji": "khāʾ",
+       "meaning": "kh à la fin d’un mot"
+      },
+      {
+       "slug": "al-ha-i",
+       "kind": "kana",
+       "front": "هـ",
+       "reading": "هـ",
+       "romaji": "hāʾ",
+       "meaning": "h au début d’un mot"
+      },
+      {
+       "slug": "al-ha-m",
+       "kind": "kana",
+       "front": "ـهـ",
+       "reading": "ـهـ",
+       "romaji": "hāʾ",
+       "meaning": "h au milieu d’un mot"
+      },
+      {
+       "slug": "al-ha-f",
+       "kind": "kana",
+       "front": "ـه",
+       "reading": "ـه",
+       "romaji": "hāʾ",
+       "meaning": "h à la fin d’un mot"
+      }
+     ]
+    },
+    {
+     "slug": "ar-formes-3",
+     "title": "Formes des lettres qui ne s’attachent pas à gauche",
+     "items": [
+      {
+       "slug": "al-dal-f",
+       "kind": "kana",
+       "front": "ـد",
+       "reading": "ـد",
+       "romaji": "dāl",
+       "meaning": "d après une lettre liée"
+      },
+      {
+       "slug": "al-dhal-f",
+       "kind": "kana",
+       "front": "ـذ",
+       "reading": "ـذ",
+       "romaji": "dhāl",
+       "meaning": "dh après une lettre liée"
+      },
+      {
+       "slug": "al-ra-f",
+       "kind": "kana",
+       "front": "ـر",
+       "reading": "ـر",
+       "romaji": "rāʾ",
+       "meaning": "r après une lettre liée"
+      },
+      {
+       "slug": "al-zay-f",
+       "kind": "kana",
+       "front": "ـز",
+       "reading": "ـز",
+       "romaji": "zāy",
+       "meaning": "z après une lettre liée"
+      },
+      {
+       "slug": "al-waw-f",
+       "kind": "kana",
+       "front": "ـو",
+       "reading": "ـو",
+       "romaji": "wāw",
+       "meaning": "w / ū après une lettre liée"
+      }
+     ]
+    },
+    {
+     "slug": "ar-formes-4",
+     "title": "Formes de س et ص",
+     "items": [
+      {
+       "slug": "al-sin-i",
+       "kind": "kana",
+       "front": "سـ",
+       "reading": "سـ",
+       "romaji": "sīn",
+       "meaning": "s au début d’un mot"
+      },
+      {
+       "slug": "al-sin-m",
+       "kind": "kana",
+       "front": "ـسـ",
+       "reading": "ـسـ",
+       "romaji": "sīn",
+       "meaning": "s au milieu d’un mot"
+      },
+      {
+       "slug": "al-sin-f",
+       "kind": "kana",
+       "front": "ـس",
+       "reading": "ـس",
+       "romaji": "sīn",
+       "meaning": "s à la fin d’un mot"
+      },
+      {
+       "slug": "al-shin-i",
+       "kind": "kana",
+       "front": "شـ",
+       "reading": "شـ",
+       "romaji": "shīn",
+       "meaning": "sh au début d’un mot"
+      },
+      {
+       "slug": "al-shin-m",
+       "kind": "kana",
+       "front": "ـشـ",
+       "reading": "ـشـ",
+       "romaji": "shīn",
+       "meaning": "sh au milieu d’un mot"
+      },
+      {
+       "slug": "al-shin-f",
+       "kind": "kana",
+       "front": "ـش",
+       "reading": "ـش",
+       "romaji": "shīn",
+       "meaning": "sh à la fin d’un mot"
+      },
+      {
+       "slug": "al-sad-i",
+       "kind": "kana",
+       "front": "صـ",
+       "reading": "صـ",
+       "romaji": "ṣād",
+       "meaning": "ṣ au début d’un mot"
+      },
+      {
+       "slug": "al-sad-m",
+       "kind": "kana",
+       "front": "ـصـ",
+       "reading": "ـصـ",
+       "romaji": "ṣād",
+       "meaning": "ṣ au milieu d’un mot"
+      },
+      {
+       "slug": "al-sad-f",
+       "kind": "kana",
+       "front": "ـص",
+       "reading": "ـص",
+       "romaji": "ṣād",
+       "meaning": "ṣ à la fin d’un mot"
+      },
+      {
+       "slug": "al-dad-i",
+       "kind": "kana",
+       "front": "ضـ",
+       "reading": "ضـ",
+       "romaji": "ḍād",
+       "meaning": "ḍ au début d’un mot"
+      },
+      {
+       "slug": "al-dad-m",
+       "kind": "kana",
+       "front": "ـضـ",
+       "reading": "ـضـ",
+       "romaji": "ḍād",
+       "meaning": "ḍ au milieu d’un mot"
+      },
+      {
+       "slug": "al-dad-f",
+       "kind": "kana",
+       "front": "ـض",
+       "reading": "ـض",
+       "romaji": "ḍād",
+       "meaning": "ḍ à la fin d’un mot"
+      }
+     ]
+    },
+    {
+     "slug": "ar-formes-5",
+     "title": "Formes des sons de gorge",
+     "items": [
+      {
+       "slug": "al-tta-i",
+       "kind": "kana",
+       "front": "طـ",
+       "reading": "طـ",
+       "romaji": "ṭāʾ",
+       "meaning": "ṭ au début d’un mot"
+      },
+      {
+       "slug": "al-tta-m",
+       "kind": "kana",
+       "front": "ـطـ",
+       "reading": "ـطـ",
+       "romaji": "ṭāʾ",
+       "meaning": "ṭ au milieu d’un mot"
+      },
+      {
+       "slug": "al-tta-f",
+       "kind": "kana",
+       "front": "ـط",
+       "reading": "ـط",
+       "romaji": "ṭāʾ",
+       "meaning": "ṭ à la fin d’un mot"
+      },
+      {
+       "slug": "al-zza-i",
+       "kind": "kana",
+       "front": "ظـ",
+       "reading": "ظـ",
+       "romaji": "ẓāʾ",
+       "meaning": "ẓ au début d’un mot"
+      },
+      {
+       "slug": "al-zza-m",
+       "kind": "kana",
+       "front": "ـظـ",
+       "reading": "ـظـ",
+       "romaji": "ẓāʾ",
+       "meaning": "ẓ au milieu d’un mot"
+      },
+      {
+       "slug": "al-zza-f",
+       "kind": "kana",
+       "front": "ـظ",
+       "reading": "ـظ",
+       "romaji": "ẓāʾ",
+       "meaning": "ẓ à la fin d’un mot"
+      },
+      {
+       "slug": "al-ayn-i",
+       "kind": "kana",
+       "front": "عـ",
+       "reading": "عـ",
+       "romaji": "ʿayn",
+       "meaning": "ʿ au début d’un mot"
+      },
+      {
+       "slug": "al-ayn-m",
+       "kind": "kana",
+       "front": "ـعـ",
+       "reading": "ـعـ",
+       "romaji": "ʿayn",
+       "meaning": "ʿ au milieu d’un mot"
+      },
+      {
+       "slug": "al-ayn-f",
+       "kind": "kana",
+       "front": "ـع",
+       "reading": "ـع",
+       "romaji": "ʿayn",
+       "meaning": "ʿ à la fin d’un mot"
+      },
+      {
+       "slug": "al-ghayn-i",
+       "kind": "kana",
+       "front": "غـ",
+       "reading": "غـ",
+       "romaji": "ghayn",
+       "meaning": "gh au début d’un mot"
+      },
+      {
+       "slug": "al-ghayn-m",
+       "kind": "kana",
+       "front": "ـغـ",
+       "reading": "ـغـ",
+       "romaji": "ghayn",
+       "meaning": "gh au milieu d’un mot"
+      },
+      {
+       "slug": "al-ghayn-f",
+       "kind": "kana",
+       "front": "ـغ",
+       "reading": "ـغ",
+       "romaji": "ghayn",
+       "meaning": "gh à la fin d’un mot"
+      }
+     ]
+    },
+    {
+     "slug": "ar-formes-6",
+     "title": "Formes des dernières lettres",
+     "items": [
+      {
+       "slug": "al-fa-i",
+       "kind": "kana",
+       "front": "فـ",
+       "reading": "فـ",
+       "romaji": "fāʾ",
+       "meaning": "f au début d’un mot"
+      },
+      {
+       "slug": "al-fa-m",
+       "kind": "kana",
+       "front": "ـفـ",
+       "reading": "ـفـ",
+       "romaji": "fāʾ",
+       "meaning": "f au milieu d’un mot"
+      },
+      {
+       "slug": "al-fa-f",
+       "kind": "kana",
+       "front": "ـف",
+       "reading": "ـف",
+       "romaji": "fāʾ",
+       "meaning": "f à la fin d’un mot"
+      },
+      {
+       "slug": "al-qaf-i",
+       "kind": "kana",
+       "front": "قـ",
+       "reading": "قـ",
+       "romaji": "qāf",
+       "meaning": "q au début d’un mot"
+      },
+      {
+       "slug": "al-qaf-m",
+       "kind": "kana",
+       "front": "ـقـ",
+       "reading": "ـقـ",
+       "romaji": "qāf",
+       "meaning": "q au milieu d’un mot"
+      },
+      {
+       "slug": "al-qaf-f",
+       "kind": "kana",
+       "front": "ـق",
+       "reading": "ـق",
+       "romaji": "qāf",
+       "meaning": "q à la fin d’un mot"
+      },
+      {
+       "slug": "al-kaf-i",
+       "kind": "kana",
+       "front": "كـ",
+       "reading": "كـ",
+       "romaji": "kāf",
+       "meaning": "k au début d’un mot"
+      },
+      {
+       "slug": "al-kaf-m",
+       "kind": "kana",
+       "front": "ـكـ",
+       "reading": "ـكـ",
+       "romaji": "kāf",
+       "meaning": "k au milieu d’un mot"
+      },
+      {
+       "slug": "al-kaf-f",
+       "kind": "kana",
+       "front": "ـك",
+       "reading": "ـك",
+       "romaji": "kāf",
+       "meaning": "k à la fin d’un mot"
+      },
+      {
+       "slug": "al-lam-i",
+       "kind": "kana",
+       "front": "لـ",
+       "reading": "لـ",
+       "romaji": "lām",
+       "meaning": "l au début d’un mot"
+      },
+      {
+       "slug": "al-lam-m",
+       "kind": "kana",
+       "front": "ـلـ",
+       "reading": "ـلـ",
+       "romaji": "lām",
+       "meaning": "l au milieu d’un mot"
+      },
+      {
+       "slug": "al-lam-f",
+       "kind": "kana",
+       "front": "ـل",
+       "reading": "ـل",
+       "romaji": "lām",
+       "meaning": "l à la fin d’un mot"
+      },
+      {
+       "slug": "al-mim-i",
+       "kind": "kana",
+       "front": "مـ",
+       "reading": "مـ",
+       "romaji": "mīm",
+       "meaning": "m au début d’un mot"
+      },
+      {
+       "slug": "al-mim-m",
+       "kind": "kana",
+       "front": "ـمـ",
+       "reading": "ـمـ",
+       "romaji": "mīm",
+       "meaning": "m au milieu d’un mot"
+      },
+      {
+       "slug": "al-mim-f",
+       "kind": "kana",
+       "front": "ـم",
+       "reading": "ـم",
+       "romaji": "mīm",
+       "meaning": "m à la fin d’un mot"
+      },
+      {
+       "slug": "al-ya-i",
+       "kind": "kana",
+       "front": "يـ",
+       "reading": "يـ",
+       "romaji": "yāʾ",
+       "meaning": "y / ī au début d’un mot"
+      },
+      {
+       "slug": "al-ya-m",
+       "kind": "kana",
+       "front": "ـيـ",
+       "reading": "ـيـ",
+       "romaji": "yāʾ",
+       "meaning": "y / ī au milieu d’un mot"
+      },
+      {
+       "slug": "al-ya-f",
+       "kind": "kana",
+       "front": "ـي",
+       "reading": "ـي",
+       "romaji": "yāʾ",
+       "meaning": "y / ī à la fin d’un mot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ar-syllabes",
+   "glyph": "بَ",
+   "title": "Voyelles et syllabes",
+   "description": "Trois voyelles brèves, trois longues, et trois petits signes : le sukūn (pas de voyelle), la shadda (lettre doublée) et le tanwīn (n final).",
+   "groups": [
+    {
+     "slug": "ar-syllabes-1",
+     "title": "Voyelles brèves",
+     "items": [
+      {
+       "slug": "al-s-ba",
+       "kind": "kana",
+       "front": "بَ",
+       "reading": "بَ",
+       "romaji": "ba",
+       "meaning": "ba"
+      },
+      {
+       "slug": "al-s-bi",
+       "kind": "kana",
+       "front": "بِ",
+       "reading": "بِ",
+       "romaji": "bi",
+       "meaning": "bi"
+      },
+      {
+       "slug": "al-s-bu",
+       "kind": "kana",
+       "front": "بُ",
+       "reading": "بُ",
+       "romaji": "bu",
+       "meaning": "bu"
+      },
+      {
+       "slug": "al-s-ka",
+       "kind": "kana",
+       "front": "كَ",
+       "reading": "كَ",
+       "romaji": "ka",
+       "meaning": "ka"
+      },
+      {
+       "slug": "al-s-ki",
+       "kind": "kana",
+       "front": "كِ",
+       "reading": "كِ",
+       "romaji": "ki",
+       "meaning": "ki"
+      },
+      {
+       "slug": "al-s-ku",
+       "kind": "kana",
+       "front": "كُ",
+       "reading": "كُ",
+       "romaji": "ku",
+       "meaning": "ku"
+      }
+     ]
+    },
+    {
+     "slug": "ar-syllabes-2",
+     "title": "Voyelles longues",
+     "items": [
+      {
+       "slug": "al-s-baa",
+       "kind": "kana",
+       "front": "بَا",
+       "reading": "بَا",
+       "romaji": "bā",
+       "meaning": "bā"
+      },
+      {
+       "slug": "al-s-bii",
+       "kind": "kana",
+       "front": "بِي",
+       "reading": "بِي",
+       "romaji": "bī",
+       "meaning": "bī"
+      },
+      {
+       "slug": "al-s-buu",
+       "kind": "kana",
+       "front": "بُو",
+       "reading": "بُو",
+       "romaji": "bū",
+       "meaning": "bū"
+      },
+      {
+       "slug": "al-s-naa",
+       "kind": "kana",
+       "front": "نَا",
+       "reading": "نَا",
+       "romaji": "nā",
+       "meaning": "nā"
+      },
+      {
+       "slug": "al-s-nii",
+       "kind": "kana",
+       "front": "نِي",
+       "reading": "نِي",
+       "romaji": "nī",
+       "meaning": "nī"
+      },
+      {
+       "slug": "al-s-nuu",
+       "kind": "kana",
+       "front": "نُو",
+       "reading": "نُو",
+       "romaji": "nū",
+       "meaning": "nū"
+      },
+      {
+       "slug": "al-s-laa",
+       "kind": "kana",
+       "front": "لَا",
+       "reading": "لَا",
+       "romaji": "lā",
+       "meaning": "lā"
+      }
+     ]
+    },
+    {
+     "slug": "ar-syllabes-3",
+     "title": "Sukūn, shadda et tanwīn",
+     "items": [
+      {
+       "slug": "al-s-hal",
+       "kind": "kana",
+       "front": "هَلْ",
+       "reading": "هَلْ",
+       "romaji": "hal",
+       "meaning": "hal"
+      },
+      {
+       "slug": "al-s-qul",
+       "kind": "kana",
+       "front": "قُلْ",
+       "reading": "قُلْ",
+       "romaji": "qul",
+       "meaning": "qul"
+      },
+      {
+       "slug": "al-s-an",
+       "kind": "kana",
+       "front": "عَنْ",
+       "reading": "عَنْ",
+       "romaji": "ʿan",
+       "meaning": "ʿan"
+      },
+      {
+       "slug": "al-s-umm",
+       "kind": "kana",
+       "front": "أُمّ",
+       "reading": "أُمّ",
+       "romaji": "umm",
+       "meaning": "umm"
+      },
+      {
+       "slug": "al-s-hubb",
+       "kind": "kana",
+       "front": "حُبّ",
+       "reading": "حُبّ",
+       "romaji": "ḥubb",
+       "meaning": "ḥubb"
+      },
+      {
+       "slug": "al-s-kull",
+       "kind": "kana",
+       "front": "كُلّ",
+       "reading": "كُلّ",
+       "romaji": "kull",
+       "meaning": "kull"
+      },
+      {
+       "slug": "al-s-dun",
+       "kind": "kana",
+       "front": "دٌ",
+       "reading": "دٌ",
+       "romaji": "dun",
+       "meaning": "dun"
+      },
+      {
+       "slug": "al-s-dan",
+       "kind": "kana",
+       "front": "دًا",
+       "reading": "دًا",
+       "romaji": "dan",
+       "meaning": "dan"
+      },
+      {
+       "slug": "al-s-din",
+       "kind": "kana",
+       "front": "دٍ",
+       "reading": "دٍ",
+       "romaji": "din",
+       "meaning": "din"
+      }
+     ]
+    },
+    {
+     "slug": "ar-syllabes-4",
+     "title": "Chaque lettre avec la voyelle a",
+     "items": [
+      {
+       "slug": "al-s-ta-a",
+       "kind": "kana",
+       "front": "تَ",
+       "reading": "تَ",
+       "romaji": "ta",
+       "meaning": "ta"
+      },
+      {
+       "slug": "al-s-tha-a",
+       "kind": "kana",
+       "front": "ثَ",
+       "reading": "ثَ",
+       "romaji": "tha",
+       "meaning": "tha"
+      },
+      {
+       "slug": "al-s-jim-a",
+       "kind": "kana",
+       "front": "جَ",
+       "reading": "جَ",
+       "romaji": "ja",
+       "meaning": "ja"
+      },
+      {
+       "slug": "al-s-hha-a",
+       "kind": "kana",
+       "front": "حَ",
+       "reading": "حَ",
+       "romaji": "ḥa",
+       "meaning": "ḥa"
+      },
+      {
+       "slug": "al-s-kha-a",
+       "kind": "kana",
+       "front": "خَ",
+       "reading": "خَ",
+       "romaji": "kha",
+       "meaning": "kha"
+      },
+      {
+       "slug": "al-s-dal-a",
+       "kind": "kana",
+       "front": "دَ",
+       "reading": "دَ",
+       "romaji": "da",
+       "meaning": "da"
+      },
+      {
+       "slug": "al-s-dhal-a",
+       "kind": "kana",
+       "front": "ذَ",
+       "reading": "ذَ",
+       "romaji": "dha",
+       "meaning": "dha"
+      },
+      {
+       "slug": "al-s-ra-a",
+       "kind": "kana",
+       "front": "رَ",
+       "reading": "رَ",
+       "romaji": "ra",
+       "meaning": "ra"
+      },
+      {
+       "slug": "al-s-zay-a",
+       "kind": "kana",
+       "front": "زَ",
+       "reading": "زَ",
+       "romaji": "za",
+       "meaning": "za"
+      },
+      {
+       "slug": "al-s-sin-a",
+       "kind": "kana",
+       "front": "سَ",
+       "reading": "سَ",
+       "romaji": "sa",
+       "meaning": "sa"
+      },
+      {
+       "slug": "al-s-shin-a",
+       "kind": "kana",
+       "front": "شَ",
+       "reading": "شَ",
+       "romaji": "sha",
+       "meaning": "sha"
+      },
+      {
+       "slug": "al-s-sad-a",
+       "kind": "kana",
+       "front": "صَ",
+       "reading": "صَ",
+       "romaji": "ṣa",
+       "meaning": "ṣa"
+      },
+      {
+       "slug": "al-s-dad-a",
+       "kind": "kana",
+       "front": "ضَ",
+       "reading": "ضَ",
+       "romaji": "ḍa",
+       "meaning": "ḍa"
+      },
+      {
+       "slug": "al-s-tta-a",
+       "kind": "kana",
+       "front": "طَ",
+       "reading": "طَ",
+       "romaji": "ṭa",
+       "meaning": "ṭa"
+      },
+      {
+       "slug": "al-s-zza-a",
+       "kind": "kana",
+       "front": "ظَ",
+       "reading": "ظَ",
+       "romaji": "ẓa",
+       "meaning": "ẓa"
+      },
+      {
+       "slug": "al-s-ayn-a",
+       "kind": "kana",
+       "front": "عَ",
+       "reading": "عَ",
+       "romaji": "ʿa",
+       "meaning": "ʿa"
+      },
+      {
+       "slug": "al-s-ghayn-a",
+       "kind": "kana",
+       "front": "غَ",
+       "reading": "غَ",
+       "romaji": "gha",
+       "meaning": "gha"
+      },
+      {
+       "slug": "al-s-fa-a",
+       "kind": "kana",
+       "front": "فَ",
+       "reading": "فَ",
+       "romaji": "fa",
+       "meaning": "fa"
+      },
+      {
+       "slug": "al-s-qaf-a",
+       "kind": "kana",
+       "front": "قَ",
+       "reading": "قَ",
+       "romaji": "qa",
+       "meaning": "qa"
+      },
+      {
+       "slug": "al-s-lam-a",
+       "kind": "kana",
+       "front": "لَ",
+       "reading": "لَ",
+       "romaji": "la",
+       "meaning": "la"
+      },
+      {
+       "slug": "al-s-mim-a",
+       "kind": "kana",
+       "front": "مَ",
+       "reading": "مَ",
+       "romaji": "ma",
+       "meaning": "ma"
+      },
+      {
+       "slug": "al-s-nun-a",
+       "kind": "kana",
+       "front": "نَ",
+       "reading": "نَ",
+       "romaji": "na",
+       "meaning": "na"
+      },
+      {
+       "slug": "al-s-ha-a",
+       "kind": "kana",
+       "front": "هَ",
+       "reading": "هَ",
+       "romaji": "ha",
+       "meaning": "ha"
+      },
+      {
+       "slug": "al-s-waw-a",
+       "kind": "kana",
+       "front": "وَ",
+       "reading": "وَ",
+       "romaji": "wa",
+       "meaning": "wa"
+      },
+      {
+       "slug": "al-s-ya-a",
+       "kind": "kana",
+       "front": "يَ",
+       "reading": "يَ",
+       "romaji": "ya",
+       "meaning": "ya"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

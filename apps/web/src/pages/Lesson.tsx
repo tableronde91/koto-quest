@@ -2,7 +2,7 @@ import { useDecor } from '../components/StudyLanguage';
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 import { useQueryClient } from '@tanstack/react-query';
-import { hasHangul, type LessonCompletionDto, type LessonDto, type MeDto, type SessionDto, spokenForm } from '@koto/shared';
+import { hasArabic, hasHangul, type LessonCompletionDto, type LessonDto, type MeDto, type SessionDto, spokenForm } from '@koto/shared';
 import { post } from '../api/client';
 import { useLesson } from '../api/hooks';
 import { QuizRunner, RunSummary } from '../components/QuizRunner';
@@ -12,6 +12,8 @@ import { Avatar } from '../components/Avatar';
 import { Cheer, Confetti, Stamp } from '../components/Celebrate';
 import { T } from '../i18n';
 import { langOf } from '../lib/format';
+import { ArabicToggles } from '../components/ArabicToggles';
+import { visibleLength } from '../lib/arabic';
 
 type Stage = 'intro' | 'exercises' | 'completing' | 'mini' | 'done';
 
@@ -60,7 +62,7 @@ export function LessonPage({ me }: { me: MeDto }) {
   }
 
   // Réserve la place des furigana sur toutes les cartes seulement si l'une d'elles en affiche.
-  const rubyRow = furigana && lesson.items.some((it) => it.kind !== 'kana' && it.reading && it.reading !== it.front && /[\u4e00-\u9faf]/.test(it.front));
+  const rubyRow = furigana && lesson.items.some((it) => it.kind !== 'kana' && it.reading && it.reading !== it.front && (/[\u4e00-\u9faf]/.test(it.front) || hasArabic(it.front)));
 
   const quit = () => {
     if (confirm(T("Quitter la leçon ? Tes réponses déjà données sont enregistrées."))) navigate('/path');
@@ -89,6 +91,7 @@ export function LessonPage({ me }: { me: MeDto }) {
           <label className="flex items-center gap-2 text-sm">
             <input type="checkbox" checked={furigana} onChange={(e) => setFurigana(e.target.checked)} className="h-5 w-5 accent-[var(--ink)]" />{lesson.items.some((i) => langOf(i.front) === 'zh') ? T("Afficher le pinyin") : T("Afficher les furigana")}</label>
         )}
+        {lesson.items.some((i) => hasArabic(i.front)) && <ArabicToggles translit={furigana} onTranslit={setFurigana} />}
       </div>
       <header>
         <p className="text-ink-soft">{T("{0} · {1} min", [lesson.chapter.title , lesson.minutes ])}</p>
@@ -118,7 +121,7 @@ export function LessonPage({ me }: { me: MeDto }) {
                 <div className="min-w-0">
                   {/* Phrase entière : la lecture va sur sa propre ligne plutôt qu'au-dessus de toute la phrase. */}
                   <Jp text={e.jp} furigana={false} className="text-2xl" />
-                  {furigana && e.reading && e.reading !== e.jp && <p lang={langOf(e.reading)} className="jp text-sm text-ink-soft">{e.reading}</p>}
+                  {furigana && e.reading && e.reading !== e.jp && <p lang={hasArabic(e.jp) ? 'und-Latn' : langOf(e.reading)} className="jp text-sm text-ink-soft">{e.reading}</p>}
                   <p className="text-ink-soft">{e.fr}</p>
                 </div>
                 <SpeakButtons text={spokenForm(e.jp, e.reading)} />
@@ -141,8 +144,8 @@ export function LessonPage({ me }: { me: MeDto }) {
 function ItemCard({ item, furigana, reserveRuby }: { item: LessonDto['items'][number]; furigana: boolean; reserveRuby: boolean }) {
   const audio = item.kind === 'grammar' ? null : spokenForm(item.front, item.reading);
   // Un long mot d'un seul tenant (« imprescindible ») s'écrit plus petit sur téléphone, pour tenir dans la carte.
-  const longest = Math.max(...item.front.split(/[\s/]+/).map((w) => [...w].length));
-  const size = [...item.front].length <= 2 ? 'text-5xl' : longest >= 13 ? 'text-lg sm:text-3xl' : longest >= 10 ? 'text-xl sm:text-3xl' : 'text-2xl sm:text-3xl';
+  const longest = Math.max(...item.front.split(/[\s/]+/).map((w) => visibleLength(w)));
+  const size = visibleLength(item.front) <= 2 ? 'text-5xl' : longest >= 13 ? 'text-lg sm:text-3xl' : longest >= 10 ? 'text-xl sm:text-3xl' : 'text-2xl sm:text-3xl';
   return (
     <li className="flex min-w-0 flex-col gap-1 rounded-2xl border border-line bg-surface p-4">
       <span className="truncate text-xs text-ink-soft">{kindLabelOf(item)}{item.mastery ? `, ${MASTERY_LABEL[item.mastery]}` : ''}</span>

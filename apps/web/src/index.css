@@ -54,8 +54,8 @@
   --color-ok-bg: var(--ok-bg);
   --color-ko: var(--ko);
   --color-ko-bg: var(--ko-bg);
-  --font-sans: "Atkinson Hyperlegible", system-ui, sans-serif;
-  --font-jp: "Zen Maru Gothic", "Gowun Dodum", "Hiragino Maru Gothic ProN", "Yu Gothic", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-sans: "Atkinson Hyperlegible", "Noto Naskh Arabic", system-ui, sans-serif;
+  --font-jp: "Zen Maru Gothic", "Gowun Dodum", "Noto Naskh Arabic", "Hiragino Maru Gothic ProN", "Yu Gothic", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 html { font-size: var(--base-size, 17px); }
@@ -84,6 +84,12 @@ html[data-study="zh"] {
   --font-jp: "KQ Hanzi", "Zen Maru Gothic", "Gowun Dodum", "Hiragino Maru Gothic ProN", "Yu Gothic", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --font-sans: "Atkinson Hyperlegible", "KQ Hanzi", system-ui, sans-serif;
 }
+/* Arabe : de droite à gauche, lettres toujours liées (aucun interlettrage) et interligne qui laisse la place aux voyelles brèves. */
+:lang(ar) { direction: rtl; unicode-bidi: isolate; letter-spacing: 0; }
+.jp:lang(ar) { font-family: "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", "Traditional Arabic", serif; line-height: 1.7; }
+html[data-study="ar"] :is(h1, h2, h3, .font-display) { letter-spacing: 0; }
+/* Français ou translittération au milieu d'un texte arabe : de gauche à droite. */
+:lang(ar) :is(:lang(fr), :lang(en), :lang(und-Latn)) { direction: ltr; unicode-bidi: isolate; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
 ruby rt { font-size: 0.45em; color: var(--ink-soft); }
 .reduced * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }

@@ -1,16 +1,16 @@
 import { useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 import { useQueryClient } from '@tanstack/react-query';
-import { STUDY_LANGUAGES, languageInfo, levelLabel, type JlptCode, type OnboardingInput, type SelfLevel, type StudyLanguage } from '@koto/shared';
+import { languageInfo, levelLabel, type JlptCode, type OnboardingInput, type SelfLevel, type StudyLanguage } from '@koto/shared';
 import { put } from '../src/api';
 import { useAuth } from '../src/auth';
-import { studyWords } from '../src/study';
+import { MOBILE_LANGUAGES, studyWords } from '../src/study';
 import { C } from '../src/theme';
 import { Button, H1, H2, P, Screen } from '../src/ui';
 import { T, getLocale } from '../src/i18n';
 
 const LEVELS = (lang: StudyLanguage): { value: SelfLevel; label: string; hint: string }[] =>
-  lang === 'en' || lang === 'es' || lang === 'de'
+  lang === 'en' || lang === 'es' || lang === 'de' || lang === 'ar'
     ? [
         { value: 'beginner', label: T('Je pars de zéro ou presque'), hint: T('On commence par les salutations et les phrases de tous les jours.') },
         { value: 'basics', label: T('Je me débrouille un peu'), hint: T('Les premières îles restent ouvertes.') },
@@ -76,6 +76,8 @@ const TARGETS: Record<StudyLanguage, { code: JlptCode; hint: string }[]> = {
     { code: 'DELEC2', hint: 'Maîtrise' },
   ],
   de: [{ code: 'GOETHEA1', hint: 'Découverte' }, { code: 'GOETHEA2', hint: 'Survie' }, { code: 'GOETHEB1', hint: 'Seuil' }, { code: 'GOETHEB2', hint: 'Avancé' }, { code: 'GOETHEC1', hint: 'Autonome' }, { code: 'GOETHEC2', hint: 'Maîtrise' }],
+  // Arabe : seul le A1 est prêt (pas encore proposé sur mobile)
+  ar: [{ code: 'CIMAA1', hint: 'Découverte' }],
 };
 
 function Choice({ selected, label, hint, glyph, onPress, testID }: { selected: boolean; label: string; hint?: string; glyph?: string; onPress: () => void; testID?: string }) {
@@ -132,7 +134,7 @@ export default function Onboarding() {
       <P soft>{T('Quatre questions pour adapter ton programme.')}</P>
       <H2>{T('Quelle langue veux-tu apprendre ?')}</H2>
       <View style={{ gap: 8 }}>
-        {STUDY_LANGUAGES.map((l) => (
+        {MOBILE_LANGUAGES.map((l) => (
           <Choice key={l.code} testID={`lang-${l.code}`} glyph={l.glyph} selected={lang === l.code} label={`${T(l.name)} · ${l.native}`} hint={l.code === 'ko' ? T('Préparation au TOPIK, en commençant par le hangeul') : l.code === 'en' ? T('Préparation au TOEIC, du niveau A1 au C1') : l.code === 'zh' ? T('Préparation au HSK, du niveau 1 au 6, avec le pinyin') : l.code === 'es' ? T('Préparation au DELE, en commençant par le niveau A1') : l.code === 'de' ? T('Préparation au Goethe-Zertifikat, en commençant par le niveau A1') : T('Préparation au JLPT, du N5 au N1')} onPress={() => chooseLanguage(l.code)} />
         ))}
       </View>

@@ -1,6 +1,12 @@
-import { DUEL_TIER_NAMES, decor, languageInfo, setHanLanguage, type DecorKey, type StudyLanguage } from '@koto/shared';
+import { DUEL_TIER_NAMES, STUDY_LANGUAGES, decor, languageInfo, setHanLanguage, type DecorKey, type StudyLanguage } from '@koto/shared';
 import { useAuth } from './auth';
 import { T } from './i18n';
+
+/**
+ * Langues proposées dans l'application. L'arabe n'existe pour l'instant que sur le web : l'appli ne le propose pas,
+ * mais reste lisible pour un compte qui l'a choisi sur le site.
+ */
+export const MOBILE_LANGUAGES = STUDY_LANGUAGES.filter((l) => l.code !== 'ar');
 
 /** Mots qui changent selon la langue étudiée (japonais, coréen, anglais, chinois), comme sur le web. */
 export function studyWords(lang: StudyLanguage) {
@@ -9,8 +15,9 @@ export function studyWords(lang: StudyLanguage) {
   const zh = lang === 'zh';
   const es = lang === 'es';
   const de = lang === 'de';
-  /** Valeur selon la langue étudiée : japonais, coréen, anglais, chinois, espagnol, allemand. */
-  const pick = <V,>(ja: V, kor: V, eng: V, chi: V, esp: V, ger: V): V => (ko ? kor : en ? eng : zh ? chi : es ? esp : de ? ger : ja);
+  const ar = lang === 'ar';
+  /** Valeur selon la langue étudiée : japonais, coréen, anglais, chinois, espagnol, allemand, arabe (à défaut, la valeur neutre de l'anglais). */
+  const pick = <V,>(ja: V, kor: V, eng: V, chi: V, esp: V, ger: V, ara: V = eng): V => (ar ? ara : ko ? kor : en ? eng : zh ? chi : es ? esp : de ? ger : ja);
   return {
     lang,
     ko,
@@ -18,6 +25,7 @@ export function studyWords(lang: StudyLanguage) {
     zh,
     es,
     de,
+    ar,
     /** Langue à alphabet latin, sans écriture à apprendre : anglais, espagnol, allemand */
     latin: en || es || de,
     pick,
@@ -25,14 +33,14 @@ export function studyWords(lang: StudyLanguage) {
     /** Nom de l'examen : JLPT, TOPIK ou TOEIC */
     exam: languageInfo(lang).exam,
     /** « le japonais », « le coréen », « l'anglais » */
-    theLanguage: pick(T('le japonais'), T('le coréen'), T('l’anglais'), T('le chinois'), T('l’espagnol'), T('l’allemand')),
+    theLanguage: pick(T('le japonais'), T('le coréen'), T('l’anglais'), T('le chinois'), T('l’espagnol'), T('l’allemand'), T('l’arabe')),
     /** adjectif : « japonais », « coréen », « anglais » */
-    adjective: pick(T('japonais'), T('coréen'), T('anglais'), T('chinois'), T('espagnol'), T('allemand')),
+    adjective: pick(T('japonais'), T('coréen'), T('anglais'), T('chinois'), T('espagnol'), T('allemand'), T('arabe')),
     /** Onglet des caractères (libellé et glyphe) ; en anglais, seulement les expressions */
-    charsTitle: pick(T('Kana et kanji'), T('Hangeul et expressions'), T('Expressions'), T('Hanzi et expressions'), T('Expressions'), T('Expressions')),
-    charsGlyph: pick('あ', '한', '“', '字', '¡!', '„“'),
+    charsTitle: pick(T('Kana et kanji'), T('Hangeul et expressions'), T('Expressions'), T('Hanzi et expressions'), T('Expressions'), T('Expressions'), T('Expressions')),
+    charsGlyph: pick('あ', '한', '“', '字', '¡!', '„“', 'ع'),
     /** Atelier d'entraînement */
-    workshop: pick(T('Atelier JLPT'), T('Atelier TOPIK'), T('Atelier TOEIC'), T('Atelier HSK'), T('Atelier DELE'), T('Atelier Goethe')),
+    workshop: pick(T('Atelier JLPT'), T('Atelier TOPIK'), T('Atelier TOEIC'), T('Atelier HSK'), T('Atelier DELE'), T('Atelier Goethe'), T('Atelier CIMA')),
   };
 }
 

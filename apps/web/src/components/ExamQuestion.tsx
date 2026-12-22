@@ -1,11 +1,11 @@
 import { Fragment, useEffect, useRef, useState } from 'react';
-import { toeicSceneUri, type IssuedQuestionDto } from '@koto/shared';
+import { hasArabic, toeicSceneUri, type IssuedQuestionDto } from '@koto/shared';
 import { scriptText, speak, speakScript, speechSupported, stopSpeech } from '../lib/speech';
 import { Jp } from './ui';
 import { T } from '../i18n';
-import { langOf } from '../lib/format';
+import { choiceLang, langOf } from '../lib/format';
+import { visibleLength } from '../lib/arabic';
 
-const JP_RE = /[぀-ヿ一-龯]/;
 /** Pictogramme seul (HSK : il remplace l'image de la question), affiché en grand. */
 const isPicture = (s?: string) => !!s && [...s].length <= 3 && /^\p{Extended_Pictographic}/u.test(s);
 
@@ -59,7 +59,7 @@ function AudioPlayer({ script, maxPlays, qid }: { script: string; maxPlays?: num
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [qid]);
   if (!speechSupported())
-    return <p className="whitespace-pre-line text-left">{langOf(scriptText(script)) === 'en' ? T("Ce navigateur ne peut pas lire l’audio anglais. Transcription :") : langOf(scriptText(script)) === 'ko' ? T("Ce navigateur ne peut pas lire l’audio coréen. Transcription :") : langOf(scriptText(script)) === 'zh' ? T("Ce navigateur ne peut pas lire l’audio chinois. Transcription :") : langOf(scriptText(script)) === 'es' ? T("Ce navigateur ne peut pas lire l’audio espagnol. Transcription :") : langOf(scriptText(script)) === 'de' ? T("Ce navigateur ne peut pas lire l’audio allemand. Transcription :") : T("Ce navigateur ne peut pas lire l’audio japonais. Transcription :")}{' '}{'\n'}<span lang={langOf(scriptText(script))} className="jp">{scriptText(script)}</span></p>;
+    return <p className="whitespace-pre-line text-left">{langOf(scriptText(script)) === 'en' ? T("Ce navigateur ne peut pas lire l’audio anglais. Transcription :") : langOf(scriptText(script)) === 'ko' ? T("Ce navigateur ne peut pas lire l’audio coréen. Transcription :") : langOf(scriptText(script)) === 'zh' ? T("Ce navigateur ne peut pas lire l’audio chinois. Transcription :") : langOf(scriptText(script)) === 'es' ? T("Ce navigateur ne peut pas lire l’audio espagnol. Transcription :") : langOf(scriptText(script)) === 'de' ? T("Ce navigateur ne peut pas lire l’audio allemand. Transcription :") : langOf(scriptText(script)) === 'ar' ? T("Ce navigateur ne peut pas lire l’audio arabe. Transcription :") : T("Ce navigateur ne peut pas lire l’audio japonais. Transcription :")}{' '}{'\n'}<span lang={langOf(scriptText(script))} className="jp">{scriptText(script)}</span></p>;
   return (
     <div className="flex flex-col items-center gap-2">
       <button type="button" className="btn btn-quiet min-h-14 px-6 text-lg" onClick={play} disabled={left <= 0 || playing}>
@@ -83,7 +83,7 @@ export function ExamQuestion({ q, value, onChange, number }: { q: IssuedQuestion
   }, [q.id, legacyListening, q.audio]);
 
   const audioChoices = !!d.audioChoices;
-  const compact = !audioChoices && q.choices?.every((c) => [...c].length <= 4);
+  const compact = !audioChoices && q.choices?.every((c) => visibleLength(c) <= 4);
   const grid = audioChoices
     ? q.choices?.length === 4 ? 'grid-cols-2 sm:grid-cols-4' : 'grid-cols-1 sm:grid-cols-3'
     : compact
@@ -95,7 +95,7 @@ export function ExamQuestion({ q, value, onChange, number }: { q: IssuedQuestion
       {d.part && <p lang={langOf(d.part)} className="jp -mb-2 text-sm font-bold text-ink-soft">{d.part}</p>}
       <legend className="mb-1 text-lg font-bold">
         {number !== undefined && <span className="mr-2 text-ink-soft">{number}.</span>}
-        <span lang={JP_RE.test(q.prompt) ? 'ja' : 'fr'} className={JP_RE.test(q.prompt) ? 'jp' : undefined}>{q.prompt}</span>
+        <span lang={choiceLang(q.prompt)} className={choiceLang(q.prompt) !== 'fr' ? 'jp' : undefined}>{q.prompt}</span>
       </legend>
 
       {script ? (
@@ -143,7 +143,8 @@ export function ExamQuestion({ q, value, onChange, number }: { q: IssuedQuestion
         <div className={`grid gap-3 ${grid}`}>
           {q.choices.map((c, i) => {
             const selected = value === c;
-            const jp = JP_RE.test(c);
+            const lang = choiceLang(c);
+            const jp = lang !== 'fr';
             return (
               <label key={c} className="flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 bg-surface px-4 py-2" style={{ borderColor: selected ? 'var(--ink)' : 'var(--line)', background: selected ? 'var(--surface-2)' : 'var(--surface)' }}>
                 <input type="radio" name={q.id} checked={selected} onChange={() => onChange(c)} className="h-5 w-5 accent-[var(--ink)]" aria-label={audioChoices ? T("Réponse {0}", [i + 1]) : undefined} />
@@ -154,7 +155,7 @@ export function ExamQuestion({ q, value, onChange, number }: { q: IssuedQuestion
                     {!d.image && <button type="button" className="rounded-full bg-surface-2 px-3 py-1.5 text-sm font-bold" onClick={(e) => { e.preventDefault(); speak(c); }} aria-label={T("Écouter la réponse {0}", [i + 1])}>{T("🔊 Écouter")}</button>}
                   </span>
                 ) : (
-                  <span lang={jp ? 'ja' : 'fr'} className={jp ? `jp ${compact ? 'text-2xl' : 'text-lg'}` : 'text-lg'}>{c}</span>
+                  <span lang={lang} className={jp ? `jp ${compact ? 'text-2xl' : 'text-lg'}` : 'text-lg'}>{c}</span>
                 )}
               </label>
             );
@@ -174,15 +175,16 @@ function OrderPicker({ tokens, value, onChange }: { tokens: string[]; value: str
     const i = tokens.findIndex((t, k) => t === v && !used.includes(k));
     if (i >= 0) used.push(i);
   }
+  const rtl = tokens.some(hasArabic) ? 'rtl' : undefined;
   return (
     <div className="flex flex-col gap-3">
-      <div className="flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-2 border-line bg-surface p-3" aria-label={T("Ta phrase")}>
+      <div className="flex min-h-16 flex-wrap items-center gap-2 rounded-2xl border-2 border-line bg-surface p-3" dir={rtl} aria-label={T("Ta phrase")}>
         {value.length === 0 && <span className="text-ink-soft">{T("Touche les morceaux dans le bon ordre.")}</span>}
         {used.map((i, k) => (
           <button key={k} type="button" onClick={() => onChange(value.filter((_, j) => j !== k))} className="jp min-h-11 rounded-xl bg-ink px-3 text-xl text-paper">{tokens[i]}</button>
         ))}
       </div>
-      <div className="flex flex-wrap justify-center gap-2" data-testid="token-bank">
+      <div className="flex flex-wrap justify-center gap-2" dir={rtl} data-testid="token-bank">
         {tokens.map((t, i) =>
           used.includes(i) ? (
             <span key={i} aria-hidden="true" className="jp min-h-11 rounded-xl border-2 border-dashed border-line px-3 text-xl text-transparent">{t}</span>

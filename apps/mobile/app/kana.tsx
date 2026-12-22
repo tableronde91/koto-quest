@@ -13,7 +13,7 @@ import { useStudyLang } from '../src/study';
 
 type Pane = string;
 // Libellés traduits à l'affichage avec T()
-const PANES: Record<'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de', { slug: Pane; glyph: string; label: string }[]> = {
+const PANES: Record<'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar', { slug: Pane; glyph: string; label: string }[]> = {
   ja: [
     { slug: 'hiragana', glyph: 'あ', label: 'Hiragana' },
     { slug: 'katakana', glyph: 'ア', label: 'Katakana' },
@@ -37,6 +37,8 @@ const PANES: Record<'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de', { slug: Pane; glyph
   es: [{ slug: 'expressions', glyph: '¡!', label: 'Expressions' }],
   // Allemand : alphabet latin, seulement les expressions
   de: [{ slug: 'expressions', glyph: '„“', label: 'Expressions' }],
+  // Arabe : pas encore proposé sur mobile, seulement les expressions
+  ar: [{ slug: 'expressions', glyph: 'ع', label: 'Expressions' }],
 };
 
 // Traduits à l'affichage avec T()
@@ -57,7 +59,7 @@ export default function KanaTab() {
   return (
     <Screen>
       <TitleBar title={w.pick(T('Caractères'), T('Hangeul'), T('Expressions'), T('Hanzi'), T('Expressions'), T('Expressions'))} fallback="/learn" />
-      <P soft>{w.pick(T('Les écritures japonaises et les expressions du quotidien, accessibles à tout moment.'), T('L’alphabet coréen, les expressions du quotidien et les proverbes, accessibles à tout moment.'), T('Les expressions idiomatiques et les verbes à particule les plus utiles, accessibles à tout moment.'), T('Les caractères chinois avec leur pinyin et les expressions du quotidien, accessibles à tout moment.'), T('Les expressions et les tournures les plus utiles de l’espagnol, accessibles à tout moment.'), T('Les expressions, les images et les proverbes les plus utiles de l’allemand, accessibles à tout moment.'))}</P>
+      <P soft>{w.pick(T('Les écritures japonaises et les expressions du quotidien, accessibles à tout moment.'), T('L’alphabet coréen, les expressions du quotidien et les proverbes, accessibles à tout moment.'), T('Les expressions idiomatiques et les verbes à particule les plus utiles, accessibles à tout moment.'), T('Les caractères chinois avec leur pinyin et les expressions du quotidien, accessibles à tout moment.'), T('Les expressions et les tournures les plus utiles de l’espagnol, accessibles à tout moment.'), T('Les expressions, les images et les proverbes les plus utiles de l’allemand, accessibles à tout moment.'), T('Des salutations, des formules et des proverbes compris dans tout le monde arabe : quand les dire, à qui, et comment les prononcer.'))}</P>
       <View accessibilityRole="tablist" accessibilityLabel={T('Écriture')} style={{ flexDirection: 'row', backgroundColor: C.surface2, borderRadius: 16, padding: 4 }}>
         {panes.map((p) => {
           const on = p.slug === pane;

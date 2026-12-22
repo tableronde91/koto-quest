@@ -5,7 +5,7 @@ import { Rng, shuffle } from './random';
  * Mini-jeux chronométrés (phase 2). Ils se jouent sur les notions déjà rencontrées :
  * c'est de l'entraînement, ils ne modifient pas la planification des révisions.
  */
-export type GameId = 'kana-rush' | 'kanji-rush' | 'hangul-rush' | 'hanzi-rush' | 'word-rush' | 'speed' | 'listening';
+export type GameId = 'kana-rush' | 'kanji-rush' | 'hangul-rush' | 'hanzi-rush' | 'alif-rush' | 'word-rush' | 'speed' | 'listening';
 
 export interface GameDef {
   id: GameId;
@@ -66,6 +66,15 @@ export const GAMES: Record<GameId, GameDef> = {
     kinds: ['kanji'],
     questionTypes: ['meaning_choice', 'reverse_choice', 'reading_choice'],
   },
+  'alif-rush': {
+    id: 'alif-rush',
+    title: 'Alif Rush',
+    description: 'Reconnais un maximum de lettres et de syllabes arabes en une minute.',
+    durationSec: 60,
+    minItems: 6,
+    kinds: ['kana'],
+    questionTypes: ['meaning_choice', 'reverse_choice'],
+  },
   speed: {
     id: 'speed',
     title: 'Speed Challenge',
@@ -88,9 +97,9 @@ export const GAMES: Record<GameId, GameDef> = {
 
 export const GAME_IDS = Object.keys(GAMES) as GameId[];
 
-/** Mini-jeux proposés selon la langue étudiée : Kana Rush et Kanji Rush en japonais, Hangeul Rush en coréen, Word Rush en anglais, Hanzi Rush en chinois. */
-export const gameIdsFor = (language: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de'): GameId[] =>
-  language === 'ko' ? ['hangul-rush', 'speed', 'listening'] : language === 'en' || language === 'es' || language === 'de' ? ['word-rush', 'speed', 'listening'] : language === 'zh' ? ['hanzi-rush', 'speed', 'listening'] : ['kana-rush', 'kanji-rush', 'speed', 'listening'];
+/** Mini-jeux proposés selon la langue étudiée : Kana Rush et Kanji Rush en japonais, Hangeul Rush en coréen, Word Rush en anglais, Hanzi Rush en chinois, Alif Rush et Word Rush en arabe. */
+export const gameIdsFor = (language: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar'): GameId[] =>
+  language === 'ko' ? ['hangul-rush', 'speed', 'listening'] : language === 'en' || language === 'es' || language === 'de' ? ['word-rush', 'speed', 'listening'] : language === 'zh' ? ['hanzi-rush', 'speed', 'listening'] : language === 'ar' ? ['alif-rush', 'word-rush', 'speed', 'listening'] : ['kana-rush', 'kanji-rush', 'speed', 'listening'];
 
 /** Marge accordée pour la latence réseau entre la fin du chrono et la dernière réponse. */
 export const GAME_GRACE_MS = 3000;

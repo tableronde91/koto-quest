@@ -11,7 +11,7 @@ import {
   masteryOf,
   newlyUnlocked,
 } from '@koto/learning-engine';
-import { hasHangul, languageOfLevel, type AchievementCheckDto, type AchievementDto, type AchievementsDto } from '@koto/shared';
+import { hasArabic, hasHangul, languageOfLevel, type AchievementCheckDto, type AchievementDto, type AchievementsDto } from '@koto/shared';
 import { ReadingService } from '../reading/reading.service';
 import { Prisma } from '@prisma/client';
 import { PrismaService } from '../common/prisma.service';
@@ -56,23 +56,26 @@ export class AchievementsService implements OnModuleInit {
       this.prisma.bossResult.findMany({ where: { userId, firstVictoryAt: { not: null } }, select: { worldSlug: true } }),
       this.prisma.examAttempt.findMany({ where: { userId, passed: true }, select: { exam: { select: { slug: true } } } }),
     ]);
-    const bossesIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de') => jaBosses.filter((b) => languageOfSlug(b.worldSlug) === lang).length;
-    const passedIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de') => jlptPassed.filter((e) => languageOfSlug(e.exam.slug) === lang).length;
+    const bossesIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de' | 'ar') => jaBosses.filter((b) => languageOfSlug(b.worldSlug) === lang).length;
+    const passedIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de' | 'ar') => jlptPassed.filter((e) => languageOfSlug(e.exam.slug) === lang).length;
     const enChapters = this.reading.chapterSlugs('en');
     const jaChapters = this.reading.chapterSlugs('ja');
     const koChapters = this.reading.chapterSlugs('ko');
     const zhChapters = this.reading.chapterSlugs('zh');
     const esChapters = this.reading.chapterSlugs('es');
     const deChapters = this.reading.chapterSlugs('de');
+    const arChapters = this.reading.chapterSlugs('ar');
     let masteredItems = 0;
     let masteredKanji = 0;
     let masteredHangul = 0;
     let masteredKana = 0;
+    let masteredArabic = 0;
     for (const c of cards) {
       if (masteryOf(toCardState(c), now) !== 'mastered') continue;
       masteredItems++;
       if (c.item.kind === 'kanji') masteredKanji++;
       if (c.item.kind === 'kana' && hasHangul(c.item.front)) masteredHangul++;
+      else if (c.item.kind === 'kana' && hasArabic(c.item.front)) masteredArabic++;
       else if (c.item.kind === 'kana') masteredKana++;
     }
     return {
@@ -111,6 +114,10 @@ export class AchievementsService implements OnModuleInit {
       germanBosses: bossesIn('de'),
       goethePassed: passedIn('de'),
       germanChapters: chapters.filter((r) => deChapters.has(r.chapter)).length,
+      masteredArabic,
+      arabicBosses: bossesIn('ar'),
+      cimaPassed: passedIn('ar'),
+      arabicChapters: chapters.filter((r) => arChapters.has(r.chapter)).length,
     };
   }
 

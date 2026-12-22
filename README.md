@@ -1,6 +1,6 @@
 # Koto Quest
 
-Application web (PWA) d'apprentissage du japonais (JLPT N5 à N1), du coréen (TOPIK), de l'anglais (TOEIC), du chinois (HSK), de l'espagnol (DELE) et de l'allemand (Goethe-Zertifikat) : leçons courtes, répétition espacée FSRS et petits défis envoyés au fil de la journée.
+Application web (PWA) d'apprentissage du japonais (JLPT N5 à N1), du coréen (TOPIK), de l'anglais (TOEIC), du chinois (HSK), de l'espagnol (DELE), de l'allemand (Goethe-Zertifikat) et de l'arabe littéraire (CIMA, niveau A1) : leçons courtes, répétition espacée FSRS et petits défis envoyés au fil de la journée.
 
 > **État : phase 1 (MVP web).** Les parcours N5 (43 leçons), N4 (39 leçons), N3, N2 et N1 (24 leçons chacun) sont complets, chacun avec son examen blanc. Mode histoire, moteur de révision, lecture, duels, rappels et statistiques sont fonctionnels. L'application mobile correspond à la phase suivante : voir [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
@@ -164,6 +164,15 @@ docs/ARCHITECTURE.md     Architecture, écrans, modèle de données, API, plan p
 - **Examen blanc Goethe C2** (`content/exams/goethec2.json`, `scripts/goethec2-exam.py`), au format du Großes Deutsches Sprachdiplom : Hören (30 questions en 3 parties : reportages, conversation informelle, interview d’expert), Lesen (30 en 4 parties : texte de fond, commentaire, reportage, annonces) et Schreiben en format à choix (5 : reformulation, lettre de lecteur, recension). 195 minutes (80 + 35 + 80), modules validés séparément à 60 %.
 - **Expressions** (`content/expressions/expressions-de.json`, `scripts/de-expressions.py`) : politesse, quotidien (Genau!, Feierabend), expressions imagées et proverbes. **Contes** (`scripts/de-reading.py`) : Die Bremer Stadtmusikanten, Der süße Brei, Die Sterntaler (A1), Der Froschkönig, Hans im Glück (A2), Vom Fischer und seiner Frau, Die Heinzelmännchen zu Köln (B1)
 - **Contes, toutes langues** : `scripts/reading_mix.py` place la bonne réponse des questions à une position stable (elle était toujours le premier choix dans les contes espagnols et ceux du HSK 3 à 6)
+
+### Arabe littéraire : préparation au CIMA (alphabet et niveau A1)
+- **Septième langue** : `ar` (العربية), niveaux `CIMAA1` à `CIMAC2` (seul le A1 est publié), voix `ar-SA`. **Web seulement** pour l'instant : l'application mobile ne la propose pas (`MOBILE_LANGUAGES` dans `apps/mobile/src/study.ts`), mais reste lisible pour un compte qui l'a choisie sur le site.
+- **Droite à gauche** : les textes arabes portent `dir="rtl"` et la police Noto Naskh Arabic (embarquée, aussi hors ligne) ; l'interface reste de gauche à droite.
+- **Voyelles brèves et translittération** : tout le contenu est écrit avec ses voyelles ; deux boutons les masquent (`apps/web/src/lib/arabic.ts`, réglage gardé dans le navigateur). La translittération est calculée par `scripts/ar_common.py`, qui s'arrête si une voyelle manque. Les textes d'examen s'affichent sans voyelles, comme au CIMA ; l'audio garde les voyelles.
+- **Alphabet** (`content/characters/arabic.json`, `scripts/ar_alphabet.py`) : 150 notions en 17 groupes, avec les formes isolée, initiale, médiane et finale ; mini-jeu `alif-rush`.
+- **Niveau A1** (`content/cimaa1/cimaa1.json`, `scripts/cimaa1-level.py`) : 8 îles dans l'univers des Mille et Une Nuits, 30 leçons, 241 notions. Après un changement de l'alphabet, relancer `ar_alphabet.py` puis `cimaa1-level.py`.
+- **Examen blanc** (`content/exams/cimaa1.json`, `scripts/cimaa1-exam.py`) : banque de 70 questions, 20 d'écoute (une seule écoute), 20 de lecture et 5 d'écriture par passage, 60 minutes. Le vrai CIMA est une épreuve unique qui donne un niveau, sans réussite ni échec : le seuil de 60 % est propre à Koto Quest, et l'oral n'est pas évalué.
+- **Lecture et expressions** : 5 contes en 13 chapitres (`scripts/ar-reading.py`), 24 expressions (`scripts/ar-expressions.py`), saga « Les Mille et Une Nuits » (`scripts/gen-story.py`).
 
 ### Examen blanc JLPT N5 au format officiel
 - Banque de 130 questions rédigées en japonais (`content/exams/n5-jlpt.json`), dans les 11 épreuves du JLPT N5 : 漢字読み, 表記, 文脈規定, 言い換え類義 ; 文法形式の判断, 文の組み立て (★), 読解 ; 聴解 (課題理解, ポイント理解, 発話表現, 即時応答). Chaque examen tire 67 questions (70 minutes), choix mélangés.

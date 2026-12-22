@@ -28,6 +28,8 @@ const CATALOG_PATHS: Record<StudyLanguage, string | null> = {
   es: null,
   // L'allemand aussi (ä, ö, ü et ß s'apprennent dans la première leçon)
   de: null,
+  // Arabe : les lettres, leurs formes dans le mot et les signes de vocalisation
+  ar: resolve(__dirname, '../../../../content/characters/arabic.json'),
 };
 
 @Injectable()

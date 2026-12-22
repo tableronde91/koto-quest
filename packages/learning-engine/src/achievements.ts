@@ -67,13 +67,22 @@ export interface AchievementStats {
   goethePassed: number;
   /** Chapitres de contes allemands lus */
   germanChapters: number;
+  /** Lettres et signes de l'alphabet arabe maîtrisés */
+  masteredArabic: number;
+  /** Gardiens arabes (îles du CIMA) vaincus */
+  arabicBosses: number;
+  /** Examens blancs du CIMA validés */
+  cimaPassed: number;
+  /** Chapitres de contes arabes lus */
+  arabicChapters: number;
 }
 
-/** Langue d'un monde ou d'un examen d'après son slug : topik… → coréen, a1-…/c1-… → anglais, hsk… → chinois, dele… → espagnol, goethe… → allemand, sinon japonais. */
-export function languageOfSlug(slug: string): 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' {
+/** Langue d'un monde ou d'un examen d'après son slug : topik… → coréen, a1-…/c1-… → anglais, hsk… → chinois, dele… → espagnol, goethe… → allemand, cima… → arabe, sinon japonais. */
+export function languageOfSlug(slug: string): 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' {
   if (slug.startsWith('topik')) return 'ko';
   if (slug.startsWith('dele')) return 'es';
   if (slug.startsWith('goethe')) return 'de';
+  if (slug.startsWith('cima')) return 'ar';
   if (slug.startsWith('hsk')) return 'zh';
   return /^[abc][12]-/.test(slug) ? 'en' : 'ja';
 }
@@ -89,7 +98,7 @@ export interface AchievementDef {
   metric: keyof AchievementStats;
   target: number;
   /** Succès propre à une langue étudiée : montré seulement à qui l'étudie (ou l'a déjà débloqué). */
-  language?: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de';
+  language?: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar';
 }
 
 export const ACHIEVEMENT_COINS: Record<AchievementRarity, number> = { common: 10, rare: 25, epic: 50 };
@@ -103,7 +112,7 @@ export const ACHIEVEMENT_CATEGORIES: Record<AchievementCategory, string> = {
   play: 'Jeux et collection',
 };
 
-const a = (slug: string, glyph: string, title: string, description: string, category: AchievementCategory, rarity: AchievementRarity, metric: keyof AchievementStats, target: number, language?: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de'): AchievementDef => ({ slug, glyph, title, description, category, rarity, metric, target, ...(language ? { language } : {}) });
+const a = (slug: string, glyph: string, title: string, description: string, category: AchievementCategory, rarity: AchievementRarity, metric: keyof AchievementStats, target: number, language?: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar'): AchievementDef => ({ slug, glyph, title, description, category, rarity, metric, target, ...(language ? { language } : {}) });
 
 export const ACHIEVEMENTS: AchievementDef[] = [
   // Étude
@@ -132,6 +141,8 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   a('kana-92', 'ア', 'Virtuose des kana', 'Maîtriser 92 kana (les hiragana et katakana de base).', 'mastery', 'epic', 'masteredKana', 92, 'ja'),
   a('hangul-10', '한', 'Premières lettres', 'Maîtriser 10 lettres ou syllabes du hangeul.', 'mastery', 'common', 'masteredHangul', 10, 'ko'),
   a('hangul-40', '글', 'Héritier·e du roi Sejong', 'Maîtriser 40 lettres et syllabes du hangeul.', 'mastery', 'epic', 'masteredHangul', 40, 'ko'),
+  a('arabic-10', 'ا', 'Premières lettres arabes', 'Maîtriser 10 lettres de l’alphabet arabe.', 'mastery', 'common', 'masteredArabic', 10, 'ar'),
+  a('arabic-28', 'ض', 'Calligraphe de Bagdad', 'Maîtriser 28 lettres et signes de l’alphabet arabe.', 'mastery', 'epic', 'masteredArabic', 28, 'ar'),
   // Aventure
   a('first-boss', '勝', 'Premier gardien', 'Vaincre un gardien de fin de monde.', 'adventure', 'common', 'bossesDefeated', 1),
   a('four-bosses', '武', 'Chasseur de yokai', 'Vaincre 4 gardiens.', 'adventure', 'rare', 'bossesDefeated', 4),
@@ -163,6 +174,9 @@ export const ACHIEVEMENTS: AchievementDef[] = [
   a('de-bosses-24', '♛', 'Légende de la Route des contes', 'Vaincre 24 gardiens allemands.', 'adventure', 'epic', 'germanBosses', 24, 'de'),
   a('goethe-passed', 'ß', 'Goethe-Zertifikat en poche', 'Valider un examen blanc du Goethe-Zertifikat.', 'adventure', 'epic', 'goethePassed', 1, 'de'),
   a('de-tales-10', '❦', 'Conteur·se de la Forêt', 'Lire 10 chapitres de contes allemands.', 'study', 'rare', 'germanChapters', 10, 'de'),
+  a('ar-bosses-8', '☾', 'Voyageur·se des Mille et Une Nuits', 'Vaincre 8 gardiens arabes.', 'adventure', 'rare', 'arabicBosses', 8, 'ar'),
+  a('cima-passed', 'ع', 'CIMA en poche', 'Atteindre le seuil de Koto Quest à un examen blanc du CIMA.', 'adventure', 'epic', 'cimaPassed', 1, 'ar'),
+  a('ar-tales-10', '✿', 'Conteur·se de Shéhérazade', 'Lire 10 chapitres de contes arabes.', 'study', 'rare', 'arabicChapters', 10, 'ar'),
   // Jeux et collection
   a('games-10', '遊', 'Joueur·se', 'Jouer 10 parties de mini-jeux.', 'play', 'common', 'gamesPlayed', 10),
   a('game-score-20', '速', 'Réflexes éclair', 'Marquer 20 points dans une partie de mini-jeu.', 'play', 'rare', 'bestGameScore', 20),
@@ -182,7 +196,7 @@ export interface AchievementProgress {
  * Progression de chaque succès (valeur plafonnée à la cible). Avec une langue, les succès propres
  * à l'autre langue sont cachés, sauf s'ils ont déjà été débloqués.
  */
-export function achievementProgress(stats: AchievementStats, unlocked: Iterable<string>, language?: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de'): AchievementProgress[] {
+export function achievementProgress(stats: AchievementStats, unlocked: Iterable<string>, language?: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar'): AchievementProgress[] {
   const done = new Set(unlocked);
   return ACHIEVEMENTS.filter((def) => !language || !def.language || def.language === language || done.has(def.slug)).map((def) => {
     const raw = Math.max(0, Math.floor(stats[def.metric] ?? 0));
@@ -223,4 +237,5 @@ export const EMPTY_ACHIEVEMENT_STATS: AchievementStats = {
   englishBosses: 0, toeicPassed: 0, englishChapters: 0, chineseBosses: 0, hskPassed: 0, chineseChapters: 0,
   spanishBosses: 0, delePassed: 0, spanishChapters: 0,
   germanBosses: 0, goethePassed: 0, germanChapters: 0,
+  masteredArabic: 0, arabicBosses: 0, cimaPassed: 0, arabicChapters: 0,
 };

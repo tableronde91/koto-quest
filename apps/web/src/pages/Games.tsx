@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { choiceLang } from '../lib/format';
+import { visibleLength } from '../lib/arabic';
 import { Link, useNavigate, useParams } from 'react-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import type { AnswerResultDto, GameInfoDto, GameResultDto, GameStartDto, GamesDto, IssuedQuestionDto } from '@koto/shared';
@@ -10,11 +12,11 @@ import { Confetti, CountUp, Stamp } from '../components/Celebrate';
 import { T } from '../i18n';
 import { useStudyLang, useDecor } from '../components/StudyLanguage';
 
-const GLYPH: Record<GameInfoDto['id'], string> = { 'word-rush': 'W', 'kana-rush': 'あ', 'kanji-rush': '速', 'hangul-rush': '한', 'hanzi-rush': '字', speed: '走', listening: '耳' };
-const KIND_HINT: Record<GameInfoDto['id'], string> = { 'word-rush': T("mots"), 'kana-rush': 'kana', 'kanji-rush': 'kanji', 'hangul-rush': T("lettres du hangeul"), 'hanzi-rush': T("caractères"), speed: T("notions"), listening: T("kana ou mots") };
+const GLYPH: Record<GameInfoDto['id'], string> = { 'word-rush': 'W', 'kana-rush': 'あ', 'kanji-rush': '速', 'hangul-rush': '한', 'hanzi-rush': '字', 'alif-rush': 'ا', speed: '走', listening: '耳' };
+const KIND_HINT: Record<GameInfoDto['id'], string> = { 'word-rush': T("mots"), 'kana-rush': 'kana', 'kanji-rush': 'kanji', 'hangul-rush': T("lettres du hangeul"), 'alif-rush': T("lettres arabes"), 'hanzi-rush': T("caractères"), speed: T("notions"), listening: T("kana ou mots") };
 /** Ce qu'il faut avoir rencontré pour débloquer un jeu ; l'écoute porte sur des kana en japonais, des lettres en coréen, des mots ailleurs. */
-const hintOf = (id: GameInfoDto['id'], w: { ko: boolean; en: boolean; zh: boolean; es: boolean; de: boolean }) =>
-  id !== 'listening' ? KIND_HINT[id] : w.ko ? T("lettres ou mots") : w.en || w.zh || w.es || w.de ? T("mots") : KIND_HINT.listening;
+const hintOf = (id: GameInfoDto['id'], w: { ko: boolean; en: boolean; zh: boolean; es: boolean; de: boolean; ar: boolean }) =>
+  id !== 'listening' ? KIND_HINT[id] : w.ko || w.ar ? T("lettres ou mots") : w.en || w.zh || w.es || w.de ? T("mots") : KIND_HINT.listening;
 
 const useGames = () => useQuery({ queryKey: ['games'], queryFn: () => api<GamesDto>('/games') });
 
@@ -63,8 +65,8 @@ export function GamePlayPage() {
   const [stage, setStage] = useState<Stage>({ kind: 'intro' });
   const [error, setError] = useState<unknown>(null);
   const qc = useQueryClient();
-  const { ko, en, zh, es, de } = useStudyLang();
-  const hint = (gid: GameInfoDto['id']) => hintOf(gid, { ko, en, zh, es, de });
+  const { ko, en, zh, es, de, ar } = useStudyLang();
+  const hint = (gid: GameInfoDto['id']) => hintOf(gid, { ko, en, zh, es, de, ar });
 
   const start = async () => {
     setError(null);
@@ -113,7 +115,7 @@ export function GamePlayPage() {
       <ul className="text-ink-soft">
         <li>{T("{0} secondes, pas de pause.", [info.durationSec ])}</li>
         <li>{T("Touche une réponse (ou les touches 1 à 4) : la suivante arrive aussitôt.")}</li>
-        {info.id === 'listening' && !speechSupported() && <li className="font-bold text-ko">{en ? T("Ce navigateur ne peut pas lire l’audio anglais.") : zh ? T("Ce navigateur ne peut pas lire l’audio chinois.") : es ? T("Ce navigateur ne peut pas lire l’audio espagnol.") : de ? T("Ce navigateur ne peut pas lire l’audio allemand.") : ko ? T("Ce navigateur ne peut pas lire l’audio coréen.") : T("Ce navigateur ne peut pas lire l’audio japonais.")}</li>}
+        {info.id === 'listening' && !speechSupported() && <li className="font-bold text-ko">{en ? T("Ce navigateur ne peut pas lire l’audio anglais.") : zh ? T("Ce navigateur ne peut pas lire l’audio chinois.") : es ? T("Ce navigateur ne peut pas lire l’audio espagnol.") : de ? T("Ce navigateur ne peut pas lire l’audio allemand.") : ar ? T("Ce navigateur ne peut pas lire l’audio arabe.") : ko ? T("Ce navigateur ne peut pas lire l’audio coréen.") : T("Ce navigateur ne peut pas lire l’audio japonais.")}</li>}
       </ul>
       {info.plays > 0 && <p>{T("Ton record :")}{' '}<strong>{info.bestScore}</strong></p>}
       {info.available ? (
@@ -225,7 +227,7 @@ function Play({ game, startedAt, onEnd }: { game: GameStartDto; startedAt: numbe
         {q.type === 'listening_choice' ? (
           <button className="btn btn-quiet min-h-14 px-6 text-lg" onClick={() => q.audio && speak(q.audio)}>{T("Réécouter")}</button>
         ) : d.jp ? (
-          <Jp text={d.jp} furigana={false} className={`${[...d.jp].length <= 2 ? 'text-7xl' : 'text-5xl'} font-bold`} />
+          <Jp text={d.jp} furigana={false} className={`${visibleLength(d.jp) <= 2 ? 'text-7xl' : 'text-5xl'} font-bold`} />
         ) : (
           <p className="text-2xl font-bold">{d.text}</p>
         )}
@@ -236,11 +238,12 @@ function Play({ game, startedAt, onEnd }: { game: GameStartDto; startedAt: numbe
           const isAnswer = flash?.answer === c;
           const bg = flash?.answer ? (isAnswer ? 'var(--ok-bg)' : isPicked ? 'var(--ko-bg)' : 'var(--surface)') : 'var(--surface)';
           const border = flash?.answer ? (isAnswer ? 'var(--ok)' : isPicked ? 'var(--ko)' : 'var(--line)') : 'var(--line)';
-          const jp = /[぀-ヿ一-龯]/.test(c);
+          const lang = choiceLang(c);
+          const jp = lang !== 'fr';
           return (
             <button key={c} type="button" disabled={!!flash} onClick={() => pick(c)} className="relative flex min-h-20 items-center justify-center rounded-2xl border-2 px-2 text-center" style={{ background: bg, borderColor: border }}>
               <kbd className="absolute left-2 top-2 hidden h-6 w-6 items-center justify-center rounded-md border border-line text-xs text-ink-soft sm:flex">{i + 1}</kbd>
-              <span lang={jp ? 'ja' : 'fr'} className={jp ? 'jp text-3xl' : 'text-lg font-bold'}>{c}</span>
+              <span lang={lang} className={jp ? 'jp text-3xl' : 'text-lg font-bold'}>{c}</span>
             </button>
           );
         })}
@@ -250,11 +253,11 @@ function Play({ game, startedAt, onEnd }: { game: GameStartDto; startedAt: numbe
 }
 
 function Result({ info, result, onAgain }: { info: GameInfoDto; result: GameResultDto; onAgain: () => void }) {
-  const { ko, en, zh, es, de } = useStudyLang();
+  const { ko, en, zh, es, de, ar } = useStudyLang();
   return (
     <div className="flex flex-col items-center gap-4 py-8 text-center">
       {result.newBest && result.score > 0 && <Confetti />}
-      <Stamp className="jp text-6xl font-black text-ko">{en ? (result.newBest ? 'New record!' : 'Time!') : zh ? (result.newBest ? '新纪录' : '结束') : es ? (result.newBest ? '¡Nuevo récord!' : '¡Tiempo!') : de ? (result.newBest ? 'Neuer Rekord!' : 'Zeit!') : ko ? (result.newBest ? '신기록' : '끝') : result.newBest ? '新記録' : '終了'}</Stamp>
+      <Stamp className="jp text-6xl font-black text-ko">{en ? (result.newBest ? 'New record!' : 'Time!') : zh ? (result.newBest ? '新纪录' : '结束') : es ? (result.newBest ? '¡Nuevo récord!' : '¡Tiempo!') : de ? (result.newBest ? 'Neuer Rekord!' : 'Zeit!') : ar ? (result.newBest ? 'رقم جديد!' : 'انتهى!') : ko ? (result.newBest ? '신기록' : '끝') : result.newBest ? '新記録' : '終了'}</Stamp>
       <h1 className="text-4xl">{result.newBest ? T("Nouveau record !") : T("Partie terminée")}</h1>
       <p className="font-display text-7xl tabular-nums"><CountUp value={result.score} /></p>
       <p className="text-ink-soft">{T("bonne{0} réponse{1} sur {2}, record : {3}", [ result.score > 1 ? 's' : '' , result.score > 1 ? 's' : '' , result.answered , result.bestScore ])}</p>

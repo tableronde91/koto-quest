@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'fs';
 import { createRng, generateQuestion, normalizeAnswer, questionTypesFor, soundKey, type EngineItem, type QuestionType } from '../src';
 
 /**
- * Passe en revue les questions générées pour toutes les notions de tous les niveaux (cinq langues) :
+ * Passe en revue les questions générées pour toutes les notions de tous les niveaux (sept langues) :
  * une seule bonne réponse possible, y compris à l'oreille, et une consigne dans la bonne langue.
  */
 const root = new URL('../../../content/', import.meta.url);
@@ -23,12 +23,12 @@ function itemsOf(o: unknown, out: EngineItem[] = [], seen = new Set<string>()): 
 }
 
 const LEVELS = readdirSync(root).filter((d) => existsSync(new URL(`${d}/${d}.json`, root)) && Array.isArray(load(`${d}/${d}.json`).worlds));
-const SOURCES = [...LEVELS.map((d) => `${d}/${d}.json`), 'characters/characters.json', 'characters/hangul.json', 'characters/hanzi.json'];
+const SOURCES = [...LEVELS.map((d) => `${d}/${d}.json`), 'characters/characters.json', 'characters/hangul.json', 'characters/hanzi.json', 'characters/arabic.json'];
 const japanese = (file: string) => /^n\d\//.test(file) || file === 'characters/characters.json';
 
 describe('questions générées sur tout le contenu', () => {
-  it('couvre les six langues', () => {
-    expect(LEVELS.length).toBe(34);
+  it('couvre les sept langues', () => {
+    expect(LEVELS.length).toBe(35);
   });
 
   it('une seule bonne réponse, même à l’oreille, et la consigne nomme la bonne langue', { timeout: 120_000 }, () => {

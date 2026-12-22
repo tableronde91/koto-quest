@@ -6,6 +6,7 @@ import { ApiError, LOCAL, del, post } from '../api/client';
 import { qk, useNotifPrefs, useUpdateNotifPrefs, useUpdatePrefs } from '../api/hooks';
 import { ErrorBox, PageTitle, Spinner } from '../components/ui';
 import { hhmmToMinutes, minutesToHHMM } from '../lib/format';
+import { setVowels, useVowels } from '../lib/arabic';
 import { permission, pushSupported, subscribePush, unsubscribePush } from '../lib/push';
 import { LanguageSwitch } from '../components/LanguageSwitch';
 import { StudyLanguageSwitch } from '../components/StudyLanguage';
@@ -178,6 +179,7 @@ function TimeField({ label, value, onChange }: { label: string; value: number; o
 }
 
 function StudySection({ me }: { me: MeDto }) {
+  const vowels = useVowels();
   const update = useUpdatePrefs();
   const p = me.preferences;
   return (
@@ -202,7 +204,11 @@ function StudySection({ me }: { me: MeDto }) {
         </label>
       </div>
       <label className="flex items-center gap-3">
-        <input type="checkbox" className="h-5 w-5 accent-[var(--ink)]" checked={p.showFurigana} onChange={(e) => update.mutate({ showFurigana: e.target.checked })} />{p.studyLanguage === 'zh' ? T("Afficher le pinyin (lecture au-dessus des caractères)") : T("Afficher les furigana (lecture au-dessus des kanji)")}</label>
+        <input type="checkbox" className="h-5 w-5 accent-[var(--ink)]" checked={p.showFurigana} onChange={(e) => update.mutate({ showFurigana: e.target.checked })} />{p.studyLanguage === 'zh' ? T("Afficher le pinyin (lecture au-dessus des caractères)") : p.studyLanguage === 'ar' ? T("Afficher la translittération (lecture de l’arabe en lettres latines)") : T("Afficher les furigana (lecture au-dessus des kanji)")}</label>
+      {p.studyLanguage === 'ar' && (
+        <label className="flex items-center gap-3">
+          <input type="checkbox" className="h-5 w-5 accent-[var(--ink)]" checked={vowels} onChange={(e) => setVowels(e.target.checked)} />{T("Afficher les voyelles brèves de l’arabe")}</label>
+      )}
       <label className="flex items-center gap-3">
         <input type="checkbox" className="h-5 w-5 accent-[var(--ink)]" checked={p.reducedMotion} onChange={(e) => update.mutate({ reducedMotion: e.target.checked })} />{T("Réduire les animations")}</label>
       <p className="text-sm text-ink-soft">{T("Fuseau horaire : {0}.", [p.timezone])} <Link to="/profile" className="underline">{T("Pseudo, niveau visé et objectifs : voir le profil.")}</Link></p>

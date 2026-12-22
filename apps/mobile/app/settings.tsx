@@ -2,11 +2,12 @@ import { useEffect, useState } from 'react';
 import { Pressable, Switch, Text, TextInput, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useQueryClient } from '@tanstack/react-query';
-import { STUDY_LANGUAGES, type MeDto, type NotificationPrefsDto, type StudyLanguage } from '@koto/shared';
+import { type MeDto, type NotificationPrefsDto, type StudyLanguage } from '@koto/shared';
 import { api, put } from '../src/api';
 import { useAuth } from '../src/auth';
 import { API_URL, DEV_SERVER } from '../src/config';
 import { LegalLinks } from '../src/legal';
+import { MOBILE_LANGUAGES } from '../src/study';
 import { useNotifPrefs } from '../src/hooks';
 import { cancelReminders, notificationsSupported, requestPermission, scheduleReminders } from '../src/notifications';
 import { C } from '../src/theme';
@@ -82,7 +83,7 @@ export default function Settings() {
 
       <H2>{T('Langue étudiée')}</H2>
       <View accessibilityRole="radiogroup" accessibilityLabel={T('Langue étudiée')} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-        {STUDY_LANGUAGES.map((l) => {
+        {MOBILE_LANGUAGES.map((l) => {
           const active = (me?.preferences.studyLanguage ?? 'ja') === l.code;
           return (
             <Pressable key={l.code} testID={`study-${l.code}`} accessibilityRole="radio" accessibilityState={{ checked: active, disabled: switching }} accessibilityLabel={`${T(l.name)} · ${l.native}`} disabled={switching} onPress={() => !active && chooseStudy(l.code)} style={{ paddingHorizontal: 14, paddingVertical: 8, borderRadius: 99, borderWidth: 2, borderColor: active ? C.ink : C.line, backgroundColor: active ? C.ink : C.surface }}>

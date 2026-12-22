@@ -34,4 +34,5 @@ export const MOCK_EXAM: Record<string, string> = {
   GOETHEB2: 'goetheb2-official',
   GOETHEC1: 'goethec1-official',
   GOETHEC2: 'goethec2-official',
+  CIMAA1: 'cimaa1-official',
 };

@@ -1,4 +1,4 @@
-import { AuthoredExercise, EngineItem, Question, authoredToQuestion, generateQuestion } from './exercises';
+import { AuthoredExercise, EngineItem, Question, authoredToQuestion, generateQuestion, isArabic } from './exercises';
 import { Rng, shuffle } from './random';
 
 /**
@@ -299,8 +299,30 @@ export function goetheListeningFromDialogue(ex: AuthoredExercise, rng: Rng): Que
   return { ...q, type: 'listening_choice', prompt: GOETHE_PROMPTS.listening, display: { text: 'Was antworten Sie?', part: 'Hören' }, audio: script, answerAudio: undefined };
 }
 
+/** Consignes du CIMA (Institut du monde arabe), en arabe comme sur la copie. */
+export const CIMA_PROMPTS = {
+  grammar: 'اِخْتَرِ الكَلِمَةَ المُنَاسِبَةَ لِإِكْمَالِ الجُمْلَةِ.',
+  listening: 'اِسْتَمِعْ ثُمَّ اخْتَرِ الجَوَابَ الصَّحِيحَ.',
+} as const;
+
+/** Compréhension écrite du CIMA : compléter la phrase à partir d'un exercice de grammaire rédigé. */
+export function cimaGrammarQuestion(ex: AuthoredExercise, rng: Rng): Question | null {
+  // Les exercices qui font choisir une translittération (lettres latines) n'ont pas leur place dans une épreuve en arabe.
+  if ((ex.type !== 'particle_choice' && ex.type !== 'fill_blank') || !isArabic(String(ex.answer))) return null;
+  const q = authoredToQuestion(ex, rng);
+  return { ...q, prompt: CIMA_PROMPTS.grammar, display: { ...q.display, reading: undefined, part: 'فَهْمُ المَقْرُوءِ' } };
+}
+
+/** Compréhension orale du CIMA : la réplique est lue, on choisit la réponse. */
+export function cimaListeningFromDialogue(ex: AuthoredExercise, rng: Rng): Question | null {
+  if (ex.type !== 'dialogue_choice' || !ex.lines?.length) return null;
+  const q = authoredToQuestion(ex, rng);
+  const script = ex.lines.map((l, i) => `${i % 2 === 0 ? 'F' : 'M'}|${l.jp}`).join('\n');
+  return { ...q, type: 'listening_choice', prompt: CIMA_PROMPTS.listening, display: { text: 'مَاذَا تُجِيبُ؟', part: 'فَهْمُ المَسْمُوعِ' }, audio: script, answerAudio: undefined };
+}
+
 /** Langue étudiée (même valeurs que StudyLanguage dans @koto/shared). */
-export type EngineLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de';
+export type EngineLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar';
 
 export type JlptDrillPart = 'kanji' | 'writing' | 'grammar' | 'star' | 'listening';
 
@@ -335,8 +357,14 @@ export const GOETHE_DRILLS: Partial<Record<JlptDrillPart, { title: string; jpTit
   listening: { title: 'Écoute', jpTitle: 'Hören', description: 'Écoute une réplique et choisis la réponse qui convient, sans texte à lire.' },
 };
 
+/** Atelier CIMA : compréhension écrite (phrases à compléter) et orale, consignes en arabe. */
+export const CIMA_DRILLS: Partial<Record<JlptDrillPart, { title: string; jpTitle: string; description: string }>> = {
+  grammar: { title: 'Phrases à compléter', jpTitle: 'فَهْمُ المَقْرُوءِ', description: 'Complète la phrase avec le bon mot, consigne en arabe comme au CIMA.' },
+  listening: { title: 'Écoute', jpTitle: 'فَهْمُ المَسْمُوعِ', description: 'Écoute une réplique et choisis la réponse qui convient, sans texte à lire.' },
+};
+
 /** Épreuves de l'atelier selon la langue étudiée. */
-export const drillsFor = (lang: EngineLanguage) => (lang === 'ko' ? TOPIK_DRILLS : lang === 'en' ? TOEIC_DRILLS : lang === 'zh' ? HSK_DRILLS : lang === 'es' ? DELE_DRILLS : lang === 'de' ? GOETHE_DRILLS : JLPT_DRILLS);
+export const drillsFor = (lang: EngineLanguage) => (lang === 'ko' ? TOPIK_DRILLS : lang === 'en' ? TOEIC_DRILLS : lang === 'zh' ? HSK_DRILLS : lang === 'es' ? DELE_DRILLS : lang === 'de' ? GOETHE_DRILLS : lang === 'ar' ? CIMA_DRILLS : JLPT_DRILLS);
 
 export const JLPT_DRILLS: Record<JlptDrillPart, { title: string; jpTitle: string; description: string }> = {
   kanji: { title: 'Lecture des kanji', jpTitle: '漢字読み', description: 'Lis le mot souligné. Attention aux pièges : voyelle longue, ten-ten, petit っ.' },
@@ -355,9 +383,9 @@ export const JLPT_DRILL_SIZE = 10;
 export function planJlptDrill(part: JlptDrillPart, learned: EngineItem[], authored: AuthoredExercise[], pool: readonly EngineItem[], rng: Rng, examples: Map<string, string> = new Map(), lang: EngineLanguage = 'ja'): Question[] {
   const n = JLPT_DRILL_SIZE;
   const fromItems = (make: (it: EngineItem) => Question | null) => shuffle(learned, rng).map(make).filter((q): q is Question => !!q).slice(0, n);
-  if (lang === 'ko' || lang === 'en' || lang === 'zh' || lang === 'es' || lang === 'de') {
-    const grammarOf = lang === 'en' ? toeicGrammarQuestion : lang === 'zh' ? hskGrammarQuestion : lang === 'es' ? deleGrammarQuestion : lang === 'de' ? goetheGrammarQuestion : topikGrammarQuestion;
-    const listeningOf = lang === 'en' ? toeicListeningFromDialogue : lang === 'zh' ? hskListeningFromDialogue : lang === 'es' ? deleListeningFromDialogue : lang === 'de' ? goetheListeningFromDialogue : topikListeningFromDialogue;
+  if (lang === 'ko' || lang === 'en' || lang === 'zh' || lang === 'es' || lang === 'de' || lang === 'ar') {
+    const grammarOf = lang === 'en' ? toeicGrammarQuestion : lang === 'zh' ? hskGrammarQuestion : lang === 'es' ? deleGrammarQuestion : lang === 'de' ? goetheGrammarQuestion : lang === 'ar' ? cimaGrammarQuestion : topikGrammarQuestion;
+    const listeningOf = lang === 'en' ? toeicListeningFromDialogue : lang === 'zh' ? hskListeningFromDialogue : lang === 'es' ? deleListeningFromDialogue : lang === 'de' ? goetheListeningFromDialogue : lang === 'ar' ? cimaListeningFromDialogue : topikListeningFromDialogue;
     if (lang === 'zh' && part === 'kanji')
       return fromItems((it) => {
         if (it.kind !== 'vocabulary' && it.kind !== 'kanji') return null;

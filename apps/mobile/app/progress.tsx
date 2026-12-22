@@ -62,7 +62,15 @@ const RANKS_DE: [number, string][] = [
   [3, 'Voyageur·se des îles'],
   [1, 'Apprenti·e des contes'],
 ];
-const rankFor = (level: number, lang: string) => (lang === 'zh' ? RANKS_ZH : lang === 'ko' ? RANKS_KO : lang === 'en' ? RANKS_EN : lang === 'es' ? RANKS_ES : lang === 'de' ? RANKS_DE : RANKS).find(([min]) => level >= min)![1];
+const RANKS_AR: [number, string][] = [
+  [16, 'Maître du Koto'],
+  [12, 'Conteur·se de Shéhérazade'],
+  [8, 'Gardien·ne des légendes'],
+  [5, 'Navigateur·rice de Sindbad'],
+  [3, 'Voyageur·se des îles'],
+  [1, 'Apprenti·e calligraphe'],
+];
+const rankFor = (level: number, lang: string) => (lang === 'zh' ? RANKS_ZH : lang === 'ko' ? RANKS_KO : lang === 'en' ? RANKS_EN : lang === 'es' ? RANKS_ES : lang === 'de' ? RANKS_DE : lang === 'ar' ? RANKS_AR : RANKS).find(([min]) => level >= min)![1];
 
 /** Niveau d'une compétence : un palier tous les 10 éléments maîtrisés (comme sur le web). */
 const SKILL_STEP = 10;

@@ -96,7 +96,8 @@ export function questionTypesFor(item: EngineItem): QuestionType[] {
   switch (item.kind) {
     case 'kana':
       // ㅇ en tête de syllabe ne se prononce pas : impossible de le reconnaître à l'oreille.
-      return silentInitial(item) ? ['meaning_choice', 'reverse_choice', 'true_false'] : ['meaning_choice', 'reverse_choice', 'listening_choice', 'true_false'];
+      // Une forme de lettre (ـعـ) se reconnaît à l'œil seulement : toutes ses formes se prononcent pareil.
+      return silentInitial(item) || isLetterForm(item.front) ? ['meaning_choice', 'reverse_choice', 'true_false'] : ['meaning_choice', 'reverse_choice', 'listening_choice', 'true_false'];
     case 'vocabulary': {
       const types: QuestionType[] = ['meaning_choice', 'reverse_choice', 'listening_choice', 'true_false'];
       if (item.reading && item.reading !== item.front) types.push('reading_choice');
@@ -190,8 +191,13 @@ export function silentInitial(item: Pick<EngineItem, 'kind' | 'front' | 'reading
   return c >= 0xac00 && c <= 0xd7a3 && Math.floor((c - 0xac00) / 588) === 11;
 }
 
-function kanaScript(s: string): 'hiragana' | 'katakana' | 'consonant' | 'vowel' | 'syllable' | 'other' {
+/** Forme d'une lettre arabe selon sa place dans le mot (عـ, ـعـ, ـع), notée avec un trait de liaison. */
+export const isLetterForm = (front: string) => /^(ـ[\u0621-\u063a\u0641-\u064a]ـ?|[\u0621-\u063a\u0641-\u064a]ـ)$/.test(front);
+
+function kanaScript(s: string): 'hiragana' | 'katakana' | 'consonant' | 'vowel' | 'syllable' | 'letter' | 'form' | 'other' {
   const c = s.codePointAt(0) ?? 0;
+  // Arabe : lettres seules (ب), syllabes vocalisées (بَ) et formes liées (ـبـ) ne se mélangent pas non plus.
+  if (isArabic(s)) return isLetterForm(s) ? 'form' : [...s].length === 1 ? 'letter' : 'syllable';
   if (c >= 0x3040 && c <= 0x309f) return 'hiragana';
   if (c >= 0x30a0 && c <= 0x30ff) return 'katakana';
   // Hangeul : consonnes (ㄱ…ㅎ), voyelles (ㅏ…ㅣ) et syllabes (가…) ne se mélangent pas dans les choix.
@@ -221,6 +227,7 @@ const labelOf = (item: EngineItem) => (item.kind === 'kanji' && isChineseItem(it
 function describe(item: EngineItem): string {
   // Lecture d'un kanji seul : « なが(い) » s'écrit ici « なが・い », pour ne pas emboîter les parenthèses.
   const reading = item.reading && item.reading !== item.front ? ` (${item.reading.replace(/[(（](.+?)[)）]/g, '・$1')})` : '';
+  if (isLetterForm(item.front)) return `${item.front} est la forme de « ${item.meaning} ».`;
   if (item.kind === 'kana') return `${item.front} se lit « ${item.meaning} ».`;
   return `${item.front}${reading} signifie « ${item.meaning} ».`;
 }
@@ -243,7 +250,8 @@ export function generateQuestion(
   if (type === 'jlpt_writing') return jlptWritingQuestion(item, pool, rng, example);
   const base = { itemId: item.id, explanation: describe(item), guessable: false };
   // La voix lit la lecture sans les parenthèses de l'okurigana (なが(い) → ながい).
-  const audio = item.kind === 'grammar' ? undefined : isChineseItem(item) ? item.front : (item.reading ?? item.front).replace(/[()（）]/g, '');
+  // En arabe, elle lit l'écriture arabe (jamais la translittération) et, pour une lettre, son nom.
+  const audio = item.kind === 'grammar' ? undefined : isChineseItem(item) || (isArabicItem(item) && item.kind !== 'kana') ? item.front : (item.reading ?? item.front).replace(/[()（）]/g, '');
   const choiceQuestion = (key: 'meaning' | 'front' | 'reading', prompt: string, display: Question['display'], extra: Partial<Question> = {}): Question | null => {
     const distractors = pickDistractors(item, pool, key, 3, rng, type === 'listening_choice');
     if (distractors.length < 2) return null;
@@ -251,6 +259,11 @@ export function generateQuestion(
     return { ...base, type, prompt, display, choices: shuffle([answer, ...distractors], rng), answer, ...extra };
   };
 
+  if (item.kind === 'kana' && isLetterForm(item.front)) {
+    if (type === 'meaning_choice') return choiceQuestion('meaning', 'Quelle lettre est-ce, et où se trouve-t-elle dans le mot ?', { jp: item.front });
+    if (type === 'reverse_choice') return choiceQuestion('front', `Quelle est la forme de « ${item.meaning} » ?`, { text: item.meaning });
+    if (type !== 'true_false') return null;
+  }
   switch (type) {
     case 'meaning_choice':
       return choiceQuestion(
@@ -262,18 +275,18 @@ export function generateQuestion(
     case 'reverse_choice':
       return choiceQuestion(
         'front',
-        item.kind === 'kana' ? `Quel caractère se lit « ${item.meaning} » ?` : isKorean(item.front) ? `Comment dit-on « ${item.meaning} » en coréen ?` : isChineseItem(item) ? `Comment dit-on « ${item.meaning} » en chinois ?` : isSpanishItem(item) ? `Comment dit-on « ${item.meaning} » en espagnol ?` : isGermanItem(item) ? `Comment dit-on « ${item.meaning} » en allemand ?` : isEnglish(item.front) ? `Comment dit-on « ${item.meaning} » en anglais ?` : `Comment dit-on « ${item.meaning} » en japonais ?`,
+        item.kind === 'kana' ? `Quel caractère se lit « ${item.meaning} » ?` : isKorean(item.front) ? `Comment dit-on « ${item.meaning} » en coréen ?` : isChineseItem(item) ? `Comment dit-on « ${item.meaning} » en chinois ?` : isSpanishItem(item) ? `Comment dit-on « ${item.meaning} » en espagnol ?` : isGermanItem(item) ? `Comment dit-on « ${item.meaning} » en allemand ?` : isArabicItem(item) ? `Comment dit-on « ${item.meaning} » en arabe ?` : isEnglish(item.front) ? `Comment dit-on « ${item.meaning} » en anglais ?` : `Comment dit-on « ${item.meaning} » en japonais ?`,
         { text: item.meaning },
       );
     case 'reading_choice':
       // Un kana ou une lettre du hangeul n'a pas d'autre « lecture » que son son (la syllabe lue par la voix n'en est pas une).
       if (item.kind === 'kana') return null;
-      return choiceQuestion('reading', isChineseItem(item) ? `Quel est le pinyin de ${labelOf(item)} ?` : `Quelle est la lecture de ${labelOf(item)} ?`, { jp: item.front }, { audio });
+      return choiceQuestion('reading', isChineseItem(item) ? `Quel est le pinyin de ${labelOf(item)} ?` : isArabicItem(item) ? 'Quelle est la translittération de ce mot ?' : `Quelle est la lecture de ${labelOf(item)} ?`, { jp: item.front }, { audio });
     case 'listening_choice':
       if (item.kind === 'kana') {
         if (silentInitial(item)) return null;
         // Consonne du hangeul : la voix la prononce avec ㅏ (ㄱ → 가), on reconnaît donc le début de la syllabe.
-        const prompt = kanaScript(item.front) === 'consonant' ? 'Écoute la syllabe : par quelle consonne commence-t-elle ?' : 'Écoute : quel caractère entends-tu ?';
+        const prompt = kanaScript(item.front) === 'consonant' ? 'Écoute la syllabe : par quelle consonne commence-t-elle ?' : kanaScript(item.front) === 'letter' ? 'Écoute le nom de la lettre : laquelle est-ce ?' : 'Écoute : quel caractère entends-tu ?';
         return choiceQuestion('front', prompt, {}, { audio });
       }
       return choiceQuestion('meaning', 'Écoute : que signifie le mot prononcé ?', {}, { audio });
@@ -281,7 +294,7 @@ export function generateQuestion(
       const [distractor] = pickDistractors(item, pool, 'meaning', 1, rng);
       const truthful = !distractor || rng() < 0.5;
       const shown = truthful ? item.meaning : distractor;
-      const statement = item.kind === 'kana' ? `${item.front} se lit « ${shown} »` : `${item.front} signifie « ${shown} »`;
+      const statement = isLetterForm(item.front) ? `${item.front} est la forme de « ${shown} »` : item.kind === 'kana' ? `${item.front} se lit « ${shown} »` : `${item.front} signifie « ${shown} »`;
       return {
         ...base,
         type,
@@ -323,7 +336,7 @@ export function generateMatching(items: readonly EngineItem[], rng: Rng): Questi
   const chosen = shuffle(unique, rng).slice(0, 5);
   return {
     type: 'matching',
-    prompt: chosen.some((i) => isKorean(i.front)) ? 'Associe chaque élément coréen à son sens.' : chosen.some(isChineseItem) ? 'Associe chaque élément chinois à son sens.' : chosen.some(isSpanishItem) ? 'Associe chaque mot espagnol à son sens.' : chosen.some(isGermanItem) ? 'Associe chaque mot allemand à son sens.' : chosen.every((i) => isEnglish(i.front)) ? 'Associe chaque mot anglais à son sens.' : 'Associe chaque élément japonais à son sens.',
+    prompt: chosen.some((i) => isKorean(i.front)) ? 'Associe chaque élément coréen à son sens.' : chosen.some(isChineseItem) ? 'Associe chaque élément chinois à son sens.' : chosen.some(isSpanishItem) ? 'Associe chaque mot espagnol à son sens.' : chosen.some(isGermanItem) ? 'Associe chaque mot allemand à son sens.' : chosen.some(isArabicItem) ? 'Associe chaque élément arabe à son sens.' : chosen.every((i) => isEnglish(i.front)) ? 'Associe chaque mot anglais à son sens.' : 'Associe chaque élément japonais à son sens.',
     pairs: { left: chosen.map((i) => i.front), right: shuffle(chosen.map((i) => i.meaning), rng) },
     answer: chosen.map((i) => i.meaning),
     explanation: chosen.map(describe).join(' '),
@@ -381,12 +394,22 @@ export function isGermanItem(item: Pick<EngineItem, 'id'>): boolean {
   return /^(de-|gram-de-|dex-)/.test(item.id);
 }
 
-/** Texte anglais : des lettres latines, sans kana, kanji ni hangeul. */
-export function isEnglish(s: string | null | undefined): boolean {
-  return !!s && /[A-Za-z]/.test(s) && !isKorean(s) && !hasJapaneseScript(s);
+/** Texte en lettres arabes. */
+export function isArabic(s: string | null | undefined): boolean {
+  return !!s && /[\u0600-\u06ff]/.test(s);
 }
 
-/** Recolle les segments d'une phrase : sans espace en japonais, avec des espaces en coréen (띄어쓰기) et en anglais. */
+/** Notion arabe : l'écriture suffit à la reconnaître. */
+export function isArabicItem(item: Pick<EngineItem, 'front'>): boolean {
+  return isArabic(item.front);
+}
+
+/** Texte anglais : des lettres latines, sans kana, kanji ni hangeul. */
+export function isEnglish(s: string | null | undefined): boolean {
+  return !!s && /[A-Za-z]/.test(s) && !isKorean(s) && !isArabic(s) && !hasJapaneseScript(s);
+}
+
+/** Recolle les segments d'une phrase : sans espace en japonais, avec des espaces en coréen (띄어쓰기), en arabe et en anglais. */
 export function joinTokens(tokens: readonly string[]): string {
   return tokens.some(hasJapaneseScript) && !tokens.some(isKorean) ? tokens.join('') : tokens.map((t) => t.trim()).join(' ');
 }
@@ -404,17 +427,17 @@ export function fillBlank(template: string, answer: string | string[]): string {
 }
 
 /** Les réponses en romaji (« neko ») ne se prononcent pas : on lit alors la phrase seule. */
-const isJapanese = (s: string) => /[\u3040-\u30ff\u4e00-\u9faf]/.test(s) || isKorean(s);
+const isJapanese = (s: string) => /[\u3040-\u30ff\u4e00-\u9faf]/.test(s) || isKorean(s) || isArabic(s);
 
 export function authoredToQuestion(ex: AuthoredExercise, rng: Rng, itemId?: string): Question {
   const display: Question['display'] = ex.lines
     ? { lines: ex.lines, text: ex.translation }
     : { jp: ex.sentence?.replace(BLANK_RE, BLANK), reading: ex.reading?.replace(BLANK_RE, BLANK), text: ex.translation };
-  const spoken = ex.sentence ? (ex.reading && !/[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(ex.reading) ? ex.reading : ex.sentence).replace(BLANK_RE, BLANK) : undefined;
+  const spoken = ex.sentence ? (ex.reading && !/[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(ex.reading) && !isArabic(ex.sentence) ? ex.reading : ex.sentence).replace(BLANK_RE, BLANK) : undefined;
   // En anglais, la réponse se prononce aussi (ce n'est jamais du romaji).
   const answerIsJp = typeof ex.answer === 'string' && (isJapanese(ex.answer) || (isEnglish(spoken) && isEnglish(ex.answer)));
   let answerAudio: string | undefined;
-  if (ex.type === 'dialogue_choice') answerAudio = [...(ex.lines ?? []).map((l) => l.reading ?? l.jp), BLANK].join('　');
+  if (ex.type === 'dialogue_choice') answerAudio = [...(ex.lines ?? []).map((l) => (isArabic(l.jp) ? l.jp : (l.reading ?? l.jp))), BLANK].join('　');
   else if (spoken && hasBlank(spoken)) answerAudio = answerIsJp ? spoken : spoken.replace(BLANK_RE, '');
   else if (spoken) answerAudio = spoken;
 

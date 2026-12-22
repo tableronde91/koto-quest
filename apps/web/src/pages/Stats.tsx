@@ -69,7 +69,16 @@ const RANKS_DE: [number, string][] = [
   [3, T("Voyageur·se des îles")],
   [1, T("Apprenti·e des contes")],
 ];
-const rankFor = (level: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' = 'ja') => (lang === 'ko' ? RANKS_KO : lang === 'en' ? RANKS_EN : lang === 'zh' ? RANKS_ZH : lang === 'es' ? RANKS_ES : lang === 'de' ? RANKS_DE : RANKS).find(([min]) => level >= min)![1];
+/** En arabe, les rangs suivent les Mille et Une Nuits. */
+const RANKS_AR: [number, string][] = [
+  [16, T("Maître du Koto")],
+  [12, T("Conteur·se de Shéhérazade")],
+  [8, T("Gardien·ne des légendes")],
+  [5, T("Navigateur·rice de Sindbad")],
+  [3, T("Voyageur·se des îles")],
+  [1, T("Apprenti·e calligraphe")],
+];
+const rankFor = (level: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' = 'ja') => (lang === 'ko' ? RANKS_KO : lang === 'en' ? RANKS_EN : lang === 'zh' ? RANKS_ZH : lang === 'es' ? RANKS_ES : lang === 'de' ? RANKS_DE : lang === 'ar' ? RANKS_AR : RANKS).find(([min]) => level >= min)![1];
 
 /** Niveau d'une compétence : un palier tous les 10 éléments maîtrisés. */
 const SKILL_STEP = 10;
@@ -90,6 +99,12 @@ const SKILLS_ZH = [
   { kind: 'kanji', glyph: '字', label: T("Hanzi"), color: '#8E1B26' },
   { kind: 'vocabulary', glyph: '词', label: T("Vocabulaire"), color: '#3F8F5B' },
   { kind: 'grammar', glyph: '语', label: T("Grammaire"), color: '#4F5DB8' },
+] as const;
+/** Compétences en arabe : l'alphabet (lettres, formes, voyelles), le vocabulaire et la grammaire. */
+const SKILLS_AR = [
+  { kind: 'kana', glyph: 'ع', label: T("Alphabet"), color: '#C2703A' },
+  { kind: 'vocabulary', glyph: 'ك', label: T("Vocabulaire"), color: '#3F8F5B' },
+  { kind: 'grammar', glyph: 'ن', label: T("Grammaire"), color: '#4F5DB8' },
 ] as const;
 /** Compétences en anglais : pas d'écriture à apprendre, vocabulaire et grammaire. */
 const SKILLS_EN = [
@@ -143,9 +158,10 @@ export function StatsPage() {
   const words = useStudyLang();
   const ko = words.ko;
   const zh = words.zh;
-  const { data: n5 } = usePath(words.pick('N5', 'TOPIK1', 'A1', 'HSK1', 'DELEA1', 'GOETHEA1'));
+  const { data: n5 } = usePath(words.pick('N5', 'TOPIK1', 'A1', 'HSK1', 'DELEA1', 'GOETHEA1', 'CIMAA1'));
   const { data: n4Raw } = usePath(ko ? 'TOPIK2' : zh ? 'HSK2' : words.es ? 'DELEA2' : words.de ? 'GOETHEA2' : 'N4');
-  const n4 = words.en ? undefined : n4Raw;
+  // Anglais et arabe (A1 seul pour l'instant) : un seul parcours affiché.
+  const n4 = words.en || words.ar ? undefined : n4Raw;
   const { data: topik3 } = usePath(zh ? 'HSK3' : words.es ? 'DELEB1' : words.de ? 'GOETHEB1' : 'TOPIK3');
   const { data: topik4 } = usePath(zh ? 'HSK4' : words.es ? 'DELEB2' : words.de ? 'GOETHEB2' : 'TOPIK4');
   const third = ko || zh || words.es || words.de ? topik3 : undefined;
@@ -205,7 +221,7 @@ export function StatsPage() {
       {/* Compétences */}
       <Section title={T("Compétences")} glyph={D('skills')}>
         <ul className="grid gap-3 sm:grid-cols-2">
-          {(words.latin ? SKILLS_EN : zh ? SKILLS_ZH : ko ? SKILLS_KO : SKILLS).map((k, i) => {
+          {(words.latin ? SKILLS_EN : zh ? SKILLS_ZH : ko ? SKILLS_KO : words.ar ? SKILLS_AR : SKILLS).map((k, i) => {
             const v = s.byKind[k.kind];
             const lv = 1 + Math.floor(v.mastered / SKILL_STEP);
             const into = v.mastered % SKILL_STEP;

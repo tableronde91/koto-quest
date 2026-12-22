@@ -2,7 +2,7 @@ import { useDecor } from './StudyLanguage';
 import { ReactNode, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { TIMEOUT_ANSWER, fillBlank, hasBlank } from '@koto/learning-engine';
-import type { AnswerResultDto, IssuedQuestionDto } from '@koto/shared';
+import { hasArabic, stripHarakat, type AnswerResultDto, type IssuedQuestionDto } from '@koto/shared';
 import { post } from '../api/client';
 import { speak, speechSupported } from '../lib/speech';
 import { MASTERY_LABEL } from '../lib/format';
@@ -10,7 +10,8 @@ import { Jp, SpeakButtons } from './ui';
 import { FloatingXp } from './Celebrate';
 import { ExamSentence } from './ExamQuestion';
 import { T } from '../i18n';
-import { langOf } from '../lib/format';
+import { choiceLang, langOf } from '../lib/format';
+import { useArabicChoices, useArabicText, useVowels, visibleLength } from '../lib/arabic';
 
 interface Props {
   question: IssuedQuestionDto;
@@ -63,8 +64,8 @@ function Countdown({ limitSec, running, onExpire }: { limitSec: number; running:
   );
 }
 
-const JP_RE = /[぀-ヿ一-龯]/;
-const isJp = (s: string) => JP_RE.test(s);
+/** Texte dans une écriture étudiée (japonais, arabe), par opposition au français et aux lettres latines. */
+const isJp = (s: string) => choiceLang(s) !== 'fr';
 
 /** Sceau « hanko » apposé sur une bonne réponse : le moment signature de l'application. */
 function Hanko({ correct }: { correct: boolean }) {
@@ -206,25 +207,29 @@ const sameAnswer = (a: string | string[], b: string) => !Array.isArray(a) && a.n
 
 /** Phrase à trou : le trou est dessiné, puis rempli par la bonne réponse une fois la question corrigée. */
 function SentenceWithBlank({ text, fill, className }: { text: string; fill: string | null; className: string }) {
+  const vowels = useVowels();
+  // La longueur se juge sur la phrase entière : un morceau de deux lettres suit le réglage comme le reste.
+  const shown = (s: string) => (hasArabic(text) && !vowels ? stripHarakat(s) : s);
   const parts = text.split(/＿+/);
   const nodes: ReactNode[] = [];
   parts.forEach((p, i) => {
-    nodes.push(<span key={`t${i}`}>{p}</span>);
+    nodes.push(<span key={`t${i}`}>{shown(p)}</span>);
     if (i < parts.length - 1)
       nodes.push(
         fill ? (
-          <mark key={`b${i}`} className="mx-0.5 rounded-md bg-gold px-1 text-[#2a1a00]">{fill}</mark>
+          <mark key={`b${i}`} className="mx-0.5 rounded-md bg-gold px-1 text-[#2a1a00]">{shown(fill)}</mark>
         ) : (
           <span key={`b${i}`} aria-label="mot manquant" className="mx-1 inline-block w-[2.2em] translate-y-[0.1em] border-b-[3px] border-ink-soft" />
         ),
       );
   });
-  return <span lang={langOf(nodes)} className={`jp ${className}`}>{nodes}</span>;
+  return <span lang={langOf(text)} className={`jp ${className}`}>{nodes}</span>;
 }
 
 /** Zone d'affichage principale : grand glyphe, phrase, dialogue ou bouton d'écoute. */
 function Stage({ q, furigana, result, afterText }: { q: IssuedQuestionDto; furigana: boolean; result: AnswerResultDto | null; afterText: string | null }) {
   const d = q.display ?? {};
+  const shown = useArabicText();
   const listen = afterText && speechSupported() ? afterText : !result && q.audio && q.type !== 'reading_choice' && speechSupported() ? q.audio : null;
   const speaker = listen ? (
     <button type="button" onClick={() => speak(listen)} className="absolute right-2 top-2 rounded-full p-2 text-ink-soft hover:bg-surface" aria-label={result ? T("Écouter la phrase complète") : T("Écouter la prononciation")}>
@@ -235,7 +240,7 @@ function Stage({ q, furigana, result, afterText }: { q: IssuedQuestionDto; furig
   if (q.type === 'listening_choice') {
     return (
       <div className="flex min-h-36 flex-col items-center justify-center gap-3 rounded-3xl bg-surface-2 p-6">
-        {speechSupported() ? <SpeakButtons text={q.audio ?? ''} size="lg" /> : <p className="text-center">{langOf(q.audio ?? '') === 'en' ? T("Ce navigateur ne peut pas lire l’audio anglais. Le mot était :") : langOf(q.audio ?? '') === 'ko' ? T("Ce navigateur ne peut pas lire l’audio coréen. Le mot était :") : langOf(q.audio ?? '') === 'zh' ? T("Ce navigateur ne peut pas lire l’audio chinois. Le mot était :") : langOf(q.audio ?? '') === 'es' ? T("Ce navigateur ne peut pas lire l’audio espagnol. Le mot était :") : langOf(q.audio ?? '') === 'de' ? T("Ce navigateur ne peut pas lire l’audio allemand. Le mot était :") : T("Ce navigateur ne peut pas lire l’audio japonais. Le mot était :")}{' '}<Jp text={q.audio ?? ''} furigana={false} className="text-3xl" /></p>}
+        {speechSupported() ? <SpeakButtons text={q.audio ?? ''} size="lg" /> : <p className="text-center">{langOf(q.audio ?? '') === 'en' ? T("Ce navigateur ne peut pas lire l’audio anglais. Le mot était :") : langOf(q.audio ?? '') === 'ko' ? T("Ce navigateur ne peut pas lire l’audio coréen. Le mot était :") : langOf(q.audio ?? '') === 'zh' ? T("Ce navigateur ne peut pas lire l’audio chinois. Le mot était :") : langOf(q.audio ?? '') === 'es' ? T("Ce navigateur ne peut pas lire l’audio espagnol. Le mot était :") : langOf(q.audio ?? '') === 'de' ? T("Ce navigateur ne peut pas lire l’audio allemand. Le mot était :") : langOf(q.audio ?? '') === 'ar' ? T("Ce navigateur ne peut pas lire l’audio arabe. Le mot était :") : T("Ce navigateur ne peut pas lire l’audio japonais. Le mot était :")}{' '}<Jp text={q.audio ?? ''} furigana={false} className="text-3xl" /></p>}
       </div>
     );
   }
@@ -252,7 +257,7 @@ function Stage({ q, furigana, result, afterText }: { q: IssuedQuestionDto; furig
         {reply && (
           <p className="grid grid-cols-[4.5rem_1fr] items-baseline gap-3">
             <span className="text-sm font-bold text-ink-soft">{T("Toi")}</span>
-            <span lang={langOf(reply)} className="jp text-2xl"><mark className="rounded-md bg-gold px-1 text-[#2a1a00]">{reply}</mark></span>
+            <span lang={langOf(reply)} className="jp text-2xl"><mark className="rounded-md bg-gold px-1 text-[#2a1a00]">{shown(reply)}</mark></span>
           </p>
         )}
         {d.text && <p className="text-ink-soft">{d.text}</p>}
@@ -278,7 +283,7 @@ function Stage({ q, furigana, result, afterText }: { q: IssuedQuestionDto; furig
   const fill = result && blank && !Array.isArray(result.correctAnswer) ? result.correctAnswer : null;
   // Pour une question de lecture, la lecture n'apparaît qu'après la réponse.
   const reading = q.type === 'reading_choice' || (q.type === 'fill_blank' && !result) ? null : d.reading;
-  const len = d.jp ? [...d.jp].length : 0;
+  const len = d.jp ? visibleLength(d.jp) : 0;
   const size = q.type === 'true_false' || len > 6 ? 'text-3xl' : len <= 2 ? 'text-7xl sm:text-8xl' : len <= 4 ? 'text-5xl sm:text-7xl' : 'text-4xl sm:text-5xl';
   return (
     <div className="relative flex min-h-36 flex-col items-center justify-center gap-2 rounded-3xl bg-surface-2 px-12 py-6 text-center">
@@ -301,8 +306,9 @@ function Stage({ q, furigana, result, afterText }: { q: IssuedQuestionDto; furig
  */
 function Choices({ q, given, result, disabled, onPick }: { q: IssuedQuestionDto; given: string | string[] | null; result: AnswerResultDto | null; disabled: boolean; onPick: (c: string) => void }) {
   const choices = q.choices!;
-  const compact = choices.every((c) => [...c].length <= 4);
+  const compact = choices.every((c) => visibleLength(c) <= 4);
   const n = choices.length;
+  const shown = useArabicChoices(choices);
   const grid = compact
     ? n === 2 ? 'grid-cols-2' : n === 3 ? 'grid-cols-3' : 'grid-cols-2 sm:grid-cols-4'
     : n % 2 === 0 ? 'grid-cols-1 sm:grid-cols-2' : 'grid-cols-1';
@@ -332,8 +338,8 @@ function Choices({ q, given, result, disabled, onPick }: { q: IssuedQuestionDto;
             }}
           >
             <kbd className={`hidden h-6 w-6 shrink-0 items-center justify-center rounded-md border border-line text-xs text-ink-soft sm:flex ${compact ? 'absolute left-2 top-2' : ''}`}>{i + 1}</kbd>
-            <span lang={jp ? 'ja' : 'fr'} className={jp ? `jp ${compact ? 'text-3xl' : 'text-2xl'}` : compact ? 'text-xl font-bold' : 'text-lg'}>
-              {c}
+            <span lang={choiceLang(c)} className={jp ? `jp ${compact ? 'text-3xl' : 'text-2xl'}` : compact ? 'text-xl font-bold' : 'text-lg'}>
+              {shown(c)}
             </span>
           </motion.button>
         );
@@ -344,26 +350,30 @@ function Choices({ q, given, result, disabled, onPick }: { q: IssuedQuestionDto;
 
 function SentenceOrder({ tokens, disabled, onSubmit, result }: { tokens: string[]; disabled: boolean; onSubmit: (a: string[]) => void; result: AnswerResultDto | null }) {
   const [placed, setPlaced] = useState<number[]>([]);
+  const vowels = useVowels();
+  const rtl = tokens.some(hasArabic) ? 'rtl' : undefined;
+  // Dans une phrase, les petits mots suivent le même réglage que les autres.
+  const shown = (s: string) => (rtl && !vowels ? stripHarakat(s) : s);
   const chip = 'jp inline-flex min-h-12 items-center rounded-xl px-3 text-xl';
   const border = result ? (result.correct ? 'var(--ok)' : 'var(--ko)') : 'var(--line)';
   return (
     <div className="flex flex-col gap-4">
-      <div className="flex min-h-20 flex-wrap content-center items-center gap-2 rounded-2xl border-2 bg-surface p-3" style={{ borderColor: border }} aria-label={T("Ta phrase")}>
+      <div className="flex min-h-20 flex-wrap content-center items-center gap-2 rounded-2xl border-2 bg-surface p-3" style={{ borderColor: border }} dir={rtl} aria-label={T("Ta phrase")}>
         {placed.length === 0 && <span className="px-1 text-ink-soft">{T("Touche les morceaux dans le bon ordre.")}</span>}
         {placed.map((i) => (
           <button key={i} type="button" disabled={disabled} onClick={() => setPlaced(placed.filter((p) => p !== i))} className={`${chip} bg-ink text-paper`}>
-            {tokens[i]}
+            {shown(tokens[i])}
           </button>
         ))}
       </div>
       {/* Les cases gardent leur place une fois utilisées : la banque ne « saute » pas. */}
-      <div className="flex flex-wrap justify-center gap-2" data-testid="token-bank">
+      <div className="flex flex-wrap justify-center gap-2" dir={rtl} data-testid="token-bank">
         {tokens.map((t, i) =>
           placed.includes(i) ? (
-            <span key={i} aria-hidden="true" className={`${chip} border-2 border-dashed border-line text-transparent`}>{t}</span>
+            <span key={i} aria-hidden="true" className={`${chip} border-2 border-dashed border-line text-transparent`}>{shown(t)}</span>
           ) : (
             <button key={i} type="button" disabled={disabled} onClick={() => setPlaced([...placed, i])} className={`${chip} border-2 border-line bg-surface`}>
-              {t}
+              {shown(t)}
             </button>
           ),
         )}
@@ -387,6 +397,7 @@ function Matching({ pairs, disabled, onSubmit, result }: { pairs: { left: string
     Object.entries(assign).forEach(([l, r]) => m.set(r, Number(l)));
     return m;
   }, [assign]);
+  const shown = useArabicChoices(pairs.left);
   const complete = Object.keys(assign).length === pairs.left.length;
   const expected = result && Array.isArray(result.correctAnswer) ? result.correctAnswer : null;
 
@@ -409,7 +420,7 @@ function Matching({ pairs, disabled, onSubmit, result }: { pairs: { left: string
   return (
     <div className="flex flex-col gap-4">
       <div className="grid grid-cols-2 gap-x-3 gap-y-2">
-        <p className="text-sm font-bold text-ink-soft" id="match-left">{{ ja: T("Japonais"), ko: T("Coréen"), en: T("Anglais"), zh: T("Chinois"), es: T("Espagnol"), de: T("Allemand") }[langOf(pairs.left.join(''))]}</p>
+        <p className="text-sm font-bold text-ink-soft" id="match-left">{{ ja: T("Japonais"), ko: T("Coréen"), en: T("Anglais"), zh: T("Chinois"), es: T("Espagnol"), de: T("Allemand"), ar: T("Arabe") }[langOf(pairs.left.join(''))]}</p>
         <p className="text-sm font-bold text-ink-soft" id="match-right">{T("Sens")}</p>
         {pairs.left.map((l, i) => {
           const r = pairs.right[i];
@@ -426,7 +437,7 @@ function Matching({ pairs, disabled, onSubmit, result }: { pairs: { left: string
               style={{ borderColor: ok === null ? (active === i ? 'var(--ink)' : 'var(--line)') : ok ? 'var(--ok)' : 'var(--ko)' }}
             >
               {badge(assign[i] !== undefined ? i : undefined)}
-              <span lang={langOf(l)} className="jp min-w-0 flex-1 break-all text-lg leading-tight sm:text-2xl">{l}</span>
+              <span lang={langOf(l)} className="jp min-w-0 flex-1 break-all text-lg leading-tight sm:text-2xl">{shown(l)}</span>
             </button>,
             <button
               key={`r-${r}`}
@@ -448,7 +459,7 @@ function Matching({ pairs, disabled, onSubmit, result }: { pairs: { left: string
         <ul className="rounded-2xl bg-surface-2 p-3 text-sm">
           {pairs.left.map((l, i) => (
             <li key={l} className="grid grid-cols-[1fr_auto_1fr] gap-2">
-              <span lang={langOf(l)} className="jp text-right">{l}</span>
+              <span lang={langOf(l)} className="jp text-right">{shown(l)}</span>
               <span aria-hidden="true">=</span>
               <span className={expected[i] === assign[i] ? '' : 'font-bold text-ko'}>{expected[i]}</span>
             </li>

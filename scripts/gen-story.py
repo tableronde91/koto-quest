@@ -1712,6 +1712,58 @@ story['levels']['GOETHEC2'] = {
       ('Le dictionnaire est complet. Niveau Goethe C2 validé : tu lis, tu écris et tu parles l’allemand comme un maître !', 'The dictionary is complete. Goethe C2 level complete: you read, write and speak German like a master!')),
    },
 }
+
+# ═════════════════════════ CIMA A1 : l'apprenti·e de Shéhérazade ═════════════════════════
+story['levels']['CIMAA1'] = {
+   'glyph': 'ش', 'jp': 'أَلْفُ لَيْلَةٍ وَلَيْلَة', 'color': '#3E2F6B',
+   'saga': B('Les Mille et Une Nuits', 'The Thousand and One Nights'),
+   'hero': B('Apprenti·e de Shéhérazade', 'Scheherazade’s apprentice'),
+   'short': B('L’apprenti·e', 'The apprentice'),
+   'prologue': B(
+     'Bagdad, une nuit sans lune. Chaque soir, Shéhérazade raconte une histoire au roi Shahrayar et s’arrête à l’aube, au plus beau moment : tant que le roi veut connaître la suite, la ville est sauvée. Mais cette nuit, le vent du désert a éteint les huit lanternes de sa mémoire, et ses personnages se sont échappés. « Va les retrouver, te souffle-t-elle en te tendant un calame. Lettre après lettre, de droite à gauche : chaque conte rallumera une lanterne. »',
+     'Baghdad, a moonless night. Every evening, Scheherazade tells King Shahryar a story and stops at dawn, at the most exciting moment: as long as the king wants to know what happens next, the city is safe. But tonight the desert wind has blown out the eight lanterns of her memory, and her characters have escaped. “Go and find them,” she whispers, handing you a reed pen. “Letter by letter, from right to left: each tale will light a lantern again.”'),
+   'epilogue': B(
+     'Les huit lanternes brillent au plafond du palais. Tu lis au roi la dernière page, en arabe, et sans une seule voyelle pour t’aider. Il reste silencieux, puis sourit : « Et après cela ? » Shéhérazade te rend ton calame. « Tu as entendu ? Il veut la suite. Il nous reste bien des nuits… »',
+     'The eight lanterns shine from the palace ceiling. You read the king the last page, in Arabic, without a single vowel to help you. He remains silent, then smiles: “And what happens next?” Scheherazade gives you back your reed pen. “Did you hear? He wants more. We still have many nights ahead of us…”'),
+   'chapters': {
+    'cimaa1-w1': CHAP(('La nuit des lettres', 'The night of letters'),
+      ('Chez un marchand de Bagdad, un Perroquet surveille la maison et rapporte tout ce qu’il voit, mais il confond ب, ت et ث ! Apprends les vingt-huit lettres et compte bien leurs points.',
+       'At a merchant’s house in Baghdad, a Parrot watches over the home and reports everything it sees, but it mixes up ب, ت and ث! Learn the twenty-eight letters and count their dots carefully.'),
+      ('Le Perroquet récite l’alphabet sans une faute et regagne sa cage dorée. La première lanterne se rallume.', 'The Parrot recites the alphabet without a mistake and returns to its golden cage. The first lantern lights up again.')),
+    'cimaa1-w2': CHAP(('Le cheval qui vole', 'The flying horse'),
+      ('Un savant a offert au roi de Perse un Cheval d’ébène capable de voler. Mais ses chevilles portent des signes : a au-dessus, i au-dessous. Lis les voyelles et relie les lettres pour ne pas te perdre dans le ciel.',
+       'A sage has given the King of Persia an Ebony Horse that can fly. But its pegs bear signs: a above, i below. Read the vowels and join up the letters so you don’t get lost in the sky.'),
+      ('Tu tournes la bonne cheville et le Cheval se pose en douceur sur la terrasse du palais. Deuxième lanterne.', 'You turn the right peg and the Horse lands gently on the palace terrace. Second lantern.')),
+    'cimaa1-w3': CHAP(('Le serviteur de la lampe', 'The servant of the lamp'),
+      ('Au fond d’une échoppe, une vieille lampe attend. Tu la frottes, et le Génie surgit dans un nuage bleu : « Qui es-tu ? D’où viens-tu ? » Salue-le et présente-toi avant qu’il ne s’impatiente.',
+       'At the back of a small shop, an old lamp is waiting. You rub it, and the Genie bursts out in a blue cloud: “Who are you? Where are you from?” Greet him and introduce yourself before he grows impatient.'),
+      ('« Enfin quelqu’un de poli ! » Le Génie s’incline et rentre dans sa lampe, qui devient la troisième lanterne.', '“At last, someone polite!” The Genie bows and goes back into his lamp, which becomes the third lantern.')),
+    'cimaa1-w4': CHAP(('Sésame, ouvre-toi !', 'Open, Sesame!'),
+      ('Devant la caverne d’Ali Baba, le Chef des voleurs refait ses comptes. Présente la famille d’Ali Baba, dis à qui est chaque jarre et compte plus vite que lui.',
+       'Outside Ali Baba’s cave, the Chief of the thieves is counting again. Introduce Ali Baba’s family, say whose jar is whose and count faster than he does.'),
+      ('Le rocher glisse sans un bruit. Le Chef, encore à « trente-neuf », ne t’a même pas vu passer. Quatrième lanterne.', 'The rock slides open without a sound. The Chief, still at “thirty-nine”, didn’t even see you go by. Fourth lantern.')),
+    'cimaa1-w5': CHAP(('L’œuf de Sindbad', 'Sinbad’s egg'),
+      ('Sindbad t’a prévenu·e : cette coupole blanche n’est pas une maison, c’est un œuf ! Quand le Rukh ouvre ses ailes, il fait nuit en plein jour. Décris ce que tu vois et dis-lui où te déposer.',
+       'Sinbad warned you: this white dome is not a house, it is an egg! When the Rukh opens its wings, night falls in broad daylight. Describe what you see and tell it where to drop you.'),
+      ('Le Rukh te dépose devant le port de Bassora, puis repart couver. Cinquième lanterne.', 'The Rukh drops you in front of the port of Basra, then goes back to its nest. Fifth lantern.')),
+    'cimaa1-w6': CHAP(('Le panier du souk', 'The souk basket'),
+      ('Trois dames de Bagdad ont engagé un Portefaix pour leurs courses, et il a tout oublié. Nomme les aliments, demande les prix et choisis les bonnes couleurs avant la fermeture du souk.',
+       'Three ladies of Baghdad have hired a Porter for their shopping, and he has forgotten everything. Name the foods, ask the prices and choose the right colours before the souk closes.'),
+      ('Le panier est complet, et le Portefaix est invité au festin. Sixième lanterne, qui sent la cannelle.', 'The basket is full, and the Porter is invited to the feast. The sixth lantern smells of cinnamon.')),
+    'cimaa1-w7': CHAP(('Le rendez-vous de midi', 'The midday appointment'),
+      ('Un jeune homme a rendez-vous à midi avec celle qu’il aime, mais son Barbier raconte sa vie, celle de ses six frères, et consulte les étoiles. Dis l’heure et les jours, et raconte ta journée en deux phrases.',
+       'A young man has a midday appointment with the woman he loves, but his Barber is telling the story of his life and his six brothers’, and consulting the stars. Tell the time and the days, and describe your day in two sentences.'),
+      ('« Je suis un homme de peu de mots », conclut le Barbier. Il est midi moins une : le jeune homme court. Septième lanterne.', '“I am a man of few words,” the Barber concludes. It is one minute to noon: the young man runs. Seventh lantern.')),
+    'cimaa1-w8': CHAP(('L’inscription sans voyelles', 'The inscription without vowels'),
+      ('Au milieu du désert dort une ville aux murs d’airain. Un Cavalier de métal garde la route, et son inscription n’a pas une seule voyelle. Lis-la comme un vrai lecteur : par la silhouette des mots.',
+       'In the middle of the desert sleeps a city with walls of brass. A metal Horseman guards the road, and his inscription has not a single vowel. Read it like a true reader: by the outline of the words.'),
+      ('Le Cavalier pivote et sa lance montre la porte. La huitième lanterne s’allume : ta mémoire vaut celle de Shéhérazade.', 'The Horseman turns and his lance points to the gate. The eighth lantern lights up: your memory is as good as Scheherazade’s.')),
+    'cimaa1-final': CHAP(('La mille et unième nuit', 'The thousand and first night'),
+      ('Le roi Shahrayar t’attend sur son trône. Cette nuit, c’est toi qui racontes : écoute une seule fois, lis sans voyelles et écris juste, comme au CIMA.',
+       'King Shahryar awaits you on his throne. Tonight, you are the storyteller: listen only once, read without vowels and write correctly, as in the CIMA.'),
+      ('L’aube se lève, et le roi en redemande. Niveau CIMA A1 validé : tu lis, tu écris et tu comprends tes premières phrases d’arabe littéraire !', 'Dawn breaks, and the king asks for more. CIMA A1 level complete: you read, write and understand your first sentences in literary Arabic!')),
+   },
+}
 out = os.path.join(os.path.dirname(__file__), '..', 'content/story/story.json')
 json.dump(story, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(sum(len(l['chapters']) for l in story['levels'].values()), 'chapitres')

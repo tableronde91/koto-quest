@@ -10,7 +10,8 @@ import { Confetti, Flame, Stamp, useCalm } from '../components/Celebrate';
 import { say, speechSupported, stopSpeech } from '../lib/speech';
 import { T, locale } from '../i18n';
 import { langOf } from '../lib/format';
-import { languageOfLevel, levelLabel } from '@koto/shared';
+import { setVowels, useArabicText, useVowels } from '../lib/arabic';
+import { hasArabic, languageOfLevel, levelLabel } from '@koto/shared';
 import { studyWords, useDecor } from '../components/StudyLanguage';
 
 /** Texte dans la langue de l'interface (les contes sont rédigés en français et en anglais). */
@@ -21,6 +22,7 @@ export const useReading = () => useQuery({ queryKey: ['reading'], queryFn: () =>
 
 /** Japonais avec furigana notés {漢字|かな}. */
 export function Ruby({ text, furigana, className = '' }: { text: string; furigana: boolean; className?: string }) {
+  const shown = useArabicText();
   return (
     <span lang={langOf(text)} className={`jp ${className}`}>
       {rubySegments(text).map((s, i) =>
@@ -32,7 +34,7 @@ export function Ruby({ text, furigana, className = '' }: { text: string; furigan
             <rp>)</rp>
           </ruby>
         ) : (
-          <span key={i}>{s.text}</span>
+          <span key={i}>{shown(s.text)}</span>
         ),
       )}
     </span>
@@ -66,7 +68,7 @@ export function ReadingPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <PageTitle sub={words.zh ? T('Des contes et légendes chinois à lire à ton rythme, avec le pinyin : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.es ? T('Des contes et légendes en espagnol à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.de ? T('Des contes des frères Grimm et des légendes en allemand à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.en ? T('Des contes et légendes en anglais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.ko ? T('Des contes coréens à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : T('Des contes japonais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.')}>{T('Lecture')}</PageTitle>
+      <PageTitle sub={words.zh ? T('Des contes et légendes chinois à lire à ton rythme, avec le pinyin : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.es ? T('Des contes et légendes en espagnol à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.de ? T('Des contes des frères Grimm et des légendes en allemand à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.ar ? T('Des contes des Mille et Une Nuits et d’ailleurs, en arabe simple, à lire à ton rythme : tous les chapitres sont ouverts. Garde les voyelles brèves et la translittération au début, puis masque-les.') : words.en ? T('Des contes et légendes en anglais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.ko ? T('Des contes coréens à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : T('Des contes japonais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.')}>{T('Lecture')}</PageTitle>
 
       {/* Chapitre du jour */}
       <section aria-label={T('Chapitre du jour')} className="relative overflow-hidden rounded-3xl bg-ink p-5 text-paper sm:p-7">
@@ -173,8 +175,10 @@ export function ReadingChapterPage({ me }: { me: MeDto }) {
   const D = useDecor();
   const { slug = '' } = useParams();
   const { data, isLoading, error, refetch } = useQuery({ queryKey: ['reading', slug], queryFn: () => api<ReadingChapterDto>(`/reading/chapters/${slug}`) });
+  const ar = useArabicText();
   const [furigana, setFurigana] = useState(me.preferences.showFurigana);
   const [roman, setRoman] = useState(readRomanPref);
+  const vowels = useVowels();
   const [mode, setMode] = useState<TranslationMode>('tap');
   const [shown, setShown] = useState<Set<string>>(new Set());
   const [playing, setPlaying] = useState<string | null>(null);
@@ -257,6 +261,11 @@ export function ReadingChapterPage({ me }: { me: MeDto }) {
             {langOf(chapter.title.jp) === 'zh' ? <span lang="zh" className="jp">拼音</span> : <span lang="ja" className="jp">ふりがな</span>} {furigana ? T('affichés') : T('masqués')}
           </button>
         )}
+        {languageOfLevel(story.level) === 'ar' && (
+          <button type="button" aria-pressed={vowels} onClick={() => setVowels(!vowels)} title={T('Afficher ou masquer les voyelles brèves')} className={`min-h-10 rounded-xl border-2 px-3 text-sm font-bold ${vowels ? 'border-ink bg-ink text-paper' : 'border-line'}`} data-testid="vowels-toggle">
+            {vowels ? T('Voyelles affichées') : T('Voyelles masquées')}
+          </button>
+        )}
         {sentences.some(({ s }) => s.roman) && (
           <button type="button" aria-pressed={roman} onClick={() => { setRoman(!roman); writeRomanPref(!roman); }} title={T('Afficher la prononciation en lettres latines sous chaque phrase')} className={`min-h-10 rounded-xl border-2 px-3 text-sm font-bold ${roman ? 'border-ink bg-ink text-paper' : 'border-line'}`} data-testid="roman-toggle">
             {romanLabel(languageOfLevel(story.level), roman)}
@@ -308,8 +317,8 @@ export function ReadingChapterPage({ me }: { me: MeDto }) {
         <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
           {chapter.words.map((w) => (
             <li key={w.jp} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 rounded-2xl border border-line bg-surface px-4 py-3">
-              <span lang={langOf(w.jp)} className="jp whitespace-nowrap text-xl font-bold">{w.jp}</span>
-              {w.reading && <span lang={langOf(w.reading)} className="jp whitespace-nowrap text-sm text-ink-soft">{w.reading}</span>}
+              <span lang={langOf(w.jp)} className="jp whitespace-nowrap text-xl font-bold">{ar(w.jp)}</span>
+              {w.reading && <span lang={hasArabic(w.jp) ? 'und-Latn' : langOf(w.reading)} className="jp whitespace-nowrap text-sm text-ink-soft">{w.reading}</span>}
               <span className="ml-auto text-right">{bi(w)}</span>
             </li>
           ))}
@@ -417,19 +426,22 @@ const romanLabel = (lang: string, on: boolean) =>
     ? on ? T('Pinyin complet affiché') : T('Pinyin complet masqué')
     : lang === 'ko'
       ? on ? T('Romanisation affichée') : T('Romanisation masquée')
-      : on ? T('Rōmaji affiché') : T('Rōmaji masqué');
+      : lang === 'ar'
+        ? on ? T('Translittération affichée') : T('Translittération masquée')
+        : on ? T('Rōmaji affiché') : T('Rōmaji masqué');
 
 function Sentence({ s, furigana, roman, translated, tappable, active, onTap, onListen }: { s: ReadingSentenceDto; furigana: boolean; roman: boolean; translated: boolean; tappable: boolean; active: boolean; onTap: () => void; onListen: () => void }) {
+  const rtl = hasArabic(s.jp);
   const text = <Ruby text={s.jp} furigana={furigana} className="text-xl leading-[2.2] sm:text-2xl sm:leading-[2.4]" />;
   return (
     <div className={`group flex items-start gap-2 rounded-2xl px-2 transition-colors ${active ? 'bg-gold/20' : ''}`} data-testid="sentence">
       <div className="min-w-0 flex-1">
         {tappable ? (
-          <button type="button" onClick={onTap} aria-expanded={translated} className="w-full rounded-xl text-left hover:bg-surface-2" title={T('Toucher pour voir la traduction')}>
+          <button type="button" onClick={onTap} aria-expanded={translated} dir={rtl ? 'rtl' : undefined} className="w-full rounded-xl text-start hover:bg-surface-2" title={T('Toucher pour voir la traduction')}>
             {text}
           </button>
         ) : (
-          text
+          <div dir={rtl ? 'rtl' : undefined}>{text}</div>
         )}
         {roman && s.roman && <p className="pb-1 text-base italic text-ink-soft" lang="und-Latn" data-testid="roman">{s.roman}</p>}
         {translated && <p className="pb-1 text-ink-soft" data-testid="translation">{bi(s)}</p>}

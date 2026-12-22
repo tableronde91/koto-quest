@@ -300,7 +300,7 @@ export interface ShopDto {
 // ───────── Mini-jeux ─────────
 
 export interface GameInfoDto {
-  id: 'kana-rush' | 'kanji-rush' | 'hangul-rush' | 'hanzi-rush' | 'word-rush' | 'speed' | 'listening';
+  id: 'kana-rush' | 'kanji-rush' | 'hangul-rush' | 'hanzi-rush' | 'alif-rush' | 'word-rush' | 'speed' | 'listening';
   title: string;
   description: string;
   durationSec: number;

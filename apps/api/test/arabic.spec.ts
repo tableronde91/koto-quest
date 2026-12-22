@@ -1,0 +1,139 @@
+import request from 'supertest';
+import { readFileSync } from 'fs';
+import { resolve } from 'path';
+import { Ctx, completeFirstLesson, correctAnswer, createTestApp, resetUsers } from './helpers';
+
+/** Arabe littéraire (CIMA) : une septième langue, avec son alphabet, son parcours, ses expressions, ses contes et son examen. */
+const json = (p: string) => JSON.parse(readFileSync(resolve(__dirname, '../../../content', p), 'utf8'));
+const stories = json('reading/stories.json');
+const HARAKAT = /[\u064b-\u0652\u0670]/;
+
+async function signUpArabic(ctx: Ctx) {
+  const agent = request.agent(ctx.app.getHttpServer());
+  await agent.post('/api/auth/register').send({ email: `ar${Date.now()}${Math.random()}@test.local`, password: 'motdepasse123', displayName: 'Nour' }).expect(201);
+  const me = (await agent.put('/api/me/onboarding').send({ selfLevel: 'beginner', targetLevel: 'CIMAA1', studyLanguage: 'ar', minutesPerDay: 20, difficultAreas: [], reminderMode: 'normal' }).expect(200)).body;
+  return { agent, me };
+}
+
+describe('Arabe littéraire : préparer le CIMA', () => {
+  let ctx: Ctx;
+  beforeAll(async () => {
+    ctx = await createTestApp();
+    await resetUsers(ctx.prisma);
+  });
+  afterAll(() => ctx.app.close());
+
+  it('onboarding en arabe : parcours CIMA A1, première île ouverte sur l’alphabet', async () => {
+    const { agent, me } = await signUpArabic(ctx);
+    expect(me.preferences).toMatchObject({ studyLanguage: 'ar', targetLevel: 'CIMAA1' });
+    const path = (await agent.get('/api/path/CIMAA1').expect(200)).body;
+    expect(path.level).toMatchObject({ code: 'CIMAA1', region: 'Bagdad' });
+    expect(path.levels.map((l: any) => l.code)).toEqual(['CIMAA1']);
+    expect(path.worlds).toHaveLength(9);
+    expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['ب', 'ح', 'ج', 'ل', 'ر', 'ك', 'ق', 'ف']);
+    expect(path.worlds.at(-1)).toMatchObject({ slug: 'cimaa1-final', exam: { slug: 'cimaa1-official' } });
+    expect(path.worlds[0].chapters[0].lessons[0]).toMatchObject({ slug: 'ar-lettres-l1', status: 'available' });
+    const dash = (await agent.get('/api/dashboard').expect(200)).body;
+    expect(dash).toMatchObject({ targetLevel: 'CIMAA1', nextLesson: { slug: 'ar-lettres-l1' } });
+    // Changer de langue retrouve son niveau ; revenir à l'arabe aussi
+    await agent.put('/api/me/preferences').send({ studyLanguage: 'ja' }).expect(200);
+    const back = (await agent.put('/api/me/preferences').send({ studyLanguage: 'ar' }).expect(200)).body;
+    expect(back.preferences).toMatchObject({ studyLanguage: 'ar', targetLevel: 'CIMAA1' });
+  });
+
+  it('qui lit déjà l’alphabet commence aux premières phrases', async () => {
+    const agent = request.agent(ctx.app.getHttpServer());
+    await agent.post('/api/auth/register').send({ email: `ar${Date.now()}${Math.random()}@test.local`, password: 'motdepasse123', displayName: 'Sami' }).expect(201);
+    await agent.put('/api/me/onboarding').send({ selfLevel: 'kana', targetLevel: 'CIMAA1', studyLanguage: 'ar', minutesPerDay: 20, difficultAreas: [], reminderMode: 'normal' }).expect(200);
+    const dash = (await agent.get('/api/dashboard').expect(200)).body;
+    expect(dash.nextLesson).toMatchObject({ slug: 'ar-saluer' });
+  });
+
+  it('alphabet : lettres, formes liées et syllabes, à pratiquer section par section', async () => {
+    const { agent } = await signUpArabic(ctx);
+    const chars = (await agent.get('/api/characters').expect(200)).body;
+    expect(chars.sections.map((s: any) => s.slug)).toEqual(['ar-lettres', 'ar-formes', 'ar-syllabes']);
+    const letters = json('characters/arabic.json').sections[0].groups.flatMap((g: any) => g.items).map((i: any) => i.front);
+    expect(letters).toHaveLength(31);
+    expect(new Set(letters).size).toBe(31);
+    for (const scope of ['ar-lettres', 'ar-formes', 'ar-syllabes', 'ar-lettres-2']) {
+      const s = (await agent.post('/api/characters/practice').send({ scope }).expect(201)).body;
+      expect(s.questions.length).toBeGreaterThan(3);
+      // Une forme liée ne se reconnaît pas à l'oreille : toutes les formes d'une lettre se prononcent pareil
+      if (scope === 'ar-formes') expect(s.questions.some((q: any) => q.type === 'listening_choice')).toBe(false);
+    }
+  });
+
+  it('expressions, contes, jeux, atelier et succès en arabe', async () => {
+    const { agent } = await signUpArabic(ctx);
+    const expr = (await agent.get('/api/expressions').expect(200)).body;
+    expect(expr.themes.map((t: any) => t.slug)).toEqual(['ar-politesse', 'ar-quotidien', 'ar-images', 'ar-proverbes']);
+    const s = (await agent.post('/api/expressions/practice').send({ theme: 'ar-proverbes' }).expect(201)).body;
+    expect(s.questions.length).toBeGreaterThan(5);
+
+    const reading = (await agent.get('/api/reading').expect(200)).body;
+    expect(reading.stories.map((x: any) => x.slug)).toEqual(['shahrazad', 'sindibad', 'ali-baba', 'ala-ad-din', 'juha']);
+    await agent.get('/api/reading/chapters/suesser-brei-1').expect(404);
+    const ch = stories.stories.find((x: any) => x.slug === 'sindibad').chapters[0];
+    const r = (await agent.post('/api/reading/chapters/sindibad-1/complete').send({ answers: ch.questions.map((q: any) => q.answer) }).expect(201)).body;
+    expect(r).toMatchObject({ firstTime: true, correct: ch.questions.length, next: { slug: 'sindibad-2' } });
+
+    const games = (await agent.get('/api/games').expect(200)).body.games;
+    expect(games.map((g: any) => g.id)).toEqual(['alif-rush', 'word-rush', 'speed', 'listening']);
+
+    const drills = (await agent.get('/api/jlpt/drills').expect(200)).body.drills;
+    expect(drills.map((d: any) => [d.part, d.jpTitle])).toEqual([['grammar', 'فَهْمُ المَقْرُوءِ'], ['listening', 'فَهْمُ المَسْمُوعِ']]);
+
+    const slugs = (await agent.get('/api/achievements').expect(200)).body.achievements.map((a: any) => a.slug);
+    expect(slugs).toEqual(expect.arrayContaining(['arabic-10', 'arabic-28', 'ar-bosses-8', 'cima-passed', 'ar-tales-10']));
+    expect(slugs).not.toContain('goethe-passed');
+  });
+
+  it('contes : translittération et voix pour chaque phrase, bonne réponse pas toujours en premier', () => {
+    const arabic = stories.stories.filter((x: any) => x.level.startsWith('CIMA'));
+    const answers = arabic.flatMap((x: any) => x.chapters.flatMap((c: any) => c.questions.map((q: any) => q.answer)));
+    expect(new Set(answers).size).toBeGreaterThan(1);
+    for (const c of arabic.flatMap((x: any) => x.chapters)) for (const s of c.paragraphs.flat()) {
+      expect(s.roman).toMatch(/^[\p{Script=Latin}ʾʿ\s.,!?…:;“”-]+$/u);
+      expect(s.jp).toMatch(HARAKAT);
+    }
+  });
+
+  it('une leçon se joue en arabe, sans mélanger les langues dans les révisions', async () => {
+    const { agent } = await signUpArabic(ctx);
+    const { start } = await completeFirstLesson(ctx, agent, 'ar-lettres-l1');
+    expect(start.questions.some((q: any) => q.display?.jp === 'ب' || q.choices?.includes('ب'))).toBe(true);
+    const userId = (await agent.get('/api/me').expect(200)).body.id;
+    expect(await ctx.prisma.reviewCard.count({ where: { userId, item: { levelCode: 'CIMAA1' } } })).toBe(5);
+    expect(await ctx.prisma.reviewCard.count({ where: { userId, item: { levelCode: { not: 'CIMAA1' } } } })).toBe(0);
+    // Les lettres apprises dans le parcours comptent dans l'onglet Alphabet
+    const chars = (await agent.get('/api/characters').expect(200)).body;
+    const ba = chars.sections[0].groups[0].items.find((i: any) => i.front === 'ب');
+    expect(ba).toMatchObject({ romaji: 'bāʾ', meaning: 'b' });
+    expect(await ctx.prisma.reviewCard.count({ where: { userId, itemId: ba.id } })).toBe(1);
+  });
+
+  it('examen blanc CIMA A1 : 20 + 20 + 5 questions, trois choix, une seule écoute, textes sans voyelles', async () => {
+    const { agent } = await signUpArabic(ctx);
+    const exam = (await agent.post('/api/exams/cimaa1-official/start').expect(201)).body;
+    expect(exam.questions).toHaveLength(45);
+    expect(exam.exam.durationMin).toBe(60);
+    const listening = exam.questions.filter((q: any) => q.section === 'listening');
+    expect(listening).toHaveLength(20);
+    for (const q of listening) expect(q.display.maxPlays).toBe(1);
+    for (const q of exam.questions) {
+      expect(q.choices).toHaveLength(3);
+      for (const t of [...q.choices, q.display?.passage, q.display?.text, q.display?.jp]) if (t) expect(t).not.toMatch(HARAKAT);
+    }
+    const answers: Record<string, unknown> = {};
+    for (const q of exam.questions) answers[q.id] = await correctAnswer(ctx.prisma, q.id);
+    const result = (await agent.post('/api/exams/cimaa1-official/submit').send({ sessionId: exam.sessionId, answers }).expect(200)).body;
+    expect(result).toMatchObject({ passed: true, percent: 100, passPercent: 60, sectionMinPercent: 0 });
+  });
+
+  it('saga : l’apprenti·e de Shéhérazade, un chapitre par île', () => {
+    const saga = json('story/story.json').levels.CIMAA1;
+    expect(saga).toMatchObject({ glyph: 'ش' });
+    expect(Object.keys(saga.chapters)).toHaveLength(9);
+  });
+});

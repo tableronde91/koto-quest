@@ -1,0 +1,3941 @@
+{
+ "contentVersion": "2026.12.22",
+ "level": {
+  "code": "CIMAA1",
+  "title": "CIMA A1 : les Mille et Une Nuits",
+  "region": "Bagdad",
+  "order": 46
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau A1 du CECRL et préparent au CIMA (Institut du monde arabe), mais ne sont pas des listes officielles. Cet arabe littéraire sert à lire, à écrire et à suivre les médias ; au quotidien, chaque pays parle son dialecte.",
+ "worlds": [
+  {
+   "slug": "cimaa1-w1",
+   "title": "Les lettres de Bagdad",
+   "region": "Bagdad",
+   "description": "Les 28 lettres de l’alphabet arabe, rangées par silhouette : on lit de droite à gauche !",
+   "boss": {
+    "name": "Le Perroquet du marchand",
+    "glyph": "ب",
+    "intro": "Ce perroquet répète tout ce qu’il entend, mais il mélange les lettres. Reprends-le à chaque erreur, et il te laissera passer."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w1-c1",
+     "title": "Points et courbes",
+     "lessons": [
+      {
+       "slug": "ar-lettres-l1",
+       "title": "ا ب ت ث ن : une barque et des points",
+       "objective": "Reconnaître cinq lettres grâce à leurs points.",
+       "minutes": 5,
+       "explanation": [
+        "L’arabe s’écrit de droite à gauche. L’alphabet compte 28 lettres, toutes des consonnes ou des voyelles longues : il n’y a pas de majuscules.",
+        "ا (alif) est un simple trait : il allonge le son a. ب ت ث sont la même barque avec des points : un dessous (b), deux dessus (t), trois dessus (th, comme dans l’anglais « think »).",
+        "ن (n) est une barque plus creuse avec un point au milieu. Astuce : compte les points avant de lire !"
+       ],
+       "items": [
+        {
+         "slug": "al-alif",
+         "kind": "kana",
+         "front": "ا",
+         "reading": "أَلِف",
+         "romaji": "alif",
+         "meaning": "ā"
+        },
+        {
+         "slug": "al-ba",
+         "kind": "kana",
+         "front": "ب",
+         "reading": "بَاء",
+         "romaji": "bāʾ",
+         "meaning": "b"
+        },
+        {
+         "slug": "al-ta",
+         "kind": "kana",
+         "front": "ت",
+         "reading": "تَاء",
+         "romaji": "tāʾ",
+         "meaning": "t"
+        },
+        {
+         "slug": "al-tha",
+         "kind": "kana",
+         "front": "ث",
+         "reading": "ثَاء",
+         "romaji": "thāʾ",
+         "meaning": "th (think)"
+        },
+        {
+         "slug": "al-nun",
+         "kind": "kana",
+         "front": "ن",
+         "reading": "نُون",
+         "romaji": "nūn",
+         "meaning": "n"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-lettres-l2",
+       "title": "ج ح خ ه : les sons soufflés",
+       "objective": "Distinguer trois lettres jumelles et deux sortes de h.",
+       "minutes": 5,
+       "explanation": [
+        "ج ح خ ont le même corps : un point au milieu pour ج (j), aucun pour ح (ḥ), un point dessus pour خ (kh, comme la jota espagnole).",
+        "ح est un h très soufflé, comme quand on fait de la buée sur une vitre. ه est un h léger, comme dans l’anglais « hello ».",
+        "La lettre se note ḥ avec un point dessous quand on écrit l’arabe en lettres latines : c’est la translittération."
+       ],
+       "items": [
+        {
+         "slug": "al-jim",
+         "kind": "kana",
+         "front": "ج",
+         "reading": "جِيم",
+         "romaji": "jīm",
+         "meaning": "j"
+        },
+        {
+         "slug": "al-hha",
+         "kind": "kana",
+         "front": "ح",
+         "reading": "حَاء",
+         "romaji": "ḥāʾ",
+         "meaning": "ḥ (h soufflé)"
+        },
+        {
+         "slug": "al-kha",
+         "kind": "kana",
+         "front": "خ",
+         "reading": "خَاء",
+         "romaji": "khāʾ",
+         "meaning": "kh (jota)"
+        },
+        {
+         "slug": "al-ha",
+         "kind": "kana",
+         "front": "ه",
+         "reading": "هَاء",
+         "romaji": "hāʾ",
+         "meaning": "h"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-lettres-l3",
+       "title": "د ذ ر ز و : les solitaires",
+       "objective": "Reconnaître les lettres qui ne s’attachent pas à la suivante.",
+       "minutes": 5,
+       "explanation": [
+        "د (d) et ذ (dh, comme dans l’anglais « this ») forment un angle. ر (r roulé) et ز (z) glissent sous la ligne. Un point change tout.",
+        "و se lit w devant une voyelle, ou ū (ou long) après un u.",
+        "Avec ا, ces lettres ne s’attachent jamais à celle qui suit : دار (maison) laisse un petit blanc après chaque lettre."
+       ],
+       "items": [
+        {
+         "slug": "al-dal",
+         "kind": "kana",
+         "front": "د",
+         "reading": "دَال",
+         "romaji": "dāl",
+         "meaning": "d"
+        },
+        {
+         "slug": "al-dhal",
+         "kind": "kana",
+         "front": "ذ",
+         "reading": "ذَال",
+         "romaji": "dhāl",
+         "meaning": "dh (this)"
+        },
+        {
+         "slug": "al-ra",
+         "kind": "kana",
+         "front": "ر",
+         "reading": "رَاء",
+         "romaji": "rāʾ",
+         "meaning": "r (roulé)"
+        },
+        {
+         "slug": "al-zay",
+         "kind": "kana",
+         "front": "ز",
+         "reading": "زَاي",
+         "romaji": "zāy",
+         "meaning": "z"
+        },
+        {
+         "slug": "al-waw",
+         "kind": "kana",
+         "front": "و",
+         "reading": "وَاو",
+         "romaji": "wāw",
+         "meaning": "w / ū"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      }
+     ]
+    },
+    {
+     "slug": "cimaa1-w1-c2",
+     "title": "Dents, gorge et boucles",
+     "lessons": [
+      {
+       "slug": "ar-lettres-l4",
+       "title": "س ش ص ض : clair ou emphatique",
+       "objective": "Opposer s, sh et les sons emphatiques.",
+       "minutes": 5,
+       "explanation": [
+        "س (s) a trois petites dents ; avec trois points, ش se lit sh, comme dans « chat ».",
+        "ص (ṣ) et ض (ḍ) sont emphatiques : la langue recule, la voix devient grave, et la voyelle voisine s’assombrit.",
+        "On surnomme l’arabe « la langue du ḍād » (لُغَةُ الضَّاد), tant ce son paraissait unique aux anciens grammairiens."
+       ],
+       "items": [
+        {
+         "slug": "al-sin",
+         "kind": "kana",
+         "front": "س",
+         "reading": "سِين",
+         "romaji": "sīn",
+         "meaning": "s"
+        },
+        {
+         "slug": "al-shin",
+         "kind": "kana",
+         "front": "ش",
+         "reading": "شِين",
+         "romaji": "shīn",
+         "meaning": "sh (chat)"
+        },
+        {
+         "slug": "al-sad",
+         "kind": "kana",
+         "front": "ص",
+         "reading": "صَاد",
+         "romaji": "ṣād",
+         "meaning": "ṣ (s emphatique)"
+        },
+        {
+         "slug": "al-dad",
+         "kind": "kana",
+         "front": "ض",
+         "reading": "ضَاد",
+         "romaji": "ḍād",
+         "meaning": "ḍ (d emphatique)"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-lettres-l5",
+       "title": "ط ظ ع غ : le fond de la gorge",
+       "objective": "Lire deux emphatiques et deux sons de gorge.",
+       "minutes": 5,
+       "explanation": [
+        "ط (ṭ) et ظ (ẓ) sont les versions emphatiques de ت et de ذ.",
+        "ع (ʿayn) n’existe pas en français : on serre la gorge, comme pour retenir sa voix. Écoute-le souvent avant de l’imiter.",
+        "غ (gh) est une bonne surprise : c’est à peu près le r de Paris !"
+       ],
+       "items": [
+        {
+         "slug": "al-tta",
+         "kind": "kana",
+         "front": "ط",
+         "reading": "طَاء",
+         "romaji": "ṭāʾ",
+         "meaning": "ṭ (t emphatique)"
+        },
+        {
+         "slug": "al-zza",
+         "kind": "kana",
+         "front": "ظ",
+         "reading": "ظَاء",
+         "romaji": "ẓāʾ",
+         "meaning": "ẓ (dh emphatique)"
+        },
+        {
+         "slug": "al-ayn",
+         "kind": "kana",
+         "front": "ع",
+         "reading": "عَيْن",
+         "romaji": "ʿayn",
+         "meaning": "ʿ (gorge serrée)"
+        },
+        {
+         "slug": "al-ghayn",
+         "kind": "kana",
+         "front": "غ",
+         "reading": "غَيْن",
+         "romaji": "ghayn",
+         "meaning": "gh (r de Paris)"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-lettres-l6",
+       "title": "ف ق ك ل م ي : l’alphabet au complet",
+       "objective": "Terminer l’alphabet.",
+       "minutes": 6,
+       "explanation": [
+        "ف (f) porte un point, ق (q) en porte deux et descend sous la ligne. ق se prononce tout au fond de la gorge ; ك (k) se prononce comme en français.",
+        "ل (l) monte haut et finit en crochet ; م (m) est une petite boucle ; ي (y, ou ī après un i) porte deux points dessous.",
+        "Voilà les 28 lettres ! Retrouve-les toutes, avec leurs formes, dans l’onglet Alphabet."
+       ],
+       "items": [
+        {
+         "slug": "al-fa",
+         "kind": "kana",
+         "front": "ف",
+         "reading": "فَاء",
+         "romaji": "fāʾ",
+         "meaning": "f"
+        },
+        {
+         "slug": "al-qaf",
+         "kind": "kana",
+         "front": "ق",
+         "reading": "قَاف",
+         "romaji": "qāf",
+         "meaning": "q (k guttural)"
+        },
+        {
+         "slug": "al-kaf",
+         "kind": "kana",
+         "front": "ك",
+         "reading": "كَاف",
+         "romaji": "kāf",
+         "meaning": "k"
+        },
+        {
+         "slug": "al-lam",
+         "kind": "kana",
+         "front": "ل",
+         "reading": "لَام",
+         "romaji": "lām",
+         "meaning": "l"
+        },
+        {
+         "slug": "al-mim",
+         "kind": "kana",
+         "front": "م",
+         "reading": "مِيم",
+         "romaji": "mīm",
+         "meaning": "m"
+        },
+        {
+         "slug": "al-ya",
+         "kind": "kana",
+         "front": "ي",
+         "reading": "يَاء",
+         "romaji": "yāʾ",
+         "meaning": "y / ī"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-w2",
+   "title": "Le jardin des voyelles",
+   "region": "Bagdad",
+   "description": "Voyelles brèves et longues, petits signes et formes liées : les lettres se donnent la main et deviennent des mots.",
+   "boss": {
+    "name": "Le Cheval d’ébène",
+    "glyph": "ح",
+    "intro": "Une cheville pour monter, une autre pour descendre : ce cheval volant n’obéit qu’à celui qui lit les signes placés au-dessus et au-dessous des lettres."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w2-c1",
+     "title": "Les signes qui chantent",
+     "lessons": [
+      {
+       "slug": "ar-voyelles-1",
+       "title": "Les trois voyelles brèves",
+       "objective": "Lire a, i et u sur n’importe quelle lettre.",
+       "minutes": 5,
+       "explanation": [
+        "Un petit trait au-dessus se lit a (بَ), un petit trait au-dessous se lit i (بِ), une petite boucle au-dessus se lit ou, noté u (بُ).",
+        "Ces signes aident les débutants : dans un journal ou un roman, on ne les écrit presque jamais. Dans Koto Quest, tu peux les masquer quand tu te sens prêt·e."
+       ],
+       "items": [
+        {
+         "slug": "al-s-ba",
+         "kind": "kana",
+         "front": "بَ",
+         "reading": "بَ",
+         "romaji": "ba",
+         "meaning": "ba"
+        },
+        {
+         "slug": "al-s-bi",
+         "kind": "kana",
+         "front": "بِ",
+         "reading": "بِ",
+         "romaji": "bi",
+         "meaning": "bi"
+        },
+        {
+         "slug": "al-s-bu",
+         "kind": "kana",
+         "front": "بُ",
+         "reading": "بُ",
+         "romaji": "bu",
+         "meaning": "bu"
+        },
+        {
+         "slug": "al-s-ka",
+         "kind": "kana",
+         "front": "كَ",
+         "reading": "كَ",
+         "romaji": "ka",
+         "meaning": "ka"
+        },
+        {
+         "slug": "al-s-ki",
+         "kind": "kana",
+         "front": "كِ",
+         "reading": "كِ",
+         "romaji": "ki",
+         "meaning": "ki"
+        },
+        {
+         "slug": "al-s-ku",
+         "kind": "kana",
+         "front": "كُ",
+         "reading": "كُ",
+         "romaji": "ku",
+         "meaning": "ku"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-voyelles-2",
+       "title": "Les voyelles longues",
+       "objective": "Entendre et lire la différence entre a et ā.",
+       "minutes": 5,
+       "explanation": [
+        "Pour allonger, on ajoute une lettre : ا après a (بَا = bā), ي après i (بِي = bī), و après u (بُو = bū).",
+        "La longueur change le sens : tiens la voyelle deux fois plus longtemps.",
+        "ل suivi de ا s’écrit d’un seul geste : لا (lā). C’est aussi le mot « non » !"
+       ],
+       "items": [
+        {
+         "slug": "al-s-baa",
+         "kind": "kana",
+         "front": "بَا",
+         "reading": "بَا",
+         "romaji": "bā",
+         "meaning": "bā"
+        },
+        {
+         "slug": "al-s-bii",
+         "kind": "kana",
+         "front": "بِي",
+         "reading": "بِي",
+         "romaji": "bī",
+         "meaning": "bī"
+        },
+        {
+         "slug": "al-s-buu",
+         "kind": "kana",
+         "front": "بُو",
+         "reading": "بُو",
+         "romaji": "bū",
+         "meaning": "bū"
+        },
+        {
+         "slug": "al-s-naa",
+         "kind": "kana",
+         "front": "نَا",
+         "reading": "نَا",
+         "romaji": "nā",
+         "meaning": "nā"
+        },
+        {
+         "slug": "al-s-nii",
+         "kind": "kana",
+         "front": "نِي",
+         "reading": "نِي",
+         "romaji": "nī",
+         "meaning": "nī"
+        },
+        {
+         "slug": "al-s-nuu",
+         "kind": "kana",
+         "front": "نُو",
+         "reading": "نُو",
+         "romaji": "nū",
+         "meaning": "nū"
+        },
+        {
+         "slug": "al-s-laa",
+         "kind": "kana",
+         "front": "لَا",
+         "reading": "لَا",
+         "romaji": "lā",
+         "meaning": "lā"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-voyelles-3",
+       "title": "Sukūn, shadda, tanwīn",
+       "objective": "Lire une consonne seule, doublée, et un n final.",
+       "minutes": 6,
+       "explanation": [
+        "Le petit rond ْ (sukūn) signifie « pas de voyelle » : هَلْ = hal. Le petit w ّ (shadda) double la lettre : أُمّ = umm, « mère ».",
+        "Une voyelle dessinée deux fois ajoute un n : دٌ = dun, دًا = dan, دٍ = din. C’est le tanwīn, qui marque souvent « un » ou « une »."
+       ],
+       "items": [
+        {
+         "slug": "al-s-hal",
+         "kind": "kana",
+         "front": "هَلْ",
+         "reading": "هَلْ",
+         "romaji": "hal",
+         "meaning": "hal"
+        },
+        {
+         "slug": "al-s-qul",
+         "kind": "kana",
+         "front": "قُلْ",
+         "reading": "قُلْ",
+         "romaji": "qul",
+         "meaning": "qul"
+        },
+        {
+         "slug": "al-s-an",
+         "kind": "kana",
+         "front": "عَنْ",
+         "reading": "عَنْ",
+         "romaji": "ʿan",
+         "meaning": "ʿan"
+        },
+        {
+         "slug": "al-s-umm",
+         "kind": "kana",
+         "front": "أُمّ",
+         "reading": "أُمّ",
+         "romaji": "umm",
+         "meaning": "umm"
+        },
+        {
+         "slug": "al-s-hubb",
+         "kind": "kana",
+         "front": "حُبّ",
+         "reading": "حُبّ",
+         "romaji": "ḥubb",
+         "meaning": "ḥubb"
+        },
+        {
+         "slug": "al-s-kull",
+         "kind": "kana",
+         "front": "كُلّ",
+         "reading": "كُلّ",
+         "romaji": "kull",
+         "meaning": "kull"
+        },
+        {
+         "slug": "al-s-dun",
+         "kind": "kana",
+         "front": "دٌ",
+         "reading": "دٌ",
+         "romaji": "dun",
+         "meaning": "dun"
+        },
+        {
+         "slug": "al-s-dan",
+         "kind": "kana",
+         "front": "دًا",
+         "reading": "دًا",
+         "romaji": "dan",
+         "meaning": "dan"
+        },
+        {
+         "slug": "al-s-din",
+         "kind": "kana",
+         "front": "دٍ",
+         "reading": "دٍ",
+         "romaji": "din",
+         "meaning": "din"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      }
+     ]
+    },
+    {
+     "slug": "cimaa1-w2-c2",
+     "title": "Les lettres se donnent la main",
+     "lessons": [
+      {
+       "slug": "ar-formes-1",
+       "title": "ء ة ى et les premières formes liées",
+       "objective": "Reconnaître trois signes spéciaux et les formes de ب.",
+       "minutes": 6,
+       "explanation": [
+        "ء (hamza) est un petit arrêt de la gorge. Elle s’assoit souvent sur une lettre : أ, إ, ؤ, ئ.",
+        "ة marque souvent le féminin et se lit a en fin de phrase ; ى se lit ā en fin de mot.",
+        "Dans un mot, les lettres s’attachent : ب devient بـ au début, ـبـ au milieu et ـب à la fin. La queue ne reste qu’à la fin."
+       ],
+       "items": [
+        {
+         "slug": "al-hamza",
+         "kind": "kana",
+         "front": "ء",
+         "reading": "هَمْزَة",
+         "romaji": "hamza",
+         "meaning": "ʾ (coup de glotte)"
+        },
+        {
+         "slug": "al-marbuta",
+         "kind": "kana",
+         "front": "ة",
+         "reading": "تَاء مَرْبُوطَة",
+         "romaji": "tāʾ marbūṭa",
+         "meaning": "a (féminin)"
+        },
+        {
+         "slug": "al-maqsura",
+         "kind": "kana",
+         "front": "ى",
+         "reading": "أَلِف مَقْصُورَة",
+         "romaji": "alif maqṣūra",
+         "meaning": "ā (en fin de mot)"
+        },
+        {
+         "slug": "al-ba-i",
+         "kind": "kana",
+         "front": "بـ",
+         "reading": "بـ",
+         "romaji": "bāʾ",
+         "meaning": "b au début d’un mot"
+        },
+        {
+         "slug": "al-ba-m",
+         "kind": "kana",
+         "front": "ـبـ",
+         "reading": "ـبـ",
+         "romaji": "bāʾ",
+         "meaning": "b au milieu d’un mot"
+        },
+        {
+         "slug": "al-ba-f",
+         "kind": "kana",
+         "front": "ـب",
+         "reading": "ـب",
+         "romaji": "bāʾ",
+         "meaning": "b à la fin d’un mot"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-formes-2",
+       "title": "Les formes de ج ع ه ك",
+       "objective": "Repérer les lettres qui changent le plus.",
+       "minutes": 7,
+       "explanation": [
+        "ج perd son grand ventre : جـ, ـجـ, ـج. ح et خ font de même.",
+        "ع est la plus changeante : عـ au début, ـعـ (un petit nœud) au milieu, ـع à la fin. غ suit, avec son point.",
+        "ه a trois visages : هـ, ـهـ et ـه. ك se couche : كـ, ـكـ, ـك."
+       ],
+       "items": [
+        {
+         "slug": "al-jim-i",
+         "kind": "kana",
+         "front": "جـ",
+         "reading": "جـ",
+         "romaji": "jīm",
+         "meaning": "j au début d’un mot"
+        },
+        {
+         "slug": "al-jim-m",
+         "kind": "kana",
+         "front": "ـجـ",
+         "reading": "ـجـ",
+         "romaji": "jīm",
+         "meaning": "j au milieu d’un mot"
+        },
+        {
+         "slug": "al-jim-f",
+         "kind": "kana",
+         "front": "ـج",
+         "reading": "ـج",
+         "romaji": "jīm",
+         "meaning": "j à la fin d’un mot"
+        },
+        {
+         "slug": "al-ayn-i",
+         "kind": "kana",
+         "front": "عـ",
+         "reading": "عـ",
+         "romaji": "ʿayn",
+         "meaning": "ʿ au début d’un mot"
+        },
+        {
+         "slug": "al-ayn-m",
+         "kind": "kana",
+         "front": "ـعـ",
+         "reading": "ـعـ",
+         "romaji": "ʿayn",
+         "meaning": "ʿ au milieu d’un mot"
+        },
+        {
+         "slug": "al-ayn-f",
+         "kind": "kana",
+         "front": "ـع",
+         "reading": "ـع",
+         "romaji": "ʿayn",
+         "meaning": "ʿ à la fin d’un mot"
+        },
+        {
+         "slug": "al-ha-i",
+         "kind": "kana",
+         "front": "هـ",
+         "reading": "هـ",
+         "romaji": "hāʾ",
+         "meaning": "h au début d’un mot"
+        },
+        {
+         "slug": "al-ha-m",
+         "kind": "kana",
+         "front": "ـهـ",
+         "reading": "ـهـ",
+         "romaji": "hāʾ",
+         "meaning": "h au milieu d’un mot"
+        },
+        {
+         "slug": "al-ha-f",
+         "kind": "kana",
+         "front": "ـه",
+         "reading": "ـه",
+         "romaji": "hāʾ",
+         "meaning": "h à la fin d’un mot"
+        },
+        {
+         "slug": "al-kaf-i",
+         "kind": "kana",
+         "front": "كـ",
+         "reading": "كـ",
+         "romaji": "kāf",
+         "meaning": "k au début d’un mot"
+        },
+        {
+         "slug": "al-kaf-m",
+         "kind": "kana",
+         "front": "ـكـ",
+         "reading": "ـكـ",
+         "romaji": "kāf",
+         "meaning": "k au milieu d’un mot"
+        },
+        {
+         "slug": "al-kaf-f",
+         "kind": "kana",
+         "front": "ـك",
+         "reading": "ـك",
+         "romaji": "kāf",
+         "meaning": "k à la fin d’un mot"
+        }
+       ],
+       "examples": [],
+       "exercises": []
+      },
+      {
+       "slug": "ar-premiers-mots",
+       "title": "Mes premiers mots",
+       "objective": "Lire des mots entiers, lettre après lettre.",
+       "minutes": 7,
+       "explanation": [
+        "Lis de droite à gauche, consonne puis voyelle : كِتَاب = ki + tā + b, « livre ».",
+        "Dans بَاب (porte), les lettres ا et ب ne se touchent pas : ا ne s’attache jamais à la suivante.",
+        "Le verbe « être » ne s’écrit pas au présent : هٰذَا بَاب signifie « c’est une porte »."
+       ],
+       "items": [
+        {
+         "slug": "ar-bab",
+         "kind": "vocabulary",
+         "front": "بَاب",
+         "reading": "bāb",
+         "romaji": null,
+         "meaning": "porte"
+        },
+        {
+         "slug": "ar-kitab",
+         "kind": "vocabulary",
+         "front": "كِتَاب",
+         "reading": "kitāb",
+         "romaji": null,
+         "meaning": "livre"
+        },
+        {
+         "slug": "ar-bayt",
+         "kind": "vocabulary",
+         "front": "بَيْت",
+         "reading": "bayt",
+         "romaji": null,
+         "meaning": "maison"
+        },
+        {
+         "slug": "ar-qalam",
+         "kind": "vocabulary",
+         "front": "قَلَم",
+         "reading": "qalam",
+         "romaji": null,
+         "meaning": "stylo"
+        },
+        {
+         "slug": "ar-shams",
+         "kind": "vocabulary",
+         "front": "شَمْس",
+         "reading": "shams",
+         "romaji": null,
+         "meaning": "soleil"
+        },
+        {
+         "slug": "ar-qamar",
+         "kind": "vocabulary",
+         "front": "قَمَر",
+         "reading": "qamar",
+         "romaji": null,
+         "meaning": "lune"
+        },
+        {
+         "slug": "ar-layl",
+         "kind": "vocabulary",
+         "front": "لَيْل",
+         "reading": "layl",
+         "romaji": null,
+         "meaning": "nuit"
+        },
+        {
+         "slug": "ar-malik",
+         "kind": "vocabulary",
+         "front": "مَلِك",
+         "reading": "malik",
+         "romaji": null,
+         "meaning": "roi"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "هٰذَا كِتَاب.",
+         "reading": "hādhā kitāb.",
+         "fr": "C’est un livre."
+        },
+        {
+         "jp": "هٰذَا بَيْت.",
+         "reading": "hādhā bayt.",
+         "fr": "C’est une maison."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا ＿.",
+         "choices": [
+          "قَلَم",
+          "قَمَر",
+          "لَيْل"
+         ],
+         "answer": "قَلَم",
+         "explanation": "قَلَم (qalam) est le stylo ; قَمَر (qamar) est la lune : seules les deux dernières lettres changent.",
+         "translation": "C’est un stylo."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "هٰذَا بَاب.",
+         "translation": "C’est une porte.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "بَاب = bāb, « porte »."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "هٰذَا بَيْت.",
+         "translation": "C’est un livre.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "بَيْت = bayt, « maison ». Le livre se dit كِتَاب."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-w3",
+   "title": "La lampe des présentations",
+   "region": "Bagdad",
+   "description": "Saluer, dire son nom, son pays et son métier : l’arabe se passe du verbe « être ».",
+   "boss": {
+    "name": "Le Génie de la lampe",
+    "glyph": "ج",
+    "intro": "« Qui m’appelle ? » tonne le génie d’Aladin. Il n’obéit qu’à ceux qui savent se présenter poliment."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w3-c1",
+     "title": "Bonjour !",
+     "lessons": [
+      {
+       "slug": "ar-saluer",
+       "title": "Saluer et remercier",
+       "objective": "Ouvrir et fermer une conversation.",
+       "minutes": 6,
+       "explanation": [
+        "السَّلَامُ عَلَيْكُمْ (« que la paix soit sur vous ») est le salut le plus répandu. On répond en miroir : وَعَلَيْكُمُ السَّلَام.",
+        "À صَبَاحَ الخَيْرِ (« matin du bien ») on répond صَبَاحَ النُّور (« matin de la lumière »)."
+       ],
+       "items": [
+        {
+         "slug": "ar-marhaban",
+         "kind": "vocabulary",
+         "front": "مَرْحَبًا",
+         "reading": "marḥaban",
+         "romaji": null,
+         "meaning": "bonjour ; salut"
+        },
+        {
+         "slug": "ar-salam",
+         "kind": "vocabulary",
+         "front": "السَّلَامُ عَلَيْكُمْ",
+         "reading": "as-salāmu ʿalaykum",
+         "romaji": null,
+         "meaning": "que la paix soit sur vous (bonjour)"
+        },
+        {
+         "slug": "ar-sabah-khayr",
+         "kind": "vocabulary",
+         "front": "صَبَاحَ الخَيْر",
+         "reading": "ṣabāḥa l-khayr",
+         "romaji": null,
+         "meaning": "bonjour (le matin, en arabe)"
+        },
+        {
+         "slug": "ar-masa-khayr",
+         "kind": "vocabulary",
+         "front": "مَسَاءَ الخَيْر",
+         "reading": "masāʾa l-khayr",
+         "romaji": null,
+         "meaning": "bonsoir (en arabe)"
+        },
+        {
+         "slug": "ar-shukran",
+         "kind": "vocabulary",
+         "front": "شُكْرًا",
+         "reading": "shukran",
+         "romaji": null,
+         "meaning": "merci"
+        },
+        {
+         "slug": "ar-afwan",
+         "kind": "vocabulary",
+         "front": "عَفْوًا",
+         "reading": "ʿafwan",
+         "romaji": null,
+         "meaning": "de rien ; pardon"
+        },
+        {
+         "slug": "ar-naam",
+         "kind": "vocabulary",
+         "front": "نَعَمْ",
+         "reading": "naʿam",
+         "romaji": null,
+         "meaning": "oui"
+        },
+        {
+         "slug": "ar-la",
+         "kind": "vocabulary",
+         "front": "لَا",
+         "reading": "lā",
+         "romaji": null,
+         "meaning": "non"
+        },
+        {
+         "slug": "ar-maa-salama",
+         "kind": "vocabulary",
+         "front": "مَعَ السَّلَامَة",
+         "reading": "maʿa s-salāma",
+         "romaji": null,
+         "meaning": "au revoir (« avec la paix »)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "صَبَاحَ الخَيْرِ يَا لَيْلَى!",
+         "reading": "ṣabāḥa l-khayri yā laylā!",
+         "fr": "Bonjour, Layla !"
+        },
+        {
+         "jp": "شُكْرًا، مَعَ السَّلَامَة.",
+         "reading": "shukran, maʿa s-salāma.",
+         "fr": "Merci, au revoir."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَمِير",
+           "jp": "السَّلَامُ عَلَيْكُمْ!"
+          }
+         ],
+         "translation": "Que la paix soit sur vous !",
+         "choices": [
+          "وَعَلَيْكُمُ السَّلَام!",
+          "عَفْوًا!",
+          "مَعَ السَّلَامَة!"
+         ],
+         "answer": "وَعَلَيْكُمُ السَّلَام!",
+         "explanation": "On retourne la formule : « et sur vous la paix »."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "لَيْلَى",
+           "jp": "شُكْرًا!"
+          }
+         ],
+         "translation": "Merci !",
+         "choices": [
+          "عَفْوًا.",
+          "صَبَاحَ النُّور.",
+          "لَا."
+         ],
+         "answer": "عَفْوًا.",
+         "explanation": "عَفْوًا répond à un merci."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "المُعَلِّم",
+           "jp": "صَبَاحَ الخَيْر!"
+          }
+         ],
+         "translation": "Bonjour ! (le matin)",
+         "choices": [
+          "صَبَاحَ النُّور!",
+          "مَسَاءَ النُّور!",
+          "نَعَمْ!"
+         ],
+         "answer": "صَبَاحَ النُّور!",
+         "explanation": "Le matin, on répond « matin de la lumière »."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ الخَيْر، يَا أُسْتَاذ! (٢٠:٠٠)",
+         "choices": [
+          "مَسَاءَ",
+          "صَبَاحَ",
+          "مَعَ"
+         ],
+         "answer": "مَسَاءَ",
+         "explanation": "Il est vingt heures : مَسَاءَ الخَيْرِ, bonsoir.",
+         "translation": "Bonsoir, professeur ! (20 h)"
+        }
+       ]
+      },
+      {
+       "slug": "ar-nom",
+       "title": "Je m’appelle…",
+       "objective": "Dire son nom et demander celui de l’autre.",
+       "minutes": 7,
+       "explanation": [
+        "« Mon, ton, son » se collent à la fin du nom : اِسْم (nom) → اِسْمِي (mon nom), اِسْمُكَ (ton nom, à un homme), اِسْمُكِ (ton nom, à une femme).",
+        "« Tu » change aussi : أَنْتَ pour un homme, أَنْتِ pour une femme. Seule la dernière voyelle les distingue.",
+        "مَا demande « quoi », مَنْ demande « qui » : مَا اسْمُكَ؟ (quel est ton nom ?), مَنْ أَنْتَ؟ (qui es-tu ?)."
+       ],
+       "items": [
+        {
+         "slug": "ar-ana",
+         "kind": "vocabulary",
+         "front": "أَنَا",
+         "reading": "anā",
+         "romaji": null,
+         "meaning": "je ; moi"
+        },
+        {
+         "slug": "ar-anta",
+         "kind": "vocabulary",
+         "front": "أَنْتَ",
+         "reading": "anta",
+         "romaji": null,
+         "meaning": "tu (à un homme)"
+        },
+        {
+         "slug": "ar-anti",
+         "kind": "vocabulary",
+         "front": "أَنْتِ",
+         "reading": "anti",
+         "romaji": null,
+         "meaning": "tu (à une femme)"
+        },
+        {
+         "slug": "ar-huwa",
+         "kind": "vocabulary",
+         "front": "هُوَ",
+         "reading": "huwa",
+         "romaji": null,
+         "meaning": "il ; lui"
+        },
+        {
+         "slug": "ar-hiya",
+         "kind": "vocabulary",
+         "front": "هِيَ",
+         "reading": "hiya",
+         "romaji": null,
+         "meaning": "elle"
+        },
+        {
+         "slug": "ar-ism",
+         "kind": "vocabulary",
+         "front": "اِسْم",
+         "reading": "ism",
+         "romaji": null,
+         "meaning": "nom ; prénom"
+        },
+        {
+         "slug": "ar-ma",
+         "kind": "vocabulary",
+         "front": "مَا",
+         "reading": "mā",
+         "romaji": null,
+         "meaning": "quoi"
+        },
+        {
+         "slug": "ar-man",
+         "kind": "vocabulary",
+         "front": "مَنْ",
+         "reading": "man",
+         "romaji": null,
+         "meaning": "qui ?"
+        },
+        {
+         "slug": "gram-ar-ismi",
+         "kind": "grammar",
+         "front": "اِسْمِي",
+         "reading": "ismī",
+         "romaji": null,
+         "meaning": "mon nom est (je m’appelle)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "اِسْمِي نُور.",
+         "reading": "ismī nūr.",
+         "fr": "Je m’appelle Nour."
+        },
+        {
+         "jp": "مَا اسْمُكَ؟",
+         "reading": "mā smuka?",
+         "fr": "Comment t’appelles-tu ? (à un homme)"
+        },
+        {
+         "jp": "هُوَ سَمِير، وَهِيَ لَيْلَى.",
+         "reading": "huwa samīr, wa-hiya laylā.",
+         "fr": "Lui, c’est Samir, et elle, c’est Layla."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَمِير",
+           "jp": "مَا اسْمُكِ؟"
+          }
+         ],
+         "translation": "Comment t’appelles-tu ?",
+         "choices": [
+          "اِسْمِي لَيْلَى.",
+          "هُوَ سَمِير.",
+          "شُكْرًا."
+         ],
+         "answer": "اِسْمِي لَيْلَى.",
+         "explanation": "On répond avec اِسْمِي, « mon nom est »."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ لَيْلَى، وَهُوَ سَمِير.",
+         "choices": [
+          "هِيَ",
+          "هُوَ",
+          "مَا"
+         ],
+         "answer": "هِيَ",
+         "explanation": "Layla est une femme : هِيَ.",
+         "translation": "Elle, c’est Layla, et lui, c’est Samir."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ هُوَ؟ هُوَ سَمِير.",
+         "choices": [
+          "مَنْ",
+          "مَا",
+          "نَعَمْ"
+         ],
+         "answer": "مَنْ",
+         "explanation": "Pour une personne, on demande مَنْ, « qui ».",
+         "translation": "Qui est-il ? C’est Samir."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Demande son nom à un homme, puis dis merci.",
+         "answer": [
+          "مَا",
+          "اسْمُكَ؟",
+          "شُكْرًا!"
+         ],
+         "explanation": "La question commence par مَا ; le possessif كَ est collé au nom."
+        }
+       ]
+      },
+      {
+       "slug": "ar-pays-metier",
+       "title": "D’où viens-tu ?",
+       "objective": "Dire son pays et son métier, au masculin et au féminin.",
+       "minutes": 8,
+       "explanation": [
+        "Pas de verbe « être » au présent : أَنَا طَالِب, mot à mot « moi étudiant ».",
+        "Le féminin s’obtient très souvent en ajoutant ة : طَالِب → طَالِبَة (étudiante), طَبِيب → طَبِيبَة (femme médecin).",
+        "مِنْ indique l’origine : أَنَا مِنْ فَرَنْسَا. Devant l’article, il devient مِنَ : مِنَ المَغْرِب."
+       ],
+       "items": [
+        {
+         "slug": "ar-min",
+         "kind": "vocabulary",
+         "front": "مِنْ",
+         "reading": "min",
+         "romaji": null,
+         "meaning": "de, depuis (provenance)"
+        },
+        {
+         "slug": "ar-ayna",
+         "kind": "vocabulary",
+         "front": "أَيْنَ",
+         "reading": "ayna",
+         "romaji": null,
+         "meaning": "où ?"
+        },
+        {
+         "slug": "ar-faransa",
+         "kind": "vocabulary",
+         "front": "فَرَنْسَا",
+         "reading": "faransā",
+         "romaji": null,
+         "meaning": "la France"
+        },
+        {
+         "slug": "ar-maghrib",
+         "kind": "vocabulary",
+         "front": "المَغْرِب",
+         "reading": "al-maghrib",
+         "romaji": null,
+         "meaning": "le Maroc"
+        },
+        {
+         "slug": "ar-misr",
+         "kind": "vocabulary",
+         "front": "مِصْر",
+         "reading": "miṣr",
+         "romaji": null,
+         "meaning": "l’Égypte"
+        },
+        {
+         "slug": "ar-talib",
+         "kind": "vocabulary",
+         "front": "طَالِب",
+         "reading": "ṭālib",
+         "romaji": null,
+         "meaning": "étudiant"
+        },
+        {
+         "slug": "ar-muallim",
+         "kind": "vocabulary",
+         "front": "مُعَلِّم",
+         "reading": "muʿallim",
+         "romaji": null,
+         "meaning": "professeur"
+        },
+        {
+         "slug": "ar-tabib",
+         "kind": "vocabulary",
+         "front": "طَبِيب",
+         "reading": "ṭabīb",
+         "romaji": null,
+         "meaning": "médecin"
+        },
+        {
+         "slug": "gram-ar-fem-a",
+         "kind": "grammar",
+         "front": "ـَة",
+         "reading": null,
+         "romaji": null,
+         "meaning": "marque du féminin (en arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أَنَا مِنْ فَرَنْسَا.",
+         "reading": "anā min faransā.",
+         "fr": "Je viens de France."
+        },
+        {
+         "jp": "هِيَ طَبِيبَةٌ مِنَ المَغْرِب.",
+         "reading": "hiya ṭabībatun mina l-maghrib.",
+         "fr": "Elle est médecin, du Maroc."
+        },
+        {
+         "jp": "مِنْ أَيْنَ أَنْتَ؟",
+         "reading": "min ayna anta?",
+         "fr": "D’où viens-tu ? (à un homme)"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَيْلَى ＿.",
+         "choices": [
+          "طَالِبَة",
+          "طَالِب",
+          "مُعَلِّم"
+         ],
+         "answer": "طَالِبَة",
+         "explanation": "Layla est une femme : on ajoute ة.",
+         "translation": "Layla est étudiante."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا ＿ مِصْر.",
+         "choices": [
+          "مِنْ",
+          "مَا",
+          "مَنْ"
+         ],
+         "answer": "مِنْ",
+         "explanation": "مِنْ (min) = de ; مَنْ (man) = qui. Une seule voyelle les sépare !",
+         "translation": "Je viens d’Égypte."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "لَيْلَى",
+           "jp": "مِنْ أَيْنَ أَنْتَ؟"
+          }
+         ],
+         "translation": "D’où viens-tu ?",
+         "choices": [
+          "أَنَا مِنْ فَرَنْسَا.",
+          "أَنَا طَبِيب.",
+          "اِسْمِي سَمِير."
+         ],
+         "answer": "أَنَا مِنْ فَرَنْسَا.",
+         "explanation": "أَيْنَ demande un lieu."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "سَمِيرٌ مُعَلِّمٌ مِنْ مِصْر.",
+         "translation": "Samir est un enseignant égyptien.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "مُعَلِّم = enseignant, مِنْ مِصْر = d’Égypte."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Je suis étudiant, je viens du Maroc. »",
+         "answer": [
+          "أَنَا",
+          "طَالِبٌ",
+          "مِنَ",
+          "المَغْرِب."
+         ],
+         "explanation": "Pas de verbe : sujet, métier, puis origine avec مِنَ."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-w4",
+   "title": "La caverne aux quarante jarres",
+   "region": "Bagdad",
+   "description": "Présenter sa famille, dire « mon, ton, son » et compter de zéro à dix.",
+   "boss": {
+    "name": "Le Chef des quarante voleurs",
+    "glyph": "ل",
+    "intro": "« Sésame, ouvre-toi ! » Le chef compte et recompte ses voleurs et jamais il ne trouve quarante. Compte mieux que lui, et la caverne s’ouvrira."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w4-c1",
+     "title": "La maison d’Ali Baba",
+     "lessons": [
+      {
+       "slug": "ar-famille",
+       "title": "La famille",
+       "objective": "Nommer ses proches et dire « mon ».",
+       "minutes": 7,
+       "explanation": [
+        "« Mon » s’attache au nom sous la forme ـِي : أَخ → أَخِي (mon frère), أُمّ → أُمِّي (ma mère).",
+        "اِبْن (fils) et بِنْت (fille) servent aussi dans les noms : اِبْن سِينَا est le « fils de Sina », Avicenne."
+       ],
+       "items": [
+        {
+         "slug": "ar-ab",
+         "kind": "vocabulary",
+         "front": "أَب",
+         "reading": "ab",
+         "romaji": null,
+         "meaning": "père"
+        },
+        {
+         "slug": "ar-umm",
+         "kind": "vocabulary",
+         "front": "أُمّ",
+         "reading": "umm",
+         "romaji": null,
+         "meaning": "mère"
+        },
+        {
+         "slug": "ar-akh",
+         "kind": "vocabulary",
+         "front": "أَخ",
+         "reading": "akh",
+         "romaji": null,
+         "meaning": "frère"
+        },
+        {
+         "slug": "ar-ukht",
+         "kind": "vocabulary",
+         "front": "أُخْت",
+         "reading": "ukht",
+         "romaji": null,
+         "meaning": "sœur"
+        },
+        {
+         "slug": "ar-ibn",
+         "kind": "vocabulary",
+         "front": "اِبْن",
+         "reading": "ibn",
+         "romaji": null,
+         "meaning": "fils"
+        },
+        {
+         "slug": "ar-bint",
+         "kind": "vocabulary",
+         "front": "بِنْت",
+         "reading": "bint",
+         "romaji": null,
+         "meaning": "fille"
+        },
+        {
+         "slug": "ar-zawj",
+         "kind": "vocabulary",
+         "front": "زَوْج",
+         "reading": "zawj",
+         "romaji": null,
+         "meaning": "mari"
+        },
+        {
+         "slug": "ar-zawja",
+         "kind": "vocabulary",
+         "front": "زَوْجَة",
+         "reading": "zawja",
+         "romaji": null,
+         "meaning": "épouse, femme"
+        },
+        {
+         "slug": "ar-usra",
+         "kind": "vocabulary",
+         "front": "أُسْرَة",
+         "reading": "usra",
+         "romaji": null,
+         "meaning": "famille"
+        },
+        {
+         "slug": "gram-ar-mon-i",
+         "kind": "grammar",
+         "front": "ـِي",
+         "reading": null,
+         "romaji": null,
+         "meaning": "mon, ma (collé au nom arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "هٰذَا أَبِي، وَهٰذِهِ أُمِّي.",
+         "reading": "hādhā abī, wa-hādhihi ummī.",
+         "fr": "Voici mon père, et voici ma mère."
+        },
+        {
+         "jp": "أُخْتِي طَالِبَة.",
+         "reading": "ukhtī ṭāliba.",
+         "fr": "Ma sœur est étudiante."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذِهِ ＿، وَهِيَ طَبِيبَة.",
+         "choices": [
+          "أُمِّي",
+          "أَبِي",
+          "أَخِي"
+         ],
+         "answer": "أُمِّي",
+         "explanation": "هٰذِهِ et هِيَ annoncent une femme : أُمِّي, ma mère.",
+         "translation": "Voici ma mère, elle est médecin."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَمِير",
+           "jp": "مَنْ هُوَ؟"
+          }
+         ],
+         "translation": "Qui est-ce ? (un homme)",
+         "choices": [
+          "هُوَ أَخِي.",
+          "هِيَ أُخْتِي.",
+          "أَنَا مِنْ مِصْر."
+         ],
+         "answer": "هُوَ أَخِي.",
+         "explanation": "هُوَ : on parle d’un homme, donc du frère."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أُخْتِي مُعَلِّمَة.",
+         "translation": "Mon frère est enseignant.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "أُخْتِي = ma sœur. Mon frère se dit أَخِي."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Présente ton père : « Voici mon père, il est médecin. »",
+         "answer": [
+          "هٰذَا",
+          "أَبِي،",
+          "وَهُوَ",
+          "طَبِيب."
+         ],
+         "explanation": "هٰذَا présente un homme ; هُوَ le reprend."
+        }
+       ]
+      },
+      {
+       "slug": "ar-possessifs",
+       "title": "J’ai… et ses possessifs",
+       "objective": "Dire ce qu’on a, et à qui sont les choses.",
+       "minutes": 8,
+       "explanation": [
+        "Il n’y a pas de verbe « avoir » : on dit عِنْدِي, « chez moi ». عِنْدِي أُخْت = j’ai une sœur.",
+        "Les mêmes terminaisons servent partout : ـِي (mon), ـكَ / ـكِ (ton), ـهُ (son, à lui), ـهَا (son, à elle). كِتَابُهُ = son livre à lui, كِتَابُهَا = son livre à elle.",
+        "هَلْ placé en tête transforme une phrase en question : هَلْ عِنْدَكَ أَخ؟ (as-tu un frère ?)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-indi",
+         "kind": "grammar",
+         "front": "عِنْدِي",
+         "reading": "ʿindī",
+         "romaji": null,
+         "meaning": "j’ai (« chez moi »)"
+        },
+        {
+         "slug": "gram-ar-indaka",
+         "kind": "grammar",
+         "front": "عِنْدَكَ",
+         "reading": "ʿindaka",
+         "romaji": null,
+         "meaning": "tu as (à un homme)"
+        },
+        {
+         "slug": "gram-ar-hal",
+         "kind": "grammar",
+         "front": "هَلْ",
+         "reading": "hal",
+         "romaji": null,
+         "meaning": "est-ce que… ? (en arabe)"
+        },
+        {
+         "slug": "gram-ar-hu",
+         "kind": "grammar",
+         "front": "ـهُ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "son, sa (à lui, collé au nom)"
+        },
+        {
+         "slug": "gram-ar-ha",
+         "kind": "grammar",
+         "front": "ـهَا",
+         "reading": null,
+         "romaji": null,
+         "meaning": "son, sa (à elle, collé au nom)"
+        },
+        {
+         "slug": "ar-sadiq",
+         "kind": "vocabulary",
+         "front": "صَدِيق",
+         "reading": "ṣadīq",
+         "romaji": null,
+         "meaning": "ami"
+        },
+        {
+         "slug": "ar-walad",
+         "kind": "vocabulary",
+         "front": "وَلَد",
+         "reading": "walad",
+         "romaji": null,
+         "meaning": "garçon"
+        },
+        {
+         "slug": "ar-sura",
+         "kind": "vocabulary",
+         "front": "صُورَة",
+         "reading": "ṣūra",
+         "romaji": null,
+         "meaning": "photo ; image"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "عِنْدِي أَخٌ وَأُخْت.",
+         "reading": "ʿindī akhun wa-ukht.",
+         "fr": "J’ai un frère et une sœur."
+        },
+        {
+         "jp": "هَلْ عِنْدَكَ صُورَة؟",
+         "reading": "hal ʿindaka ṣūra?",
+         "fr": "As-tu une photo ?"
+        },
+        {
+         "jp": "هٰذَا سَمِير، وَهٰذَا كِتَابُهُ.",
+         "reading": "hādhā samīr, wa-hādhā kitābuhu.",
+         "fr": "Voici Samir, et voici son livre."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذِهِ لَيْلَى، وَهٰذَا ＿.",
+         "choices": [
+          "أَخُوهَا",
+          "أَخُوهُ",
+          "أَخِي أَنَا"
+         ],
+         "answer": "أَخُوهَا",
+         "explanation": "Le frère de Layla, à elle : ـهَا. أَخ prend un و devant une terminaison.",
+         "translation": "Voici Layla, et voici son frère."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ عِنْدَكَ أُخْت؟ نَعَمْ، عِنْدِي أُخْت.",
+         "choices": [
+          "هَلْ",
+          "مَا",
+          "أَيْنَ"
+         ],
+         "answer": "هَلْ",
+         "explanation": "La réponse est « oui » : la question commence par هَلْ.",
+         "translation": "As-tu une sœur ? Oui, j’ai une sœur."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "لَيْلَى",
+           "jp": "هَلْ عِنْدَكَ أَخ؟"
+          }
+         ],
+         "translation": "As-tu un frère ?",
+         "choices": [
+          "لَا، عِنْدِي أُخْت.",
+          "اِسْمِي سَمِير.",
+          "هُوَ مِنْ فَرَنْسَا."
+         ],
+         "answer": "لَا، عِنْدِي أُخْت.",
+         "explanation": "À هَلْ, on répond par نَعَمْ ou لَا."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "عِنْدِي صَدِيقٌ مِنَ المَغْرِب.",
+         "translation": "J’ai un ami marocain.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "عِنْدِي = j’ai, صَدِيق = ami."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa1-w4-c2",
+     "title": "Compter les voleurs",
+     "lessons": [
+      {
+       "slug": "ar-nombres",
+       "title": "De zéro à dix",
+       "objective": "Compter et lire les chiffres du monde arabe.",
+       "minutes": 8,
+       "explanation": [
+        "Nos chiffres 1, 2, 3 viennent des Arabes, qui les ont reçus de l’Inde ! Le Maghreb les utilise ; du Caire à Bagdad, on écrit ٠ ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩.",
+        "Attention aux faux amis : ٥ est un cinq (pas un zéro), ٦ un six, ٧ un sept et ٨ un huit. Les nombres, eux, se lisent de gauche à droite.",
+        "Pour l’âge : عُمْرِي (mon âge) + nombre + سَنَوَات (années) : عُمْرِي عَشْرُ سَنَوَات, j’ai dix ans."
+       ],
+       "items": [
+        {
+         "slug": "ar-sifr",
+         "kind": "vocabulary",
+         "front": "صِفْر",
+         "reading": "ṣifr",
+         "romaji": null,
+         "meaning": "zéro"
+        },
+        {
+         "slug": "ar-wahid",
+         "kind": "vocabulary",
+         "front": "وَاحِد",
+         "reading": "wāḥid",
+         "romaji": null,
+         "meaning": "un (1)"
+        },
+        {
+         "slug": "ar-ithnan",
+         "kind": "vocabulary",
+         "front": "اِثْنَانِ",
+         "reading": "ithnāni",
+         "romaji": null,
+         "meaning": "deux"
+        },
+        {
+         "slug": "ar-thalatha",
+         "kind": "vocabulary",
+         "front": "ثَلَاثَة",
+         "reading": "thalātha",
+         "romaji": null,
+         "meaning": "trois"
+        },
+        {
+         "slug": "ar-arbaa",
+         "kind": "vocabulary",
+         "front": "أَرْبَعَة",
+         "reading": "arbaʿa",
+         "romaji": null,
+         "meaning": "quatre"
+        },
+        {
+         "slug": "ar-khamsa",
+         "kind": "vocabulary",
+         "front": "خَمْسَة",
+         "reading": "khamsa",
+         "romaji": null,
+         "meaning": "cinq"
+        },
+        {
+         "slug": "ar-sitta",
+         "kind": "vocabulary",
+         "front": "سِتَّة",
+         "reading": "sitta",
+         "romaji": null,
+         "meaning": "six"
+        },
+        {
+         "slug": "ar-saba",
+         "kind": "vocabulary",
+         "front": "سَبْعَة",
+         "reading": "sabʿa",
+         "romaji": null,
+         "meaning": "sept"
+        },
+        {
+         "slug": "ar-thamaniya",
+         "kind": "vocabulary",
+         "front": "ثَمَانِيَة",
+         "reading": "thamāniya",
+         "romaji": null,
+         "meaning": "huit"
+        },
+        {
+         "slug": "ar-tisa",
+         "kind": "vocabulary",
+         "front": "تِسْعَة",
+         "reading": "tisʿa",
+         "romaji": null,
+         "meaning": "neuf"
+        },
+        {
+         "slug": "ar-ashara",
+         "kind": "vocabulary",
+         "front": "عَشَرَة",
+         "reading": "ʿashara",
+         "romaji": null,
+         "meaning": "dix"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "وَاحِد، اِثْنَانِ، ثَلَاثَة!",
+         "reading": "wāḥid, ithnāni, thalātha!",
+         "fr": "Un, deux, trois !"
+        },
+        {
+         "jp": "عُمْرِي عَشْرُ سَنَوَات.",
+         "reading": "ʿumrī ʿashru sanawāt.",
+         "fr": "J’ai dix ans."
+        },
+        {
+         "jp": "رَقْمُ البَيْتِ خَمْسَة.",
+         "reading": "raqmu l-bayti khamsa.",
+         "fr": "Le numéro de la maison est cinq."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَرْبَعَة، خَمْسَة، ＿، سَبْعَة.",
+         "choices": [
+          "سِتَّة",
+          "تِسْعَة",
+          "ثَلَاثَة"
+         ],
+         "answer": "سِتَّة",
+         "explanation": "Quatre, cinq, six, sept.",
+         "translation": "Quatre, cinq, six, sept."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "٧ = ＿",
+         "choices": [
+          "سَبْعَة",
+          "ثَمَانِيَة",
+          "وَاحِد"
+         ],
+         "answer": "سَبْعَة",
+         "explanation": "٧ est un sept ; ٨, à l’envers, est un huit.",
+         "translation": "7 = sept"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "٥ = ＿",
+         "choices": [
+          "خَمْسَة",
+          "صِفْر",
+          "سِتَّة"
+         ],
+         "answer": "خَمْسَة",
+         "explanation": "٥ ressemble à un zéro, mais c’est un cinq. Le zéro est un simple point : ٠.",
+         "translation": "5 = cinq"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الطَّبِيب",
+           "jp": "مَا عُمْرُكَ؟"
+          }
+         ],
+         "translation": "Quel âge as-tu ?",
+         "choices": [
+          "عُمْرِي تِسْعُ سَنَوَات.",
+          "عِنْدِي تِسْعَةُ كُتُب.",
+          "اِسْمِي نُور."
+         ],
+         "answer": "عُمْرِي تِسْعُ سَنَوَات.",
+         "explanation": "عُمْر = âge : « mon âge est neuf ans »."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Compte à rebours à partir de quatre.",
+         "answer": [
+          "أَرْبَعَة،",
+          "ثَلَاثَة،",
+          "اِثْنَانِ،",
+          "وَاحِد!"
+         ],
+         "explanation": "Quatre, trois, deux, un !"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-w5",
+   "title": "L’île du grand oiseau",
+   "region": "Bagdad",
+   "description": "L’article الـ, montrer et décrire, et trouver son chemin entre la maison, l’école et le port.",
+   "boss": {
+    "name": "Le Rukh géant",
+    "glyph": "ر",
+    "intro": "Sindbad a pris son œuf pour une coupole ! Le Rukh te déposera où tu veux, à condition que tu saches dire où."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w5-c1",
+     "title": "Autour de moi",
+     "lessons": [
+      {
+       "slug": "ar-article",
+       "title": "L’article الـ",
+       "objective": "Dire « le, la, les » et bien prononcer le soleil et la lune.",
+       "minutes": 8,
+       "explanation": [
+        "Un seul article pour tout : الـ (al-), collé au mot. كِتَاب (un livre) → الكِتَاب (le livre).",
+        "Devant une lettre « lunaire », le l s’entend : القَمَر (al-qamar). Devant une lettre « solaire », il se fond dans la suivante, qui se double : الشَّمْس se dit ash-shams.",
+        "Les solaires se prononcent avec la pointe de la langue : ت ث د ذ ر ز س ش ص ض ط ظ ل ن."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-al",
+         "kind": "grammar",
+         "front": "الـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "le, la, les (article arabe)"
+        },
+        {
+         "slug": "ar-ghurfa",
+         "kind": "vocabulary",
+         "front": "غُرْفَة",
+         "reading": "ghurfa",
+         "romaji": null,
+         "meaning": "chambre, pièce"
+        },
+        {
+         "slug": "ar-kursi",
+         "kind": "vocabulary",
+         "front": "كُرْسِيّ",
+         "reading": "kursiyy",
+         "romaji": null,
+         "meaning": "chaise"
+        },
+        {
+         "slug": "ar-tawila",
+         "kind": "vocabulary",
+         "front": "طَاوِلَة",
+         "reading": "ṭāwila",
+         "romaji": null,
+         "meaning": "table"
+        },
+        {
+         "slug": "ar-miftah",
+         "kind": "vocabulary",
+         "front": "مِفْتَاح",
+         "reading": "miftāḥ",
+         "romaji": null,
+         "meaning": "clé"
+        },
+        {
+         "slug": "ar-haqiba",
+         "kind": "vocabulary",
+         "front": "حَقِيبَة",
+         "reading": "ḥaqība",
+         "romaji": null,
+         "meaning": "sac ; valise"
+        },
+        {
+         "slug": "ar-hatif",
+         "kind": "vocabulary",
+         "front": "هَاتِف",
+         "reading": "hātif",
+         "romaji": null,
+         "meaning": "téléphone"
+        },
+        {
+         "slug": "ar-sayyara",
+         "kind": "vocabulary",
+         "front": "سَيَّارَة",
+         "reading": "sayyāra",
+         "romaji": null,
+         "meaning": "voiture"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "المِفْتَاحُ عَلَى الطَّاوِلَة.",
+         "reading": "al-miftāḥu ʿalā ṭ-ṭāwila.",
+         "fr": "La clé est sur la table."
+        },
+        {
+         "jp": "أَيْنَ الهَاتِف؟",
+         "reading": "ayna l-hātif?",
+         "fr": "Où est le téléphone ?"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَيْنَ ＿؟ المِفْتَاحُ هُنَا.",
+         "choices": [
+          "المِفْتَاح",
+          "مِفْتَاح",
+          "مِفْتَاحًا"
+         ],
+         "answer": "المِفْتَاح",
+         "explanation": "On parle de la clé précise : il faut l’article الـ.",
+         "translation": "Où est la clé ? La clé est ici."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Comment se prononce ce mot ?",
+         "sentence": "السَّيَّارَة = ＿",
+         "choices": [
+          "as-sayyāra",
+          "al-sayyāra",
+          "al-kayyāra"
+         ],
+         "answer": "as-sayyāra",
+         "explanation": "س est une lettre solaire : le l de l’article s’efface.",
+         "translation": "la voiture"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Comment se prononce ce mot ?",
+         "sentence": "البَيْت = ＿",
+         "choices": [
+          "al-bayt",
+          "ab-bayt",
+          "as-bayt"
+         ],
+         "answer": "al-bayt",
+         "explanation": "ب est une lettre lunaire : on entend le l.",
+         "translation": "la maison"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Le sac est sur la chaise. »",
+         "answer": [
+          "الحَقِيبَةُ",
+          "عَلَى",
+          "الكُرْسِيّ."
+         ],
+         "explanation": "Sujet, puis عَلَى (sur), puis le lieu. Pas de verbe « être »."
+        }
+       ]
+      },
+      {
+       "slug": "ar-decrire",
+       "title": "Montrer et décrire",
+       "objective": "Accorder un adjectif avec le nom.",
+       "minutes": 8,
+       "explanation": [
+        "هٰذَا montre un masculin, هٰذِهِ un féminin : هٰذَا بَيْت, هٰذِهِ سَيَّارَة.",
+        "L’adjectif se place après le nom et s’accorde : بَيْتٌ كَبِير (une grande maison), سَيَّارَةٌ كَبِيرَة (une grande voiture).",
+        "Avec l’article des deux côtés, on dit « la grande maison » : البَيْتُ الكَبِير. Avec un seul article, on fait une phrase : البَيْتُ كَبِير, « la maison est grande »."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-hadha",
+         "kind": "grammar",
+         "front": "هٰذَا",
+         "reading": "hādhā",
+         "romaji": null,
+         "meaning": "ceci, voici (masculin, en arabe)"
+        },
+        {
+         "slug": "gram-ar-hadhihi",
+         "kind": "grammar",
+         "front": "هٰذِهِ",
+         "reading": "hādhihi",
+         "romaji": null,
+         "meaning": "ceci, voici (féminin, en arabe)"
+        },
+        {
+         "slug": "ar-kabir",
+         "kind": "vocabulary",
+         "front": "كَبِير",
+         "reading": "kabīr",
+         "romaji": null,
+         "meaning": "grand"
+        },
+        {
+         "slug": "ar-saghir",
+         "kind": "vocabulary",
+         "front": "صَغِير",
+         "reading": "ṣaghīr",
+         "romaji": null,
+         "meaning": "petit"
+        },
+        {
+         "slug": "ar-jadid",
+         "kind": "vocabulary",
+         "front": "جَدِيد",
+         "reading": "jadīd",
+         "romaji": null,
+         "meaning": "nouveau"
+        },
+        {
+         "slug": "ar-qadim",
+         "kind": "vocabulary",
+         "front": "قَدِيم",
+         "reading": "qadīm",
+         "romaji": null,
+         "meaning": "ancien"
+        },
+        {
+         "slug": "ar-jamil",
+         "kind": "vocabulary",
+         "front": "جَمِيل",
+         "reading": "jamīl",
+         "romaji": null,
+         "meaning": "beau, magnifique"
+        },
+        {
+         "slug": "ar-jiddan",
+         "kind": "vocabulary",
+         "front": "جِدًّا",
+         "reading": "jiddan",
+         "romaji": null,
+         "meaning": "très"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "هٰذِهِ سَيَّارَةٌ جَدِيدَة.",
+         "reading": "hādhihi sayyāratun jadīda.",
+         "fr": "C’est une voiture neuve."
+        },
+        {
+         "jp": "البَيْتُ كَبِيرٌ جِدًّا.",
+         "reading": "al-baytu kabīrun jiddan.",
+         "fr": "La maison est très grande."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ صُورَةٌ جَمِيلَة.",
+         "choices": [
+          "هٰذِهِ",
+          "هٰذَا",
+          "هُوَ"
+         ],
+         "answer": "هٰذِهِ",
+         "explanation": "صُورَة finit par ة : c’est un féminin.",
+         "translation": "C’est une belle photo."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا بَيْتٌ ＿.",
+         "choices": [
+          "قَدِيم",
+          "قَدِيمَة",
+          "القَدِيمَة"
+         ],
+         "answer": "قَدِيم",
+         "explanation": "بَيْت est masculin : l’adjectif reste sans ة.",
+         "translation": "C’est une vieille maison."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "السَّيَّارَةُ صَغِيرَة.",
+         "translation": "La voiture est petite.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "Un seul article : c’est une phrase complète."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَمِير",
+           "jp": "هَلْ هٰذَا كِتَابٌ جَدِيد؟"
+          }
+         ],
+         "translation": "Est-ce un livre neuf ?",
+         "choices": [
+          "لَا، هُوَ قَدِيمٌ جِدًّا.",
+          "لَا، هِيَ سَيَّارَة.",
+          "نَعَمْ، عِنْدِي أَخ."
+         ],
+         "answer": "لَا، هُوَ قَدِيمٌ جِدًّا.",
+         "explanation": "كِتَاب est masculin : on le reprend par هُوَ."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa1-w5-c2",
+     "title": "En ville",
+     "lessons": [
+      {
+       "slug": "ar-ville",
+       "title": "Les lieux de la ville",
+       "objective": "Dire où se trouve un lieu.",
+       "minutes": 8,
+       "explanation": [
+        "فِي = dans, عَلَى = sur, أَمَامَ = devant, قَرِيبٌ مِنْ = près de. Le nom qui suit prend un i final à l’intérieur de la phrase : فِي البَيْتِ الجَدِيد.",
+        "Ces petites voyelles finales (u, a, i) indiquent le rôle du mot : ce sont les cas. À la fin d’une phrase, on ne les prononce pas. Pas de panique : au niveau A1, il suffit de les reconnaître.",
+        "هُنَا = ici, هُنَاكَ = là-bas."
+       ],
+       "items": [
+        {
+         "slug": "ar-madina",
+         "kind": "vocabulary",
+         "front": "مَدِينَة",
+         "reading": "madīna",
+         "romaji": null,
+         "meaning": "ville"
+        },
+        {
+         "slug": "ar-madrasa",
+         "kind": "vocabulary",
+         "front": "مَدْرَسَة",
+         "reading": "madrasa",
+         "romaji": null,
+         "meaning": "école"
+        },
+        {
+         "slug": "ar-mathaf",
+         "kind": "vocabulary",
+         "front": "مَتْحَف",
+         "reading": "matḥaf",
+         "romaji": null,
+         "meaning": "musée"
+        },
+        {
+         "slug": "ar-mataam",
+         "kind": "vocabulary",
+         "front": "مَطْعَم",
+         "reading": "maṭʿam",
+         "romaji": null,
+         "meaning": "restaurant"
+        },
+        {
+         "slug": "ar-mustashfa",
+         "kind": "vocabulary",
+         "front": "مُسْتَشْفَى",
+         "reading": "mustashfā",
+         "romaji": null,
+         "meaning": "hôpital"
+        },
+        {
+         "slug": "ar-shari",
+         "kind": "vocabulary",
+         "front": "شَارِع",
+         "reading": "shāriʿ",
+         "romaji": null,
+         "meaning": "rue"
+        },
+        {
+         "slug": "ar-bahr",
+         "kind": "vocabulary",
+         "front": "بَحْر",
+         "reading": "baḥr",
+         "romaji": null,
+         "meaning": "mer"
+        },
+        {
+         "slug": "ar-huna",
+         "kind": "vocabulary",
+         "front": "هُنَا",
+         "reading": "hunā",
+         "romaji": null,
+         "meaning": "ici"
+        },
+        {
+         "slug": "gram-ar-fi",
+         "kind": "grammar",
+         "front": "فِي",
+         "reading": "fī",
+         "romaji": null,
+         "meaning": "dans, à (lieu, en arabe)"
+        },
+        {
+         "slug": "gram-ar-ala",
+         "kind": "grammar",
+         "front": "عَلَى",
+         "reading": "ʿalā",
+         "romaji": null,
+         "meaning": "sur (en arabe)"
+        },
+        {
+         "slug": "gram-ar-amama",
+         "kind": "grammar",
+         "front": "أَمَامَ",
+         "reading": "amāma",
+         "romaji": null,
+         "meaning": "devant (en arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "المَدْرَسَةُ فِي هٰذَا الشَّارِع.",
+         "reading": "al-madrasatu fī hādhā sh-shāriʿ.",
+         "fr": "L’école est dans cette rue."
+        },
+        {
+         "jp": "المَطْعَمُ أَمَامَ المَتْحَف.",
+         "reading": "al-maṭʿamu amāma l-matḥaf.",
+         "fr": "Le restaurant est devant le musée."
+        },
+        {
+         "jp": "البَيْتُ قَرِيبٌ مِنَ البَحْر.",
+         "reading": "al-baytu qarībun mina l-baḥr.",
+         "fr": "La maison est près de la mer."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "السَّائِح",
+           "jp": "أَيْنَ المَتْحَفُ، مِنْ فَضْلِكَ؟"
+          }
+         ],
+         "translation": "Où est le musée, s’il vous plaît ?",
+         "choices": [
+          "المَتْحَفُ أَمَامَ المَدْرَسَة.",
+          "المَتْحَفُ جَمِيل.",
+          "هُوَ طَبِيب."
+         ],
+         "answer": "المَتْحَفُ أَمَامَ المَدْرَسَة.",
+         "explanation": "أَيْنَ demande un lieu ; مِنْ فَضْلِكَ = s’il vous plaît."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الطَّبِيبُ فِي ＿.",
+         "choices": [
+          "المُسْتَشْفَى",
+          "الطَّاوِلَة",
+          "المِفْتَاح"
+         ],
+         "answer": "المُسْتَشْفَى",
+         "explanation": "Le médecin est à l’hôpital.",
+         "translation": "Le médecin est à l’hôpital."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الكِتَابُ ＿ الطَّاوِلَة.",
+         "choices": [
+          "عَلَى",
+          "مَنْ",
+          "هَلْ"
+         ],
+         "answer": "عَلَى",
+         "explanation": "عَلَى = sur.",
+         "translation": "Le livre est sur la table."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Le restaurant est dans une petite rue. »",
+         "answer": [
+          "المَطْعَمُ",
+          "فِي",
+          "شَارِعٍ",
+          "صَغِير."
+         ],
+         "explanation": "L’adjectif suit le nom : شَارِعٍ صَغِير."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-w6",
+   "title": "Le souk aux mille épices",
+   "region": "Bagdad",
+   "description": "Nommer les aliments, dire ce qu’on veut, demander un prix et choisir une couleur.",
+   "boss": {
+    "name": "Le Portefaix de Bagdad",
+    "glyph": "ك",
+    "intro": "Pommes de Syrie, amandes, fromage, fleurs d’oranger… Son panier déborde et il a oublié la liste ! Dicte-la-lui sans te tromper."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w6-c1",
+     "title": "Manger et boire",
+     "lessons": [
+      {
+       "slug": "ar-aliments",
+       "title": "Au marché",
+       "objective": "Nommer aliments et boissons, et dire « je veux ».",
+       "minutes": 8,
+       "explanation": [
+        "أُرِيدُ (urīdu) = je veux. La chose voulue prend un a final : أُرِيدُ قَهْوَةً (je veux un café). C’est tout à fait poli, surtout avec مِنْ فَضْلِكَ.",
+        "« Café », « sucre » et « abricot » viennent de l’arabe : قَهْوَة (qahwa), سُكَّر (sukkar), البَرْقُوق (al-barqūq).",
+        "وَ (et) se colle au mot suivant : خُبْزٌ وَجُبْن, du pain et du fromage."
+       ],
+       "items": [
+        {
+         "slug": "ar-khubz",
+         "kind": "vocabulary",
+         "front": "خُبْز",
+         "reading": "khubz",
+         "romaji": null,
+         "meaning": "pain"
+        },
+        {
+         "slug": "ar-ma-eau",
+         "kind": "vocabulary",
+         "front": "مَاء",
+         "reading": "māʾ",
+         "romaji": null,
+         "meaning": "eau"
+        },
+        {
+         "slug": "ar-qahwa",
+         "kind": "vocabulary",
+         "front": "قَهْوَة",
+         "reading": "qahwa",
+         "romaji": null,
+         "meaning": "café"
+        },
+        {
+         "slug": "ar-shay",
+         "kind": "vocabulary",
+         "front": "شَاي",
+         "reading": "shāy",
+         "romaji": null,
+         "meaning": "thé"
+        },
+        {
+         "slug": "ar-halib",
+         "kind": "vocabulary",
+         "front": "حَلِيب",
+         "reading": "ḥalīb",
+         "romaji": null,
+         "meaning": "lait"
+        },
+        {
+         "slug": "ar-tuffah",
+         "kind": "vocabulary",
+         "front": "تُفَّاح",
+         "reading": "tuffāḥ",
+         "romaji": null,
+         "meaning": "pommes"
+        },
+        {
+         "slug": "ar-tamr",
+         "kind": "vocabulary",
+         "front": "تَمْر",
+         "reading": "tamr",
+         "romaji": null,
+         "meaning": "dattes"
+        },
+        {
+         "slug": "ar-samak",
+         "kind": "vocabulary",
+         "front": "سَمَك",
+         "reading": "samak",
+         "romaji": null,
+         "meaning": "poisson"
+        },
+        {
+         "slug": "ar-jubn",
+         "kind": "vocabulary",
+         "front": "جُبْن",
+         "reading": "jubn",
+         "romaji": null,
+         "meaning": "fromage"
+        },
+        {
+         "slug": "gram-ar-uridu",
+         "kind": "grammar",
+         "front": "أُرِيدُ",
+         "reading": "urīdu",
+         "romaji": null,
+         "meaning": "je veux (en arabe)"
+        },
+        {
+         "slug": "ar-min-fadlika",
+         "kind": "vocabulary",
+         "front": "مِنْ فَضْلِكَ",
+         "reading": "min faḍlika",
+         "romaji": null,
+         "meaning": "s’il vous plaît"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أُرِيدُ قَهْوَةً مِنْ فَضْلِكَ.",
+         "reading": "urīdu qahwatan min faḍlika.",
+         "fr": "Je voudrais un café, s’il vous plaît."
+        },
+        {
+         "jp": "هٰذَا خُبْزٌ وَهٰذَا جُبْن.",
+         "reading": "hādhā khubzun wa-hādhā jubn.",
+         "fr": "Voici du pain et voici du fromage."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "البَائِع",
+           "jp": "مَاذَا تُرِيد؟"
+          }
+         ],
+         "translation": "Que veux-tu ?",
+         "choices": [
+          "أُرِيدُ خُبْزًا.",
+          "أَنَا مِنَ المَغْرِب.",
+          "عُمْرِي سِتُّ سَنَوَات."
+         ],
+         "answer": "أُرِيدُ خُبْزًا.",
+         "explanation": "مَاذَا تُرِيدُ = que veux-tu ? On répond avec أُرِيدُ."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أُرِيدُ ＿ مِنْ فَضْلِكَ.",
+         "choices": [
+          "مَاءً",
+          "هُوَ",
+          "أَيْنَ"
+         ],
+         "answer": "مَاءً",
+         "explanation": "On demande une chose : de l’eau.",
+         "translation": "Je voudrais de l’eau, s’il vous plaît."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أُرِيدُ شَايًا، لَا قَهْوَة.",
+         "translation": "Je veux du café.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "« Je veux du thé, pas du café » : شَاي = thé."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Commande : « Je veux du pain et du fromage. »",
+         "answer": [
+          "أُرِيدُ",
+          "خُبْزًا",
+          "وَجُبْنًا."
+         ],
+         "explanation": "وَ se colle au second mot ; les deux aliments prennent le -an de l’objet."
+        }
+       ]
+      },
+      {
+       "slug": "ar-prix",
+       "title": "Combien ça coûte ?",
+       "objective": "Demander et comprendre un prix.",
+       "minutes": 8,
+       "explanation": [
+        "بِكَمْ هٰذَا؟ = combien coûte ceci ? Mot à mot « pour combien ceci ? ». On répond avec بِـ : بِخَمْسَةِ دَنَانِير (cinq dinars).",
+        "Le dinar vient du latin denarius ; il est toujours la monnaie de l’Irak, de la Tunisie ou de la Jordanie.",
+        "غَالٍ = cher, رَخِيص = bon marché. Marchander un peu, avec le sourire, fait partie du jeu."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-bikam",
+         "kind": "grammar",
+         "front": "بِكَمْ",
+         "reading": "bikam",
+         "romaji": null,
+         "meaning": "à combien ? (prix, en arabe)"
+        },
+        {
+         "slug": "ar-kam",
+         "kind": "vocabulary",
+         "front": "كَمْ",
+         "reading": "kam",
+         "romaji": null,
+         "meaning": "combien"
+        },
+        {
+         "slug": "ar-dinar",
+         "kind": "vocabulary",
+         "front": "دِينَار",
+         "reading": "dīnār",
+         "romaji": null,
+         "meaning": "dinar (monnaie)"
+        },
+        {
+         "slug": "ar-suq",
+         "kind": "vocabulary",
+         "front": "سُوق",
+         "reading": "sūq",
+         "romaji": null,
+         "meaning": "souk ; marché"
+        },
+        {
+         "slug": "ar-bai",
+         "kind": "vocabulary",
+         "front": "بَائِع",
+         "reading": "bāʾiʿ",
+         "romaji": null,
+         "meaning": "vendeur"
+        },
+        {
+         "slug": "ar-rakhis",
+         "kind": "vocabulary",
+         "front": "رَخِيص",
+         "reading": "rakhīṣ",
+         "romaji": null,
+         "meaning": "bon marché"
+        },
+        {
+         "slug": "ar-ghalin",
+         "kind": "vocabulary",
+         "front": "غَالٍ",
+         "reading": "ghālin",
+         "romaji": null,
+         "meaning": "cher, coûteux"
+        },
+        {
+         "slug": "ar-mal",
+         "kind": "vocabulary",
+         "front": "مَال",
+         "reading": "māl",
+         "romaji": null,
+         "meaning": "argent"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "بِكَمْ هٰذَا الكِتَاب؟",
+         "reading": "bikam hādhā l-kitāb?",
+         "fr": "Combien coûte ce livre ?"
+        },
+        {
+         "jp": "السَّمَكُ رَخِيصٌ فِي هٰذَا السُّوق.",
+         "reading": "as-samaku rakhīṣun fī hādhā s-sūq.",
+         "fr": "Le poisson est bon marché dans ce souk."
+        },
+        {
+         "jp": "هٰذَا غَالٍ جِدًّا!",
+         "reading": "hādhā ghālin jiddan!",
+         "fr": "C’est très cher !"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "لَيْلَى",
+           "jp": "بِكَمْ هٰذِهِ الحَقِيبَة؟"
+          }
+         ],
+         "translation": "Combien coûte ce sac ?",
+         "choices": [
+          "بِعَشَرَةِ دَنَانِير.",
+          "هِيَ جَدِيدَة.",
+          "أَمَامَ السُّوق."
+         ],
+         "answer": "بِعَشَرَةِ دَنَانِير.",
+         "explanation": "بِكَمْ demande un prix : dix dinars."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ هٰذَا؟ بِأَرْبَعَةِ دَنَانِير.",
+         "choices": [
+          "بِكَمْ",
+          "أَيْنَ",
+          "مَنْ"
+         ],
+         "answer": "بِكَمْ",
+         "explanation": "La réponse est un prix.",
+         "translation": "Combien ça coûte ? Quatre dinars."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا الجُبْنُ بِمِئَةِ دِينَار! هٰذَا ＿ جِدًّا!",
+         "choices": [
+          "غَالٍ",
+          "رَخِيصٌ",
+          "صَغِيرٌ"
+         ],
+         "answer": "غَالٍ",
+         "explanation": "مِئَة = cent. Cent dinars pour un fromage, c’est cher !",
+         "translation": "Ce fromage est à cent dinars ! C’est très cher !"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Demande : « Combien coûte ce poisson ? »",
+         "answer": [
+          "بِكَمْ",
+          "هٰذَا",
+          "السَّمَك؟"
+         ],
+         "explanation": "بِكَمْ ouvre la question ; هٰذَا se place devant le nom avec article."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa1-w6-c2",
+     "title": "Étoffes et couleurs",
+     "lessons": [
+      {
+       "slug": "ar-couleurs",
+       "title": "Les couleurs",
+       "objective": "Accorder les couleurs, qui ont leur propre féminin.",
+       "minutes": 8,
+       "explanation": [
+        "Les couleurs suivent un moule à part : masculin أَحْمَر, féminin حَمْرَاء (rouge). De même أَزْرَق / زَرْقَاء (bleu) et أَخْضَر / خَضْرَاء (vert).",
+        "L’arabe construit ses mots sur des racines de trois lettres : ح-م-ر donne « rouge », et ك-ت-ب donne كِتَاب (livre), كَاتِب (écrivain) et مَكْتَبَة (bibliothèque)."
+       ],
+       "items": [
+        {
+         "slug": "ar-ahmar",
+         "kind": "vocabulary",
+         "front": "أَحْمَر",
+         "reading": "aḥmar",
+         "romaji": null,
+         "meaning": "rouge"
+        },
+        {
+         "slug": "ar-azraq",
+         "kind": "vocabulary",
+         "front": "أَزْرَق",
+         "reading": "azraq",
+         "romaji": null,
+         "meaning": "bleu"
+        },
+        {
+         "slug": "ar-akhdar",
+         "kind": "vocabulary",
+         "front": "أَخْضَر",
+         "reading": "akhḍar",
+         "romaji": null,
+         "meaning": "vert"
+        },
+        {
+         "slug": "ar-abyad",
+         "kind": "vocabulary",
+         "front": "أَبْيَض",
+         "reading": "abyaḍ",
+         "romaji": null,
+         "meaning": "blanc"
+        },
+        {
+         "slug": "ar-aswad",
+         "kind": "vocabulary",
+         "front": "أَسْوَد",
+         "reading": "aswad",
+         "romaji": null,
+         "meaning": "noir"
+        },
+        {
+         "slug": "ar-lawn",
+         "kind": "vocabulary",
+         "front": "لَوْن",
+         "reading": "lawn",
+         "romaji": null,
+         "meaning": "couleur"
+        },
+        {
+         "slug": "ar-qamis",
+         "kind": "vocabulary",
+         "front": "قَمِيص",
+         "reading": "qamīṣ",
+         "romaji": null,
+         "meaning": "chemise"
+        },
+        {
+         "slug": "ar-hidha",
+         "kind": "vocabulary",
+         "front": "حِذَاء",
+         "reading": "ḥidhāʾ",
+         "romaji": null,
+         "meaning": "chaussures"
+        },
+        {
+         "slug": "gram-ar-couleur-fem",
+         "kind": "grammar",
+         "front": "حَمْرَاء",
+         "reading": "ḥamrāʾ",
+         "romaji": null,
+         "meaning": "rouge (féminin d’أَحْمَر)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "عِنْدِي قَمِيصٌ أَزْرَق.",
+         "reading": "ʿindī qamīṣun azraq.",
+         "fr": "J’ai une chemise bleue."
+        },
+        {
+         "jp": "هٰذِهِ سَيَّارَةٌ حَمْرَاء.",
+         "reading": "hādhihi sayyāratun ḥamrāʾ.",
+         "fr": "C’est une voiture rouge."
+        },
+        {
+         "jp": "مَا لَوْنُ الحِذَاء؟",
+         "reading": "mā lawnu l-ḥidhāʾ?",
+         "fr": "De quelle couleur sont les chaussures ?"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذِهِ حَقِيبَةٌ ＿.",
+         "choices": [
+          "حَمْرَاء",
+          "أَحْمَر",
+          "الأَحْمَر"
+         ],
+         "answer": "حَمْرَاء",
+         "explanation": "حَقِيبَة est féminin : la couleur prend la forme حَمْرَاء.",
+         "translation": "C’est un sac rouge."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "البَحْرُ ＿.",
+         "choices": [
+          "أَزْرَق",
+          "زَرْقَاء",
+          "قَمِيص"
+         ],
+         "answer": "أَزْرَق",
+         "explanation": "بَحْر est masculin : أَزْرَق.",
+         "translation": "La mer est bleue."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "البَائِع",
+           "jp": "مَا لَوْنُ القَمِيص؟"
+          }
+         ],
+         "translation": "De quelle couleur est la chemise ?",
+         "choices": [
+          "القَمِيصُ أَبْيَض.",
+          "القَمِيصُ غَالٍ.",
+          "القَمِيصُ هُنَا."
+         ],
+         "answer": "القَمِيصُ أَبْيَض.",
+         "explanation": "لَوْن = couleur : on répond par une couleur."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "عِنْدِي حِذَاءٌ أَسْوَد.",
+         "translation": "J’ai des chaussures blanches.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "أَسْوَد = noir ; blanc se dit أَبْيَض."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-w7",
+   "title": "Le salon du barbier",
+   "region": "Bagdad",
+   "description": "Le présent, les jours de la semaine, l’heure et les moments de la journée.",
+   "boss": {
+    "name": "Le Barbier bavard",
+    "glyph": "ق",
+    "intro": "Il parle, il parle… et son client va manquer son rendez-vous ! Dis l’heure, raconte ta journée et coupe-lui la parole, poliment."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w7-c1",
+     "title": "Une journée",
+     "lessons": [
+      {
+       "slug": "ar-present",
+       "title": "Le présent",
+       "objective": "Conjuguer aux personnes du singulier.",
+       "minutes": 9,
+       "explanation": [
+        "Au présent, la personne se lit au début du verbe : أَكْتُبُ (j’écris), تَكْتُبُ (tu écris, à un homme ; elle écrit), يَكْتُبُ (il écrit).",
+        "Le pronom est donc inutile : أَذْهَبُ suffit pour dire « je vais ». Dans le dictionnaire, on cherche la forme « il » au passé : ذَهَبَ, كَتَبَ.",
+        "Pour nier, on met لَا devant : لَا أَشْرَبُ القَهْوَة, je ne bois pas de café."
+       ],
+       "items": [
+        {
+         "slug": "ar-adhhabu",
+         "kind": "vocabulary",
+         "front": "أَذْهَبُ",
+         "reading": "adhhabu",
+         "romaji": null,
+         "meaning": "je vais"
+        },
+        {
+         "slug": "ar-aktubu",
+         "kind": "vocabulary",
+         "front": "أَكْتُبُ",
+         "reading": "aktubu",
+         "romaji": null,
+         "meaning": "j’écris"
+        },
+        {
+         "slug": "ar-aqrau",
+         "kind": "vocabulary",
+         "front": "أَقْرَأُ",
+         "reading": "aqraʾu",
+         "romaji": null,
+         "meaning": "je lis"
+        },
+        {
+         "slug": "ar-ashrabu",
+         "kind": "vocabulary",
+         "front": "أَشْرَبُ",
+         "reading": "ashrabu",
+         "romaji": null,
+         "meaning": "je bois"
+        },
+        {
+         "slug": "ar-akulu",
+         "kind": "vocabulary",
+         "front": "آكُلُ",
+         "reading": "ākulu",
+         "romaji": null,
+         "meaning": "je mange"
+        },
+        {
+         "slug": "ar-askunu",
+         "kind": "vocabulary",
+         "front": "أَسْكُنُ",
+         "reading": "askunu",
+         "romaji": null,
+         "meaning": "j’habite"
+        },
+        {
+         "slug": "ar-adrusu",
+         "kind": "vocabulary",
+         "front": "أَدْرُسُ",
+         "reading": "adrusu",
+         "romaji": null,
+         "meaning": "j’étudie"
+        },
+        {
+         "slug": "gram-ar-ya",
+         "kind": "grammar",
+         "front": "يَكْتُبُ",
+         "reading": "yaktubu",
+         "romaji": null,
+         "meaning": "il écrit (يَـ = il)"
+        },
+        {
+         "slug": "gram-ar-ta",
+         "kind": "grammar",
+         "front": "تَكْتُبُ",
+         "reading": "taktubu",
+         "romaji": null,
+         "meaning": "elle écrit ; tu écris (à un homme)"
+        },
+        {
+         "slug": "gram-ar-la-neg",
+         "kind": "grammar",
+         "front": "لَا أَشْرَبُ",
+         "reading": "lā ashrabu",
+         "romaji": null,
+         "meaning": "je ne bois pas (لَا + présent)"
+        },
+        {
+         "slug": "gram-ar-ila",
+         "kind": "grammar",
+         "front": "إِلَى",
+         "reading": "ilā",
+         "romaji": null,
+         "meaning": "vers, à (direction, en arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أَذْهَبُ إِلَى المَدْرَسَة.",
+         "reading": "adhhabu ilā l-madrasa.",
+         "fr": "Je vais à l’école."
+        },
+        {
+         "jp": "لَيْلَى تَقْرَأُ كِتَابًا.",
+         "reading": "laylā taqraʾu kitāban.",
+         "fr": "Layla lit un livre."
+        },
+        {
+         "jp": "أَسْكُنُ فِي بَارِيس، وَأَدْرُسُ العَرَبِيَّة.",
+         "reading": "askunu fī bārīs, wa-adrusu l-ʿarabiyya.",
+         "fr": "J’habite à Paris et j’étudie l’arabe."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "سَمِيرٌ ＿ الشَّاي.",
+         "choices": [
+          "يَشْرَبُ",
+          "أَشْرَبُ",
+          "تَشْرَبُ"
+         ],
+         "answer": "يَشْرَبُ",
+         "explanation": "Samir = il : le verbe commence par يَـ.",
+         "translation": "Samir boit le thé."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا ＿ إِلَى السُّوق.",
+         "choices": [
+          "أَذْهَبُ",
+          "يَذْهَبُ",
+          "تَذْهَبُ"
+         ],
+         "answer": "أَذْهَبُ",
+         "explanation": "أَنَا : le verbe commence par أَ.",
+         "translation": "Je vais au souk."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الصَّدِيق",
+           "jp": "أَيْنَ تَسْكُن؟"
+          }
+         ],
+         "translation": "Où habites-tu ?",
+         "choices": [
+          "أَسْكُنُ فِي مِصْر.",
+          "أَقْرَأُ كِتَابًا.",
+          "لَا أَشْرَبُ القَهْوَة."
+         ],
+         "answer": "أَسْكُنُ فِي مِصْر.",
+         "explanation": "تَسْكُنُ (tu habites) → أَسْكُنُ (j’habite)."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "لَا آكُلُ السَّمَك.",
+         "translation": "Je mange du poisson.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "لَا devant le verbe le rend négatif."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « J’écris un livre à la maison. »",
+         "answer": [
+          "أَكْتُبُ",
+          "كِتَابًا",
+          "فِي",
+          "البَيْت."
+         ],
+         "explanation": "Verbe, objet, puis lieu."
+        }
+       ]
+      },
+      {
+       "slug": "ar-heure",
+       "title": "Quelle heure est-il ?",
+       "objective": "Demander et donner l’heure.",
+       "minutes": 8,
+       "explanation": [
+        "السَّاعَة signifie à la fois « l’heure » et « la montre ». كَمِ السَّاعَة؟ = quelle heure est-il ?",
+        "On répond avec « la première, la deuxième… » : السَّاعَةُ الوَاحِدَة (1 h), الثَّانِيَة (2 h), الثَّالِثَة (3 h), الخَامِسَة (5 h).",
+        "« Et demie » se dit وَالنِّصْف : السَّاعَةُ الثَّالِثَةُ وَالنِّصْف, trois heures et demie."
+       ],
+       "items": [
+        {
+         "slug": "ar-saa",
+         "kind": "vocabulary",
+         "front": "سَاعَة",
+         "reading": "sāʿa",
+         "romaji": null,
+         "meaning": "heure ; montre"
+        },
+        {
+         "slug": "ar-alan",
+         "kind": "vocabulary",
+         "front": "الآنَ",
+         "reading": "al-āna",
+         "romaji": null,
+         "meaning": "maintenant"
+        },
+        {
+         "slug": "ar-sabah",
+         "kind": "vocabulary",
+         "front": "صَبَاح",
+         "reading": "ṣabāḥ",
+         "romaji": null,
+         "meaning": "matin"
+        },
+        {
+         "slug": "ar-masa",
+         "kind": "vocabulary",
+         "front": "مَسَاء",
+         "reading": "masāʾ",
+         "romaji": null,
+         "meaning": "soir"
+        },
+        {
+         "slug": "ar-yawm",
+         "kind": "vocabulary",
+         "front": "يَوْم",
+         "reading": "yawm",
+         "romaji": null,
+         "meaning": "jour"
+        },
+        {
+         "slug": "ar-alyawm",
+         "kind": "vocabulary",
+         "front": "اليَوْمَ",
+         "reading": "al-yawma",
+         "romaji": null,
+         "meaning": "aujourd’hui"
+        },
+        {
+         "slug": "ar-ghadan",
+         "kind": "vocabulary",
+         "front": "غَدًا",
+         "reading": "ghadan",
+         "romaji": null,
+         "meaning": "demain"
+        },
+        {
+         "slug": "ar-mawid",
+         "kind": "vocabulary",
+         "front": "مَوْعِد",
+         "reading": "mawʿid",
+         "romaji": null,
+         "meaning": "rendez-vous"
+        },
+        {
+         "slug": "gram-ar-nisf",
+         "kind": "grammar",
+         "front": "وَالنِّصْف",
+         "reading": "wa-n-niṣf",
+         "romaji": null,
+         "meaning": "et demie (heure, en arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "كَمِ السَّاعَةُ الآن؟",
+         "reading": "kami s-sāʿatu l-ān?",
+         "fr": "Quelle heure est-il maintenant ?"
+        },
+        {
+         "jp": "السَّاعَةُ الخَامِسَةُ وَالنِّصْف.",
+         "reading": "as-sāʿatu l-khāmisatu wa-n-niṣf.",
+         "fr": "Il est cinq heures et demie."
+        },
+        {
+         "jp": "عِنْدِي مَوْعِدٌ فِي المَسَاء.",
+         "reading": "ʿindī mawʿidun fī l-masāʾ.",
+         "fr": "J’ai un rendez-vous ce soir."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "الحَلَّاق",
+           "jp": "كَمِ السَّاعَة؟"
+          }
+         ],
+         "translation": "Quelle heure est-il ?",
+         "choices": [
+          "السَّاعَةُ الثَّانِيَة.",
+          "السَّاعَةُ جَمِيلَة.",
+          "عِنْدِي سَاعَة."
+         ],
+         "answer": "السَّاعَةُ الثَّانِيَة.",
+         "explanation": "« La deuxième heure » : il est deux heures."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "السَّاعَةُ الثَّالِثَةُ ＿. (٣:٣٠)",
+         "choices": [
+          "وَالنِّصْف",
+          "وَالصَّبَاح",
+          "وَالبَيْت"
+         ],
+         "answer": "وَالنِّصْف",
+         "explanation": "نِصْف = moitié : trois heures et demie.",
+         "translation": "Il est trois heures et demie. (3 h 30)"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَذْهَبُ إِلَى المَدْرَسَةِ فِي ＿ (٨:٠٠).",
+         "choices": [
+          "الصَّبَاح",
+          "اللَّيْل",
+          "المَسَاء"
+         ],
+         "answer": "الصَّبَاح",
+         "explanation": "Huit heures, c’est le matin.",
+         "translation": "Je vais à l’école le matin (8 h)."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "عِنْدِي مَوْعِدٌ غَدًا.",
+         "translation": "J’ai un rendez-vous demain.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "غَدًا = demain ; اليَوْمَ = aujourd’hui."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa1-w7-c2",
+     "title": "La semaine",
+     "lessons": [
+      {
+       "slug": "ar-jours",
+       "title": "Les jours de la semaine",
+       "objective": "Situer une activité dans la semaine.",
+       "minutes": 8,
+       "explanation": [
+        "Les jours sont presque des nombres : الأَحَد (le premier, dimanche), الاِثْنَيْن (le deuxième, lundi), الثُّلَاثَاء, الأَرْبِعَاء, الخَمِيس (le cinquième, jeudi).",
+        "الجُمُعَة (vendredi) est le jour du rassemblement, souvent férié ; السَّبْت (samedi) a la même origine que « sabbat ».",
+        "On met souvent يَوْمَ (jour) devant : يَوْمَ الجُمُعَة, le vendredi."
+       ],
+       "items": [
+        {
+         "slug": "ar-ahad",
+         "kind": "vocabulary",
+         "front": "الأَحَد",
+         "reading": "al-aḥad",
+         "romaji": null,
+         "meaning": "dimanche"
+        },
+        {
+         "slug": "ar-ithnayn",
+         "kind": "vocabulary",
+         "front": "الاِثْنَيْن",
+         "reading": "al-ithnayn",
+         "romaji": null,
+         "meaning": "lundi"
+        },
+        {
+         "slug": "ar-thulatha",
+         "kind": "vocabulary",
+         "front": "الثُّلَاثَاء",
+         "reading": "ath-thulāthāʾ",
+         "romaji": null,
+         "meaning": "mardi"
+        },
+        {
+         "slug": "ar-arbia",
+         "kind": "vocabulary",
+         "front": "الأَرْبِعَاء",
+         "reading": "al-arbiʿāʾ",
+         "romaji": null,
+         "meaning": "mercredi"
+        },
+        {
+         "slug": "ar-khamis",
+         "kind": "vocabulary",
+         "front": "الخَمِيس",
+         "reading": "al-khamīs",
+         "romaji": null,
+         "meaning": "jeudi"
+        },
+        {
+         "slug": "ar-jumua",
+         "kind": "vocabulary",
+         "front": "الجُمُعَة",
+         "reading": "al-jumuʿa",
+         "romaji": null,
+         "meaning": "vendredi"
+        },
+        {
+         "slug": "ar-sabt",
+         "kind": "vocabulary",
+         "front": "السَّبْت",
+         "reading": "as-sabt",
+         "romaji": null,
+         "meaning": "samedi"
+        },
+        {
+         "slug": "ar-usbu",
+         "kind": "vocabulary",
+         "front": "أُسْبُوع",
+         "reading": "usbūʿ",
+         "romaji": null,
+         "meaning": "semaine"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أَذْهَبُ إِلَى السُّوقِ يَوْمَ السَّبْت.",
+         "reading": "adhhabu ilā s-sūqi yawma s-sabt.",
+         "fr": "Je vais au souk le samedi."
+        },
+        {
+         "jp": "اليَوْمُ هُوَ الخَمِيس.",
+         "reading": "al-yawmu huwa l-khamīs.",
+         "fr": "Aujourd’hui, c’est jeudi."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الأَحَد، ＿، الثُّلَاثَاء.",
+         "choices": [
+          "الاِثْنَيْن",
+          "السَّبْت",
+          "الخَمِيس"
+         ],
+         "answer": "الاِثْنَيْن",
+         "explanation": "Entre dimanche et mardi : lundi.",
+         "translation": "Dimanche, lundi, mardi."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "اليَوْمَ الخَمِيس، وَغَدًا ＿.",
+         "choices": [
+          "الجُمُعَة",
+          "الأَرْبِعَاء",
+          "الأَحَد"
+         ],
+         "answer": "الجُمُعَة",
+         "explanation": "Après jeudi vient vendredi.",
+         "translation": "Aujourd’hui c’est jeudi, et demain vendredi."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "لَيْلَى",
+           "jp": "مَاذَا تَفْعَلُ يَوْمَ الجُمُعَة؟"
+          }
+         ],
+         "translation": "Que fais-tu le vendredi ?",
+         "choices": [
+          "أَقْرَأُ فِي البَيْت.",
+          "السَّاعَةُ الثَّانِيَة.",
+          "هُوَ أَخِي."
+         ],
+         "answer": "أَقْرَأُ فِي البَيْت.",
+         "explanation": "مَاذَا تَفْعَلُ = que fais-tu ? On répond par un verbe."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « J’étudie l’arabe le lundi. »",
+         "answer": [
+          "أَدْرُسُ",
+          "العَرَبِيَّةَ",
+          "يَوْمَ",
+          "الاِثْنَيْن."
+         ],
+         "explanation": "Verbe, objet, puis le moment avec يَوْمَ."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-w8",
+   "title": "La ville d’airain",
+   "region": "Bagdad",
+   "description": "Lire sans voyelles brèves, comme dans la rue et dans les journaux : panneaux, messages et petits textes.",
+   "boss": {
+    "name": "Le Cavalier d’airain",
+    "glyph": "ف",
+    "intro": "Sur son socle, une inscription sans une seule voyelle. Qui la lit fait tourner le cavalier de métal vers la porte de la ville endormie."
+   },
+   "chapters": [
+    {
+     "slug": "cimaa1-w8-c1",
+     "title": "Panneaux et messages",
+     "lessons": [
+      {
+       "slug": "ar-panneaux",
+       "title": "Lire les panneaux",
+       "objective": "Reconnaître les mots de la rue sans leurs voyelles.",
+       "minutes": 8,
+       "explanation": [
+        "Dans la rue, مَدْخَل s’écrit simplement مدخل. Ne cherche pas les voyelles : reconnais la silhouette entière du mot.",
+        "Beaucoup de noms de lieux commencent par مَـ : مدرسة (où l’on étudie), مطعم (où l’on mange), مكتبة (où sont les livres).",
+        "مَمْنُوع (interdit) est partout : ممنوع الدخول = entrée interdite."
+       ],
+       "items": [
+        {
+         "slug": "ar-madkhal",
+         "kind": "vocabulary",
+         "front": "مَدْخَل",
+         "reading": "madkhal",
+         "romaji": null,
+         "meaning": "entrée"
+        },
+        {
+         "slug": "ar-makhraj",
+         "kind": "vocabulary",
+         "front": "مَخْرَج",
+         "reading": "makhraj",
+         "romaji": null,
+         "meaning": "sortie"
+        },
+        {
+         "slug": "ar-maftuh",
+         "kind": "vocabulary",
+         "front": "مَفْتُوح",
+         "reading": "maftūḥ",
+         "romaji": null,
+         "meaning": "ouvert"
+        },
+        {
+         "slug": "ar-mughlaq",
+         "kind": "vocabulary",
+         "front": "مُغْلَق",
+         "reading": "mughlaq",
+         "romaji": null,
+         "meaning": "fermé"
+        },
+        {
+         "slug": "ar-mamnu",
+         "kind": "vocabulary",
+         "front": "مَمْنُوع",
+         "reading": "mamnūʿ",
+         "romaji": null,
+         "meaning": "interdit / interdite"
+        },
+        {
+         "slug": "ar-maktaba",
+         "kind": "vocabulary",
+         "front": "مَكْتَبَة",
+         "reading": "maktaba",
+         "romaji": null,
+         "meaning": "bibliothèque ; librairie"
+        },
+        {
+         "slug": "ar-mahatta",
+         "kind": "vocabulary",
+         "front": "مَحَطَّة",
+         "reading": "maḥaṭṭa",
+         "romaji": null,
+         "meaning": "gare"
+        },
+        {
+         "slug": "ar-hammam",
+         "kind": "vocabulary",
+         "front": "حَمَّام",
+         "reading": "ḥammām",
+         "romaji": null,
+         "meaning": "salle de bains ; toilettes"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "المَكْتَبَةُ مَفْتُوحَةٌ اليَوْم.",
+         "reading": "al-maktabatu maftūḥatun al-yawm.",
+         "fr": "La bibliothèque est ouverte aujourd’hui."
+        },
+        {
+         "jp": "المَتْحَفُ مُغْلَقٌ يَوْمَ الاِثْنَيْن.",
+         "reading": "al-matḥafu mughlaqun yawma l-ithnayn.",
+         "fr": "Le musée est fermé le lundi."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "المكتبة مغلقة اليوم.",
+         "translation": "La bibliothèque est ouverte aujourd’hui.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "مغلقة = fermée ; ouverte s’écrit مفتوحة."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "السوق ＿ من الصباح إلى المساء.",
+         "choices": [
+          "مفتوح",
+          "ممنوع",
+          "مخرج"
+         ],
+         "answer": "مفتوح",
+         "explanation": "Un souk « ouvert du matin au soir ».",
+         "translation": "Le souk est ouvert du matin au soir."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "هنا ＿: قطارات كثيرة.",
+         "choices": [
+          "المحطة",
+          "الحمام",
+          "المطعم"
+         ],
+         "answer": "المحطة",
+         "explanation": "قطارات = des trains : on est à la gare.",
+         "translation": "Voici la gare : beaucoup de trains."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "ممنوع الدخول.",
+         "translation": "L’entrée est interdite.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "ممنوع = interdit, الدخول = l’entrée, le fait d’entrer."
+        }
+       ]
+      },
+      {
+       "slug": "ar-message",
+       "title": "Lire un message : le passé",
+       "objective": "Comprendre « je suis allé, j’ai vu ».",
+       "minutes": 9,
+       "explanation": [
+        "Au passé, la personne se lit à la fin du verbe : ذَهَبْتُ (je suis allé), ذَهَبْتَ (tu es allé), ذَهَبَ (il est allé), ذَهَبَتْ (elle est allée).",
+        "Sans voyelles, ذهبت peut se lire de quatre façons ! C’est la phrase qui décide : أنا ذهبت (moi…), هي ذهبت (elle…).",
+        "أَمْسِ (hier) annonce souvent un passé, غَدًا (demain) un futur."
+       ],
+       "items": [
+        {
+         "slug": "ar-dhahabtu",
+         "kind": "vocabulary",
+         "front": "ذَهَبْتُ",
+         "reading": "dhahabtu",
+         "romaji": null,
+         "meaning": "je suis allé·e"
+        },
+        {
+         "slug": "ar-katabtu",
+         "kind": "vocabulary",
+         "front": "كَتَبْتُ",
+         "reading": "katabtu",
+         "romaji": null,
+         "meaning": "j’ai écrit"
+        },
+        {
+         "slug": "ar-akaltu",
+         "kind": "vocabulary",
+         "front": "أَكَلْتُ",
+         "reading": "akaltu",
+         "romaji": null,
+         "meaning": "j’ai mangé"
+        },
+        {
+         "slug": "ar-shahadtu",
+         "kind": "vocabulary",
+         "front": "شَاهَدْتُ",
+         "reading": "shāhadtu",
+         "romaji": null,
+         "meaning": "j’ai vu ; j’ai regardé"
+        },
+        {
+         "slug": "ar-ams",
+         "kind": "vocabulary",
+         "front": "أَمْسِ",
+         "reading": "amsi",
+         "romaji": null,
+         "meaning": "hier"
+        },
+        {
+         "slug": "ar-risala",
+         "kind": "vocabulary",
+         "front": "رِسَالَة",
+         "reading": "risāla",
+         "romaji": null,
+         "meaning": "lettre ; message"
+        },
+        {
+         "slug": "ar-film",
+         "kind": "vocabulary",
+         "front": "فِيلْم",
+         "reading": "fīlm",
+         "romaji": null,
+         "meaning": "film"
+        },
+        {
+         "slug": "gram-ar-passe-tu",
+         "kind": "grammar",
+         "front": "ـْتُ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "je (passé, fin du verbe arabe)"
+        },
+        {
+         "slug": "gram-ar-passe-at",
+         "kind": "grammar",
+         "front": "ـَتْ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "elle (passé, fin du verbe arabe)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "ذَهَبْتُ أَمْسِ إِلَى المَتْحَف.",
+         "reading": "dhahabtu amsi ilā l-matḥaf.",
+         "fr": "Hier, je suis allé·e au musée."
+        },
+        {
+         "jp": "كَتَبَتْ لَيْلَى رِسَالَة.",
+         "reading": "katabat laylā risāla.",
+         "fr": "Layla a écrit une lettre."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "ذهبت إلى البحر ＿.",
+         "choices": [
+          "أمس",
+          "غدا",
+          "الآن"
+         ],
+         "answer": "أمس",
+         "explanation": "Le verbe est au passé : hier.",
+         "translation": "Je suis allé·e à la mer hier."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا ＿ رِسَالَةً أَمْسِ.",
+         "choices": [
+          "كَتَبْتُ",
+          "كَتَبَتْ",
+          "يَكْتُبُ"
+         ],
+         "answer": "كَتَبْتُ",
+         "explanation": "« Je », au passé : terminaison ـْتُ.",
+         "translation": "Hier, j’ai écrit une lettre."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "شاهدت فيلما مع أختي.",
+         "translation": "J’ai vu un film avec mon frère.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "أختي = ma sœur ; مع = avec."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَمِير",
+           "jp": "مَاذَا أَكَلْتَ أَمْسِ؟"
+          }
+         ],
+         "translation": "Qu’as-tu mangé hier ?",
+         "choices": [
+          "أَكَلْتُ سَمَكًا.",
+          "ذَهَبْتُ إِلَى السُّوق.",
+          "أَشْرَبُ المَاءَ الآن."
+         ],
+         "answer": "أَكَلْتُ سَمَكًا.",
+         "explanation": "أَكَلْتَ (tu as mangé) → أَكَلْتُ (j’ai mangé)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimaa1-w8-c2",
+     "title": "Un petit texte",
+     "lessons": [
+      {
+       "slug": "ar-loisirs",
+       "title": "Ce que j’aime",
+       "objective": "Parler de ses loisirs et lire un court portrait.",
+       "minutes": 9,
+       "explanation": [
+        "أُحِبُّ (j’aime) se construit directement avec le nom de l’activité : أُحِبُّ القِرَاءَة (j’aime la lecture), أُحِبُّ السِّبَاحَة (j’aime la natation).",
+        "Pour lire un texte sans voyelles, procède en trois temps : repère les mots connus, puis les petits mots (في, من, إلى, و), puis devine le reste.",
+        "Lis à voix basse : اسمي نور. أسكن في القاهرة. أحب القراءة والموسيقى. Tu as compris ? Tu lis l’arabe !"
+       ],
+       "items": [
+        {
+         "slug": "ar-uhibbu",
+         "kind": "vocabulary",
+         "front": "أُحِبُّ",
+         "reading": "uḥibbu",
+         "romaji": null,
+         "meaning": "j’aime"
+        },
+        {
+         "slug": "ar-qiraa",
+         "kind": "vocabulary",
+         "front": "قِرَاءَة",
+         "reading": "qirāʾa",
+         "romaji": null,
+         "meaning": "lecture"
+        },
+        {
+         "slug": "ar-sibaha",
+         "kind": "vocabulary",
+         "front": "سِبَاحَة",
+         "reading": "sibāḥa",
+         "romaji": null,
+         "meaning": "natation"
+        },
+        {
+         "slug": "ar-musiqa",
+         "kind": "vocabulary",
+         "front": "مُوسِيقَى",
+         "reading": "mūsīqā",
+         "romaji": null,
+         "meaning": "musique"
+        },
+        {
+         "slug": "ar-riyada",
+         "kind": "vocabulary",
+         "front": "رِيَاضَة",
+         "reading": "riyāḍa",
+         "romaji": null,
+         "meaning": "sport"
+        },
+        {
+         "slug": "ar-qissa",
+         "kind": "vocabulary",
+         "front": "قِصَّة",
+         "reading": "qiṣṣa",
+         "romaji": null,
+         "meaning": "histoire, récit"
+        },
+        {
+         "slug": "ar-lugha",
+         "kind": "vocabulary",
+         "front": "لُغَة",
+         "reading": "lugha",
+         "romaji": null,
+         "meaning": "langue (parlée)"
+        },
+        {
+         "slug": "ar-maa",
+         "kind": "vocabulary",
+         "front": "مَعَ",
+         "reading": "maʿa",
+         "romaji": null,
+         "meaning": "avec"
+        },
+        {
+         "slug": "ar-arabiyya",
+         "kind": "vocabulary",
+         "front": "العَرَبِيَّة",
+         "reading": "al-ʿarabiyya",
+         "romaji": null,
+         "meaning": "l’arabe (la langue)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "أُحِبُّ المُوسِيقَى وَالقِرَاءَة.",
+         "reading": "uḥibbu l-mūsīqā wa-l-qirāʾa.",
+         "fr": "J’aime la musique et la lecture."
+        },
+        {
+         "jp": "العَرَبِيَّةُ لُغَةٌ جَمِيلَة.",
+         "reading": "al-ʿarabiyyatu lughatun jamīla.",
+         "fr": "L’arabe est une belle langue."
+        },
+        {
+         "jp": "أَقْرَأُ قِصَّةً مَعَ أَخِي.",
+         "reading": "aqraʾu qiṣṣatan maʿa akhī.",
+         "fr": "Je lis une histoire avec mon frère."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أسكن في القاهرة، وأحب السباحة.",
+         "translation": "Cette personne habite au Caire et aime nager.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "القاهرة = Le Caire, السباحة = la natation."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "أحب ＿، وعندي كتب كثيرة.",
+         "choices": [
+          "القراءة",
+          "السباحة",
+          "الرياضة"
+         ],
+         "answer": "القراءة",
+         "explanation": "كتب كثيرة = beaucoup de livres : cette personne aime la lecture.",
+         "translation": "J’aime la lecture, et j’ai beaucoup de livres."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "العربية ＿ جميلة.",
+         "choices": [
+          "لغة",
+          "ساعة",
+          "سيارة"
+         ],
+         "answer": "لغة",
+         "explanation": "لغة = langue.",
+         "translation": "L’arabe est une belle langue."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "نُور",
+           "jp": "مَاذَا تُحِبُّ؟"
+          }
+         ],
+         "translation": "Qu’est-ce que tu aimes ?",
+         "choices": [
+          "أُحِبُّ المُوسِيقَى.",
+          "أَسْكُنُ هُنَا.",
+          "السَّاعَةُ الخَامِسَة."
+         ],
+         "answer": "أُحِبُّ المُوسِيقَى.",
+         "explanation": "تُحِبُّ (tu aimes) → أُحِبُّ (j’aime)."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « J’aime la langue arabe. »",
+         "answer": [
+          "أُحِبُّ",
+          "اللُّغَةَ",
+          "العَرَبِيَّة."
+         ],
+         "explanation": "L’adjectif prend l’article lui aussi : اللغة العربية."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimaa1-final",
+   "title": "Le palais de Shahrayar",
+   "region": "Bagdad",
+   "description": "Examen blanc d’après le format du CIMA, au niveau A1 : écoute et lecture à trois choix, documents entendus une seule fois et textes sans voyelles brèves, puis une épreuve d’écriture. Réussite à partir de 60 %.",
+   "exam": "cimaa1-official",
+   "chapters": []
+  }
+ ]
+}
