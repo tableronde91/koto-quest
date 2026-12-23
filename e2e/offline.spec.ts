@@ -1306,3 +1306,50 @@ test('hors ligne : apprendre l’arabe littéraire pour le CIMA (alphabet, droit
   await page.goto(FILE + '#/lecture/hulm-1');
   await expect(page.locator('[lang="ar"]', { hasText: 'القَاهِرَة' }).first()).toBeVisible();
 });
+
+/** Remplace la synthèse vocale par un témoin : textes lus, et voix annoncées par le navigateur. */
+const fakeSpeech = (langs: string[]) => {
+  (window as any).__spoken = [];
+  Object.defineProperty(SpeechSynthesisUtterance.prototype, 'voice', { set() {}, get() { return null; }, configurable: true });
+  Object.defineProperty(window, 'speechSynthesis', {
+    value: { speak: (u: SpeechSynthesisUtterance) => (window as any).__spoken.push(u.text), cancel: () => {}, resume: () => {}, speaking: false, pending: false, getVoices: () => langs.map((lang) => ({ lang, name: lang, localService: true, default: false })), addEventListener: () => {}, removeEventListener: () => {} },
+  });
+};
+const startArabic = async (page: Page) => {
+  await page.goto(FILE);
+  await page.getByRole('radio', { name: /Arabe littéraire/ }).click();
+  await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
+  for (let i = 0; i < 5; i++) await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+  await page.goto(FILE + '#/characters');
+};
+
+test('hors ligne : caractères arabes, un message explique le silence quand le navigateur n’a pas de voix arabe', async ({ page }) => {
+  await page.addInitScript(fakeSpeech, ['fr-FR', 'en-US']);
+  await startArabic(page);
+  const notice = page.getByTestId('voice-notice');
+  await expect(notice).toHaveCount(0);
+  await page.getByRole('button', { name: /^ب, / }).click();
+  await expect(notice).toContainText('Ce navigateur n’a pas de voix arabe');
+  // Fermé, il ne revient pas à chaque clic
+  await notice.getByRole('button', { name: 'Fermer' }).click();
+  await page.getByRole('button', { name: 'Écouter', exact: true }).click();
+  await expect(notice).toHaveCount(0);
+});
+
+test('hors ligne : caractères arabes, la voix dit le nom des lettres, même liées, et les syllabes telles quelles', async ({ page }) => {
+  await page.addInitScript(fakeSpeech, ['fr-FR', 'ar-SA']);
+  await startArabic(page);
+  const spoken = () => page.evaluate(() => (window as any).__spoken.at(-1));
+  await page.getByRole('button', { name: /^ب, / }).click();
+  await expect.poll(spoken).toBe('بَاء');
+  await page.keyboard.press('Escape');
+  await page.goto(FILE + '#/characters?s=ar-formes');
+  await page.getByRole('button', { name: /^ـبـ, / }).click();
+  await expect.poll(spoken).toBe('بَاء');
+  await page.keyboard.press('Escape');
+  await page.goto(FILE + '#/characters?s=ar-syllabes');
+  await page.getByRole('button', { name: /^بُو, / }).click();
+  await expect.poll(spoken).toBe('بُو');
+  await expect(page.getByTestId('voice-notice')).toHaveCount(0);
+});

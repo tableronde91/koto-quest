@@ -1,6 +1,7 @@
 import request from 'supertest';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
+import { spokenArabic } from '@koto/shared';
 import { Ctx, completeFirstLesson, correctAnswer, createTestApp, resetUsers } from './helpers';
 
 /** Arabe littéraire (CIMA) : une septième langue, avec son alphabet, son parcours, ses expressions, ses contes et son examen. */
@@ -87,6 +88,16 @@ describe('Arabe littéraire : préparer le CIMA', () => {
     const slugs = (await agent.get('/api/achievements').expect(200)).body.achievements.map((a: any) => a.slug);
     expect(slugs).toEqual(expect.arrayContaining(['arabic-10', 'arabic-28', 'ar-bosses-8', 'cima-passed', 'ar-tales-10']));
     expect(slugs).not.toContain('goethe-passed');
+  });
+
+  it('voix : une lettre seule ou liée est dite par son nom, une syllabe reste telle quelle', () => {
+    const items = json('characters/arabic.json').sections.flatMap((x: any) => x.groups.flatMap((g: any) => g.items));
+    const names = new Map(items.filter((i: any) => i.reading !== i.front).map((i: any) => [i.front, i.reading]));
+    expect(names.size).toBe(31);
+    for (const i of items) {
+      const letter = i.front.replace(/\u0640/g, '');
+      expect(spokenArabic(i.front)).toBe(names.get(letter) ?? i.front);
+    }
   });
 
   it('contes : translittération et voix pour chaque phrase, bonne réponse pas toujours en premier', () => {

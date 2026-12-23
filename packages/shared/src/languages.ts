@@ -202,3 +202,18 @@ export function spokenForm(text: string, reading?: string | null): string {
   // Lecture d'un kanji seul : « なが(い) » se dit « ながい » (les parenthèses marquent l'okurigana).
   return reading && !/[A-Za-zÀ-ɏʾʿ\u1e00-\u1eff]/.test(reading) ? reading.replace(/[()（）]/g, '') : text;
 }
+
+/** Nom vocalisé des lettres arabes (scripts/ar_alphabet.py). */
+const ARABIC_LETTER_NAMES: Record<string, string> = {
+  ا: 'أَلِف', ب: 'بَاء', ت: 'تَاء', ث: 'ثَاء', ج: 'جِيم', ح: 'حَاء', خ: 'خَاء', د: 'دَال', ذ: 'ذَال', ر: 'رَاء', ز: 'زَاي',
+  س: 'سِين', ش: 'شِين', ص: 'صَاد', ض: 'ضَاد', ط: 'طَاء', ظ: 'ظَاء', ع: 'عَيْن', غ: 'غَيْن', ف: 'فَاء', ق: 'قَاف', ك: 'كَاف',
+  ل: 'لَام', م: 'مِيم', ن: 'نُون', ه: 'هَاء', و: 'وَاو', ي: 'يَاء', ء: 'هَمْزَة', ة: 'تَاء مَرْبُوطَة', ى: 'أَلِف مَقْصُورَة',
+};
+
+/**
+ * Une lettre arabe seule ou sa forme liée (ب, بـ, ـبـ, ـب) se dit par son nom (بَاء) : isolée, une voix de synthèse
+ * la lit mal ou pas du tout. Les syllabes (بَ), les mots et les autres écritures restent tels quels.
+ */
+export function spokenArabic(text: string): string {
+  return ARABIC_LETTER_NAMES[text.trim().replace(/\u0640/g, '')] ?? text;
+}

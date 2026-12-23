@@ -13,7 +13,7 @@
  *   référence sur les phrases jusqu'à la fin ;
  * - deux lectures demandées coup sur coup se chevauchaient → seule la dernière demande est jouée.
  */
-import { scriptAccents, textLanguage } from '@koto/shared';
+import { scriptAccents, spokenArabic, textLanguage } from '@koto/shared';
 
 export const speechSupported = () => typeof window !== 'undefined' && 'speechSynthesis' in window;
 
@@ -87,6 +87,16 @@ if (speechSupported()) {
   speechSynthesis.getVoices();
 }
 
+/**
+ * Aucune voix pour cette langue sur l'appareil : le navigateur se tait, sans erreur. On prévient l'interface.
+ * Liste vide = on ne sait pas (certains navigateurs mobiles parlent sans annoncer leurs voix) : pas d'alerte.
+ */
+const missingListeners = new Set<(lang: VoiceLang) => void>();
+export function onMissingVoice(listener: (lang: VoiceLang) => void) {
+  missingListeners.add(listener);
+  return () => void missingListeners.delete(listener);
+}
+
 let request = 0;
 const live = new Set<SpeechSynthesisUtterance>();
 
@@ -103,11 +113,14 @@ export function say(parts: SpeechPart[], onEnd?: () => void): boolean {
   const go = () => {
     if (my !== request) return; // une lecture plus récente a été demandée entre-temps
     speechSynthesis.resume();
+    if (speechSynthesis.getVoices().length) {
+      for (const lang of new Set(list.map((p) => voiceLangOf(p.text)))) if (!pickVoice(lang)) missingListeners.forEach((f) => f(lang));
+    }
     list.forEach((p, i) => {
       // Chaque phrase est lue par une voix de sa langue (japonais ou coréen).
       const lang = voiceLangOf(p.text);
       const v = p.locale && lang === 'en' ? pickLocaleVoice(p.locale, lang) : pickVoice(lang);
-      const u = new SpeechSynthesisUtterance(p.text);
+      const u = new SpeechSynthesisUtterance(lang === 'ar' ? spokenArabic(p.text) : p.text);
       u.lang = v?.lang ?? (p.locale && lang === 'en' ? p.locale : LOCALE[lang]);
       try {
         if (v) u.voice = v;

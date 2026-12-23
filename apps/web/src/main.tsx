@@ -10,6 +10,7 @@ import { ApiError, LOCAL } from './api/client';
 import { useMe } from './api/hooks';
 import { locale, setLocale } from './i18n';
 import { AppShell } from './components/AppShell';
+import { VoiceNotice } from './components/VoiceNotice';
 import { ErrorBox, Spinner } from './components/ui';
 import { registerServiceWorker } from './lib/push';
 import { ForgotPasswordPage, ResetPasswordPage, WelcomePage } from './pages/Auth';
@@ -126,6 +127,7 @@ function App() {
         </Routes>
         </motion.div>
       </AppShell>
+      <VoiceNotice />
     </MotionConfig>
   );
 }
