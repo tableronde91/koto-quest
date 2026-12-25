@@ -1,5 +1,6 @@
 /**
- * Synthèse vocale (japonais, coréen, anglais, chinois) via le navigateur (gratuite, sans fichier audio à licencier).
+ * Synthèse vocale via le navigateur (gratuite, sans fichier audio à licencier). Exception : l'arabe, que la plupart
+ * des ordinateurs ne savent pas lire, utilise des enregistrements (voir `sayArabic`).
  *
  * Toute la lecture passe par `say()`, qui contourne les défauts connus des navigateurs :
  * - les voix se chargent en différé : au premier appel, la liste est vide et le navigateur lit le
@@ -13,7 +14,8 @@
  *   référence sur les phrases jusqu'à la fin ;
  * - deux lectures demandées coup sur coup se chevauchaient → seule la dernière demande est jouée.
  */
-import { scriptAccents, spokenArabic, textLanguage } from '@koto/shared';
+import { arabicAudioId, arabicParts, hasArabic, scriptAccents, spokenArabic, textLanguage, type ArabicVoice } from '@koto/shared';
+import { arabicFile } from '../audio/files';
 
 export const speechSupported = () => typeof window !== 'undefined' && 'speechSynthesis' in window;
 
@@ -23,6 +25,8 @@ export interface SpeechPart {
   pitch?: number;
   /** Variante régionale (ex. en-US) : écoutes TOEIC aux accents variés */
   locale?: string;
+  /** Arabe : voix de femme pour les rôles féminins des dialogues */
+  voice?: ArabicVoice;
   onStart?: () => void;
 }
 
@@ -100,12 +104,103 @@ export function onMissingVoice(listener: (lang: VoiceLang) => void) {
 let request = 0;
 const live = new Set<SpeechSynthesisUtterance>();
 
+// ───────── Enregistrements arabes ─────────
+
+// Un seul lecteur, réutilisé : Safari n'autorise la suite d'un dialogue que sur un lecteur déjà lancé par un clic.
+let player: HTMLAudioElement | null = null;
+let endCurrent: ((r: 'done') => void) | null = null;
+
+function stopPlayer() {
+  player?.pause();
+  endCurrent?.('done');
+}
+
+/** Joue un enregistrement jusqu'au bout. « failed » : fichier illisible (hors connexion, par exemple). */
+function playFile(url: string, rate: number): Promise<'done' | 'failed'> {
+  player ??= new Audio();
+  const p = player;
+  return new Promise((resolve) => {
+    const finish = (r: 'done' | 'failed') => {
+      p.onended = p.onerror = null;
+      endCurrent = null;
+      resolve(r);
+    };
+    endCurrent = finish;
+    p.onended = () => finish('done');
+    p.onerror = () => finish('failed');
+    p.src = url;
+    // Les enregistrements correspondent au débit normal de la synthèse (0,9). Changer la source remet la vitesse par défaut.
+    p.defaultPlaybackRate = p.playbackRate = rate / 0.9;
+    // Refusé avant tout clic sur la page, ou interrompu par une autre lecture : ce n'est pas un fichier manquant.
+    p.play().catch((e: unknown) => finish(e instanceof DOMException && (e.name === 'NotAllowedError' || e.name === 'AbortError') ? 'done' : 'failed'));
+  });
+}
+
+/** Fichiers d'un texte arabe, réplique par réplique (null : pas d'enregistrement). */
+const arabicSteps = (p: SpeechPart) =>
+  arabicParts(p.text).map((text) => ({ text, url: arabicFile(arabicAudioId(text, p.voice)) ?? arabicFile(arabicAudioId(text)) }));
+
+/** Phrase sans enregistrement : voix arabe du navigateur s'il en a une, sinon on prévient l'interface. */
+function utterArabic(text: string, rate: number): Promise<void> {
+  if (!speechSupported()) return Promise.resolve();
+  return loadVoices().then(
+    () =>
+      new Promise((resolve) => {
+        const v = pickVoice('ar');
+        if (!v && speechSynthesis.getVoices().length) {
+          missingListeners.forEach((f) => f('ar'));
+          return resolve();
+        }
+        const u = new SpeechSynthesisUtterance(spokenArabic(text));
+        u.lang = v?.lang ?? LOCALE.ar;
+        try {
+          if (v) u.voice = v;
+        } catch {
+          // voix refusée par le navigateur : la langue suffit
+        }
+        u.rate = rate;
+        live.add(u);
+        u.onend = u.onerror = () => {
+          live.delete(u);
+          resolve();
+        };
+        speechSynthesis.resume();
+        speechSynthesis.speak(u);
+      }),
+  );
+}
+
+/** Lit des phrases arabes l'une après l'autre avec les enregistrements du site. */
+async function sayArabic(list: SpeechPart[], my: number, onEnd?: () => void) {
+  for (const [i, p] of list.entries()) {
+    if (i) await new Promise((r) => window.setTimeout(r, 250));
+    if (my !== request) return;
+    p.onStart?.();
+    const rate = p.rate ?? 0.9;
+    for (const { text, url } of arabicSteps(p)) {
+      const played = url ? await playFile(url, rate) : 'failed';
+      if (my !== request) return;
+      if (played === 'failed') await utterArabic(text, rate);
+      if (my !== request) return;
+    }
+  }
+  onEnd?.();
+}
+
 /** Lit une suite de phrases ; remplace toute lecture en cours. Renvoie false si le navigateur ne sait pas parler. */
 export function say(parts: SpeechPart[], onEnd?: () => void): boolean {
-  if (!speechSupported()) return false;
   const list = parts.filter((p) => p.text.trim());
   if (!list.length) return false;
+  const recorded = list.every((p) => hasArabic(p.text)) && list.some((p) => arabicSteps(p).some((s) => s.url));
+  if (!recorded && !speechSupported()) return false;
   const my = ++request;
+  stopPlayer();
+  if (recorded) {
+    if (speechSupported()) speechSynthesis.cancel();
+    live.clear();
+    void sayArabic(list, my, onEnd);
+    return true;
+  }
   const wasBusy = speechSynthesis.speaking || speechSynthesis.pending;
   speechSynthesis.cancel();
   live.clear();
@@ -155,8 +250,9 @@ export function speak(text: string, slow = false) {
 
 /** Arrête toute lecture (et annule une lecture en attente de démarrage). */
 export function stopSpeech() {
-  if (!speechSupported()) return;
   request++;
+  stopPlayer();
+  if (!speechSupported()) return;
   live.clear();
   speechSynthesis.cancel();
 }
@@ -174,7 +270,7 @@ export function speakScript(script: string, onEnd?: () => void) {
   if (!script) return false;
   const lines = script.split('\n').map((l) => (l[1] === '|' ? { who: l[0], text: l.slice(2) } : { who: 'N', text: l }));
   const accents = voiceLangOf(scriptText(script)) === 'en' ? scriptAccents(script) : null;
-  return say(lines.map((l) => ({ text: l.text, rate: 0.9, pitch: l.who === 'M' ? 0.7 : l.who === 'F' ? 1.4 : 1, locale: accents?.[l.who] })), onEnd);
+  return say(lines.map((l) => ({ text: l.text, rate: 0.9, pitch: l.who === 'M' ? 0.7 : l.who === 'F' ? 1.4 : 1, locale: accents?.[l.who], voice: l.who === 'F' ? 'f' : 'm' })), onEnd);
 }
 
 /** Texte lisible d'un document d'écoute (sans les marques de rôle). */

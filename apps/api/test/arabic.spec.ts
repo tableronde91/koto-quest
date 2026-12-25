@@ -1,5 +1,6 @@
 import request from 'supertest';
-import { readFileSync } from 'fs';
+import { execFileSync } from 'child_process';
+import { existsSync, readFileSync } from 'fs';
 import { resolve } from 'path';
 import { spokenArabic } from '@koto/shared';
 import { Ctx, completeFirstLesson, correctAnswer, createTestApp, resetUsers } from './helpers';
@@ -98,6 +99,16 @@ describe('Arabe littéraire : préparer le CIMA', () => {
       const letter = i.front.replace(/\u0640/g, '');
       expect(spokenArabic(i.front)).toBe(names.get(letter) ?? i.front);
     }
+  });
+
+  it('voix : chaque texte arabe lu par le site a son enregistrement (sinon relancer scripts/ar-audio.py)', () => {
+    const root = resolve(__dirname, '../../..');
+    const texts = JSON.parse(execFileSync(process.execPath, [resolve(root, 'scripts/ar-audio-texts.mjs')], { encoding: 'utf8', maxBuffer: 1 << 24 }));
+    const index = new Set(JSON.parse(readFileSync(resolve(root, 'apps/web/src/audio/arabic.json'), 'utf8')));
+    expect(texts.length).toBeGreaterThan(1000);
+    const missing = texts.filter((t: any) => !index.has(t.id) || !existsSync(resolve(root, `apps/web/public/assets/ar-voix-1/${t.id}.mp3`)));
+    expect(missing.map((t: any) => t.text)).toEqual([]);
+    expect(index.size).toBe(texts.length);
   });
 
   it('contes : translittération et voix pour chaque phrase, bonne réponse pas toujours en premier', () => {

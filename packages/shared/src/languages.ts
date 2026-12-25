@@ -217,3 +217,24 @@ const ARABIC_LETTER_NAMES: Record<string, string> = {
 export function spokenArabic(text: string): string {
   return ARABIC_LETTER_NAMES[text.trim().replace(/\u0640/g, '')] ?? text;
 }
+
+/** Voix des enregistrements arabes : 'm' (voix de Koto Quest, narrateur et rôles d'homme) ou 'f' (rôles de femme). */
+export type ArabicVoice = 'm' | 'f';
+
+/** Nom du fichier audio d'un texte arabe (apps/web/public/assets/ar-voix-1), calculé à partir du texte et de la voix. */
+export function arabicAudioId(text: string, voice: ArabicVoice = 'm'): string {
+  const s = `${voice}|${spokenArabic(text.trim()).normalize('NFC')}`;
+  let a = 0xdeadbeef;
+  let b = 0x41c6ce57;
+  for (let i = 0; i < s.length; i++) {
+    const c = s.charCodeAt(i);
+    a = Math.imul(a ^ c, 2654435761);
+    b = Math.imul(b ^ c, 1597334677);
+  }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
+  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
+}
+
+/** Découpe un texte arabe lu d'une traite : les répliques d'un dialogue sont séparées par un espace idéographique. */
+export const arabicParts = (text: string) => text.split('\u3000').map((s) => s.trim()).filter(hasArabic);

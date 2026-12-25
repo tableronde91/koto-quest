@@ -1324,32 +1324,65 @@ const startArabic = async (page: Page) => {
   await page.goto(FILE + '#/characters');
 };
 
-test('hors ligne : caractères arabes, un message explique le silence quand le navigateur n’a pas de voix arabe', async ({ page }) => {
-  await page.addInitScript(fakeSpeech, ['fr-FR', 'en-US']);
-  await startArabic(page);
-  const notice = page.getByTestId('voice-notice');
-  await expect(notice).toHaveCount(0);
-  await page.getByRole('button', { name: /^ب, / }).click();
-  await expect(notice).toContainText('Ce navigateur n’a pas de voix arabe');
-  // Fermé, il ne revient pas à chaque clic
-  await notice.getByRole('button', { name: 'Fermer' }).click();
-  await page.getByRole('button', { name: 'Écouter', exact: true }).click();
-  await expect(notice).toHaveCount(0);
-});
+/** Note chaque enregistrement joué jusqu'au bout, et la vitesse demandée. */
+const watchPlayer = () => {
+  (window as any).__played = [];
+  const play = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function () {
+    const { src, playbackRate } = this;
+    this.addEventListener('ended', () => (window as any).__played.push({ src, rate: playbackRate, duration: this.duration }), { once: true });
+    return play.call(this);
+  };
+};
 
-test('hors ligne : caractères arabes, la voix dit le nom des lettres, même liées, et les syllabes telles quelles', async ({ page }) => {
-  await page.addInitScript(fakeSpeech, ['fr-FR', 'ar-SA']);
+test('hors ligne : caractères arabes, les sons de l’alphabet s’entendent sans voix arabe sur l’ordinateur', async ({ page }) => {
+  await page.addInitScript(fakeSpeech, ['fr-FR', 'en-US']);
+  await page.addInitScript(watchPlayer);
   await startArabic(page);
-  const spoken = () => page.evaluate(() => (window as any).__spoken.at(-1));
+  const played = () => page.evaluate(() => (window as any).__played);
   await page.getByRole('button', { name: /^ب, / }).click();
-  await expect.poll(spoken).toBe('بَاء');
+  await expect.poll(async () => (await played()).length).toBe(1);
+  const [name] = await played();
+  expect(name.src).toMatch(/^data:audio\/mpeg/);
+  expect(name.duration).toBeGreaterThan(0.2);
+  // Lentement : le même son, ralenti
+  await page.getByRole('button', { name: 'Écouter lentement' }).click();
+  await expect.poll(async () => (await played()).length).toBe(2);
+  const slow = (await played())[1];
+  expect(slow.src).toBe(name.src);
+  expect(slow.rate).toBeLessThan(0.7);
   await page.keyboard.press('Escape');
+  // Une lettre liée dit son nom, comme la lettre seule
   await page.goto(FILE + '#/characters?s=ar-formes');
   await page.getByRole('button', { name: /^ـبـ, / }).click();
-  await expect.poll(spoken).toBe('بَاء');
+  await expect.poll(async () => (await played()).at(-1)?.src === name.src && (await played()).length).toBe(3);
   await page.keyboard.press('Escape');
   await page.goto(FILE + '#/characters?s=ar-syllabes');
   await page.getByRole('button', { name: /^بُو, / }).click();
-  await expect.poll(spoken).toBe('بُو');
+  await expect.poll(async () => (await played()).length).toBe(4);
+  expect((await played())[3].src).not.toBe(name.src);
+  // Tout vient des enregistrements : ni voix du navigateur, ni message
+  expect(await page.evaluate(() => (window as any).__spoken)).toEqual([]);
   await expect(page.getByTestId('voice-notice')).toHaveCount(0);
+});
+
+test('hors ligne : arabe sans enregistrement, voix du navigateur ou message s’il n’en a pas', async ({ page, context }) => {
+  await page.addInitScript(fakeSpeech, ['fr-FR', 'en-US']);
+  await startArabic(page);
+  await page.goto(FILE + '#/expressions');
+  const listen = page.getByRole('button', { name: /^Écouter / }).first();
+  const notice = page.getByTestId('voice-notice');
+  await listen.click();
+  await expect(notice).toContainText('Ce navigateur n’a pas de voix arabe');
+  // Fermé, il ne revient pas à chaque clic
+  await notice.getByRole('button', { name: 'Fermer' }).click();
+  await listen.click();
+  await expect(notice).toHaveCount(0);
+
+  const other = await context.newPage();
+  await other.addInitScript(fakeSpeech, ['fr-FR', 'ar-SA']);
+  await other.goto(FILE + '#/expressions');
+  await other.getByRole('button', { name: /^Écouter / }).first().click();
+  await expect.poll(() => other.evaluate(() => (window as any).__spoken.length)).toBe(1);
+  await expect(other.getByTestId('voice-notice')).toHaveCount(0);
 });

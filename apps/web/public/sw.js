@@ -19,7 +19,8 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(event.request)
       .then((res) => {
-        if (res.ok && (event.request.mode === 'navigate' || url.pathname.startsWith('/assets/'))) {
+        // 200 seulement : un son peut arriver en morceaux (206), que le cache refuse
+        if (res.status === 200 && (event.request.mode === 'navigate' || url.pathname.startsWith('/assets/'))) {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(event.request.mode === 'navigate' ? '/' : event.request, copy));
         }

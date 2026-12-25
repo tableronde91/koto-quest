@@ -22,6 +22,8 @@ export default defineConfig(({ mode }) => {
         { find: '@koto/shared', replacement: src('shared') },
         // Hors ligne : pas de fichiers de police intégrés (le fichier unique resterait très lourd)
         ...(offline ? [{ find: /^\.\/fonts$/, replacement: fileURLToPath(new URL('./src/fonts.offline.ts', import.meta.url)) }] : []),
+        // Hors ligne : seuls les enregistrements de l'alphabet arabe sont embarqués
+        ...(offline ? [{ find: /^\.\.\/audio\/files$/, replacement: fileURLToPath(new URL('./src/audio/files.offline.ts', import.meta.url)) }] : []),
       ],
     },
     server: {

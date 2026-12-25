@@ -66,6 +66,7 @@ function notice(): Block[] {
         p: [
           `The ${site.siteName} name, design, illustrations, characters, lessons, exercises and texts are the property of ${E.owner} (${E.name}), unless stated otherwise. Any reproduction or reuse without permission is prohibited.`,
           'Fonts: Atkinson Hyperlegible (Braille Institute of America), Zen Maru Gothic (Yoshimichi Ohira), Gowun Dodum (Yanghee Ryu) and Noto Naskh Arabic (Google), all under the SIL Open Font License 1.1.',
+          'Arabic voice: the Arabic sounds are machine-generated (Supertonic 3 synthetic voice, by Supertone Inc., OpenRAIL-M licence).',
           'JLPT (Japanese-Language Proficiency Test) is run by the Japan Foundation and Japan Educational Exchanges and Services. Koto Quest is not affiliated with them: its mock exams and lists are unofficial and do not guarantee any result.',
           'TOPIK (Test of Proficiency in Korean) is run by the National Institute for International Education (NIIED) of the Republic of Korea. Koto Quest is not affiliated with it: its TOPIK mock exams and lists are unofficial and do not guarantee any result.',
           'TOEIC is a registered trademark of ETS. Koto Quest is not affiliated with ETS: its TOEIC-format mock exams are unofficial and do not predict any score.',
@@ -107,6 +108,7 @@ function notice(): Block[] {
       p: [
         `Le nom ${site.siteName}, le design, les illustrations, les personnages, les leçons, les exercices et les textes sont la propriété de ${E.owner} (${E.name}), sauf mention contraire. Toute reproduction ou réutilisation sans autorisation est interdite.`,
         'Polices de caractères : Atkinson Hyperlegible (Braille Institute of America), Zen Maru Gothic (Yoshimichi Ohira), Gowun Dodum (Yanghee Ryu) et Noto Naskh Arabic (Google), sous licence SIL Open Font License 1.1.',
+        'Voix arabe : les sons en arabe sont générés par une machine (voix de synthèse Supertonic 3, de Supertone Inc., licence OpenRAIL-M).',
         'Le JLPT (Japanese-Language Proficiency Test) est organisé par la Japan Foundation et Japan Educational Exchanges and Services. Koto Quest n’est pas affilié à ces organismes : ses examens blancs et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'Le TOPIK (Test of Proficiency in Korean) est organisé par le National Institute for International Education (NIIED) de la République de Corée. Koto Quest n’est pas affilié à cet organisme : ses examens blancs TOPIK et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'TOEIC est une marque déposée d’ETS. Koto Quest n’est pas affilié à ETS : ses examens blancs au format du TOEIC ne sont pas officiels et n’en prédisent pas le score.',
@@ -160,7 +162,7 @@ function privacy(): Block[] {
           <><strong>IONOS</strong> (domain name and, where applicable, sending of emails such as verification codes and password resets).</>,
           'Google, only if you choose “Continue with Google” or link a Google account: Google confirms your identity to us and passes on your email address, your name and an account identifier. We receive neither your Google password nor any other data from your Google account.',
           'Browser push services (Google, Mozilla, Apple…), only if you turn on notifications: they relay an encrypted message to your device.',
-          'Read-aloud: Japanese, Korean, English and Chinese are read by your browser’s speech synthesis. Depending on the browser, it may use an online service from its publisher (for example Google for Chrome); only the text to be read aloud is concerned.',
+          'Read-aloud: Japanese, Korean, English and Chinese are read by your browser’s speech synthesis. Depending on the browser, it may use an online service from its publisher (for example Google for Chrome); only the text to be read aloud is concerned. Arabic is read with sounds stored on the site, or by your browser’s voice when one is missing.',
         ],
       },
       {
@@ -229,7 +231,7 @@ function privacy(): Block[] {
         <><strong>IONOS</strong> (nom de domaine et, le cas échéant, envoi des e-mails, comme le code de vérification et la réinitialisation du mot de passe).</>,
         'Google, uniquement si vous choisissez « Continuer avec Google » ou reliez un compte Google : Google nous confirme votre identité et nous transmet votre adresse e-mail, votre nom et un identifiant de compte. Nous ne recevons ni votre mot de passe Google ni aucune autre donnée de votre compte Google.',
         'Services de notification des navigateurs (Google, Mozilla, Apple…), uniquement si vous activez les notifications : ils relaient un message chiffré jusqu’à votre appareil.',
-        'Lecture audio : le japonais, le coréen, l’anglais et le chinois sont lus par la synthèse vocale de votre navigateur. Selon le navigateur, elle peut s’appuyer sur un service en ligne de son éditeur (par exemple Google pour Chrome) ; seul le texte à prononcer est concerné.',
+        'Lecture audio : le japonais, le coréen, l’anglais et le chinois sont lus par la synthèse vocale de votre navigateur. Selon le navigateur, elle peut s’appuyer sur un service en ligne de son éditeur (par exemple Google pour Chrome) ; seul le texte à prononcer est concerné. L’arabe est lu par des sons enregistrés sur le site ; à défaut, par la voix de votre navigateur.',
       ],
     },
     {
