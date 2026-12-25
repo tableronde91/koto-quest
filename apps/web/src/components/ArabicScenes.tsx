@@ -8,6 +8,8 @@ import type { ReactNode } from 'react';
  * d'un jour, jardin de la pomme, festin et caravane de Maarouf, Arbre des îles Waq-Waq, banquet du Calife.
  * CIMA B1 : cuisine de Badr al-Din, jarres d'olives, montagne aux pierres noires, lac aux quatre couleurs, pupitre de
  * Tawaddud, ruelle de Dalila, plage du Singe aux trésors, salle des neuf statues, café du conteur à Damas.
+ * CIMA B2 : tour aux serrures, cheval d'ébène en vol, porte aux lettres d'or, puits de la Reine des serpents, livre du
+ * médecin Douban, barque du Faux Calife, trône de Boudour, tribune des sept vizirs, bibliothèque de Cordoue.
  * Dessins originaux, centrés sur (0, 0).
  */
 const CLAY = '#E3BE8A';
@@ -506,6 +508,158 @@ function StorytellerSeat({ calm = false, ...p }: P & { calm?: boolean }) {
   );
 }
 
+/** Tour aux vingt-quatre serrures ; la porte s'ouvre sur une lueur quand le Gardien rend ses clés. */
+function LockTower({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-14 2 L-11 -34 H11 L14 2Z" fill={CLAY} />
+      <path d="M-13 -34 V-40 H-8 V-37 H-3 V-40 H3 V-37 H8 V-40 H13 V-34Z" fill={CLAY_DARK} />
+      <path d="M-12 -26 H12 M-13 -12 H13" stroke={CLAY_DARK} strokeWidth="1" opacity="0.6" />
+      <path d="M-7 2 V-12 Q-7 -20 0 -20 Q7 -20 7 -12 V2Z" fill={calm ? '#FFE9A8' : WOOD} />
+      {calm
+        ? <><path d="M-7 2 V-12 Q-7 -18 -3 -19.6 L-10 -15 V4Z" fill={WOOD} /><circle cx="2" cy="-7" r="2.6" fill="none" stroke={BRASS} strokeWidth="1.6" /><path d="M2 -4.4 V2 M2 -1 h2.4 M2 1.4 h2" stroke={BRASS} strokeWidth="1.6" strokeLinecap="round" /></>
+        : [[-3.4, -14], [3.4, -14], [-3.4, -8], [3.4, -8], [-3.4, -2], [3.4, -2]].map(([x, y]) => <g key={`${x}${y}`}><path d={`M${x - 1.3} ${y} v-1.4 a1.3 1.3 0 0 1 2.6 0 v1.4`} fill="none" stroke={LIME} strokeWidth="0.8" /><rect x={x - 2} y={y} width="4" height="3.2" rx="0.6" fill={GOLD} /></g>)}
+      <rect x="-1.6" y="-31" width="3.2" height="5" rx="1.6" fill={NIGHT} />
+    </g>
+  );
+}
+
+/** Cheval d'ébène : tenu par sa corde, puis libre au-dessus des toits. */
+function EbonyHorse({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {calm ? <path d="M-24 -2 q7 -5 14 0 q7 -5 14 0 q7 -5 14 0" fill="none" stroke={LIME} strokeWidth="2.4" strokeLinecap="round" /> : <><path d="M-4 -14 Q-16 -6 -20 2" fill="none" stroke={BRASS} strokeWidth="1.4" /><rect x="-22" y="-2" width="4" height="6" rx="1" fill={WOOD} /></>}
+      <g transform={calm ? 'translate(0 -10) rotate(-10)' : undefined}>
+        <path d="M-12 -14 Q-20 -14 -19 -4 Q-15 -8 -11 -8Z" fill="#17120F" />
+        <path d="M-12 -15 Q0 -12 7 -17 L13 -29 L15 -33 L17 -29 L23 -23 L20.6 -20 L15 -22 Q12 -10 9 -7 H-10 Q-14 -9 -12 -15Z" fill="#3A2C26" />
+        <path d="M-10 -8 L-12 2 M-6 -8 L-5 2 M5 -8 L4 2 M9 -8 L12 2" stroke="#3A2C26" strokeWidth="3" strokeLinecap="round" />
+        <path d="M13 -29 Q6 -24 6 -16" fill="none" stroke={GOLD} strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M-7 -15 Q-2 -13 4 -15.6 L3 -8 H-6Z" fill={RED} />
+        <circle cx="17" cy="-25.6" r="1" fill={GOLD} /><circle cx="11" cy="-17" r="1.7" fill={GOLD} />
+      </g>
+    </g>
+  );
+}
+
+/** Porte des trois dames ; elle s'ouvre sur le festin quand le Portefaix sait se taire. */
+function GoldenDoor({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-20 2 V-30 H20 V2Z" fill={LIME} /><path d="M-20 -30 H20" stroke={TILE} strokeWidth="4" />
+      <path d="M-11 2 V-9 Q-13 -22 0 -25 Q13 -22 11 -9 V2Z" fill={calm ? '#FFD978' : TILE} />
+      {calm
+        ? <><path d="M-7 1 H7 M-5 1 V-3 H5 V1" stroke={WOOD} strokeWidth="1.6" fill="none" /><circle cx="-3" cy="-5" r="1.9" fill={RED} /><circle cx="1" cy="-5.6" r="1.9" fill="#8F3A6A" /><circle cx="4" cy="-4.8" r="1.6" fill={PALM} /></>
+        : <><path d="M0 -24 V2" stroke={NIGHT} strokeWidth="1" /><path d="M-7 -13 q2 -3 4 0 q2 3 4 0 q2 -3 4 0 q1 2 3 0" fill="none" stroke={GOLD} strokeWidth="1.6" strokeLinecap="round" /><circle cx="-2" cy="-5" r="1.2" fill={GOLD} /><circle cx="2" cy="-5" r="1.2" fill={GOLD} /></>}
+      <path d="M-11 2 V-9 Q-13 -22 0 -25 Q13 -22 11 -9 V2" fill="none" stroke={GOLD} strokeWidth="1.8" />
+    </g>
+  );
+}
+
+/** Panier du Portefaix, rempli au marché. */
+function Basket({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <circle cx="-4" cy="-9" r="3.4" fill={RED} /><circle cx="1" cy="-10.4" r="3.6" fill={GOLD} /><circle cx="5" cy="-8.6" r="3" fill={PALM} />
+      <path d="M-9 -8 H9 L6.6 2 H-6.6Z" fill={BRASS} /><path d="M-8.4 -5 H8.4 M-7.6 -1.6 H7.6" stroke={WOOD} strokeWidth="1" />
+    </g>
+  );
+}
+
+/** Puits de miel et Reine des serpents ; elle se couronne d'or une fois la promesse tenue. */
+function SerpentWell({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-14 2 V-9 H14 V2Z" fill="#9A94A8" /><path d="M-14 -5.4 H14 M-14 -1.6 H14 M-7 -9 V-5.4 M5 -9 V-5.4 M-1 -5.4 V-1.6 M9 -5.4 V-1.6 M-9 -5.4 V-1.6" stroke="#6E6880" strokeWidth="0.9" />
+      <ellipse cx="0" cy="-9" rx="14" ry="3.6" fill={GOLD} />
+      <path d="M2 -8 Q-10 -14 0 -19 Q10 -23 3 -30" fill="none" stroke="#F4F0E4" strokeWidth="5.4" strokeLinecap="round" />
+      <path d="M2 -8 Q-10 -14 0 -19 Q10 -23 3 -30" fill="none" stroke={PALM} strokeWidth="1.4" strokeDasharray="1.6 3" />
+      <circle cx="2" cy="-32" r="4.6" fill="#E8C49A" /><path d="M-3 -32 Q-3 -38 2 -38 Q7 -38 7 -32 Q2 -35 -3 -32Z" fill={PALM_DARK} />
+      {calm ? <path d="M-2.6 -37 L-3.4 -42 L0 -39.4 L2 -43.4 L4 -39.4 L7.4 -42 L6.6 -37Z" fill={GOLD} /> : <path d="M-14 -7 q-3 5 -1 9 M12 -6 q3 4 1 8" fill="none" stroke={BRASS} strokeWidth="2.4" strokeLinecap="round" />}
+    </g>
+  );
+}
+
+/** Livre du médecin Douban : scellé, puis ouvert, avec le remède qui en sort. */
+function DoubanBook({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-15 2 L-10 -8 H10 L15 2Z" fill={WOOD} /><path d="M-15 2 H15" stroke={BRASS} strokeWidth="2" />
+      {calm
+        ? <><path d="M-16 -12 Q-8 -17 0 -11 Q8 -17 16 -12 V-7 Q8 -12 0 -6 Q-8 -12 -16 -7Z" fill="#FFFFFF" /><path d="M-12 -12 Q-7 -14 -3 -11 M12 -12 Q7 -14 3 -11" stroke={NIGHT} strokeWidth="0.8" fill="none" /><path d="M0 -12 Q-1 -20 0 -27" stroke={PALM} strokeWidth="1.8" fill="none" /><path d="M0 -18 Q-9 -19 -9 -26 Q-1 -26 0 -18Z M0 -21 Q9 -22 9 -29 Q1 -29 0 -21Z" fill={PALM} /></>
+        : <><rect x="-11" y="-17" width="22" height="9" rx="1.4" fill="#5E3A7A" /><path d="M-11 -10 H11" stroke="#FFF3DC" strokeWidth="2" /><path d="M-4 -17 V-8" stroke={GOLD} strokeWidth="2.2" /><circle cx="4" cy="-13.4" r="2.6" fill={RED} /></>}
+    </g>
+  );
+}
+
+/** Barque du Faux Calife, dais et lanternes ; la vraie lune se lève quand la vérité est faite. */
+function CaliphBarge({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <ellipse cx="0" cy="3" rx="33" ry="7" fill="#2F4F8A" /><path d="M-26 4 q5 -3 10 0 M14 5 q5 -3 10 0" fill="none" stroke="#9AC2E8" strokeWidth="1" strokeLinecap="round" />
+      <path d="M-24 -8 Q-20 3 -8 3 H9 Q20 3 25 -10 Q18 -5 10 -5 H-12 Q-19 -5 -24 -8Z" fill={WOOD} /><path d="M-22 -5 Q-18 -2 -12 -2 H10 Q18 -2 23 -7" fill="none" stroke={GOLD} strokeWidth="1.3" />
+      <path d="M-10 -5 V-20 M10 -5 V-20" stroke={GOLD} strokeWidth="1.6" /><path d="M-14 -19 Q0 -31 14 -19Z" fill="#8F3A6A" />
+      {!calm && <><path d="M-4 -5 Q-5 -14 0 -14.6 Q5 -14 4 -5Z" fill={GOLD} /><circle cx="0" cy="-15.6" r="3" fill="#C8986A" /><path d="M-3.8 -16 Q-3 -20 0 -20 Q3 -20 3.8 -16 Q0 -18 -3.8 -16Z" fill={LIME} /></>}
+      {[-18, 18].map((x) => <g key={x}><path d={`M${x} -7 V-15`} stroke={WOOD} strokeWidth="1.2" /><circle cx={x} cy="-16.4" r="2.8" fill={calm ? '#BFB4D0' : '#FFD978'} /></g>)}
+      {calm && <path d="M-1 -40 a7 7 0 1 0 6 11 a6 6 0 0 1 -6 -11Z" fill="#FFE9A8" />}
+    </g>
+  );
+}
+
+/** Trône de Boudour : le turban du roi, puis la couronne de la reine. */
+function BudurThrone({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-18 3 H18 V-1 H-18Z" fill={CLAY_DARK} />
+      <path d="M-11 -1 V-25 Q-11 -34 0 -36 Q11 -34 11 -25 V-1Z" fill={GOLD} /><path d="M-7.6 -8 V-24 Q-7.6 -30 0 -31.6 Q7.6 -30 7.6 -24 V-8Z" fill="#8A3B5E" />
+      <rect x="-13" y="-10" width="26" height="5" rx="2" fill={RED} /><path d="M-13 -8 V-1 M13 -8 V-1" stroke={BRASS} strokeWidth="2.6" />
+      {calm
+        ? <path d="M-7 -11 L-8 -20 L-3.4 -15.4 L0 -22 L3.4 -15.4 L8 -20 L7 -11Z" fill="#FFE9A8" stroke={BRASS} strokeWidth="0.8" />
+        : <><path d="M-8 -11 Q-9 -19 0 -20 Q9 -19 8 -11 Q0 -14 -8 -11Z" fill="#FFFFFF" /><path d="M-7 -14 Q0 -20 7 -15" fill="none" stroke={TILE} strokeWidth="1.4" /><circle cx="0" cy="-16.6" r="1.6" fill={RED} /></>}
+    </g>
+  );
+}
+
+/** Sept sièges de vizirs ; celui du milieu parle, et le septième parchemin se déroule. */
+function VizierBench({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-34 3 H34 V-1 H-34Z" fill={CLAY_DARK} />
+      {([[-28, TILE], [-19, PALM], [-10, '#8F3A6A'], [10, BRASS], [19, '#4A5A9A'], [28, RED]] as const).map(([x, c]) => <g key={x} transform={`translate(${x} -1)`}><path d="M-3.8 0 Q-4.4 -9 0 -9.6 Q4.4 -9 3.8 0Z" fill={c} /><circle cy="-11.6" r="2.6" fill="#C8986A" /><path d="M-3.4 -12 Q-3 -16 0 -16 Q3 -16 3.4 -12 Q0 -14 -3.4 -12Z" fill={LIME} /></g>)}
+      <g transform="translate(0 -1)"><path d="M-5.4 0 Q-6 -13 0 -14 Q6 -13 5.4 0Z" fill={NIGHT} /><circle cy="-17" r="3.6" fill="#D8A878" /><path d="M-4.8 -17.6 Q-4.4 -23.6 0 -23.6 Q4.4 -23.6 4.8 -17.6 Q0 -20.4 -4.8 -17.6Z" fill={GOLD} /></g>
+      {calm
+        ? <g><rect x="-13" y="-38" width="26" height="10" fill="#FFF8EC" /><path d="M-10 -35 H10 M-10 -31.6 H6" stroke={NIGHT} strokeWidth="1" /><path d="M-13 -39 V-27 M13 -39 V-27" stroke={BRASS} strokeWidth="2.4" strokeLinecap="round" /></g>
+        : <path d="M-4 -28 h1 M0 -28 h1 M4 -28 h1" stroke={LIME} strokeWidth="2.4" strokeLinecap="round" />}
+    </g>
+  );
+}
+
+/** Arcs rouges et blancs de Cordoue. */
+function CordobaArches({ ...p }: P) {
+  const red = [[-90, -60], [-30, 0], [30, 60]];
+  return (
+    <g transform={at(p)}>
+      {[-20, 0, 20].map((x) => (
+        <g key={x} transform={`translate(${x} -16)`}>
+          <path d="M-10 0 A10 10 0 0 1 10 0 H6.4 A6.4 6.4 0 0 0 -6.4 0Z" fill={LIME} />
+          {red.map(([a, b]) => { const pt = (d: number, r: number) => `${(Math.sin((d * Math.PI) / 180) * r).toFixed(2)} ${(-Math.cos((d * Math.PI) / 180) * r).toFixed(2)}`; return <path key={a} d={`M${pt(a, 10)} A10 10 0 0 1 ${pt(b, 10)} L${pt(b, 6.4)} A6.4 6.4 0 0 0 ${pt(a, 6.4)}Z`} fill={RED} />; })}
+        </g>
+      ))}
+      {[-28.2, -10, 10, 28.2].map((x) => <g key={x}><rect x={x - 1.8} y="-16" width="3.6" height="18" fill="#D8D0C4" /><rect x={x - 2.8} y="-17.4" width="5.6" height="2.6" fill={BRASS} /></g>)}
+    </g>
+  );
+}
+
+/** Rayonnages de Cordoue : les livres s'illuminent quand toutes les fins sont revenues. */
+function BookShelf({ calm = false, ...p }: P & { calm?: boolean }) {
+  const colors = [RED, TILE, PALM, '#8F3A6A', GOLD, NIGHT];
+  return (
+    <g transform={at(p)}>
+      <rect x="-12" y="-27" width="24" height="30" rx="1" fill={WOOD} />
+      {[-25, -15.6, -6.2].map((y, r) => <g key={y}><rect x="-10.4" y={y} width="20.8" height="8" fill={calm ? '#FFE9A8' : '#3A2418'} />{colors.map((_, i) => <rect key={i} x={-9.8 + i * 3.3} y={y + 1 + ((i + r) % 3) * 0.7} width="2.7" height={7 - ((i + r) % 3) * 0.7} fill={colors[(i + r * 2) % 6]} />)}</g>)}
+    </g>
+  );
+}
+
 export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Bagdad : la maison du marchand et la cage du Perroquet
   'cimaa1-w1': (calm) => (<><ClayHouse x={-14} y={12} s={1.1} /><Cage x={11} y={14} calm={calm} /><DatePalm x={28} y={12} s={0.8} /></>),
@@ -561,4 +715,22 @@ export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'cimab1-w8': (calm) => (<NineStatues x={0} y={12} calm={calm} />),
   // Le café du conteur, à Damas
   'cimab1-final': (calm) => (<><Minaret x={-30} y={11} s={0.85} /><ClayHouse x={24} y={10} s={0.95} /><StorytellerSeat x={-3} y={14} calm={calm} /><Lanterns x={-1} y={-14} calm={calm} /></>),
+  // ── CIMA B2 ── La tour aux vingt-quatre serrures
+  'cimab2-w1': (calm) => (<><LockTower x={-4} y={13} calm={calm} /><ClayHouse x={27} y={10} s={0.75} /></>),
+  // L'atelier du cheval d'ébène
+  'cimab2-w2': (calm) => (<><EbonyHorse x={-4} y={13} s={1.1} calm={calm} /><Minaret x={30} y={10} s={0.7} /></>),
+  // La porte aux lettres d'or et le panier du Portefaix
+  'cimab2-w3': (calm) => (<><GoldenDoor x={-6} y={12} calm={calm} /><Basket x={24} y={14} s={1.1} /></>),
+  // Le puits de la Reine des serpents
+  'cimab2-w4': (calm) => (<><SerpentWell x={-2} y={13} calm={calm} /><DatePalm x={29} y={11} s={0.75} /></>),
+  // Le livre du médecin Douban
+  'cimab2-w5': (calm) => (<><Palace x={25} y={8} s={0.5} /><DoubanBook x={-5} y={13} s={1.2} calm={calm} /></>),
+  // La barque du Faux Calife
+  'cimab2-w6': (calm) => (<CaliphBarge x={0} y={10} calm={calm} />),
+  // Le trône de Boudour
+  'cimab2-w7': (calm) => (<><DatePalm x={-28} y={11} s={0.75} /><BudurThrone x={0} y={13} calm={calm} /><DatePalm x={27} y={11} s={0.75} /></>),
+  // La tribune des sept vizirs
+  'cimab2-w8': (calm) => (<VizierBench x={0} y={12} calm={calm} />),
+  // La bibliothèque de Cordoue
+  'cimab2-final': (calm) => (<><CordobaArches x={0} y={12} s={1.1} /><BookShelf x={0} y={15} s={0.8} calm={calm} /><Lanterns x={0} y={-24} calm={calm} /></>),
 };

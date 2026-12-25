@@ -96,7 +96,7 @@ const TARGETS: Record<StudyLanguage, { value: JlptCode; label: string; ready: bo
     { value: 'CIMAA1', label: T("CIMA A1 — découverte (avec l’alphabet)"), ready: true },
     { value: 'CIMAA2', label: T("CIMA A2 — survie"), ready: true },
     { value: 'CIMAB1', label: T("CIMA B1 — seuil"), ready: true },
-    { value: 'CIMAB2', label: T("CIMA B2 — avancé"), ready: false },
+    { value: 'CIMAB2', label: T("CIMA B2 — avancé"), ready: true },
     { value: 'CIMAC1', label: T("CIMA C1 — autonome"), ready: false },
     { value: 'CIMAC2', label: T("CIMA C2 — maîtrise"), ready: false },
   ],
@@ -198,7 +198,7 @@ export function OnboardingPage({ me }: { me: MeDto }) {
           {lang === 'zh' && <p className="mt-3 text-sm text-ink-soft">{T("Le HSK compte six niveaux (format des sessions ordinaires de 2026) ; les six parcours, du HSK 1 au HSK 6, sont prêts.")}</p>}
           {lang === 'es' && <p className="mt-3 text-sm text-ink-soft">{T("Le DELE compte six niveaux, du A1 au C2, comme le cadre européen (CECRL) : les six parcours sont prêts.")}</p>}
           {lang === 'de' && <p className="mt-3 text-sm text-ink-soft">{T("Le Goethe-Zertifikat compte six niveaux, du A1 au C2, comme le cadre européen (CECRL) : les six parcours sont prêts.")}</p>}
-          {lang === 'ar' && <p className="mt-3 text-sm text-ink-soft">{T("L’arabe littéraire (fusha) est celui des livres, des journaux et des discours, compris dans tout le monde arabe ; au quotidien, chaque pays parle aussi son dialecte. Le CIMA donne un niveau de A1 à C2 : les parcours A1, A2 et B1 sont prêts, les suivants arrivent.")}</p>}
+          {lang === 'ar' && <p className="mt-3 text-sm text-ink-soft">{T("L’arabe littéraire (fusha) est celui des livres, des journaux et des discours, compris dans tout le monde arabe ; au quotidien, chaque pays parle aussi son dialecte. Le CIMA donne un niveau de A1 à C2 : les parcours A1, A2, B1 et B2 sont prêts, les suivants arrivent.")}</p>}
           {lang === 'ko' && <p className="mt-3 text-sm text-ink-soft">{T("Le TOPIK I regroupe les niveaux 1 et 2 (parcours {0} et {1}), le TOPIK II les niveaux 3 à 6 (parcours {2}, {3}, {4} et {5}) : tous les parcours sont prêts.", [levelLabel('TOPIK1'), levelLabel('TOPIK2'), levelLabel('TOPIK3'), levelLabel('TOPIK4'), levelLabel('TOPIK5'), levelLabel('TOPIK6')])}</p>}
         </>
       ),

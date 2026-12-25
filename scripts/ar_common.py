@@ -30,7 +30,7 @@ def _units(word):
     return out
 
 # Petits mots collés au suivant, séparés par un trait d'union (وَمَال → wa-māl), sauf quand la lettre appartient au mot (وَلَد).
-GLUED = {'وَ': ('ولد', 'وجد', 'واحد', 'واد', 'واسع', 'وقت', 'وسخ', 'وحيد', 'وضع', 'وصل', 'وقف', 'وزير', 'وجه', 'وطن', 'ورد', 'وظيف', 'ورق', 'وظا', 'وصف', 'وعد', 'والد', 'وافق', 'وسيل', 'وسائل', 'وراء', 'وفاء', 'وثيق', 'واضح', 'وحده'), 'لِ': ('لص', 'لماذا', 'لسان', 'لحم', 'لذيذ', 'لقاء'), 'بِ': ('بنت', 'بنا', 'بلا', 'بكم', 'بطاق', 'بداي', 'بركة', 'بيئ', 'بطال', 'بضاع', 'بئر')}
+GLUED = {'وَ': ('ولد', 'وجد', 'واحد', 'واد', 'واسع', 'وقت', 'وسخ', 'وحيد', 'وضع', 'وصل', 'وقف', 'وزير', 'وجه', 'وطن', 'ورد', 'وظيف', 'ورق', 'وظا', 'وصف', 'وعد', 'والد', 'وافق', 'وسيل', 'وسائل', 'وراء', 'وفاء', 'وثيق', 'واضح', 'وحده', 'وثق', 'واجب', 'وليم', 'وفق', 'وكال', 'واقف', 'ورث', 'وقع', 'وزع', 'وضح', 'وصي'), 'لِ': ('لص', 'لماذا', 'لسان', 'لحم', 'لذيذ', 'لقاء', 'لقاح'), 'بِ': ('بنت', 'بنا', 'بلا', 'بكم', 'بطاق', 'بداي', 'بركة', 'بيئ', 'بطال', 'بضاع', 'بئر', 'بيع')}
 
 def _word(word, after_vowel):
     if word[:2] in GLUED and len(bare(word)) > 2 and not bare(word).startswith(GLUED[word[:2]]):
@@ -118,7 +118,7 @@ def bare(text):
 # ─── Notions et exercices ───
 def A(slug, front, meaning):
     """Mot ou expression : la forme vocalisée, sans finale de cas."""
-    return V('ar-' + slug, front, translit(front), None, _meaning(meaning))
+    return V('ar-' + slug, front, translit(front.replace('ـ', '')), None, _meaning(meaning))
 
 def AG(slug, front, meaning):
     """Point de grammaire."""

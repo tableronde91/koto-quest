@@ -674,6 +674,70 @@ const SPECIES: Record<string, Species> = {
     face: <><path d="M64 70 L90 78 M136 70 L110 78" stroke="#1A1638" strokeWidth="5" strokeLinecap="round" /><path d="M86 112 Q100 122 114 112" stroke="#D8F6FF" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
     front: <><g transform="translate(158 144)"><path d="M0 18 V36" stroke="#E8B84A" strokeWidth="6" strokeLinecap="round" /><ellipse cx="0" cy="0" rx="15" ry="19" fill="#D8F0F6" stroke="#E8B84A" strokeWidth="4" /><path d="M-7 4 L6 -10 M-3 10 L9 -3" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" /></g><path d="M100 138 L112 152 L100 170 L88 152Z" fill="#BFF0FA" stroke="#4FC2E8" strokeWidth="2.5" /></>,
   },
+  // ───── Arabe, CIMA B2 : les contes de la bibliothèque de Cordoue ─────
+  // Le Gardien aux clés : capuche de laine, barbe grise, trousseau et cadenas
+  ض: {
+    body: '#6A5A48', belly: '#B8A078', head: '#D8A878', eye: '#2A1E14',
+    top: <><path d="M46 96 Q38 24 100 14 Q162 24 154 96 Q144 52 100 50 Q56 52 46 96Z" fill="#54463A" /><path d="M54 80 Q64 46 100 44 Q136 46 146 80" stroke="#E8B84A" strokeWidth="3" fill="none" strokeDasharray="6 5" /></>,
+    face: <><path d="M66 72 L90 74 M134 72 L110 74" stroke="#A8A29A" strokeWidth="6" strokeLinecap="round" /><path d="M76 102 Q100 94 124 102 Q126 134 100 152 Q74 134 76 102Z" fill="#B8B2A8" /><path d="M90 114 H110" stroke="#4A3A2E" strokeWidth="3.5" strokeLinecap="round" /></>,
+    front: <><g transform="translate(158 142)" fill="none" stroke="#E8B84A" strokeLinecap="round"><circle r="13" strokeWidth="4" /><path d="M-7 12 L-14 34 M-12 28 l-6 -2 M-14 34 l-6 -2 M0 13 V38 M0 32 h7 M0 38 h7 M7 12 L16 32 M14 26 l6 -3 M16 32 l6 -3" strokeWidth="4" /></g><g transform="translate(88 164)"><path d="M-7 -6 V-13 a7 7 0 0 1 14 0 V-6" fill="none" stroke="#D8D2C8" strokeWidth="4" /><rect x="-12" y="-7" width="24" height="20" rx="3" fill="#C98F3A" stroke="#7A4A1E" strokeWidth="2" /><circle cy="1" r="3" fill="#3A2414" /><path d="M0 2 V8" stroke="#3A2414" strokeWidth="3" /></g></>,
+  },
+  // Le Cheval d'ébène : bois noir verni, crinière d'or, chevilles à tourner
+  أ: {
+    body: '#33261F', belly: '#5A4436', head: '#33261F', eye: '#E8B84A',
+    back: <path d="M52 112 Q4 92 14 146 Q26 138 34 152 Q46 146 56 156Z M148 112 Q196 92 186 146 Q174 138 166 152 Q154 146 144 156Z" fill="#C98F3A" />,
+    top: <><path d="M60 58 L56 16 L84 42Z M140 58 L144 16 L116 42Z" fill="#33261F" /><path d="M64 48 L62 28 L76 42Z M136 48 L138 28 L124 42Z" fill="#8A5E3A" /><path d="M86 58 Q78 20 100 6 Q122 20 114 58 Q108 40 100 60 Q92 40 86 58Z" fill="#E8B84A" /></>,
+    under: <><circle cx="80" cy="84" r="16" fill="#FFF3DC" /><circle cx="120" cy="84" r="16" fill="#FFF3DC" /></>,
+    face: <><path d="M72 106 Q100 92 128 106 Q134 134 100 136 Q66 134 72 106Z" fill="#5A4436" /><ellipse cx="88" cy="114" rx="4" ry="5" fill="#17110D" /><ellipse cx="112" cy="114" rx="4" ry="5" fill="#17110D" /><path d="M88 126 Q100 132 112 126" stroke="#E8B84A" strokeWidth="3" fill="none" strokeLinecap="round" /><path d="M58 76 Q52 100 70 116 M142 76 Q148 100 130 116" stroke="#B8402E" strokeWidth="5" fill="none" /></>,
+    front: <><path d="M66 146 Q100 160 134 146" stroke="#E8B84A" strokeWidth="5" fill="none" />{[[78, '#B8402E'], [122, '#2B7FA3']].map(([x, c]) => <g key={`${x}`} transform={`translate(${x} 172)`}><circle r="9" fill={c as string} stroke="#E8B84A" strokeWidth="3" /><path d={x === 78 ? 'M0 -4 L4 3 H-4Z' : 'M0 4 L4 -3 H-4Z'} fill="#FFF3DC" /></g>)}</>,
+  },
+  // Le Portefaix bavard : panier sur la tête, bouche grande ouverte
+  ء: {
+    body: '#3F7FA0', belly: '#F0E2C4', head: '#C88A5A', eye: '#2A1A10',
+    top: <><circle cx="76" cy="24" r="13" fill="#C8323F" /><circle cx="100" cy="16" r="15" fill="#E8A23B" /><circle cx="124" cy="24" r="13" fill="#6E9A3E" /><path d="M94 4 q6 -10 14 -8" stroke="#3F7A3A" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M46 30 H154 L142 60 H58Z" fill="#C98F3A" stroke="#7A4A1E" strokeWidth="2.5" /><path d="M50 40 H150 M54 50 H146 M70 30 L74 60 M90 30 L92 60 M110 30 L108 60 M130 30 L126 60" stroke="#8A5A24" strokeWidth="2.5" /></>,
+    face: <><path d="M66 68 Q78 60 90 68 M134 68 Q122 60 110 68" stroke="#3A2414" strokeWidth="4.5" fill="none" strokeLinecap="round" /><path d="M80 104 Q100 98 120 104 Q120 132 100 134 Q80 132 80 104Z" fill="#6A1F24" /><path d="M86 106 H114 V111 H86Z" fill="#FFFFFF" /><path d="M88 126 Q100 118 112 126 Q100 134 88 126Z" fill="#E87A7A" /></>,
+    front: <><path d="M60 142 H140 V152 H60Z" fill="#B8402E" /><path d="M156 92 q12 -8 24 0 q8 10 -2 20 q-8 6 -14 4 l-8 8 l1 -12 q-10 -10 -1 -20Z" fill="#FFFFFF" stroke="#C8B89A" strokeWidth="1.5" /><circle cx="162" cy="104" r="2.4" fill="#3A2414" /><circle cx="169" cy="104" r="2.4" fill="#3A2414" /><circle cx="176" cy="104" r="2.4" fill="#3A2414" /></>,
+  },
+  // La Reine des serpents : anneaux d'écailles vertes, diadème, regard doré
+  ي: {
+    body: '#2F7A54', belly: '#D8E8B0', head: '#E0C09A', eye: '#8A5A14',
+    back: <><path d="M40 184 Q4 160 22 128 Q40 104 60 124" stroke="#256244" strokeWidth="18" fill="none" strokeLinecap="round" /><path d="M160 184 Q196 160 178 128 Q160 104 140 124" stroke="#256244" strokeWidth="18" fill="none" strokeLinecap="round" /></>,
+    top: <><path d="M48 98 Q36 28 100 22 Q164 28 152 98 Q146 56 100 54 Q54 56 48 98Z" fill="#1F5A3E" /><path d="M62 56 L58 26 L78 42 L88 14 L100 36 L112 14 L122 42 L142 26 L138 56 Q100 42 62 56Z" fill="#E8B84A" stroke="#A8761E" strokeWidth="2" /><circle cx="100" cy="42" r="5" fill="#2FA8A0" /></>,
+    face: <><path d="M64 72 Q78 64 92 72 M136 72 Q122 64 108 72" stroke="#1F5A3E" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M92 110 Q100 116 108 110" stroke="#A8323F" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M100 114 V122 M100 122 l-4 6 M100 122 l4 6" stroke="#C8323F" strokeWidth="2.4" fill="none" strokeLinecap="round" /><path d="M58 98 l5 4 l-5 4 M142 98 l-5 4 l5 4" stroke="#2F7A54" strokeWidth="3" fill="none" strokeLinejoin="round" /></>,
+    front: <>{[142, 154, 166, 178].map((y, i) => <path key={y} d={`M${72 + i * 2} ${y} Q${86 + i} ${y + 8} 100 ${y} Q${114 - i} ${y + 8} ${128 - i * 2} ${y}`} stroke="#7FA85A" strokeWidth="3" fill="none" strokeLinecap="round" />)}</>,
+  },
+  // Le Médecin Douban : bonnet de savant, lunettes de cuivre, livre scellé et fiole
+  ئ: {
+    body: '#5E3A7A', belly: '#D8C8E8', head: '#D0A070', eye: '#2A1A34',
+    top: <><path d="M56 62 Q54 18 100 14 Q146 18 144 62 Q100 48 56 62Z" fill="#7A4A9A" /><path d="M56 60 Q100 44 144 60" stroke="#E8B84A" strokeWidth="6" fill="none" /><circle cx="100" cy="14" r="6" fill="#E8B84A" /></>,
+    under: <><circle cx="80" cy="84" r="17" fill="#EAF6F8" stroke="#C98F3A" strokeWidth="4" /><circle cx="120" cy="84" r="17" fill="#EAF6F8" stroke="#C98F3A" strokeWidth="4" /></>,
+    face: <><path d="M97 82 H103" stroke="#C98F3A" strokeWidth="4" /><path d="M80 106 Q100 98 120 106 Q118 128 100 146 Q82 128 80 106Z" fill="#F0ECE4" /><path d="M91 114 Q100 120 109 114" stroke="#6A4A3A" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
+    front: <><g transform="rotate(-8 66 160)"><rect x="46" y="142" width="42" height="34" rx="3" fill="#8A2F3A" stroke="#5A1A24" strokeWidth="2" /><path d="M50 172 H86" stroke="#FFF3DC" strokeWidth="4" /><path d="M60 142 V176" stroke="#E8B84A" strokeWidth="4" /><circle cx="74" cy="156" r="6" fill="#E8B84A" /></g><g transform="translate(152 150)"><path d="M-5 -22 H5 V-10 Q16 -2 14 10 Q12 20 0 20 Q-12 20 -14 10 Q-16 -2 -5 -10Z" fill="#DFF4F0" stroke="#7FA8A8" strokeWidth="2.5" /><path d="M-13 4 H13 Q13 18 0 18 Q-13 18 -13 4Z" fill="#4FB88A" /><rect x="-6" y="-27" width="12" height="7" rx="2" fill="#8A5E3A" /></g></>,
+  },
+  // Le Faux Calife : turban d'or trop grand, demi-masque, manteau d'étoiles
+  ظ: {
+    body: '#1F2F6A', belly: '#4A5EA8', head: '#CF9A68', eye: '#FFE9A8',
+    back: <path d="M46 116 Q14 160 28 192 H172 Q186 160 154 116Z" fill="#141F4A" />,
+    top: <><path d="M40 72 Q26 30 70 22 Q100 -6 130 22 Q174 30 160 72 Q130 50 100 50 Q70 50 40 72Z" fill="#E8B84A" stroke="#A8761E" strokeWidth="2" /><path d="M48 58 Q100 14 154 48 M58 34 Q108 26 154 64" stroke="#B87A1E" strokeWidth="4" fill="none" /><ellipse cx="100" cy="34" rx="7" ry="9" fill="#C8323F" /><path d="M100 24 Q92 4 104 -8 Q114 6 104 24Z" fill="#FFFFFF" /></>,
+    under: <path d="M52 78 Q76 62 100 76 Q124 62 148 78 Q146 104 120 102 Q106 100 100 90 Q94 100 80 102 Q54 104 52 78Z" fill="#141F4A" stroke="#E8B84A" strokeWidth="2.5" />,
+    face: <><path d="M86 114 Q100 124 116 110" stroke="#5A2A1E" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M94 126 Q100 142 106 126Z" fill="#2A1A10" /></>,
+    front: <>{[[62, 150, 5], [138, 146, 6], [82, 174, 4], [122, 176, 5], [100, 156, 6]].map(([x, y, r]) => <path key={x} d={`M${x} ${y - r} L${x + r * 0.35} ${y - r * 0.35} L${x + r} ${y} L${x + r * 0.35} ${y + r * 0.35} L${x} ${y + r} L${x - r * 0.35} ${y + r * 0.35} L${x - r} ${y} L${x - r * 0.35} ${y - r * 0.35}Z`} fill="#FFE9A8" />)}</>,
+  },
+  // Boudour, le Roi masqué : turban de roi, longue tresse qui dépasse, bague au doigt
+  ى: {
+    body: '#8A3B5E', belly: '#F0C8D4', head: '#DDB088', eye: '#3A1A2A',
+    back: <path d="M138 84 Q176 104 162 144 Q154 170 168 190" stroke="#2A1A14" strokeWidth="14" fill="none" strokeLinecap="round" />,
+    top: <><path d="M46 74 Q36 36 72 26 Q100 8 128 26 Q164 36 154 74 Q128 54 100 54 Q72 54 46 74Z" fill="#FFF8EC" stroke="#D8CDB4" strokeWidth="2" /><path d="M54 62 Q98 24 146 46 M60 40 Q108 30 148 62" stroke="#2B7FA3" strokeWidth="4" fill="none" /><path d="M88 38 L100 22 L112 38 L100 50Z" fill="#C8323F" stroke="#E8B84A" strokeWidth="3" /><path d="M54 78 Q48 96 56 108" stroke="#2A1A14" strokeWidth="6" fill="none" strokeLinecap="round" /></>,
+    face: <><path d="M66 70 Q78 62 90 70 M134 70 Q122 62 110 70" stroke="#2A1A14" strokeWidth="4.5" fill="none" strokeLinecap="round" /><path d="M88 110 Q100 120 112 110" stroke="#A8323F" strokeWidth="4.5" fill="none" strokeLinecap="round" /><circle cx="66" cy="100" r="6" fill="#E88A9A" opacity={0.5} /><circle cx="134" cy="100" r="6" fill="#E88A9A" opacity={0.5} /></>,
+    front: <><path d="M64 134 Q100 152 136 134" stroke="#E8B84A" strokeWidth="6" fill="none" strokeLinecap="round" /><g transform="translate(52 154)"><circle r="12" fill="none" stroke="#E8B84A" strokeWidth="5" /><path d="M-7 -12 L0 -22 L7 -12 L0 -6Z" fill="#4FC2E8" stroke="#2B7FA3" strokeWidth="1.5" /></g></>,
+  },
+  // Le Septième Vizir : haut bonnet, barbe tressée, parchemin marqué ٧
+  ؤ: {
+    body: '#2B5A4A', belly: '#C8D8B0', head: '#C8966A', eye: '#1F1A14',
+    top: <><path d="M62 60 L72 -2 H128 L138 60 Q100 44 62 60Z" fill="#B8402E" /><path d="M50 70 Q48 44 100 40 Q152 44 150 70 Q124 54 100 54 Q76 54 50 70Z" fill="#F6EAD2" stroke="#CFC4A4" strokeWidth="2" /><path d="M72 8 H128" stroke="#E8B84A" strokeWidth="5" /></>,
+    face: <><path d="M64 72 Q78 64 92 74 M136 72 Q122 64 108 74" stroke="#3A2A1E" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M74 104 Q100 94 126 104 Q124 128 108 136 L106 158 Q100 166 94 158 L92 136 Q76 128 74 104Z" fill="#3A2A1E" /><path d="M92 142 H108 M93 152 H107" stroke="#E8B84A" strokeWidth="3" /><path d="M88 113 Q100 120 112 113" stroke="#E8B08A" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
+    front: <g transform="translate(152 152) rotate(6)"><rect x="-16" y="-22" width="32" height="42" fill="#FFF3DC" stroke="#C9A06A" strokeWidth="2" /><path d="M-19 -23 H19 M-19 21 H19" stroke="#8A5E3A" strokeWidth="6" strokeLinecap="round" /><path d="M-7 -10 L0 8 L7 -10" stroke="#B8402E" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>,
+  },
   // La Sorcière de pain d'épices : chapeau noir, nez crochu, bonhomme de pain d'épices
   ä: {
     body: '#4A3A5A', belly: '#7A6A8A', head: '#C8D8A8', eye: '#2A1A10',

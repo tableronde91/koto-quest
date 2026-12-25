@@ -419,6 +419,22 @@ const ARABIA_DAMASCUS: MapTheme = {
   sail: '#F0E0C4',
 };
 
+// CIMA B2 : la bibliothèque de Cordoue (fleuve vert-bleu, orangers et oliviers, arcs rouges et blancs, pont romain à l'horizon).
+const ARABIA_CORDOBA: MapTheme = {
+  ...ARABIA,
+  sea: ['#14505A', '#1C6670', '#277C84'],
+  horizon: '#0E3A44',
+  shallow: '#A8DCC8',
+  grass: ['#A8B45A', '#8A9A44'],
+  sand: '#F2DDB0',
+  blossom: '#F08A2E',
+  blossomDark: '#C8641E',
+  cloud: '#FBE3C8',
+  banner: { fill: '#7E2A22', stroke: '#E8B84A', text: '#FFF3D8', seal: '#1C6670' },
+  plaque: { fill: '#FFF3DC', stroke: '#A8432F', text: '#4A1A16', accent: '#A83426' },
+  sail: '#F4C8A8',
+};
+
 // TOPIK 2 : printemps coréen (azalées roses et forsythias jaunes sur les collines, mer turquoise, couleurs du dancheong).
 const KOREA_SPRING: MapTheme = {
   ...KOREA,
@@ -509,7 +525,7 @@ const KOREA_DAWN: MapTheme = {
 
 const ThemeCtx = createContext<MapTheme>(SPRING);
 const useMapTheme = () => useContext(ThemeCtx);
-export const mapThemeFor = (level: string) => (/^HSK/i.test(level) ? CHINA : /^DELE/i.test(level) ? SPAIN : /^GOETHE/i.test(level) ? GERMANY : /^CIMAA2$/i.test(level) ? ARABIA_CAIRO : /^CIMAB1$/i.test(level) ? ARABIA_DAMASCUS : /^CIMA/i.test(level) ? ARABIA : /^[ABC][12]$/i.test(level) ? ALBION : /^TOPIK2$/i.test(level) ? KOREA_SPRING : /^TOPIK3$/i.test(level) ? KOREA_SUMMER : /^TOPIK4$/i.test(level) ? KOREA_WINTER : /^TOPIK5$/i.test(level) ? KOREA_SPIRIT : /^TOPIK6$/i.test(level) ? KOREA_DAWN : /^TOPIK/i.test(level) ? KOREA : /N1/i.test(level) ? NEWYEAR : /N2/i.test(level) ? SUMMER : /N3/i.test(level) ? WINTER : /N4/i.test(level) ? AUTUMN : SPRING);
+export const mapThemeFor = (level: string) => (/^HSK/i.test(level) ? CHINA : /^DELE/i.test(level) ? SPAIN : /^GOETHE/i.test(level) ? GERMANY : /^CIMAA2$/i.test(level) ? ARABIA_CAIRO : /^CIMAB1$/i.test(level) ? ARABIA_DAMASCUS : /^CIMAB2$/i.test(level) ? ARABIA_CORDOBA : /^CIMA/i.test(level) ? ARABIA : /^[ABC][12]$/i.test(level) ? ALBION : /^TOPIK2$/i.test(level) ? KOREA_SPRING : /^TOPIK3$/i.test(level) ? KOREA_SUMMER : /^TOPIK4$/i.test(level) ? KOREA_WINTER : /^TOPIK5$/i.test(level) ? KOREA_SPIRIT : /^TOPIK6$/i.test(level) ? KOREA_DAWN : /^TOPIK/i.test(level) ? KOREA : /N1/i.test(level) ? NEWYEAR : /N2/i.test(level) ? SUMMER : /N3/i.test(level) ? WINTER : /N4/i.test(level) ? AUTUMN : SPRING);
 
 
 function Tree({ x, y, s = 1, pink = false }: { x: number; y: number; s?: number; pink?: boolean }) {
@@ -1047,10 +1063,10 @@ export function WorldMap({ worlds, avatar, region, level = 'N5', saga }: { world
             </g>
           )}
           {saga && t.id === 'arabia' && (
-            /* Dunes et coupoles de Bagdad (pyramides du Caire, mont Qassioun de Damas) à l'horizon, croissant de lune et étoiles */
+            /* Dunes et coupoles de Bagdad (pyramides du Caire, mont Qassioun de Damas, pont romain de Cordoue) à l'horizon, croissant de lune et étoiles */
             <g pointerEvents="none">
               <g opacity={0.7} fill={t.horizon}>
-                {t === ARABIA_CAIRO ? <path d="M470 70 L540 22 L610 70Z M590 70 L640 36 L690 70Z M690 70 L722 48 L754 70Z M820 70 Q880 40 990 70Z" /> : t === ARABIA_DAMASCUS ? <path d="M430 70 Q500 52 560 30 Q600 14 650 28 Q720 36 770 54 Q880 48 990 70Z" /> : <path d="M480 70 Q540 34 600 58 Q650 28 720 70Z M820 70 Q880 40 990 70Z" />}
+                {t === ARABIA_CAIRO ? <path d="M470 70 L540 22 L610 70Z M590 70 L640 36 L690 70Z M690 70 L722 48 L754 70Z M820 70 Q880 40 990 70Z" /> : t === ARABIA_DAMASCUS ? <path d="M430 70 Q500 52 560 30 Q600 14 650 28 Q720 36 770 54 Q880 48 990 70Z" /> : t === ARABIA_CORDOBA ? <path d="M440 70 V54 H484 V70 H476 A14 14 0 0 0 448 70Z M484 70 V54 H528 V70 H520 A14 14 0 0 0 492 70Z M528 70 V54 H572 V70 H564 A14 14 0 0 0 536 70Z M572 70 V54 H616 V70 H608 A14 14 0 0 0 580 70Z M616 70 V54 H660 V70 H652 A14 14 0 0 0 624 70Z M660 70 V54 H704 V70 H696 A14 14 0 0 0 668 70Z M704 70 V54 H748 V70 H740 A14 14 0 0 0 712 70Z M756 70 V30 h6 v-5 h7 v5 h7 v-5 h7 v5 h7 v-5 h6 V70Z M820 70 Q880 44 990 70Z" /> : <path d="M480 70 Q540 34 600 58 Q650 28 720 70Z M820 70 Q880 40 990 70Z" />}
                 <path d="M250 70 V56 h14 Q258 42 276 34 Q294 42 288 56 h12 V44 q5 -9 10 0 V70Z" />
               </g>
               <path d="M912 16 a15 15 0 1 0 12 25 a12.5 12.5 0 0 1 -12 -25Z" fill="#FFE9A8" />

@@ -76,8 +76,8 @@ const TARGETS: Record<StudyLanguage, { code: JlptCode; hint: string }[]> = {
     { code: 'DELEC2', hint: 'Maîtrise' },
   ],
   de: [{ code: 'GOETHEA1', hint: 'Découverte' }, { code: 'GOETHEA2', hint: 'Survie' }, { code: 'GOETHEB1', hint: 'Seuil' }, { code: 'GOETHEB2', hint: 'Avancé' }, { code: 'GOETHEC1', hint: 'Autonome' }, { code: 'GOETHEC2', hint: 'Maîtrise' }],
-  // Arabe : A1, A2 et B1 sont prêts (pas encore proposé sur mobile)
-  ar: [{ code: 'CIMAA1', hint: 'Découverte' }, { code: 'CIMAA2', hint: 'Survie' }, { code: 'CIMAB1', hint: 'Seuil' }],
+  // Arabe : A1 à B2 sont prêts (pas encore proposé sur mobile)
+  ar: [{ code: 'CIMAA1', hint: 'Découverte' }, { code: 'CIMAA2', hint: 'Survie' }, { code: 'CIMAB1', hint: 'Seuil' }, { code: 'CIMAB2', hint: 'Avancé' }],
 };
 
 function Choice({ selected, label, hint, glyph, onPress, testID }: { selected: boolean; label: string; hint?: string; glyph?: string; onPress: () => void; testID?: string }) {

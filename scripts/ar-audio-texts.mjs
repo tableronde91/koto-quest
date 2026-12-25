@@ -29,7 +29,7 @@ const addScript = (group, script) => script.split('\n').forEach((l) => add(group
 
 for (const s of json('characters/arabic.json').sections) for (const g of s.groups) for (const i of g.items) add('lettres', e.spokenForm(i.front, i.reading));
 const rng = e.createRng('voix');
-for (const level of ['cimaa1', 'cimaa2', 'cimab1']) {
+for (const level of ['cimaa1', 'cimaa2', 'cimab1', 'cimab2']) {
   for (const l of json(`${level}/${level}.json`).worlds.flatMap((w) => w.chapters.flatMap((c) => c.lessons))) {
     for (const i of l.items) if (i.kind !== 'grammar') add(i.kind === 'kana' ? 'lettres' : 'mots', i.kind === 'kana' ? e.spokenForm(i.front, i.reading) : i.front);
     for (const x of l.examples ?? []) add('phrases', x.jp);
