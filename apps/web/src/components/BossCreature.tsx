@@ -610,6 +610,70 @@ const SPECIES: Record<string, Species> = {
     face: <path d="M60 104 q4 10 -2 18 M140 104 q-4 10 2 18" stroke="#5E3E26" strokeWidth="3" fill="none" strokeLinecap="round" />,
     front: <>{[[14, 104, '#E8A23B'], [186, 104, '#D8562E'], [46, 66, '#D8562E'], [154, 66, '#E8A23B']].map(([x, y, c]) => <g key={`${x}`} transform={`translate(${x} ${y})`}><circle r="12" fill={c as string} /><circle cx="-4" cy="-2" r="1.8" fill="#2A1A10" /><circle cx="4" cy="-2" r="1.8" fill="#2A1A10" /><ellipse cy="5" rx="3" ry="2.6" fill="#2A1A10" /></g>)}</>,
   },
+  // ───── Arabe, CIMA B1 : les contes des jardins de Damas ─────
+  // Le Cuisinier amnésique : toque de lin, moustache enfarinée, grenade ouverte
+  ط: {
+    body: '#F2E8D4', belly: '#FFFFFF', head: '#D8A878', eye: '#2A1A10',
+    top: <><path d="M58 64 Q36 52 48 32 Q58 14 80 22 Q100 4 120 22 Q142 14 152 32 Q164 52 142 64Z" fill="#FFFFFF" stroke="#D8CDB4" strokeWidth="2" /><path d="M58 54 H142 V66 Q100 56 58 66Z" fill="#A83A4A" /></>,
+    face: <><path d="M100 106 Q84 98 70 108 Q82 118 100 110 Q118 118 130 108 Q116 98 100 106Z" fill="#5A3A28" /><circle cx="66" cy="100" r="6" fill="#E89A8A" opacity={0.6} /><circle cx="134" cy="100" r="6" fill="#E89A8A" opacity={0.6} /></>,
+    front: <><path d="M72 138 H128 L132 184 H68Z" fill="#A83A4A" /><path d="M72 148 H128" stroke="#F2E8D4" strokeWidth="3" /><g transform="translate(158 148)"><circle r="15" fill="#C8323F" /><path d="M-6 -14 L-3 -21 L0 -15 L3 -21 L6 -14Z" fill="#C8323F" /><path d="M-9 -4 Q0 -12 9 -4 Q8 9 0 10 Q-8 9 -9 -4Z" fill="#FFE3D8" />{[[-4, -2], [3, -3], [0, 3], [-4, 5], [5, 4]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="2.3" fill="#A81F3A" />)}</g></>,
+  },
+  // Le Marchand menteur : turban olive, regard fuyant, jarre d'olives serrée contre lui
+  ت: {
+    body: '#6E7A2E', belly: '#D8D2A0', head: '#CF9A68', eye: '#1F1A10',
+    top: <><path d="M50 72 Q44 42 74 34 Q100 18 128 34 Q156 42 150 72 Q124 56 100 56 Q76 56 50 72Z" fill="#A8B45A" /><path d="M56 60 Q96 26 140 42 M64 40 Q110 36 146 62" stroke="#7E8A3A" strokeWidth="4" fill="none" /></>,
+    face: <><path d="M66 70 L90 76 M134 70 L110 76" stroke="#3A2A18" strokeWidth="5" strokeLinecap="round" /><path d="M78 104 Q100 98 122 104 Q120 122 108 128 L100 142 L92 128 Q80 122 78 104Z M90 111 Q102 118 112 109" fill="#3A2A18" stroke="#CF9A68" strokeWidth="2" /><path d="M140 78 q6 8 0 12 q-6 -4 0 -12Z" fill="#9AD6EC" /></>,
+    front: <g transform="translate(150 152)"><path d="M-9 -24 H9 L8 -16 Q20 -8 18 8 Q16 24 0 24 Q-16 24 -18 8 Q-20 -8 -8 -16Z" fill="#B8703E" stroke="#7E4420" strokeWidth="2.5" /><path d="M-17 2 H17" stroke="#E8B84A" strokeWidth="3" /><circle cx="-4" cy="-27" r="4.5" fill="#5E7A2E" /><circle cx="4" cy="-27" r="4.5" fill="#7E9A3E" /><circle cx="0" cy="8" r="4" fill="#E8B84A" /></g>,
+  },
+  // L'Oiseau qui parle : huppe d'or, ailes turquoise, bec ouvert
+  ه: {
+    body: '#1F8A8A', belly: '#F6D88A', head: '#2FA8A0', eye: '#1F2433',
+    back: <path d="M58 130 Q8 104 14 168 Q34 160 40 184 Q56 170 70 176Z M142 130 Q192 104 186 168 Q166 160 160 184 Q144 170 130 176Z" fill="#166A72" />,
+    top: <><path d="M96 46 Q70 26 74 4 Q90 14 96 30 Q92 8 104 -2 Q112 12 106 32 Q116 12 130 10 Q128 32 108 46Z" fill="#E8B84A" stroke="#B87A1E" strokeWidth="2" /></>,
+    under: <><circle cx="80" cy="84" r="16" fill="#FFF6DC" /><circle cx="120" cy="84" r="16" fill="#FFF6DC" /></>,
+    face: <><path d="M84 100 Q100 90 116 100 L100 116Z" fill="#E8862E" stroke="#A8561A" strokeWidth="2" strokeLinejoin="round" /><path d="M90 116 Q100 126 110 116 L100 132Z" fill="#C8641E" /></>,
+    front: <><path d="M82 146 q9 9 18 0 q9 9 18 0 M78 162 q11 10 22 0 q11 10 22 0" stroke="#D8A03A" strokeWidth="3" fill="none" strokeLinecap="round" /><path d="M150 112 q10 -6 18 2 M152 122 q12 0 18 8" stroke="#FFE9A8" strokeWidth="3" fill="none" strokeLinecap="round" /></>,
+  },
+  // La Magicienne du lac : longue chevelure bleue, diadème d'écailles, coupe d'eau ensorcelée
+  س: {
+    body: '#2F4F9A', belly: '#9AB8E8', head: '#DDB890', eye: '#3A1F6A',
+    back: <path d="M54 70 Q22 130 40 192 H160 Q178 130 146 70Z" fill="#1B2A5E" />,
+    top: <><path d="M50 88 Q46 32 100 28 Q154 32 150 88 Q134 56 100 54 Q66 56 50 88Z" fill="#1B2A5E" /><path d="M64 60 Q100 42 136 60 L130 46 L116 52 L108 36 L100 50 L92 36 L84 52 L70 46Z" fill="#7FD6E0" stroke="#3A8AA8" strokeWidth="1.5" /></>,
+    face: <><path d="M66 70 Q78 62 92 72 M134 70 Q122 62 108 72" stroke="#1B2A5E" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M92 112 Q100 118 108 112" stroke="#8A2F5A" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    front: <><g transform="translate(156 150)"><path d="M-14 -12 H14 Q12 6 3 8 V16 H9 V20 H-9 V16 H-3 V8 Q-12 6 -14 -12Z" fill="#E8B84A" stroke="#A8761E" strokeWidth="2" /><ellipse cx="0" cy="-12" rx="14" ry="4" fill="#7FD6E0" /><path d="M-4 -18 q4 -10 0 -16 M5 -18 q5 -8 1 -14" stroke="#7FD6E0" strokeWidth="3" fill="none" strokeLinecap="round" /></g>{[[70, '#FFFFFF'], [88, '#D8432E'], [106, '#4FA8E8'], [124, '#F2C93A']].map(([x, c]) => <path key={`${x}`} d={`M${Number(x) - 7} 160 q6 -7 12 0 l5 -4 v8 l-5 -4 q-6 7 -12 0Z`} fill={c as string} />)}</>,
+  },
+  // Le Savant au turban : immense turban blanc, longue barbe grise, astrolabe
+  ع: {
+    body: '#3A5A4A', belly: '#C8B88A', head: '#D8A878', eye: '#1F2A24',
+    top: <><path d="M44 76 Q28 40 66 26 Q100 0 134 26 Q172 40 156 76 Q128 56 100 56 Q72 56 44 76Z" fill="#F6F0E0" stroke="#CFC4A4" strokeWidth="2" /><path d="M48 62 Q96 14 150 48 M54 42 Q104 26 152 66" stroke="#CFC4A4" strokeWidth="4" fill="none" /></>,
+    face: <><path d="M64 72 Q78 62 92 72 M136 72 Q122 62 108 72" stroke="#B8B4AC" strokeWidth="6" fill="none" strokeLinecap="round" /><path d="M72 104 Q100 94 128 104 Q130 142 100 176 Q70 142 72 104Z" fill="#D8D4CC" /><path d="M90 114 Q100 120 110 114" stroke="#6A5A50" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
+    front: <g transform="translate(158 146)"><circle r="17" fill="#E8B84A" stroke="#8A5A1E" strokeWidth="3" /><circle r="10" fill="none" stroke="#8A5A1E" strokeWidth="2" /><path d="M-13 6 L13 -6 M0 -17 V-25 M-4 -25 H4" stroke="#8A5A1E" strokeWidth="2.5" strokeLinecap="round" /><circle r="2.5" fill="#8A5A1E" /></g>,
+  },
+  // Dalila la Rusée : voile vert de sainte femme, sourire en coin, bourse volée
+  ذ: {
+    body: '#3F7A5A', belly: '#5E9A78', head: '#E0B48A', eye: '#2A1A10',
+    back: <path d="M48 76 Q26 140 44 192 H156 Q174 140 152 76Z" fill="#2A5A42" />,
+    top: <><path d="M46 100 Q38 24 100 20 Q162 24 154 100 Q146 58 100 56 Q54 58 46 100Z" fill="#3F7A5A" /><path d="M54 78 Q62 50 100 48 Q138 50 146 78" stroke="#E8B84A" strokeWidth="3.5" fill="none" /></>,
+    face: <><path d="M66 74 L90 70 M112 66 Q124 60 136 70" stroke="#2A1A10" strokeWidth="4.5" fill="none" strokeLinecap="round" /><path d="M88 112 Q104 118 116 106" stroke="#A8323F" strokeWidth="4.5" fill="none" strokeLinecap="round" /><circle cx="70" cy="104" r="2.5" fill="#2A1A10" /></>,
+    front: <><g transform="translate(156 150)"><path d="M-7 -14 Q-22 4 -12 16 Q0 22 12 16 Q22 4 7 -14Z" fill="#8A4A2A" stroke="#5A2A14" strokeWidth="2.5" /><path d="M-9 -14 H9" stroke="#E8B84A" strokeWidth="4" strokeLinecap="round" /><circle cx="0" cy="4" r="6" fill="#E8B84A" /></g><path d="M62 132 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0" stroke="#E8D8B0" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+  },
+  // Le Singe aux trésors : gilet rouge, grandes oreilles, perle à la main
+  ث: {
+    body: '#8A5E3A', belly: '#E8C89A', head: '#8A5E3A', eye: '#1F140A',
+    back: <path d="M146 176 Q190 176 184 140 Q180 116 164 124" stroke="#6E4828" strokeWidth="9" fill="none" strokeLinecap="round" />,
+    top: <><circle cx="44" cy="84" r="17" fill="#8A5E3A" /><circle cx="44" cy="84" r="10" fill="#E8B48A" /><circle cx="156" cy="84" r="17" fill="#8A5E3A" /><circle cx="156" cy="84" r="10" fill="#E8B48A" /><path d="M76 50 Q76 22 100 20 Q124 22 124 50 Q100 42 76 50Z" fill="#B8402E" /><path d="M100 20 q12 -10 20 2" stroke="#E8B84A" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    under: <><path d="M60 90 Q60 64 82 66 Q100 68 100 76 Q100 68 118 66 Q140 64 140 90 Q142 128 100 130 Q58 128 60 90Z" fill="#E8C89A" /></>,
+    face: <><circle cx="95" cy="100" r="2" fill="#5A3A20" /><circle cx="105" cy="100" r="2" fill="#5A3A20" /><path d="M80 110 Q100 124 120 110" stroke="#5A3A20" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M56 136 L84 134 L90 186 H60Z M144 136 L116 134 L110 186 H140Z" fill="#B8402E" /><path d="M84 134 L90 186 M116 134 L110 186" stroke="#E8B84A" strokeWidth="3" /><circle cx="44" cy="146" r="12" fill="#FFF8EC" stroke="#D8CDC0" strokeWidth="2" /><circle cx="40" cy="142" r="3.5" fill="#FFFFFF" /></>,
+  },
+  // Le Roi des Djinns : couronne de flammes bleues, peau de nuit, miroir de vérité
+  م: {
+    body: '#2A2350', belly: '#5A4A9A', head: '#3F3578', eye: '#FFE9A8',
+    back: <path d="M52 188 Q20 168 32 140 Q18 116 44 100 Q48 80 70 84 H130 Q152 80 156 100 Q182 116 168 140 Q180 168 148 188Z" fill="#1A1638" opacity={0.9} />,
+    top: <><path d="M58 58 Q46 30 62 8 Q66 26 78 30 Q80 6 100 -6 Q120 6 122 30 Q134 26 138 8 Q154 30 142 58 Q100 40 58 58Z" fill="#4FC2E8" /><path d="M76 50 Q74 34 84 28 Q90 34 100 14 Q110 34 116 28 Q126 34 124 50 Q100 42 76 50Z" fill="#D8F6FF" /><path d="M58 60 Q100 40 142 60" stroke="#E8B84A" strokeWidth="6" fill="none" /></>,
+    face: <><path d="M64 70 L90 78 M136 70 L110 78" stroke="#1A1638" strokeWidth="5" strokeLinecap="round" /><path d="M86 112 Q100 122 114 112" stroke="#D8F6FF" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    front: <><g transform="translate(158 144)"><path d="M0 18 V36" stroke="#E8B84A" strokeWidth="6" strokeLinecap="round" /><ellipse cx="0" cy="0" rx="15" ry="19" fill="#D8F0F6" stroke="#E8B84A" strokeWidth="4" /><path d="M-7 4 L6 -10 M-3 10 L9 -3" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" /></g><path d="M100 138 L112 152 L100 170 L88 152Z" fill="#BFF0FA" stroke="#4FC2E8" strokeWidth="2.5" /></>,
+  },
   // La Sorcière de pain d'épices : chapeau noir, nez crochu, bonhomme de pain d'épices
   ä: {
     body: '#4A3A5A', belly: '#7A6A8A', head: '#C8D8A8', eye: '#2A1A10',

@@ -30,7 +30,7 @@ def _units(word):
     return out
 
 # Petits mots collés au suivant, séparés par un trait d'union (وَمَال → wa-māl), sauf quand la lettre appartient au mot (وَلَد).
-GLUED = {'وَ': ('ولد', 'وجد', 'واحد', 'واد', 'واسع', 'وقت', 'وسخ', 'وحيد', 'وضع', 'وصل', 'وقف', 'وزير', 'وجه', 'وطن', 'ورد', 'وظيف', 'ورق'), 'لِ': ('لص', 'لماذا', 'لسان', 'لحم', 'لذيذ'), 'بِ': ('بنت', 'بنا', 'بلا', 'بكم', 'بطاق', 'بداي', 'بركة')}
+GLUED = {'وَ': ('ولد', 'وجد', 'واحد', 'واد', 'واسع', 'وقت', 'وسخ', 'وحيد', 'وضع', 'وصل', 'وقف', 'وزير', 'وجه', 'وطن', 'ورد', 'وظيف', 'ورق', 'وظا', 'وصف', 'وعد', 'والد', 'وافق', 'وسيل', 'وسائل', 'وراء', 'وفاء', 'وثيق', 'واضح', 'وحده'), 'لِ': ('لص', 'لماذا', 'لسان', 'لحم', 'لذيذ', 'لقاء'), 'بِ': ('بنت', 'بنا', 'بلا', 'بكم', 'بطاق', 'بداي', 'بركة', 'بيئ', 'بطال', 'بضاع', 'بئر')}
 
 def _word(word, after_vowel):
     if word[:2] in GLUED and len(bare(word)) > 2 and not bare(word).startswith(GLUED[word[:2]]):
@@ -166,7 +166,7 @@ def FINAL(code, region, title):
 def write_level(code, title, region, region_en, order_, worlds):
     cefr = code[4:]
     level = {
-      'contentVersion': '2026.12.22',
+      'contentVersion': '2026.12.25',
       'level': {'code': code, 'title': t(title), 'region': region, 'order': order_},
       'notice': t((f'Les listes de vocabulaire de Koto Quest suivent les compétences du niveau {cefr} du CECRL et préparent au CIMA (Institut du monde arabe), mais ne sont pas des listes officielles. Cet arabe littéraire sert à lire, à écrire et à suivre les médias ; au quotidien, chaque pays parle son dialecte.',
                    f'Koto Quest’s vocabulary lists follow the CEFR {cefr} skills and prepare for the CIMA (Institut du monde arabe), but they are not official lists. This literary Arabic is for reading, writing and following the media; in daily life, each country speaks its own dialect.')),

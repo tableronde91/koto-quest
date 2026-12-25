@@ -6,6 +6,8 @@ import type { ReactNode } from 'react';
  * œuf du Rukh, souk aux épices, échoppe du Barbier, ville d'airain et palais de Shahrayar.
  * CIMA A2 : filet et flacon de l'Ifrit, fontaine au trésor, cité sous la mer, teinturerie d'Alexandrie, chambre du Calife
  * d'un jour, jardin de la pomme, festin et caravane de Maarouf, Arbre des îles Waq-Waq, banquet du Calife.
+ * CIMA B1 : cuisine de Badr al-Din, jarres d'olives, montagne aux pierres noires, lac aux quatre couleurs, pupitre de
+ * Tawaddud, ruelle de Dalila, plage du Singe aux trésors, salle des neuf statues, café du conteur à Damas.
  * Dessins originaux, centrés sur (0, 0).
  */
 const CLAY = '#E3BE8A';
@@ -363,6 +365,147 @@ function WaqTree({ calm = false, ...p }: P & { calm?: boolean }) {
   );
 }
 
+/** Marmite sur le feu ; le plat aux grenades est servi une fois la mémoire retrouvée. */
+function PomegranatePot({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-10 2 L10 -1 M-10 -1 L10 2" stroke={WOOD} strokeWidth="2.6" strokeLinecap="round" />
+      {!calm && <path d="M-6 0 Q-8 -6 -3 -9 Q-2 -5 0 -10 Q3 -5 5 -9 Q8 -5 6 0Z" fill={GOLD} />}
+      <path d="M-12 -18 H12 Q14 -6 5 -5 H-5 Q-14 -6 -12 -18Z" fill="#4A4A5A" />
+      <ellipse cx="0" cy="-18" rx="12" ry="3" fill={calm ? '#C8323F' : '#7A8A9A'} />
+      {calm ? [[-6, -19], [0, -20], [6, -19]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2" fill="#F6D0D8" />) : <path d="M-4 -23 q-4 -5 0 -9 M4 -23 q-4 -5 0 -9" fill="none" stroke={LIME} strokeWidth="1.6" strokeLinecap="round" />}
+      {[[-21, 0], [20, 1]].map(([x, y]) => <g key={x} transform={`translate(${x} ${y})`}><circle cy="-4" r="5" fill="#C8323F" /><path d="M-2 -8.4 l1 -3 l1 2 l1 -2 l1 3Z" fill="#C8323F" /></g>)}
+    </g>
+  );
+}
+
+/** Trois jarres ; l'or ressort de celle du milieu quand la vérité est dite. */
+function OliveJars({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {([[-18, 0.85], [18, 0.8], [0, 1.15]] as const).map(([x, s]) => (
+        <g key={x} transform={`translate(${x} 1) scale(${s})`}>
+          <path d="M-5 -22 H5 L4 -18 Q11 -14 10 -7 Q9 1 0 1 Q-9 1 -10 -7 Q-11 -14 -4 -18Z" fill="#B8703E" />
+          <path d="M-9.6 -9 H9.6" stroke={CLAY} strokeWidth="1.4" />
+          <circle cx="-2" cy="-22.6" r="1.9" fill="#5E7A2E" /><circle cx="2" cy="-22.6" r="1.9" fill="#7E9A3E" />
+        </g>
+      ))}
+      {calm && [[-8, 4], [-3, 5], [3, 4.4], [8, 5], [0, 2.4]].map(([x, y]) => <ellipse key={x} cx={x} cy={y} rx="2.6" ry="1.6" fill={GOLD} stroke={BRASS} strokeWidth="0.5" />)}
+    </g>
+  );
+}
+
+/** Montagne aux pierres noires, cage de l'Oiseau au sommet ; l'eau d'or coule une fois les princes délivrés. */
+function StoneMountain({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-34 3 L-16 -16 L-7 -12 L4 -30 L15 -14 L21 -18 L36 3Z" fill="#8A7A9A" />
+      <path d="M4 -30 L-3 -18 L3 -20 L8 -15 L11 -20Z" fill={LIME} />
+      {calm
+        ? <path d="M4 -17 Q-2 -10 3 -6 Q8 -2 2 4" fill="none" stroke={GOLD} strokeWidth="2.6" strokeLinecap="round" />
+        : [[-22, 0], [-12, -5], [-2, -1], [12, -4], [22, 0]].map(([x, y]) => <path key={x} d={`M${x - 3} ${y + 2} Q${x - 3.6} ${y - 5} ${x} ${y - 6} Q${x + 3.6} ${y - 5} ${x + 3} ${y + 2}Z`} fill={NIGHT} />)}
+      <path d="M0 -31 V-37 Q0 -42 4 -42 Q8 -42 8 -37 V-31Z M4 -42 V-31" fill="none" stroke={GOLD} strokeWidth="1.1" />
+      <ellipse cx="4" cy="-34" rx="2.2" ry="2.8" fill="#2FA8A0" />
+    </g>
+  );
+}
+
+/** Lac aux poissons de quatre couleurs ; les coupoles de la ville réapparaissent quand le sort est levé. */
+function ColourLake({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {calm && <><path d="M-18 -4 V-14 Q-18 -21 -11 -21 Q-4 -21 -4 -14 V-4Z M2 -4 V-18 Q2 -27 10 -27 Q18 -27 18 -18 V-4Z" fill={LIME} /><path d="M-18 -14 Q-18 -21 -11 -21 Q-4 -21 -4 -14Z M2 -18 Q2 -27 10 -27 Q18 -27 18 -18Z" fill={TILE} /></>}
+      <ellipse cx="0" cy="0" rx="31" ry="9" fill="#4F9AC8" />
+      <path d="M-22 -3 q5 -3 10 0 M10 4 q5 -3 10 0" fill="none" stroke="#BFE6F2" strokeWidth="1" strokeLinecap="round" />
+      {!calm && ([[-19, 1, '#FFFFFF'], [-6, -3, RED], [5, 3, '#2B5FB0'], [17, -2, '#F2C93A']] as const).map(([x, y, c]) => <path key={x} d={`M${x - 5} ${y} q4 -5 8 0 l4 -3 v6 l-4 -3 q-4 5 -8 0Z`} fill={c} />)}
+    </g>
+  );
+}
+
+/** Pupitre et livres de Tawaddud ; l'astrolabe brille quand elle a gagné. */
+function ScholarDesk({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-9 2 L7 -9 M-7 -9 L9 2" stroke={WOOD} strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M-13 -13 Q-6 -16 0 -11 Q6 -16 13 -13 L11 -7 Q5 -10 0 -6 Q-5 -10 -11 -7Z" fill="#FFFFFF" />
+      <path d="M-10 -11.4 l7 1.6 M10 -11.4 l-7 1.6" stroke={NIGHT} strokeWidth="0.8" />
+      {([[0, RED], [4, TILE], [8, PALM]] as const).map(([y, c]) => <rect key={y} x={-30 + y / 4} y={-1.6 - y} width="14" height="3.8" rx="1" fill={c} />)}
+      <circle cx="0" cy="-27" r="7.5" fill={calm ? GOLD : BRASS} />
+      <circle cx="0" cy="-27" r="4.4" fill="none" stroke={WOOD} strokeWidth="1" />
+      <path d="M-6 -25 L6 -29" stroke={WOOD} strokeWidth="1.2" />
+      {calm && <path d="M0 -38 V-41 M10 -33 L13 -36 M-10 -33 L-13 -36 M12 -26 H15 M-12 -26 H-15" stroke={GOLD} strokeWidth="1.4" strokeLinecap="round" />}
+    </g>
+  );
+}
+
+/** Ruelle de Damas en pierres noires et blanches ; Dalila y laisse son voile, puis rend les bourses. */
+function DamascusAlley({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-20 2 V-26 H20 V2Z" fill={LIME} />
+      {[-22, -14, -6].map((y) => <rect key={y} x="-20" y={y} width="40" height="4" fill="#5A5468" />)}
+      <path d="M-10 2 V-10 Q-10 -20 0 -20 Q10 -20 10 -10 V2Z" fill={NIGHT} />
+      {calm
+        ? [[-5, 0], [1, 1], [6, 0]].map(([x, y]) => <g key={x} transform={`translate(${x} ${y})`}><path d="M-1.4 -5 Q-4.4 -1 -2.4 1.4 H2.4 Q4.4 -1 1.4 -5Z" fill={BRASS} /><path d="M-1.8 -5 H1.8" stroke={GOLD} strokeWidth="1.2" /></g>)
+        : <><path d="M-6 2 Q-7 -14 0 -15 Q7 -14 6 2Z" fill={PALM} /><path d="M-2.8 -9.4 H2.8" stroke="#E0B48A" strokeWidth="2.4" strokeLinecap="round" /></>}
+      <path d="M16 -26 V-31" stroke={WOOD} strokeWidth="1" /><path d="M13.5 -26 h5 l-1 6 h-3Z" fill="#FFD978" />
+    </g>
+  );
+}
+
+/** Coffre du Singe ; il s'ouvre sur les perles une fois le contrat signé. */
+function PearlChest({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {calm && <path d="M-13 -9 L-15 -19 Q0 -25 15 -19 L13 -9Z" fill={WOOD} />}
+      <rect x="-13" y="-10" width="26" height="12" rx="1.5" fill={WOOD} />
+      {!calm && <path d="M-13 -9 Q-13 -18 0 -18 Q13 -18 13 -9Z" fill="#8F5A34" />}
+      <path d="M-13 -9 H13 M-7 -9 V2 M7 -9 V2" stroke={GOLD} strokeWidth="1.5" />
+      <rect x="-2" y="-9" width="4" height="5" rx="1" fill={GOLD} />
+      {calm && [[-8, -11], [-3, -12.4], [3, -12], [8, -11], [0, -15]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2.7" fill="#FFF8EC" stroke="#D8CDC0" strokeWidth="0.5" />)}
+    </g>
+  );
+}
+
+/** Singe assis au gilet rouge. */
+function Monkey({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <path d="M6 0 Q14 0 13 -8 Q12 -12 9 -10" fill="none" stroke="#6E4828" strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M-6 1 Q-7 -10 0 -11 Q7 -10 6 1Z" fill="#8A5E3A" /><path d="M-5 -1 Q-5 -9 -1 -10 V0Z M5 -1 Q5 -9 1 -10 V0Z" fill={RED} />
+      <circle cx="-6" cy="-15" r="2.4" fill="#8A5E3A" /><circle cx="6" cy="-15" r="2.4" fill="#8A5E3A" />
+      <circle cx="0" cy="-15" r="5.6" fill="#8A5E3A" /><ellipse cx="0" cy="-14" rx="4" ry="3.6" fill="#E8C89A" />
+      <circle cx="-1.6" cy="-15" r="0.8" fill={NIGHT} /><circle cx="1.6" cy="-15" r="0.8" fill={NIGHT} />
+    </g>
+  );
+}
+
+/** Salle des statues de diamant ; le socle du milieu reste vide jusqu'à ce que l'on dise la vérité. */
+function NineStatues({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {[-29, -18, 18, 29].map((x) => <g key={x} transform={`translate(${x} 0)`}><rect x="-4" y="-5" width="8" height="7" fill={CLAY_DARK} /><path d="M0 -20 L4 -13 L2.4 -5 H-2.4 L-4 -13Z" fill="#BFF0FA" /><path d="M0 -20 V-5 M-4 -13 H4" stroke="#7FC6DA" strokeWidth="0.7" /></g>)}
+      <rect x="-7" y="-9" width="14" height="11" fill={GOLD} /><rect x="-8.5" y="-10.5" width="17" height="2.6" fill={BRASS} />
+      {calm
+        ? <><circle cx="0" cy="-20" r="13" fill="#FFE9A8" opacity="0.45" /><path d="M-5 -10.5 Q-5.4 -20 0 -20 Q5.4 -20 5 -10.5Z" fill="#8F3A6A" /><circle cx="0" cy="-23.4" r="4" fill="#D8A878" /><path d="M-4.4 -23 Q-4 -29 0 -29 Q4 -29 4.4 -23 Q0 -27 -4.4 -23Z" fill={NIGHT} /></>
+        : <text x="0" y="-14" textAnchor="middle" fontSize="13" fontWeight="800" fill={GOLD}>?</text>}
+    </g>
+  );
+}
+
+/** Chaise haute du conteur et son livre, au café de Damas. */
+function StorytellerSeat({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-7 3 V-24 M7 3 V-12 M-7 -12 H7 M-7 -3 H7" stroke={WOOD} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M-7 -24 Q-1 -27 -1 -20 L-1 -13 H-7Z" fill="#8F3A6A" />
+      <rect x="-7" y="-14" width="15" height="3" rx="1" fill={RED} />
+      <path d="M-3 -16 Q1 -18 4 -15.4 Q7 -18 11 -16 V-20 Q7 -22 4 -19.4 Q1 -22 -3 -20Z" fill="#FFFFFF" />
+      {calm && <path d="M4 -24 q-2 -4 1 -7 M9 -24 q-2 -3 1 -6" fill="none" stroke={GOLD} strokeWidth="1.4" strokeLinecap="round" />}
+    </g>
+  );
+}
+
 export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Bagdad : la maison du marchand et la cage du Perroquet
   'cimaa1-w1': (calm) => (<><ClayHouse x={-14} y={12} s={1.1} /><Cage x={11} y={14} calm={calm} /><DatePalm x={28} y={12} s={0.8} /></>),
@@ -400,4 +543,22 @@ export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'cimaa2-w8': (calm) => (<WaqTree x={0} y={12} calm={calm} />),
   // Le banquet du Calife
   'cimaa2-final': (calm) => (<><Minaret x={-31} y={11} s={0.8} /><Palace x={2} y={11} s={0.9} /><FeastTable x={2} y={16} s={0.8} /><Lanterns x={2} y={-2} calm={calm} /></>),
+  // ── CIMA B1 ── La cuisine de Badr al-Din
+  'cimab1-w1': (calm) => (<><ClayHouse x={-27} y={9} s={0.8} /><PomegranatePot x={3} y={13} calm={calm} /></>),
+  // Les jarres d'Ali Cogia
+  'cimab1-w2': (calm) => (<><OliveJars x={-4} y={12} calm={calm} /><DatePalm x={32} y={11} s={0.7} /></>),
+  // La montagne de l'Oiseau qui parle
+  'cimab1-w3': (calm) => (<StoneMountain x={0} y={13} calm={calm} />),
+  // Le lac aux quatre couleurs
+  'cimab1-w4': (calm) => (<ColourLake x={0} y={10} calm={calm} />),
+  // Le pupitre de Tawaddud
+  'cimab1-w5': (calm) => (<><Palace x={25} y={8} s={0.5} /><ScholarDesk x={-3} y={13} calm={calm} /></>),
+  // La ruelle de Dalila
+  'cimab1-w6': (calm) => (<><DamascusAlley x={-5} y={12} calm={calm} /><DatePalm x={30} y={11} s={0.7} /></>),
+  // La plage du Singe aux trésors
+  'cimab1-w7': (calm) => (<><Monkey x={-20} y={13} s={1.1} /><PearlChest x={9} y={13} calm={calm} /><Dhow x={33} y={8} s={0.5} /></>),
+  // La salle des neuf statues
+  'cimab1-w8': (calm) => (<NineStatues x={0} y={12} calm={calm} />),
+  // Le café du conteur, à Damas
+  'cimab1-final': (calm) => (<><Minaret x={-30} y={11} s={0.85} /><ClayHouse x={24} y={10} s={0.95} /><StorytellerSeat x={-3} y={14} calm={calm} /><Lanterns x={-1} y={-14} calm={calm} /></>),
 };

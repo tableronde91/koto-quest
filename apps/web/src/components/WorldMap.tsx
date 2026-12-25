@@ -403,6 +403,22 @@ const ARABIA_CAIRO: MapTheme = {
   sail: '#E8A23B',
 };
 
+// CIMA B1 : les jardins de Damas (crépuscule prune, vergers verts, jasmin blanc et mont Qassioun à l'horizon).
+const ARABIA_DAMASCUS: MapTheme = {
+  ...ARABIA,
+  sea: ['#3A1F45', '#4C2B58', '#61396C'],
+  horizon: '#291433',
+  shallow: '#D8A8C8',
+  grass: ['#9CB86A', '#769A50'],
+  sand: '#F0E0C4',
+  blossom: '#FFF8EC',
+  blossomDark: '#E8B84A',
+  cloud: '#F4C8D0',
+  banner: { fill: '#3A1F45', stroke: '#E8B84A', text: '#FFF3D8', seal: '#4F8A4A' },
+  plaque: { fill: '#FFF3DC', stroke: '#7A4A6E', text: '#3A1F45', accent: '#A83426' },
+  sail: '#F0E0C4',
+};
+
 // TOPIK 2 : printemps coréen (azalées roses et forsythias jaunes sur les collines, mer turquoise, couleurs du dancheong).
 const KOREA_SPRING: MapTheme = {
   ...KOREA,
@@ -493,7 +509,7 @@ const KOREA_DAWN: MapTheme = {
 
 const ThemeCtx = createContext<MapTheme>(SPRING);
 const useMapTheme = () => useContext(ThemeCtx);
-export const mapThemeFor = (level: string) => (/^HSK/i.test(level) ? CHINA : /^DELE/i.test(level) ? SPAIN : /^GOETHE/i.test(level) ? GERMANY : /^CIMAA2$/i.test(level) ? ARABIA_CAIRO : /^CIMA/i.test(level) ? ARABIA : /^[ABC][12]$/i.test(level) ? ALBION : /^TOPIK2$/i.test(level) ? KOREA_SPRING : /^TOPIK3$/i.test(level) ? KOREA_SUMMER : /^TOPIK4$/i.test(level) ? KOREA_WINTER : /^TOPIK5$/i.test(level) ? KOREA_SPIRIT : /^TOPIK6$/i.test(level) ? KOREA_DAWN : /^TOPIK/i.test(level) ? KOREA : /N1/i.test(level) ? NEWYEAR : /N2/i.test(level) ? SUMMER : /N3/i.test(level) ? WINTER : /N4/i.test(level) ? AUTUMN : SPRING);
+export const mapThemeFor = (level: string) => (/^HSK/i.test(level) ? CHINA : /^DELE/i.test(level) ? SPAIN : /^GOETHE/i.test(level) ? GERMANY : /^CIMAA2$/i.test(level) ? ARABIA_CAIRO : /^CIMAB1$/i.test(level) ? ARABIA_DAMASCUS : /^CIMA/i.test(level) ? ARABIA : /^[ABC][12]$/i.test(level) ? ALBION : /^TOPIK2$/i.test(level) ? KOREA_SPRING : /^TOPIK3$/i.test(level) ? KOREA_SUMMER : /^TOPIK4$/i.test(level) ? KOREA_WINTER : /^TOPIK5$/i.test(level) ? KOREA_SPIRIT : /^TOPIK6$/i.test(level) ? KOREA_DAWN : /^TOPIK/i.test(level) ? KOREA : /N1/i.test(level) ? NEWYEAR : /N2/i.test(level) ? SUMMER : /N3/i.test(level) ? WINTER : /N4/i.test(level) ? AUTUMN : SPRING);
 
 
 function Tree({ x, y, s = 1, pink = false }: { x: number; y: number; s?: number; pink?: boolean }) {
@@ -1031,10 +1047,10 @@ export function WorldMap({ worlds, avatar, region, level = 'N5', saga }: { world
             </g>
           )}
           {saga && t.id === 'arabia' && (
-            /* Dunes et coupoles de Bagdad (ou pyramides du Caire) à l'horizon, croissant de lune et étoiles */
+            /* Dunes et coupoles de Bagdad (pyramides du Caire, mont Qassioun de Damas) à l'horizon, croissant de lune et étoiles */
             <g pointerEvents="none">
               <g opacity={0.7} fill={t.horizon}>
-                {t === ARABIA_CAIRO ? <path d="M470 70 L540 22 L610 70Z M590 70 L640 36 L690 70Z M690 70 L722 48 L754 70Z M820 70 Q880 40 990 70Z" /> : <path d="M480 70 Q540 34 600 58 Q650 28 720 70Z M820 70 Q880 40 990 70Z" />}
+                {t === ARABIA_CAIRO ? <path d="M470 70 L540 22 L610 70Z M590 70 L640 36 L690 70Z M690 70 L722 48 L754 70Z M820 70 Q880 40 990 70Z" /> : t === ARABIA_DAMASCUS ? <path d="M430 70 Q500 52 560 30 Q600 14 650 28 Q720 36 770 54 Q880 48 990 70Z" /> : <path d="M480 70 Q540 34 600 58 Q650 28 720 70Z M820 70 Q880 40 990 70Z" />}
                 <path d="M250 70 V56 h14 Q258 42 276 34 Q294 42 288 56 h12 V44 q5 -9 10 0 V70Z" />
               </g>
               <path d="M912 16 a15 15 0 1 0 12 25 a12.5 12.5 0 0 1 -12 -25Z" fill="#FFE9A8" />

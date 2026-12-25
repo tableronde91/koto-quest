@@ -264,11 +264,12 @@ const LANGS = [
   },
   {
     id: 'ar', glyph: 'ع', exam: 'CIMA', name: () => T("Arabe littéraire"),
-    pitch: () => T("De l’alphabet au niveau A2, au fil des Mille et Une Nuits."),
-    about: () => T("Le CIMA (certificat international de maîtrise en arabe) est l’examen d’arabe littéraire de l’Institut du monde arabe, à Paris. C’est une épreuve unique pour tous : on n’y réussit ni n’échoue, on obtient un niveau du CECRL, de A1 à C2, pour l’écoute, la lecture, l’écriture et l’oral. L’arabe littéraire (fusha) est celui des livres, des journaux et des discours, compris dans tout le monde arabe ; au quotidien, chaque pays parle aussi son dialecte. Koto Quest commence par l’alphabet, puis te mène jusqu’au A2 aux côtés de Shéhérazade, de Sindbad et d’Aladin ; les niveaux suivants arrivent. L’examen blanc reprend les épreuves d’écoute, de lecture et d’écriture ; l’oral n’est pas évalué."),
+    pitch: () => T("De l’alphabet au niveau B1, au fil des Mille et Une Nuits."),
+    about: () => T("Le CIMA (certificat international de maîtrise en arabe) est l’examen d’arabe littéraire de l’Institut du monde arabe, à Paris. C’est une épreuve unique pour tous : on n’y réussit ni n’échoue, on obtient un niveau du CECRL, de A1 à C2, pour l’écoute, la lecture, l’écriture et l’oral. L’arabe littéraire (fusha) est celui des livres, des journaux et des discours, compris dans tout le monde arabe ; au quotidien, chaque pays parle aussi son dialecte. Koto Quest commence par l’alphabet, puis te mène jusqu’au B1 aux côtés de Shéhérazade, de Sindbad et d’Aladin ; les niveaux suivants arrivent. L’examen blanc reprend les épreuves d’écoute, de lecture et d’écriture ; l’oral n’est pas évalué."),
     levels: [
       { id: 'CIMA A1', name: () => T("Découverte") },
       { id: 'CIMA A2', name: () => T("Survie") },
+      { id: 'CIMA B1', name: () => T("Seuil") },
     ],
   },
 ] as const;
