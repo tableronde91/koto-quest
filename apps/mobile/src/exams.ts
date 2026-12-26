@@ -38,4 +38,5 @@ export const MOCK_EXAM: Record<string, string> = {
   CIMAA2: 'cimaa2-official',
   CIMAB1: 'cimab1-official',
   CIMAB2: 'cimab2-official',
+  CIMAC1: 'cimac1-official',
 };

@@ -738,6 +738,72 @@ const SPECIES: Record<string, Species> = {
     face: <><path d="M64 72 Q78 64 92 74 M136 72 Q122 64 108 74" stroke="#3A2A1E" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M74 104 Q100 94 126 104 Q124 128 108 136 L106 158 Q100 166 94 158 L92 136 Q76 128 74 104Z" fill="#3A2A1E" /><path d="M92 142 H108 M93 152 H107" stroke="#E8B84A" strokeWidth="3" /><path d="M88 113 Q100 120 112 113" stroke="#E8B08A" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
     front: <g transform="translate(152 152) rotate(6)"><rect x="-16" y="-22" width="32" height="42" fill="#FFF3DC" stroke="#C9A06A" strokeWidth="2" /><path d="M-19 -23 H19 M-19 21 H19" stroke="#8A5E3A" strokeWidth="6" strokeLinecap="round" /><path d="M-7 -10 L0 8 L7 -10" stroke="#B8402E" strokeWidth="4.5" fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>,
   },
+  // ───── Arabe, CIMA C1 : les contes des terrasses de Fès ─────
+  // Le Bossu du sultan : bonnet à grelot, bosse, arête de poisson à la main
+  آ: {
+    body: '#3F7A4A', belly: '#F2D98A', head: '#D29A68', eye: '#2A1A10',
+    back: <path d="M118 126 Q124 74 166 86 Q198 104 178 152 Q160 174 130 164Z" fill="#326240" />,
+    top: <><path d="M52 62 Q58 20 104 20 Q150 24 148 62 Q100 44 52 62Z" fill="#C8323F" /><path d="M118 24 Q156 -4 170 32" stroke="#C8323F" strokeWidth="14" fill="none" strokeLinecap="round" /><circle cx="171" cy="40" r="8" fill="#E8B84A" stroke="#A8761E" strokeWidth="2" /><path d="M54 60 Q100 42 146 60" stroke="#E8B84A" strokeWidth="6" fill="none" /></>,
+    face: <><path d="M66 70 Q78 60 90 70 M134 70 Q122 60 110 70" stroke="#3A2414" strokeWidth="4.5" fill="none" strokeLinecap="round" /><path d="M76 104 Q100 112 124 104 Q120 130 100 130 Q80 130 76 104Z" fill="#6A1F24" /><path d="M84 108 H116 V113 H84Z" fill="#FFFFFF" /><circle cx="64" cy="102" r="7" fill="#E8785A" opacity={0.5} /><circle cx="136" cy="102" r="7" fill="#E8785A" opacity={0.5} /></>,
+    front: <><g transform="translate(44 146) rotate(-50)" stroke="#8FA8B4" strokeWidth="4.5" strokeLinecap="round"><path d="M-24 0 H20 M-12 -9 V9 M-3 -9 V9 M6 -9 V9" /><path d="M20 0 L30 -8 V8Z" fill="#8FA8B4" /><path d="M-24 0 l-8 -7 M-24 0 l-8 7" /></g>{[148, 162, 176].map((y) => <circle key={y} cx="100" cy={y} r="4" fill="#C8323F" />)}</>,
+  },
+  // Le Djinn au noyau : peau bleue, cornes, queue de fumée, sabre levé
+  إ: {
+    body: '#4A72B0', belly: '#8FB4DC', head: '#5A86C4', eye: '#C8323F',
+    back: <><path d="M60 170 Q20 176 26 146 Q6 128 32 112" stroke="#B8CCE4" strokeWidth="14" fill="none" strokeLinecap="round" opacity={0.7} /><path d="M160 156 L176 70 Q196 40 190 20 Q160 40 162 72 L150 150Z" fill="#E4ECF4" stroke="#9AA8BC" strokeWidth="2.5" /><path d="M140 140 L176 150" stroke="#E8B84A" strokeWidth="9" strokeLinecap="round" /></>,
+    top: <><path d="M58 54 Q34 40 40 8 Q62 18 78 42Z M142 54 Q166 40 160 8 Q138 18 122 42Z" fill="#E8D8B0" stroke="#A8946A" strokeWidth="2" /><path d="M84 42 Q88 4 100 -2 Q112 4 116 42 Q100 34 84 42Z" fill="#1A2440" /><path d="M84 38 Q100 30 116 38" stroke="#E8B84A" strokeWidth="5" fill="none" /></>,
+    face: <><path d="M62 64 L92 78 M138 64 L108 78" stroke="#1A2440" strokeWidth="6" strokeLinecap="round" /><path d="M76 108 Q100 98 124 108 Q118 128 100 128 Q82 128 76 108Z" fill="#1A2440" /><path d="M82 107 L86 118 L91 105Z M118 107 L114 118 L109 105Z" fill="#FFFFFF" /></>,
+    front: <><path d="M62 140 Q100 160 138 140" stroke="#E8B84A" strokeWidth="6" fill="none" /><path d="M100 152 Q114 162 108 178 Q100 188 92 178 Q86 162 100 152Z" fill="#7A4A1E" stroke="#4A2A10" strokeWidth="2" /><path d="M100 160 V178" stroke="#C98F3A" strokeWidth="2.5" strokeLinecap="round" /></>,
+  },
+  // Le Cavalier de cuivre : heaume patiné, lance, aimant et clous sur la poitrine
+  ة: {
+    body: '#B0672E', belly: '#D89A5A', head: '#C47A3A', eye: '#1F3A3A',
+    back: <><path d="M168 186 V22" stroke="#7A4A22" strokeWidth="7" strokeLinecap="round" /><path d="M168 2 L180 28 L168 40 L156 28Z" fill="#5FA89A" stroke="#2F6A60" strokeWidth="2" /></>,
+    top: <><path d="M48 78 Q46 22 100 16 Q154 22 152 78 L140 66 Q100 50 60 66Z" fill="#9A5626" stroke="#6A3A16" strokeWidth="2" /><path d="M98 20 Q90 6 104 2 Q132 2 146 24 Q120 14 98 20Z" fill="#5FA89A" /><path d="M60 60 Q100 44 140 60" stroke="#5FA89A" strokeWidth="5" fill="none" />{[70, 100, 130].map((x) => <circle key={x} cx={x} cy={x === 100 ? 42 : 47} r="3.4" fill="#F0C890" />)}</>,
+    face: <><path d="M94 74 H106 L104 104 H96Z" fill="#9A5626" /><path d="M76 118 H124 M84 112 V124 M94 112 V124 M106 112 V124 M116 112 V124" stroke="#6A3A16" strokeWidth="3.5" strokeLinecap="round" /><path d="M60 98 Q66 106 62 114 M140 96 Q134 104 138 112" stroke="#5FA89A" strokeWidth="5" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M80 146 V162 Q80 182 100 182 Q120 182 120 162 V146 H109 V162 Q109 171 100 171 Q91 171 91 162 V146Z" fill="#C8323F" /><path d="M80 146 H91 V154 H80Z M109 146 H120 V154 H109Z" fill="#E8EEF4" />{[[66, 142, 40], [134, 142, -40], [100, 138, 0]].map(([x, y, r]) => <path key={x} transform={`translate(${x} ${y}) rotate(${r})`} d="M0 -7 V7 M-4 -7 H4" stroke="#D8DCE4" strokeWidth="3" strokeLinecap="round" />)}</>,
+  },
+  // Le Paon inquiet : grande roue d'ocelles, aigrette, sourcils froncés
+  ٱ: {
+    body: '#2450A0', belly: '#4FA8C8', head: '#2B5AB4', eye: '#14204A',
+    back: <>{[-78, -52, -26, 0, 26, 52, 78].map((r) => <g key={r} transform={`translate(100 130) rotate(${r})`}><path d="M-8 -30 Q-24 -80 0 -122 Q24 -80 8 -30Z" fill="#2F8A5A" stroke="#1F6A44" strokeWidth="2" /><ellipse cy="-96" rx="10" ry="13" fill="#E8B84A" /><ellipse cy="-94" rx="6" ry="8" fill="#2450A0" /></g>)}</>,
+    top: <><path d="M100 50 V18 M92 50 L80 22 M108 50 L120 22" stroke="#6FC8D8" strokeWidth="4" strokeLinecap="round" /><circle cx="100" cy="16" r="6" fill="#6FC8D8" /><circle cx="79" cy="20" r="6" fill="#6FC8D8" /><circle cx="121" cy="20" r="6" fill="#6FC8D8" /></>,
+    under: <><ellipse cx="80" cy="86" rx="19" ry="16" fill="#FFFFFF" /><ellipse cx="120" cy="86" rx="19" ry="16" fill="#FFFFFF" /></>,
+    face: <><path d="M62 72 L88 62 M138 72 L112 62" stroke="#14204A" strokeWidth="5" strokeLinecap="round" /><path d="M88 102 H112 L100 124Z" fill="#E8A23B" stroke="#A8701E" strokeWidth="2" /></>,
+    front: <>{[146, 160, 174].map((y, i) => <path key={y} d={`M${76 + i * 3} ${y} q8 8 16 0 q8 8 16 0 q8 8 ${16 - i * 2} 0`} stroke="#A8E0E8" strokeWidth="3" fill="none" strokeLinecap="round" />)}</>,
+  },
+  // La Fée Péri-Banou : ailes de nacre, diadème, tente pliée dans la main
+  '٣': {
+    body: '#7A5AB0', belly: '#E0D0F4', head: '#E4B890', eye: '#3A2060',
+    back: <><path d="M70 130 Q-6 70 10 40 Q52 40 84 110Z M130 130 Q206 70 190 40 Q148 40 116 110Z" fill="#D8F0F4" stroke="#8FC8D8" strokeWidth="2.5" opacity={0.9} /><path d="M66 144 Q14 150 20 184 Q56 184 84 154Z M134 144 Q186 150 180 184 Q144 184 116 154Z" fill="#F0D8F4" stroke="#C8A0D8" strokeWidth="2.5" opacity={0.9} /></>,
+    top: <><path d="M46 104 Q34 30 100 22 Q166 30 154 104 Q146 58 100 52 Q54 58 46 104Z" fill="#3A2030" /><path d="M58 54 Q100 34 142 54" stroke="#E8B84A" strokeWidth="6" fill="none" /><path d="M100 14 L106 30 L122 32 L110 42 L114 58 L100 49 L86 58 L90 42 L78 32 L94 30Z" fill="#FFE9A8" stroke="#C8942E" strokeWidth="2" /></>,
+    face: <><path d="M64 71 Q78 63 91 71 M136 71 Q122 63 109 71" stroke="#3A2030" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M88 109 Q100 119 112 109" stroke="#C83A5A" strokeWidth="4.5" fill="none" strokeLinecap="round" /><circle cx="64" cy="100" r="6" fill="#F08AA8" opacity={0.5} /><circle cx="136" cy="100" r="6" fill="#F08AA8" opacity={0.5} /></>,
+    front: <><path d="M58 138 Q100 158 142 138" stroke="#E8B84A" strokeWidth="5" fill="none" /><g transform="translate(152 156)"><path d="M-17 12 L-12 -6 Q0 -10 0 -24 Q0 -10 12 -6 L17 12Z" fill="#C8323F" stroke="#8A1F2A" strokeWidth="2" /><path d="M-5 12 Q-4 0 0 -2 Q4 0 5 12Z" fill="#FFE9A8" /><circle cy="-26" r="3.4" fill="#E8B84A" /></g><circle cx="48" cy="150" r="9" fill="#C8323F" /><path d="M48 141 q2 -8 9 -8" stroke="#3F7A3A" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
+  },
+  // Zumurrud : grand turban vert à l'émeraude, moustache postiche, couronne au bras
+  لا: {
+    body: '#1F6B57', belly: '#BFE0C8', head: '#DBA97C', eye: '#1F2A1E',
+    back: <path d="M48 112 Q18 160 34 190 H166 Q182 160 152 112Z" fill="#154A3C" />,
+    top: <><path d="M44 74 Q28 40 66 26 Q100 2 134 26 Q172 40 156 74 Q128 52 100 52 Q72 52 44 74Z" fill="#F4ECD4" stroke="#C8BC98" strokeWidth="2" /><path d="M52 62 Q96 20 148 48 M56 42 Q106 24 150 62" stroke="#C8A85A" strokeWidth="4" fill="none" /><path d="M100 20 L114 30 V44 L100 54 L86 44 V30Z" fill="#2FA868" stroke="#E8B84A" strokeWidth="3.5" /><path d="M92 32 L100 27 L108 32" stroke="#BFF0D0" strokeWidth="2.5" fill="none" /></>,
+    face: <><path d="M64 70 Q78 61 91 70 M136 70 Q122 61 109 70" stroke="#2A1A14" strokeWidth="4.5" fill="none" strokeLinecap="round" /><path d="M100 104 Q88 98 76 108 Q88 114 100 107 Q112 114 124 108 Q112 98 100 104Z" fill="#2A1A14" /><path d="M124 108 q6 -1 8 -7" stroke="#C8BC98" strokeWidth="2" fill="none" /><path d="M90 119 Q100 126 110 119" stroke="#A8323F" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M62 136 Q100 154 138 136" stroke="#E8B84A" strokeWidth="6" fill="none" strokeLinecap="round" /><g transform="translate(150 156) rotate(10)"><path d="M-17 12 L-19 -12 L-9 0 L0 -16 L9 0 L19 -12 L17 12Z" fill="#E8B84A" stroke="#A8761E" strokeWidth="2" /><circle cx="0" cy="5" r="3.6" fill="#2FA868" /></g></>,
+  },
+  // Le Calife en pêcheur : chapeau de paille sur le turban, filet et poisson
+  'ـّ': {
+    body: '#8A7A5A', belly: '#D8CCA8', head: '#CE9A66', eye: '#2A2014',
+    back: <><path d="M34 190 L44 20" stroke="#8A5E2E" strokeWidth="6" strokeLinecap="round" /><path d="M44 20 Q10 40 16 96" stroke="#E8E0CC" strokeWidth="2" fill="none" /></>,
+    top: <><path d="M62 58 Q58 34 100 32 Q142 34 138 58 Q100 46 62 58Z" fill="#8A2F5A" /><path d="M66 50 Q100 38 134 50" stroke="#E8B84A" strokeWidth="4" fill="none" /><path d="M30 46 Q100 26 170 46 Q134 32 124 8 Q100 -2 76 8 Q66 32 30 46Z" fill="#E0BE6E" stroke="#A8843A" strokeWidth="2.5" /><path d="M70 26 Q100 18 130 26" stroke="#A8843A" strokeWidth="4" fill="none" /></>,
+    face: <><path d="M64 72 Q78 64 91 71 M136 72 Q122 64 109 71" stroke="#3A2A1A" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M72 104 Q100 92 128 104 Q126 132 100 140 Q74 132 72 104Z" fill="#3A2A1A" /><path d="M86 112 Q100 122 114 112" stroke="#F0C8A0" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M58 142 L142 184 M54 160 L112 188 M88 138 L150 168 M142 142 L58 184 M146 160 L88 188 M112 138 L50 168" stroke="#F0E8D4" strokeWidth="2.2" opacity={0.75} /><g transform="translate(154 150) rotate(-20)"><path d="M-18 0 Q-4 -14 12 0 L22 -8 V8 L12 0 Q-4 14 -18 0Z" fill="#6FA8C8" stroke="#3A708A" strokeWidth="2" /><circle cx="-9" cy="-2" r="2.4" fill="#14303A" /></g><circle cx="60" cy="150" r="7" fill="none" stroke="#E8B84A" strokeWidth="4" /></>,
+  },
+  // Le Chameau de Hatim : longs cils, pompons, tapis de selle et marmite offerte
+  ا: {
+    body: '#C08A48', belly: '#E4C088', head: '#CC9854', eye: '#3A2410',
+    back: <path d="M44 132 Q40 66 76 74 Q96 80 100 110 Q104 80 124 74 Q160 66 156 132Z" fill="#A8743A" />,
+    top: <><path d="M58 60 Q40 50 44 30 Q62 32 72 48Z M142 60 Q160 50 156 30 Q138 32 128 48Z" fill="#B88446" /><path d="M74 48 Q80 22 100 26 Q120 22 126 48 Q100 34 74 48Z" fill="#7A4E22" /><path d="M56 62 Q100 42 144 62" stroke="#C8323F" strokeWidth="7" fill="none" />{[[60, 66], [100, 52], [140, 66]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="6" fill="#E8B84A" />)}</>,
+    face: <><path d="M62 74 Q78 62 94 76 M138 74 Q122 62 106 76" stroke="#5A3816" strokeWidth="6" fill="none" strokeLinecap="round" /><path d="M66 106 Q100 88 134 106 Q140 138 100 140 Q60 138 66 106Z" fill="#E4C088" /><path d="M86 108 l6 5 M114 108 l-6 5" stroke="#5A3816" strokeWidth="4" strokeLinecap="round" /><path d="M100 114 V122 M80 128 Q92 120 100 122 Q108 120 120 128" stroke="#5A3816" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M62 150 H138 L132 184 H68Z" fill="#B8323F" /><path d="M64 160 H136 M67 174 H133" stroke="#E8B84A" strokeWidth="4" /><path d="M100 162 L107 167 L100 172 L93 167Z" fill="#2B7FA3" /><g transform="translate(158 160)"><path d="M-16 -8 H16 Q17 14 0 14 Q-17 14 -16 -8Z" fill="#4A4A54" /><ellipse cy="-8" rx="16" ry="4.5" fill="#E8D8A8" /><path d="M-6 -18 q-4 -6 0 -11 M5 -18 q-4 -6 0 -11" stroke="#FFFFFF" strokeWidth="3" fill="none" strokeLinecap="round" opacity={0.8} /></g></>,
+  },
   // La Sorcière de pain d'épices : chapeau noir, nez crochu, bonhomme de pain d'épices
   ä: {
     body: '#4A3A5A', belly: '#7A6A8A', head: '#C8D8A8', eye: '#2A1A10',

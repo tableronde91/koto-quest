@@ -1,0 +1,4940 @@
+{
+ "contentVersion": "2026.12.25",
+ "level": {
+  "code": "CIMAC1",
+  "title": "CIMA C1 : les terrasses de Fès",
+  "region": "Fès",
+  "order": 42
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau C1 du CECRL et préparent au CIMA (Institut du monde arabe), mais ne sont pas des listes officielles. Cet arabe littéraire sert à lire, à écrire et à suivre les médias ; au quotidien, chaque pays parle son dialecte.",
+ "worlds": [
+  {
+   "slug": "cimac1-w1",
+   "title": "Le Bossu et ses quatre coupables",
+   "region": "Fès",
+   "description": "Parler de justice, ne pas nommer l’auteur d’un acte et nier sans appel.",
+   "boss": {
+    "name": "Le Bossu du sultan",
+    "glyph": "آ",
+    "intro": "On l’a cru mort d’une arête, d’une chute, d’un coup de bâton : le tailleur, le médecin, l’intendant et le courtier s’accusent l’un après l’autre. Or le Bossu respire encore ! Mène l’enquête sans accuser personne à la légère."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w1-c1",
+     "title": "L’affaire du Bossu",
+     "lessons": [
+      {
+       "slug": "ar5-passif-impersonnel",
+       "title": "On l’a condamné, mais qui ?",
+       "objective": "Employer le passif avec une préposition, sans nommer l’auteur.",
+       "minutes": 12,
+       "explanation": [
+        "Un verbe qui se construit avec une préposition a aussi un passif, toujours au masculin singulier : حَكَمَ عَلَى (condamner) → حُكِمَ عَلَيْهَا, elle a été condamnée ; سَمَحَ لِـ → سُمِحَ لَهُمْ, on leur a permis.",
+        "C’est le pronom après la préposition qui change, jamais le verbe : حُكِمَ عَلَيْهِ, حُكِمَ عَلَيْهَا, حُكِمَ عَلَيْهِمْ.",
+        "Le participe suit la même logique : المُتَّهَمُ بِالسَّرِقَةِ, l’accusé de vol ; المُشَارُ إِلَيْهِ, celui dont il est question ; مَرْغُوبٌ فِيهِ, souhaité."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-hukima-alayhi",
+         "kind": "grammar",
+         "front": "حُكِمَ عَلَيْهِ",
+         "reading": "ḥukima ʿalayhi",
+         "romaji": null,
+         "meaning": "il a été condamné (passif + préposition)"
+        },
+        {
+         "slug": "gram-ar-sumiha-lahu",
+         "kind": "grammar",
+         "front": "سُمِحَ لَهُ",
+         "reading": "sumiḥa lahu",
+         "romaji": null,
+         "meaning": "on lui a permis (passif + préposition)"
+        },
+        {
+         "slug": "gram-ar-mushar-ilayh",
+         "kind": "grammar",
+         "front": "المُشَارُ إِلَيْهِ",
+         "reading": "al-mushāru ilayhi",
+         "romaji": null,
+         "meaning": "celui dont il est question"
+        },
+        {
+         "slug": "ar-ahdab",
+         "kind": "vocabulary",
+         "front": "أَحْدَب",
+         "reading": "aḥdab",
+         "romaji": null,
+         "meaning": "bossu"
+        },
+        {
+         "slug": "ar-muttaham",
+         "kind": "vocabulary",
+         "front": "مُتَّهَم",
+         "reading": "muttaham",
+         "romaji": null,
+         "meaning": "accusé (nom)"
+        },
+        {
+         "slug": "ar-jarima",
+         "kind": "vocabulary",
+         "front": "جَرِيمَة",
+         "reading": "jarīma",
+         "romaji": null,
+         "meaning": "crime"
+        },
+        {
+         "slug": "ar-mujrim",
+         "kind": "vocabulary",
+         "front": "مُجْرِم",
+         "reading": "mujrim",
+         "romaji": null,
+         "meaning": "criminel"
+        },
+        {
+         "slug": "ar-dahiyya",
+         "kind": "vocabulary",
+         "front": "ضَحِيَّة",
+         "reading": "ḍaḥiyya",
+         "romaji": null,
+         "meaning": "victime"
+        },
+        {
+         "slug": "ar-bari",
+         "kind": "vocabulary",
+         "front": "بَرِيء",
+         "reading": "barīʾ",
+         "romaji": null,
+         "meaning": "innocent"
+        },
+        {
+         "slug": "ar-mudhnib",
+         "kind": "vocabulary",
+         "front": "مُذْنِب",
+         "reading": "mudhnib",
+         "romaji": null,
+         "meaning": "coupable"
+        },
+        {
+         "slug": "ar-shawka",
+         "kind": "vocabulary",
+         "front": "شَوْكَة",
+         "reading": "shawka",
+         "romaji": null,
+         "meaning": "arête ; épine ; fourchette"
+        },
+        {
+         "slug": "ar-ughmiya",
+         "kind": "vocabulary",
+         "front": "أُغْمِيَ عَلَيْهِ",
+         "reading": "ughmiya ʿalayhi",
+         "romaji": null,
+         "meaning": "s’évanouir (il s’est évanoui)"
+        },
+        {
+         "slug": "ar-tawahhama",
+         "kind": "vocabulary",
+         "front": "تَوَهَّمَ",
+         "reading": "tawahhama",
+         "romaji": null,
+         "meaning": "s’imaginer à tort (il s’est figuré)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "حُكِمَ عَلَى التَّاجِرِ بِالسِّجْن، ثُمَّ ظَهَرَتْ بَرَاءَتُه.",
+         "reading": "ḥukima ʿalā t-tājiri bi-s-sijn, thumma ẓaharat barāʾatuh.",
+         "fr": "Le marchand a été condamné à la prison, puis son innocence est apparue."
+        },
+        {
+         "jp": "لَمْ يُسْمَحْ لِلصَّحَفِيِّينَ بِالدُّخُول.",
+         "reading": "lam yusmaḥ li-ṣ-ṣaḥafiyyīna bi-d-dukhūl.",
+         "fr": "Les journalistes n’ont pas été autorisés à entrer."
+        },
+        {
+         "jp": "أُغْمِيَ عَلَى الأَحْدَبِ فَتَوَهَّمَ الخَيَّاطُ أَنَّهُ مَات.",
+         "reading": "ughmiya ʿalā l-aḥdabi fatawahhama l-khayyāṭu annahu māt.",
+         "fr": "Le bossu s’évanouit, et le tailleur se figura qu’il était mort."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ عَلَى المَرْأَةِ بِدَفْعِ أَلْفِ دِينَار.",
+         "choices": [
+          "حُكِمَ",
+          "حُكِمَتْ",
+          "حَكَمَتْ"
+         ],
+         "answer": "حُكِمَ",
+         "explanation": "Passif impersonnel : le verbe reste au masculin singulier.",
+         "translation": "La femme a été condamnée à payer mille dinars."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "سُمِحَ ＿ بِالسَّفَرِ بَعْدَ التَّحْقِيق.",
+         "choices": [
+          "لَهُمْ",
+          "هُمْ",
+          "عَلَيْهِمْ"
+         ],
+         "answer": "لَهُمْ",
+         "explanation": "سَمَحَ se construit avec لِـ, au passif aussi.",
+         "translation": "On leur a permis de voyager après l’enquête."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "حَضَرَ الرَّجُلُ المُتَّهَمُ ＿ إِلَى المَحْكَمَة.",
+         "choices": [
+          "بِالسَّرِقَةِ",
+          "عَلَى السَّرِقَةِ",
+          "السَّرِقَةَ"
+         ],
+         "answer": "بِالسَّرِقَةِ",
+         "explanation": "Comme اِتَّهَمَ : accuser quelqu’un بِـ quelque chose.",
+         "translation": "L’homme accusé de vol s’est présenté au tribunal."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أُغْمِيَ عَلَى المَرِيضِ ثُمَّ فَتَحَ عَيْنَيْهِ.",
+         "translation": "Le malade est mort.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "أُغْمِيَ عَلَيْهِ = il s’est évanoui ; ensuite, il a ouvert les yeux."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « L’innocent a été condamné à la prison. »",
+         "answer": [
+          "حُكِمَ",
+          "عَلَى",
+          "البَرِيءِ",
+          "بِالسِّجْن."
+         ],
+         "explanation": "Passif masculin + عَلَى + la personne + بِـ + la peine."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-negation-absolue",
+       "title": "Sans aucun doute",
+       "objective": "Nier entièrement une chose avec لَا + nom en -a.",
+       "minutes": 11,
+       "explanation": [
+        "لَا + nom indéfini en -a, sans tanwīn, nie toute l’espèce : لَا رَيْبَ, aucun doute ; لَا أَحَدَ, personne ; لَا دَاعِيَ لِلْقَلَقِ, il n’y a aucune raison de s’inquiéter.",
+        "Compare : لَيْسَ عِنْدِي دَلِيلٌ, je n’ai pas de preuve (un fait) ; لَا دَلِيلَ عَلَى ذٰلِكَ, il n’en existe aucune preuve (un verdict).",
+        "Beaucoup de formules figées en viennent : لَا بَأْسَ (pas de mal, ça va), لَا مَفَرَّ مِنْهُ (inévitable), لَا جَدْوَى مِنْ (inutile de), لَا مَثِيلَ لَهُ (sans pareil)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-la-rayba",
+         "kind": "grammar",
+         "front": "لَا رَيْبَ",
+         "reading": "lā rayba",
+         "romaji": null,
+         "meaning": "nul doute (لَا + nom en -a)"
+        },
+        {
+         "slug": "gram-ar-la-mafarra",
+         "kind": "grammar",
+         "front": "لَا مَفَرَّ مِنْ",
+         "reading": "lā mafarra min",
+         "romaji": null,
+         "meaning": "impossible d’échapper à"
+        },
+        {
+         "slug": "gram-ar-la-jadwa",
+         "kind": "grammar",
+         "front": "لَا جَدْوَى مِنْ",
+         "reading": "lā jadwā min",
+         "romaji": null,
+         "meaning": "il est vain de"
+        },
+        {
+         "slug": "gram-ar-la-dai",
+         "kind": "grammar",
+         "front": "لَا دَاعِيَ لِـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "aucune raison de"
+        },
+        {
+         "slug": "ar-la-basa",
+         "kind": "vocabulary",
+         "front": "لَا بَأْسَ",
+         "reading": "lā baʾsa",
+         "romaji": null,
+         "meaning": "ça va, il n’y a pas de mal"
+        },
+        {
+         "slug": "ar-la-mathila",
+         "kind": "vocabulary",
+         "front": "لَا مَثِيلَ لَهُ",
+         "reading": "lā mathīla lahu",
+         "romaji": null,
+         "meaning": "sans pareil"
+        },
+        {
+         "slug": "ar-qalaq",
+         "kind": "vocabulary",
+         "front": "قَلَق",
+         "reading": "qalaq",
+         "romaji": null,
+         "meaning": "inquiétude"
+        },
+        {
+         "slug": "ar-mubarrir",
+         "kind": "vocabulary",
+         "front": "مُبَرِّر",
+         "reading": "mubarrir",
+         "romaji": null,
+         "meaning": "justification"
+        },
+        {
+         "slug": "ar-istithna",
+         "kind": "vocabulary",
+         "front": "اِسْتِثْنَاء",
+         "reading": "istithnāʾ",
+         "romaji": null,
+         "meaning": "exception"
+        },
+        {
+         "slug": "ar-masir",
+         "kind": "vocabulary",
+         "front": "مَصِير",
+         "reading": "maṣīr",
+         "romaji": null,
+         "meaning": "destin, sort"
+        },
+        {
+         "slug": "ar-jadal",
+         "kind": "vocabulary",
+         "front": "جَدَل",
+         "reading": "jadal",
+         "romaji": null,
+         "meaning": "controverse"
+        },
+        {
+         "slug": "ar-qati",
+         "kind": "vocabulary",
+         "front": "قَاطِع",
+         "reading": "qāṭiʿ",
+         "romaji": null,
+         "meaning": "catégorique, irréfutable"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "لَا رَيْبَ فِي أَنَّ الخَيَّاطَ بَرِيء.",
+         "reading": "lā rayba fī anna l-khayyāṭa barīʾ.",
+         "fr": "Il ne fait aucun doute que le tailleur est innocent."
+        },
+        {
+         "jp": "لَا جَدْوَى مِنَ البُكَاءِ الآن.",
+         "reading": "lā jadwā mina l-bukāʾi l-ān.",
+         "fr": "Il ne sert à rien de pleurer maintenant."
+        },
+        {
+         "jp": "هٰذَا قَرَارٌ لَا مَفَرَّ مِنْهُ.",
+         "reading": "hādhā qarārun lā mafarra minhu.",
+         "fr": "C’est une décision inévitable."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَا ＿ لِلْقَلَق، فَالأَحْدَبُ يَتَنَفَّس.",
+         "choices": [
+          "دَاعِيَ",
+          "دَاعٍ",
+          "دَاعِيًا"
+         ],
+         "answer": "دَاعِيَ",
+         "explanation": "Négation absolue : nom en -a, sans tanwīn.",
+         "translation": "Aucune raison de s’inquiéter, le bossu respire."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَا ＿ عَلَى أَنَّهُ مُذْنِب.",
+         "choices": [
+          "دَلِيلَ",
+          "دَلِيلٌ",
+          "دَلِيلًا"
+         ],
+         "answer": "دَلِيلَ",
+         "explanation": "« Aucune preuve » : دَلِيلَ, sans tanwīn.",
+         "translation": "Il n’existe aucune preuve qu’il soit coupable."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَا جَدْوَى ＿ الاِنْتِظَار، لَنْ يَأْتِيَ أَحَد.",
+         "choices": [
+          "مِنَ",
+          "فِي أَنَّ",
+          "لِأَنَّ"
+         ],
+         "answer": "مِنَ",
+         "explanation": "لَا جَدْوَى مِنْ + nom : il est inutile de…",
+         "translation": "Inutile d’attendre, personne ne viendra."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "سَلْمَى",
+           "jp": "آسِفَةٌ جِدًّا، نَسِيتُ مَوْعِدَنَا أَمْس."
+          }
+         ],
+         "translation": "Je suis vraiment désolée, j’ai oublié notre rendez-vous hier.",
+         "choices": [
+          "لَا بَأْس، نَلْتَقِي غَدًا.",
+          "لَا مَثِيلَ لِهٰذَا المَوْعِد.",
+          "لَا مَفَرَّ مِنْ أَمْس."
+         ],
+         "answer": "لَا بَأْس، نَلْتَقِي غَدًا.",
+         "explanation": "لَا بَأْس excuse gentiment : il n’y a pas de mal."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Il n’y a pas de règle sans exception. »",
+         "answer": [
+          "لَا",
+          "قَاعِدَةَ",
+          "بِدُونِ",
+          "اسْتِثْنَاء."
+         ],
+         "explanation": "لَا + nom en -a, sans tanwīn."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w1-c2",
+     "title": "Devant le juge de Fès",
+     "lessons": [
+      {
+       "slug": "ar5-justice",
+       "title": "Le procès",
+       "objective": "Suivre une affaire judiciaire dans la presse.",
+       "minutes": 11,
+       "explanation": [
+        "La justice a deux mots : العَدْل, la justice comme valeur ; القَضَاء, la justice comme institution, le pouvoir des juges (قُضَاة).",
+        "L’ordre d’une affaire : شَكْوَى (plainte), تَحْقِيق (enquête), مُحَاكَمَة (procès), حُكْم (jugement), اِسْتِئْنَاف (appel).",
+        "Un principe à connaître par cœur : المُتَّهَمُ بَرِيءٌ حَتَّى تَثْبُتَ إِدَانَتُهُ, l’accusé est innocent jusqu’à ce que sa culpabilité soit établie."
+       ],
+       "items": [
+        {
+         "slug": "ar-qada",
+         "kind": "vocabulary",
+         "front": "قَضَاء",
+         "reading": "qaḍāʾ",
+         "romaji": null,
+         "meaning": "justice (institution), magistrature"
+        },
+        {
+         "slug": "ar-muhakama",
+         "kind": "vocabulary",
+         "front": "مُحَاكَمَة",
+         "reading": "muḥākama",
+         "romaji": null,
+         "meaning": "procès"
+        },
+        {
+         "slug": "ar-tahqiq",
+         "kind": "vocabulary",
+         "front": "تَحْقِيق",
+         "reading": "taḥqīq",
+         "romaji": null,
+         "meaning": "enquête"
+        },
+        {
+         "slug": "ar-hukm",
+         "kind": "vocabulary",
+         "front": "حُكْم",
+         "reading": "ḥukm",
+         "romaji": null,
+         "meaning": "jugement, verdict ; pouvoir"
+        },
+        {
+         "slug": "ar-muhamin",
+         "kind": "vocabulary",
+         "front": "مُحَامٍ",
+         "reading": "muḥāmin",
+         "romaji": null,
+         "meaning": "avocat"
+        },
+        {
+         "slug": "ar-istinaf",
+         "kind": "vocabulary",
+         "front": "اِسْتِئْنَاف",
+         "reading": "istiʾnāf",
+         "romaji": null,
+         "meaning": "appel (en justice)"
+        },
+        {
+         "slug": "ar-idana",
+         "kind": "vocabulary",
+         "front": "إِدَانَة",
+         "reading": "idāna",
+         "romaji": null,
+         "meaning": "condamnation, culpabilité"
+        },
+        {
+         "slug": "ar-sijn",
+         "kind": "vocabulary",
+         "front": "سِجْن",
+         "reading": "sijn",
+         "romaji": null,
+         "meaning": "prison"
+        },
+        {
+         "slug": "ar-gharama",
+         "kind": "vocabulary",
+         "front": "غَرَامَة",
+         "reading": "gharāma",
+         "romaji": null,
+         "meaning": "amende"
+        },
+        {
+         "slug": "ar-thabata",
+         "kind": "vocabulary",
+         "front": "ثَبَتَ",
+         "reading": "thabata",
+         "romaji": null,
+         "meaning": "être établi, prouvé"
+        },
+        {
+         "slug": "ar-nazih",
+         "kind": "vocabulary",
+         "front": "نَزِيه",
+         "reading": "nazīh",
+         "romaji": null,
+         "meaning": "intègre, impartial"
+        },
+        {
+         "slug": "ar-fasad",
+         "kind": "vocabulary",
+         "front": "فَسَاد",
+         "reading": "fasād",
+         "romaji": null,
+         "meaning": "corruption"
+        },
+        {
+         "slug": "ar-istajwaba",
+         "kind": "vocabulary",
+         "front": "اِسْتَجْوَبَ",
+         "reading": "istajwaba",
+         "romaji": null,
+         "meaning": "interroger (il a interrogé)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "المُتَّهَمُ بَرِيءٌ حَتَّى تَثْبُتَ إِدَانَتُه.",
+         "reading": "al-muttahamu barīʾun ḥattā tathbuta idānatuh.",
+         "fr": "L’accusé est innocent jusqu’à ce que sa culpabilité soit établie."
+        },
+        {
+         "jp": "طَلَبَ المُحَامِي اسْتِئْنَافَ الحُكْم.",
+         "reading": "ṭalaba l-muḥāmī stiʾnāfa l-ḥukm.",
+         "fr": "L’avocat a fait appel du jugement."
+        },
+        {
+         "jp": "لَا عَدْلَ بِدُونِ قَضَاءٍ نَزِيه.",
+         "reading": "lā ʿadla bi-dūni qaḍāʾin nazīh.",
+         "fr": "Il n’y a pas de justice sans magistrats intègres."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "اِسْتَمَرَّتِ ＿ ثَلَاثَةَ أَيَّام، ثُمَّ صَدَرَ الحُكْم.",
+         "choices": [
+          "المُحَاكَمَةُ",
+          "الغَرَامَةُ",
+          "الضَّحِيَّةُ"
+         ],
+         "answer": "المُحَاكَمَةُ",
+         "explanation": "C’est le procès qui dure, avant le verdict.",
+         "translation": "Le procès a duré trois jours, puis le jugement a été rendu."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "دَفَعَ السَّائِقُ ＿ لِأَنَّهُ كَانَ مُسْرِعًا.",
+         "choices": [
+          "غَرَامَةً",
+          "إِدَانَةً",
+          "مُحَامِيًا"
+         ],
+         "answer": "غَرَامَةً",
+         "explanation": "On paie une amende.",
+         "translation": "Le conducteur a payé une amende parce qu’il roulait trop vite."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "استجوب ＿ الشهود قبل إصدار الحكم.",
+         "choices": [
+          "القاضي",
+          "السجن",
+          "الفساد"
+         ],
+         "answer": "القاضي",
+         "explanation": "استجوب = interroger ; le juge interroge les témoins.",
+         "translation": "Le juge a interrogé les témoins avant de rendre le jugement."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أطلقت المحكمة سراح المتهم لعدم وجود أدلة.",
+         "translation": "Le tribunal a libéré l’accusé, faute de preuves.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "أطلق سراحه = le remettre en liberté ; لعدم وجود = faute de."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « L’avocat a défendu l’innocent. »",
+         "answer": [
+          "دَافَعَ",
+          "المُحَامِي",
+          "عَنِ",
+          "البَرِيء."
+         ],
+         "explanation": "دَافَعَ عَنْ ; عَنْ prend un petit i devant l’article."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-w2",
+   "title": "Le Marchand et le noyau de datte",
+   "region": "Fès",
+   "description": "Dire qu’une chose a failli arriver, imaginer un autre passé et négocier un délai.",
+   "boss": {
+    "name": "Le Djinn au noyau",
+    "glyph": "إ",
+    "intro": "Un marchand jette un noyau de datte, et un Djinn surgit : « Tu as tué mon fils invisible ! » Le marchand obtient un an de répit, revient tenir parole… et trois vieillards échangent leurs histoires contre un tiers de sa vie. À toi de négocier."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w2-c1",
+     "title": "Il a failli mourir",
+     "lessons": [
+      {
+       "slug": "ar5-faillir",
+       "title": "Le sabre était déjà levé",
+       "objective": "Exprimer l’imminence avec كَادَ, أَوْشَكَ et مَا لَبِثَ.",
+       "minutes": 12,
+       "explanation": [
+        "كَادَ + présent = faillir : كَادَ يَسْقُطُ, il a failli tomber ; كِدْتُ أَبْكِي, j’ai failli pleurer. À la forme négative, « à peine » : لَا يَكَادُ يَنَامُ, il ne dort presque pas.",
+        "أَوْشَكَ أَنْ + subjonctif, ou عَلَى وَشْكِ + nom d’action = être sur le point de : القِطَارُ عَلَى وَشْكِ الوُصُولِ, le train est sur le point d’arriver.",
+        "مَا لَبِثَ أَنْ + passé = ne pas tarder à : مَا لَبِثَ أَنْ ظَهَرَ الجِنِّيُّ, le djinn ne tarda pas à paraître. Ici, أَنْ est suivi du passé, car le fait a eu lieu."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-kada",
+         "kind": "grammar",
+         "front": "كَادَ يَفْعَلُ",
+         "reading": "kāda yafʿalu",
+         "romaji": null,
+         "meaning": "il a failli faire (كَادَ + présent)"
+        },
+        {
+         "slug": "gram-ar-la-yakadu",
+         "kind": "grammar",
+         "front": "لَا يَكَادُ",
+         "reading": "lā yakādu",
+         "romaji": null,
+         "meaning": "c’est à peine s’il"
+        },
+        {
+         "slug": "gram-ar-ala-washk",
+         "kind": "grammar",
+         "front": "عَلَى وَشْكِ",
+         "reading": "ʿalā washki",
+         "romaji": null,
+         "meaning": "sur le point de (+ nom d’action)"
+        },
+        {
+         "slug": "gram-ar-ma-labitha",
+         "kind": "grammar",
+         "front": "مَا لَبِثَ أَنْ",
+         "reading": "mā labitha an",
+         "romaji": null,
+         "meaning": "il n’a pas tardé à (+ passé arabe)"
+        },
+        {
+         "slug": "ar-nawat",
+         "kind": "vocabulary",
+         "front": "نَوَاة",
+         "reading": "nawāh",
+         "romaji": null,
+         "meaning": "noyau"
+        },
+        {
+         "slug": "ar-jinni",
+         "kind": "vocabulary",
+         "front": "جِنِّيّ",
+         "reading": "jinniyy",
+         "romaji": null,
+         "meaning": "djinn"
+        },
+        {
+         "slug": "ar-sayf-sabre",
+         "kind": "vocabulary",
+         "front": "سَيْف",
+         "reading": "sayf",
+         "romaji": null,
+         "meaning": "sabre, épée"
+        },
+        {
+         "slug": "ar-rama",
+         "kind": "vocabulary",
+         "front": "رَمَى",
+         "reading": "ramā",
+         "romaji": null,
+         "meaning": "jeter, lancer (il a jeté)"
+        },
+        {
+         "slug": "ar-ghariqa",
+         "kind": "vocabulary",
+         "front": "غَرِقَ",
+         "reading": "ghariqa",
+         "romaji": null,
+         "meaning": "se noyer, couler (il a coulé)"
+        },
+        {
+         "slug": "ar-najat",
+         "kind": "vocabulary",
+         "front": "نَجَا مِنْ",
+         "reading": "najā min",
+         "romaji": null,
+         "meaning": "échapper à (il en a réchappé)"
+        },
+        {
+         "slug": "ar-intazaa",
+         "kind": "vocabulary",
+         "front": "اِنْتَزَعَ",
+         "reading": "intazaʿa",
+         "romaji": null,
+         "meaning": "arracher (il a arraché)"
+        },
+        {
+         "slug": "ar-saiqa",
+         "kind": "vocabulary",
+         "front": "صَاعِقَة",
+         "reading": "ṣāʿiqa",
+         "romaji": null,
+         "meaning": "foudre"
+        },
+        {
+         "slug": "ar-mawt",
+         "kind": "vocabulary",
+         "front": "مَوْت",
+         "reading": "mawt",
+         "romaji": null,
+         "meaning": "mort (nom)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "كَادَتِ السَّفِينَةُ تَغْرَقُ فِي العَاصِفَة.",
+         "reading": "kādati s-safīnatu taghraqu fī l-ʿāṣifa.",
+         "fr": "Le bateau a failli couler dans la tempête."
+        },
+        {
+         "jp": "الحُكُومَةُ عَلَى وَشْكِ إِعْلَانِ قَرَارٍ مُهِمّ.",
+         "reading": "al-ḥukūmatu ʿalā washki iʿlāni qarārin muhimm.",
+         "fr": "Le gouvernement est sur le point d’annoncer une décision importante."
+        },
+        {
+         "jp": "رَمَى التَّاجِرُ النَّوَاة، وَمَا لَبِثَ أَنْ ظَهَرَ الجِنِّيّ.",
+         "reading": "ramā t-tājiru n-nawāh, wa-mā labitha an ẓahara l-jinniyy.",
+         "fr": "Le marchand jeta le noyau, et le djinn ne tarda pas à paraître."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "كَادَ الطِّفْلُ ＿ مِنَ النَّافِذَة.",
+         "choices": [
+          "يَسْقُطُ",
+          "سَقَطَ",
+          "أَنَّهُ سَقَطَ"
+         ],
+         "answer": "يَسْقُطُ",
+         "explanation": "كَادَ est suivi du présent.",
+         "translation": "L’enfant a failli tomber de la fenêtre."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا عَلَى وَشْكِ ＿، هَلْ تُرِيدُ شَيْئًا؟",
+         "choices": [
+          "الخُرُوج",
+          "أَخْرُجُ",
+          "خَرَجْتُ"
+         ],
+         "answer": "الخُرُوج",
+         "explanation": "عَلَى وَشْكِ + nom d’action.",
+         "translation": "Je suis sur le point de sortir, tu veux quelque chose ?"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "مَا لَبِثَ الحَاضِرُونَ أَنْ ＿.",
+         "choices": [
+          "ضَحِكُوا",
+          "يَضْحَكُونَ",
+          "سَيَضْحَكُونَ"
+         ],
+         "answer": "ضَحِكُوا",
+         "explanation": "Fait accompli : passé après مَا لَبِثَ أَنْ.",
+         "translation": "L’assistance ne tarda pas à rire."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "كِدْتُ أَنْسَى مَوْعِدَ الطَّبِيب.",
+         "translation": "J’ai manqué mon rendez-vous chez le médecin.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "كِدْتُ أَنْسَى : j’ai failli l’oublier, donc je m’en suis souvenu."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Il ne dort presque pas la nuit. »",
+         "answer": [
+          "لَا",
+          "يَكَادُ",
+          "يَنَامُ",
+          "فِي",
+          "اللَّيْل."
+         ],
+         "explanation": "لَا يَكَادُ + présent = à peine."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-sans-toi",
+       "title": "Sans les trois vieillards…",
+       "objective": "Employer لَوْلَا, وَلَوْ et فَإِذَا بِـ dans un récit.",
+       "minutes": 12,
+       "explanation": [
+        "لَوْلَا + nom au nominatif = sans (quelqu’un, quelque chose), et la suite prend لَـ + passé : لَوْلَا الشُّيُوخُ لَمَاتَ التَّاجِرُ, sans les vieillards, le marchand serait mort.",
+        "وَلَوْ et حَتَّى لَوْ = même si : سَأَعُودُ وَلَوْ بَعْدَ سَنَةٍ, je reviendrai, fût-ce dans un an.",
+        "فَإِذَا بِـ crée la surprise, « et voilà que… » : فَتَحْتُ البَابَ فَإِذَا بِالجِنِّيِّ أَمَامِي, j’ouvris la porte, et voilà le djinn devant moi !"
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-lawla",
+         "kind": "grammar",
+         "front": "لَوْلَا … لَـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "sans (lui), … aurait (en arabe)"
+        },
+        {
+         "slug": "gram-ar-wa-law",
+         "kind": "grammar",
+         "front": "وَلَوْ",
+         "reading": "wa-law",
+         "romaji": null,
+         "meaning": "fût-ce, même si (en arabe)"
+        },
+        {
+         "slug": "gram-ar-fa-idha-bi",
+         "kind": "grammar",
+         "front": "فَإِذَا بِـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "et voilà que (surprise)"
+        },
+        {
+         "slug": "ar-thuluth",
+         "kind": "vocabulary",
+         "front": "ثُلُث",
+         "reading": "thuluth",
+         "romaji": null,
+         "meaning": "tiers (1/3)"
+        },
+        {
+         "slug": "ar-rub",
+         "kind": "vocabulary",
+         "front": "رُبْع",
+         "reading": "rubʿ",
+         "romaji": null,
+         "meaning": "quart"
+        },
+        {
+         "slug": "ar-shaykh",
+         "kind": "vocabulary",
+         "front": "شَيْخ",
+         "reading": "shaykh",
+         "romaji": null,
+         "meaning": "vieillard ; cheikh"
+        },
+        {
+         "slug": "ar-wafa",
+         "kind": "vocabulary",
+         "front": "وَفَى بِـ",
+         "reading": "wafā bi",
+         "romaji": null,
+         "meaning": "tenir (sa parole)"
+        },
+        {
+         "slug": "ar-anqadha",
+         "kind": "vocabulary",
+         "front": "أَنْقَذَ",
+         "reading": "anqadha",
+         "romaji": null,
+         "meaning": "sauver (il a sauvé)"
+        },
+        {
+         "slug": "ar-tadhiya",
+         "kind": "vocabulary",
+         "front": "تَضْحِيَة",
+         "reading": "taḍḥiya",
+         "romaji": null,
+         "meaning": "sacrifice"
+        },
+        {
+         "slug": "ar-muhla",
+         "kind": "vocabulary",
+         "front": "مُهْلَة",
+         "reading": "muhla",
+         "romaji": null,
+         "meaning": "délai, répit"
+        },
+        {
+         "slug": "ar-ghazala",
+         "kind": "vocabulary",
+         "front": "غَزَالَة",
+         "reading": "ghazāla",
+         "romaji": null,
+         "meaning": "gazelle"
+        },
+        {
+         "slug": "ar-maskh",
+         "kind": "vocabulary",
+         "front": "مَسَخَ",
+         "reading": "masakha",
+         "romaji": null,
+         "meaning": "métamorphoser (il a changé en bête)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "لَوْلَا مُسَاعَدَتُكَ لَفَشِلْتُ فِي الاِمْتِحَان.",
+         "reading": "lawlā musāʿadatuka lafashiltu fī l-imtiḥān.",
+         "fr": "Sans ton aide, j’aurais échoué à l’examen."
+        },
+        {
+         "jp": "سَيَفِي التَّاجِرُ بِوَعْدِهِ وَلَوْ كَلَّفَهُ ذٰلِكَ حَيَاتَه.",
+         "reading": "sayafī t-tājiru bi-waʿdihi wa-law kallafahu dhālika ḥayātah.",
+         "fr": "Le marchand tiendra parole, même si cela lui coûte la vie."
+        },
+        {
+         "jp": "اِلْتَفَتَ فَإِذَا بِالغَزَالَةِ تَتَكَلَّم.",
+         "reading": "iltafata faʾidhā bi-l-ghazālati tatakallam.",
+         "fr": "Il se retourna, et voilà que la gazelle parlait."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَوْلَا الطَّبِيبُ ＿ المَرِيض.",
+         "choices": [
+          "لَمَاتَ",
+          "سَيَمُوتُ",
+          "أَنْ يَمُوتَ"
+         ],
+         "answer": "لَمَاتَ",
+         "explanation": "La suite de لَوْلَا prend لَـ + passé.",
+         "translation": "Sans le médecin, le malade serait mort."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "سَأُسَافِرُ غَدًا ＿ نَزَلَ الثَّلْج.",
+         "choices": [
+          "وَلَوْ",
+          "لَوْلَا",
+          "كَادَ"
+         ],
+         "answer": "وَلَوْ",
+         "explanation": "« Même s’il neige » : وَلَوْ.",
+         "translation": "Je partirai demain, même s’il neige."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "دَخَلْتُ الغُرْفَةَ ＿ بِجَمِيعِ أَصْدِقَائِي يُغَنُّون!",
+         "choices": [
+          "فَإِذَا",
+          "لَوْلَا",
+          "وَلَوْ"
+         ],
+         "answer": "فَإِذَا",
+         "explanation": "Surprise : فَإِذَا بِـ.",
+         "translation": "J’entrai dans la pièce, et voilà tous mes amis qui chantaient !"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "لَوْلَا المَطَرُ لَخَرَجْنَا.",
+         "translation": "Nous sommes sortis sous la pluie.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "« Sans la pluie, nous serions sortis » : nous sommes donc restés."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Sans l’espoir, la vie serait triste. » (« aurait été »)",
+         "answer": [
+          "لَوْلَا",
+          "الأَمَلُ",
+          "لَكَانَتِ",
+          "الحَيَاةُ",
+          "حَزِينَة."
+         ],
+         "explanation": "لَوْلَا + nominatif, puis لَـ + passé."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w2-c2",
+     "title": "Trois histoires contre une vie",
+     "lessons": [
+      {
+       "slug": "ar5-diplomatie",
+       "title": "Trouver un compromis",
+       "objective": "Suivre des négociations et proposer une issue.",
+       "minutes": 11,
+       "explanation": [
+        "La forme VI dit la réciprocité : فَاوَضَ (négocier avec) → تَفَاوَضَ (négocier entre soi), صَالَحَ → تَصَالَحَ (se réconcilier), بَادَلَ → تَبَادَلَ (échanger).",
+        "Les communiqués ont leurs formules : أَعْرَبَ عَنْ قَلَقِهِ (il a fait part de son inquiétude), دَعَا إِلَى الهُدُوءِ (il a appelé au calme), تَوَصَّلَ الطَّرَفَانِ إِلَى اتِّفَاقٍ (les deux parties sont parvenues à un accord).",
+        "Pour proposer : لِمَ لَا …؟ (pourquoi ne pas… ?), مَا رَأْيُكُمْ فِي أَنْ …؟, شَرِيطَةَ أَنْ + subjonctif (à condition que)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-sharitata-an",
+         "kind": "grammar",
+         "front": "شَرِيطَةَ أَنْ",
+         "reading": "sharīṭata an",
+         "romaji": null,
+         "meaning": "à condition que (en arabe)"
+        },
+        {
+         "slug": "ar-mufawadat",
+         "kind": "vocabulary",
+         "front": "مُفَاوَضَات",
+         "reading": "mufāwaḍāt",
+         "romaji": null,
+         "meaning": "négociations"
+        },
+        {
+         "slug": "ar-wasit",
+         "kind": "vocabulary",
+         "front": "وَسِيط",
+         "reading": "wasīṭ",
+         "romaji": null,
+         "meaning": "médiateur, intermédiaire"
+        },
+        {
+         "slug": "ar-taswiya",
+         "kind": "vocabulary",
+         "front": "تَسْوِيَة",
+         "reading": "taswiya",
+         "romaji": null,
+         "meaning": "compromis, règlement"
+        },
+        {
+         "slug": "ar-tanazul",
+         "kind": "vocabulary",
+         "front": "تَنَازُل",
+         "reading": "tanāzul",
+         "romaji": null,
+         "meaning": "concession"
+        },
+        {
+         "slug": "ar-taraf",
+         "kind": "vocabulary",
+         "front": "طَرَف",
+         "reading": "ṭaraf",
+         "romaji": null,
+         "meaning": "partie (d’un accord), bord"
+        },
+        {
+         "slug": "ar-hudna",
+         "kind": "vocabulary",
+         "front": "هُدْنَة",
+         "reading": "hudna",
+         "romaji": null,
+         "meaning": "trêve"
+        },
+        {
+         "slug": "ar-muahada",
+         "kind": "vocabulary",
+         "front": "مُعَاهَدَة",
+         "reading": "muʿāhada",
+         "romaji": null,
+         "meaning": "traité"
+        },
+        {
+         "slug": "ar-safir",
+         "kind": "vocabulary",
+         "front": "سَفِير",
+         "reading": "safīr",
+         "romaji": null,
+         "meaning": "ambassadeur"
+        },
+        {
+         "slug": "ar-tasalaha",
+         "kind": "vocabulary",
+         "front": "تَصَالَحَ",
+         "reading": "taṣālaḥa",
+         "romaji": null,
+         "meaning": "se réconcilier (il s’est réconcilié)"
+        },
+        {
+         "slug": "ar-araba",
+         "kind": "vocabulary",
+         "front": "أَعْرَبَ عَنْ",
+         "reading": "aʿraba ʿan",
+         "romaji": null,
+         "meaning": "faire part de (il a exprimé)"
+        },
+        {
+         "slug": "ar-tawassala",
+         "kind": "vocabulary",
+         "front": "تَوَصَّلَ إِلَى",
+         "reading": "tawaṣṣala ilā",
+         "romaji": null,
+         "meaning": "parvenir à (il est parvenu)"
+        },
+        {
+         "slug": "ar-niza",
+         "kind": "vocabulary",
+         "front": "نِزَاع",
+         "reading": "nizāʿ",
+         "romaji": null,
+         "meaning": "conflit, litige"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "تَوَصَّلَ الطَّرَفَانِ إِلَى هُدْنَةٍ لِمُدَّةِ شَهْر.",
+         "reading": "tawaṣṣala ṭ-ṭarafāni ilā hudnatin li-muddati shahr.",
+         "fr": "Les deux parties sont parvenues à une trêve d’un mois."
+        },
+        {
+         "jp": "أَعْرَبَ السَّفِيرُ عَنْ قَلَقِهِ مِنَ النِّزَاع.",
+         "reading": "aʿraba s-safīru ʿan qalaqihi mina n-nizāʿ.",
+         "fr": "L’ambassadeur a fait part de son inquiétude devant le conflit."
+        },
+        {
+         "jp": "أَقْبَلُ شَرِيطَةَ أَنْ تُقَدِّمُوا تَنَازُلًا.",
+         "reading": "aqbalu sharīṭata an tuqaddimū tanāzulan.",
+         "fr": "J’accepte, à condition que vous fassiez une concession."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَنْ تَنْجَحَ المُفَاوَضَاتُ بِدُونِ ＿ مِنَ الجَانِبَيْنِ.",
+         "choices": [
+          "تَنَازُلَاتٍ",
+          "سُفَرَاءَ",
+          "غَرَامَاتٍ"
+         ],
+         "answer": "تَنَازُلَاتٍ",
+         "explanation": "Pour s’entendre, il faut des concessions.",
+         "translation": "Les négociations ne réussiront pas sans concessions des deux côtés."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "سَأُعْطِيكَ مُهْلَةً شَرِيطَةَ أَنْ ＿ بِوَعْدِكَ.",
+         "choices": [
+          "تَفِيَ",
+          "تَفِي",
+          "وَفَيْتَ"
+         ],
+         "answer": "تَفِيَ",
+         "explanation": "شَرِيطَةَ أَنْ + subjonctif.",
+         "translation": "Je t’accorderai un délai, à condition que tu tiennes ta promesse."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "قام الشيخ بدور ＿ بين الأخوين فتصالحا.",
+         "choices": [
+          "الوسيط",
+          "السيف",
+          "المتهم"
+         ],
+         "answer": "الوسيط",
+         "explanation": "Entre deux personnes fâchées : un médiateur.",
+         "translation": "Le vieil homme a joué le rôle de médiateur entre les deux frères, et ils se sont réconciliés."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "فشلت المفاوضات، وغادر الوفدان القاعة.",
+         "translation": "Un accord a été signé.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "فشلت = elles ont échoué ; الوفدان = les deux délégations."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Les deux pays ont signé un traité de paix. »",
+         "answer": [
+          "وَقَّعَ",
+          "البَلَدَانِ",
+          "مُعَاهَدَةَ",
+          "سَلَام."
+         ],
+         "explanation": "Verbe en tête : il reste au singulier, même devant un duel."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-w3",
+   "title": "La montagne d’aimant",
+   "region": "Fès",
+   "description": "Enchaîner cause et conséquence, comparer des proportions et parler de recherche.",
+   "boss": {
+    "name": "Le Cavalier de cuivre",
+    "glyph": "ة",
+    "intro": "Au milieu de la mer se dresse une montagne d’aimant : elle arrache les clous des navires, ce qui les fait sombrer. À son sommet, un Cavalier de cuivre. Observe, suppose, vérifie : seul un esprit scientifique peut le faire tomber."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w3-c1",
+     "title": "Les clous s’envolent",
+     "lessons": [
+      {
+       "slug": "ar5-ce-qui",
+       "title": "…ce qui a fait couler le navire",
+       "objective": "Relier une conséquence à toute une phrase avec مِمَّا.",
+       "minutes": 11,
+       "explanation": [
+        "مِمَّا (مِنْ + مَا) reprend toute la phrase précédente, « ce qui » : اِرْتَفَعَتِ الأَسْعَارُ مِمَّا أَغْضَبَ السُّكَّانَ, les prix ont monté, ce qui a irrité les habitants.",
+        "Plus soutenu : الأَمْرُ الَّذِي, « chose qui » : تَأَخَّرَ المَطَرُ، الأَمْرُ الَّذِي أَدَّى إِلَى أَزْمَةٍ.",
+        "Verbes de conséquence : أَدَّى إِلَى (mener à), أَسْفَرَ عَنْ (se solder par), نَجَمَ عَنْ et نَتَجَ عَنْ (résulter de). Attention au sens : la cause est le sujet de أَدَّى, mais le complément de نَجَمَ عَنْ."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-mimma",
+         "kind": "grammar",
+         "front": "مِمَّا",
+         "reading": "mimmā",
+         "romaji": null,
+         "meaning": "ce qui (reprend toute la phrase)"
+        },
+        {
+         "slug": "gram-ar-al-amru-alladhi",
+         "kind": "grammar",
+         "front": "الأَمْرُ الَّذِي",
+         "reading": "al-amru lladhī",
+         "romaji": null,
+         "meaning": "chose qui (style soutenu)"
+        },
+        {
+         "slug": "ar-adda-ila",
+         "kind": "vocabulary",
+         "front": "أَدَّى إِلَى",
+         "reading": "addā ilā",
+         "romaji": null,
+         "meaning": "mener à, conduire à"
+        },
+        {
+         "slug": "ar-asfara",
+         "kind": "vocabulary",
+         "front": "أَسْفَرَ عَنْ",
+         "reading": "asfara ʿan",
+         "romaji": null,
+         "meaning": "avoir pour conséquence"
+        },
+        {
+         "slug": "ar-najama",
+         "kind": "vocabulary",
+         "front": "نَجَمَ عَنْ",
+         "reading": "najama ʿan",
+         "romaji": null,
+         "meaning": "résulter de"
+        },
+        {
+         "slug": "ar-maghnatis",
+         "kind": "vocabulary",
+         "front": "مَغْنَاطِيس",
+         "reading": "maghnāṭīs",
+         "romaji": null,
+         "meaning": "aimant"
+        },
+        {
+         "slug": "ar-mismar",
+         "kind": "vocabulary",
+         "front": "مِسْمَار",
+         "reading": "mismār",
+         "romaji": null,
+         "meaning": "clou"
+        },
+        {
+         "slug": "ar-hadid",
+         "kind": "vocabulary",
+         "front": "حَدِيد",
+         "reading": "ḥadīd",
+         "romaji": null,
+         "meaning": "fer"
+        },
+        {
+         "slug": "ar-jadhaba",
+         "kind": "vocabulary",
+         "front": "جَذَبَ",
+         "reading": "jadhaba",
+         "romaji": null,
+         "meaning": "attirer (il a attiré)"
+        },
+        {
+         "slug": "ar-hutam",
+         "kind": "vocabulary",
+         "front": "حُطَام",
+         "reading": "ḥuṭām",
+         "romaji": null,
+         "meaning": "épave, débris"
+        },
+        {
+         "slug": "ar-karitha",
+         "kind": "vocabulary",
+         "front": "كَارِثَة",
+         "reading": "kāritha",
+         "romaji": null,
+         "meaning": "catastrophe"
+        },
+        {
+         "slug": "ar-aqiba",
+         "kind": "vocabulary",
+         "front": "عَوَاقِب",
+         "reading": "ʿawāqib",
+         "romaji": null,
+         "meaning": "conséquences (souvent fâcheuses)"
+        },
+        {
+         "slug": "ar-tasabbaba",
+         "kind": "vocabulary",
+         "front": "تَسَبَّبَ فِي",
+         "reading": "tasabbaba fī",
+         "romaji": null,
+         "meaning": "provoquer (il a causé)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "جَذَبَ الجَبَلُ المَسَامِيرَ مِمَّا أَدَّى إِلَى غَرَقِ السَّفِينَة.",
+         "reading": "jadhaba l-jabalu l-masāmīra mimmā addā ilā gharaqi s-safīna.",
+         "fr": "La montagne attira les clous, ce qui entraîna le naufrage du navire."
+        },
+        {
+         "jp": "أَسْفَرَ الحَادِثُ عَنْ إِصَابَةِ خَمْسَةِ أَشْخَاص.",
+         "reading": "asfara l-ḥādithu ʿan iṣābati khamsati ashkhāṣ.",
+         "fr": "L’accident a fait cinq blessés."
+        },
+        {
+         "jp": "نَجَمَتِ الأَزْمَةُ عَنْ نَقْصِ المِيَاه.",
+         "reading": "najamati l-azmatu ʿan naqṣi l-miyāh.",
+         "fr": "La crise a résulté du manque d’eau."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أُغْلِقَ الجِسْرُ ＿ تَسَبَّبَ فِي ازْدِحَامٍ شَدِيد.",
+         "choices": [
+          "مِمَّا",
+          "لَوْلَا",
+          "كَيْ"
+         ],
+         "answer": "مِمَّا",
+         "explanation": "« Ce qui a provoqué » : مِمَّا.",
+         "translation": "Le pont a été fermé, ce qui a provoqué de gros embouteillages."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَدَّتِ الأَمْطَارُ ＿ كَارِثَةٍ فِي القَرْيَة.",
+         "choices": [
+          "إِلَى",
+          "عَنْ",
+          "مِنْ"
+         ],
+         "answer": "إِلَى",
+         "explanation": "أَدَّى إِلَى : mener à.",
+         "translation": "Les pluies ont entraîné une catastrophe dans le village."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَسْفَرَتِ المُفَاوَضَاتُ ＿ اتِّفَاقٍ جَدِيد.",
+         "choices": [
+          "عَنِ",
+          "إِلَى",
+          "عَلَى"
+         ],
+         "answer": "عَنِ",
+         "explanation": "أَسْفَرَ عَنْ ; petit i devant l’alif de liaison.",
+         "translation": "Les négociations ont débouché sur un nouvel accord."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "نَجَمَ الحَرِيقُ عَنْ خَلَلٍ كَهْرَبَائِيّ.",
+         "translation": "L’incendie a causé une panne électrique.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "C’est l’inverse : l’incendie résulte (نَجَمَ عَنْ) d’un défaut électrique."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Il a menti, ce qui a mis son père en colère. »",
+         "answer": [
+          "كَذَبَ",
+          "مِمَّا",
+          "أَغْضَبَ",
+          "وَالِدَه."
+         ],
+         "explanation": "مِمَّا + verbe au passé."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-proportion",
+       "title": "Plus on approche, plus elle attire",
+       "objective": "Exprimer la proportion, la durée et la mesure.",
+       "minutes": 11,
+       "explanation": [
+        "كُلَّمَا + passé, + passé = plus… plus… : كُلَّمَا اقْتَرَبَتِ السَّفِينَةُ زَادَتِ القُوَّةُ, plus le navire approche, plus la force augmente. On ne répète pas كُلَّمَا.",
+        "بِقَدْرِ مَا = autant que, dans la mesure où : النَّجَاحُ بِقَدْرِ الجُهْدِ, la réussite est à la mesure de l’effort. لَيْسَ … بِقَدْرِ مَا … = pas tant… que… .",
+        "مَا دَامَ = tant que, du moment que : لَا خَوْفَ مَا دُمْتَ مَعِي, rien à craindre tant que tu es avec moi. طَالَمَا s’emploie de même dans la presse."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-biqadri-ma",
+         "kind": "grammar",
+         "front": "بِقَدْرِ مَا",
+         "reading": "bi-qadri mā",
+         "romaji": null,
+         "meaning": "autant que, à la mesure de"
+        },
+        {
+         "slug": "gram-ar-ma-dama",
+         "kind": "grammar",
+         "front": "مَا دَامَ",
+         "reading": "mā dāma",
+         "romaji": null,
+         "meaning": "tant que, du moment que"
+        },
+        {
+         "slug": "gram-ar-ila-hadd",
+         "kind": "grammar",
+         "front": "إِلَى حَدٍّ مَا",
+         "reading": "ilā ḥaddin mā",
+         "romaji": null,
+         "meaning": "dans une certaine mesure"
+        },
+        {
+         "slug": "ar-quwwa",
+         "kind": "vocabulary",
+         "front": "قُوَّة",
+         "reading": "quwwa",
+         "romaji": null,
+         "meaning": "force"
+        },
+        {
+         "slug": "ar-masafa",
+         "kind": "vocabulary",
+         "front": "مَسَافَة",
+         "reading": "masāfa",
+         "romaji": null,
+         "meaning": "distance"
+        },
+        {
+         "slug": "ar-wazn",
+         "kind": "vocabulary",
+         "front": "وَزْن",
+         "reading": "wazn",
+         "romaji": null,
+         "meaning": "poids ; mètre (d’un vers)"
+        },
+        {
+         "slug": "ar-daraja",
+         "kind": "vocabulary",
+         "front": "دَرَجَة",
+         "reading": "daraja",
+         "romaji": null,
+         "meaning": "degré ; marche"
+        },
+        {
+         "slug": "ar-iqtaraba",
+         "kind": "vocabulary",
+         "front": "اِقْتَرَبَ مِنْ",
+         "reading": "iqtaraba min",
+         "romaji": null,
+         "meaning": "s’approcher de (il s’est approché)"
+        },
+        {
+         "slug": "ar-ibtaada",
+         "kind": "vocabulary",
+         "front": "اِبْتَعَدَ عَنْ",
+         "reading": "ibtaʿada ʿan",
+         "romaji": null,
+         "meaning": "s’éloigner de (il s’est éloigné)"
+        },
+        {
+         "slug": "ar-taqallasa",
+         "kind": "vocabulary",
+         "front": "تَقَلَّصَ",
+         "reading": "taqallaṣa",
+         "romaji": null,
+         "meaning": "se réduire, rétrécir"
+        },
+        {
+         "slug": "ar-dhurwa",
+         "kind": "vocabulary",
+         "front": "ذِرْوَة",
+         "reading": "dhirwa",
+         "romaji": null,
+         "meaning": "sommet ; apogée"
+        },
+        {
+         "slug": "ar-tadrijiyyan",
+         "kind": "vocabulary",
+         "front": "تَدْرِيجِيًّا",
+         "reading": "tadrījiyyan",
+         "romaji": null,
+         "meaning": "progressivement"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "كُلَّمَا قَرَأْتُ أَكْثَر، عَرَفْتُ أَنَّنِي لَا أَعْرِف.",
+         "reading": "kullamā qaraʾtu akthar, ʿaraftu annanī lā aʿrif.",
+         "fr": "Plus je lis, plus je sais que je ne sais pas."
+        },
+        {
+         "jp": "سَأَبْقَى مَعَكُمْ مَا دُمْتُمْ تَحْتَاجُونَ إِلَيَّ.",
+         "reading": "saʾabqā maʿakum mā dumtum taḥtājūna ilayya.",
+         "fr": "Je resterai avec vous tant que vous aurez besoin de moi."
+        },
+        {
+         "jp": "اِقْتَرَبَتِ السَّفِينَةُ مِنَ الجَبَلِ تَدْرِيجِيًّا.",
+         "reading": "iqtarabati s-safīnatu mina l-jabali tadrījiyyan.",
+         "fr": "Le navire s’approcha progressivement de la montagne."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "كُلَّمَا ابْتَعَدْنَا عَنِ المَدِينَةِ ＿ الهَوَاءُ أَنْظَف.",
+         "choices": [
+          "أَصْبَحَ",
+          "سَيُصْبِحُ",
+          "كُلَّمَا أَصْبَحَ"
+         ],
+         "answer": "أَصْبَحَ",
+         "explanation": "كُلَّمَا + passé, puis passé, sans répéter كُلَّمَا.",
+         "translation": "Plus on s’éloigne de la ville, plus l’air devient pur."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لَنْ نَنْجَحَ مَا ＿ نَعْمَلُ وَحْدَنَا.",
+         "choices": [
+          "دُمْنَا",
+          "دَامَ",
+          "يَدُومُ"
+         ],
+         "answer": "دُمْنَا",
+         "explanation": "مَا دَامَ se conjugue : مَا دُمْنَا, tant que nous…",
+         "translation": "Nous ne réussirons pas tant que nous travaillerons seuls."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَنَا مُتَّفِقٌ مَعَكَ إِلَى ＿ مَا.",
+         "choices": [
+          "حَدٍّ",
+          "دَرْبٍ",
+          "وَزْنٍ"
+         ],
+         "answer": "حَدٍّ",
+         "explanation": "Expression : إِلَى حَدٍّ مَا.",
+         "translation": "Je suis d’accord avec toi dans une certaine mesure."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "وصلت الأزمة إلى ذروتها في الصيف، ثم تقلصت.",
+         "translation": "La crise a été la plus forte en été.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "ذروة = sommet, apogée ; تقلصت = elle s’est réduite."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « La récompense est à la mesure de l’effort. »",
+         "answer": [
+          "المُكَافَأَةُ",
+          "بِقَدْرِ",
+          "الجُهْد."
+         ],
+         "explanation": "بِقَدْرِ + nom au cas indirect."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w3-c2",
+     "title": "L’hypothèse du navigateur",
+     "lessons": [
+      {
+       "slug": "ar5-recherche",
+       "title": "Observer, supposer, vérifier",
+       "objective": "Présenter une étude scientifique et ses limites.",
+       "minutes": 12,
+       "explanation": [
+        "Au XIe siècle, Ibn al-Haytham écrivait qu’il faut douter des anciens et soumettre chaque idée à l’expérience ; son Livre d’optique a été lu dans toute l’Europe en latin.",
+        "Le vocabulaire de la méthode : لَاحَظَ (observer), اِفْتَرَضَ (supposer) → فَرَضِيَّة (hypothèse), أَثْبَتَ (prouver), دَحَضَ (réfuter).",
+        "La prudence du chercheur : تُشِيرُ الدِّرَاسَةُ إِلَى أَنَّ (l’étude suggère que), مِنَ السَّابِقِ لِأَوَانِهِ (il est prématuré de)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-sabiq-awan",
+         "kind": "grammar",
+         "front": "مِنَ السَّابِقِ لِأَوَانِهِ",
+         "reading": "mina s-sābiqi li-awānihi",
+         "romaji": null,
+         "meaning": "il est prématuré de"
+        },
+        {
+         "slug": "ar-dirasa",
+         "kind": "vocabulary",
+         "front": "دِرَاسَة",
+         "reading": "dirāsa",
+         "romaji": null,
+         "meaning": "étude"
+        },
+        {
+         "slug": "ar-faradiyya",
+         "kind": "vocabulary",
+         "front": "فَرَضِيَّة",
+         "reading": "faraḍiyya",
+         "romaji": null,
+         "meaning": "hypothèse"
+        },
+        {
+         "slug": "ar-nazariyya",
+         "kind": "vocabulary",
+         "front": "نَظَرِيَّة",
+         "reading": "naẓariyya",
+         "romaji": null,
+         "meaning": "théorie"
+        },
+        {
+         "slug": "ar-lahaza",
+         "kind": "vocabulary",
+         "front": "لَاحَظَ",
+         "reading": "lāḥaẓa",
+         "romaji": null,
+         "meaning": "observer, remarquer (il a remarqué)"
+        },
+        {
+         "slug": "ar-athbata",
+         "kind": "vocabulary",
+         "front": "أَثْبَتَ",
+         "reading": "athbata",
+         "romaji": null,
+         "meaning": "prouver (il a prouvé)"
+        },
+        {
+         "slug": "ar-dahada",
+         "kind": "vocabulary",
+         "front": "دَحَضَ",
+         "reading": "daḥaḍa",
+         "romaji": null,
+         "meaning": "réfuter (il a réfuté)"
+        },
+        {
+         "slug": "ar-ayyina",
+         "kind": "vocabulary",
+         "front": "عَيِّنَة",
+         "reading": "ʿayyina",
+         "romaji": null,
+         "meaning": "échantillon"
+        },
+        {
+         "slug": "ar-manhaj",
+         "kind": "vocabulary",
+         "front": "مَنْهَج",
+         "reading": "manhaj",
+         "romaji": null,
+         "meaning": "méthode, programme"
+        },
+        {
+         "slug": "ar-bahith",
+         "kind": "vocabulary",
+         "front": "بَاحِث",
+         "reading": "bāḥith",
+         "romaji": null,
+         "meaning": "chercheur"
+        },
+        {
+         "slug": "ar-daw",
+         "kind": "vocabulary",
+         "front": "ضَوْء",
+         "reading": "ḍawʾ",
+         "romaji": null,
+         "meaning": "lumière"
+        },
+        {
+         "slug": "ar-khaliya",
+         "kind": "vocabulary",
+         "front": "خَلِيَّة",
+         "reading": "khaliyya",
+         "romaji": null,
+         "meaning": "cellule"
+        },
+        {
+         "slug": "ar-fada",
+         "kind": "vocabulary",
+         "front": "فَضَاء",
+         "reading": "faḍāʾ",
+         "romaji": null,
+         "meaning": "espace (cosmos)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "تُشِيرُ الدِّرَاسَةُ إِلَى أَنَّ النَّوْمَ يُقَوِّي الذَّاكِرَة.",
+         "reading": "tushīru d-dirāsatu ilā anna n-nawma yuqawwī dh-dhākira.",
+         "fr": "L’étude suggère que le sommeil renforce la mémoire."
+        },
+        {
+         "jp": "مِنَ السَّابِقِ لِأَوَانِهِ أَنْ نَحْكُمَ عَلَى النَّتَائِج.",
+         "reading": "mina s-sābiqi li-awānihi an naḥkuma ʿalā n-natāʾij.",
+         "fr": "Il est prématuré de juger des résultats."
+        },
+        {
+         "jp": "أَثْبَتَتِ التَّجْرِبَةُ أَنَّ الفَرَضِيَّةَ صَحِيحَة.",
+         "reading": "athbatati t-tajribatu anna l-faraḍiyyata ṣaḥīḥa.",
+         "fr": "L’expérience a prouvé que l’hypothèse était juste."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "قَبْلَ التَّجْرِبَةِ يَضَعُ البَاحِثُ ＿.",
+         "choices": [
+          "فَرَضِيَّةً",
+          "خَلِيَّةً",
+          "فَضَاءً"
+         ],
+         "answer": "فَرَضِيَّةً",
+         "explanation": "On part d’une hypothèse, que l’expérience teste.",
+         "translation": "Avant l’expérience, le chercheur pose une hypothèse."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "دَحَضَ العَالِمُ النَّظَرِيَّةَ أَيْ ＿ أَنَّهَا خَاطِئَة.",
+         "choices": [
+          "أَثْبَتَ",
+          "تَمَنَّى",
+          "نَسِيَ"
+         ],
+         "answer": "أَثْبَتَ",
+         "explanation": "Réfuter = prouver que c’est faux.",
+         "translation": "Le savant a réfuté la théorie, c’est-à-dire qu’il a prouvé qu’elle était fausse."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "شملت ＿ ألف شخص من عشرة بلدان.",
+         "choices": [
+          "الدراسة",
+          "المسافة",
+          "الهدنة"
+         ],
+         "answer": "الدراسة",
+         "explanation": "شملت = elle a porté sur : il s’agit de l’étude.",
+         "translation": "L’étude a porté sur mille personnes de dix pays."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "كانت العينة صغيرة، لذلك يجب الحذر من النتائج.",
+         "translation": "Les résultats sont définitifs.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "عينة صغيرة = petit échantillon : la prudence (الحذر) s’impose."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Les chercheurs ont remarqué un phénomène étrange. »",
+         "answer": [
+          "لَاحَظَ",
+          "البَاحِثُونَ",
+          "ظَاهِرَةً",
+          "غَرِيبَة."
+         ],
+         "explanation": "Verbe en tête au singulier, puis le pluriel en -ūna."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-w4",
+   "title": "Le Paon et le fils d’Adam",
+   "region": "Fès",
+   "description": "Donner le motif d’un acte, composer des adjectifs et défendre le vivant.",
+   "boss": {
+    "name": "Le Paon inquiet",
+    "glyph": "ٱ",
+    "intro": "Sur une île boisée, le Paon et sa compagne recueillent une oie affolée : elle fuit « le fils d’Adam », le plus rusé des animaux. L’âne, le chameau et le lion arrivent derrière elle. Écoute leurs plaintes, et réponds au Paon au nom des humains."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w4-c1",
+     "title": "La fuite des bêtes",
+     "lessons": [
+      {
+       "slug": "ar5-par-crainte",
+       "title": "Elle s’enfuit par peur",
+       "objective": "Donner le motif d’un acte avec un nom à l’accusatif.",
+       "minutes": 11,
+       "explanation": [
+        "Pour dire « par… », on met le nom d’action à l’accusatif indéfini : هَرَبَتْ خَوْفًا, elle s’enfuit par peur ; وَقَفُوا احْتِرَامًا لَهُ, ils se levèrent par respect pour lui.",
+        "Ce nom doit être un sentiment ou une intention, et garde sa préposition : خَوْفًا مِنَ الصَّيَّادِ, سَعْيًا إِلَى الحُرِّيَّةِ, حِفَاظًا عَلَى البِيئَةِ, رَغْبَةً فِي السَّلَامِ.",
+        "La presse en raffole pour les buts officiels : تَخْفِيفًا لِـ (afin d’alléger), تَلْبِيَةً لِـ (pour répondre à), تَجَنُّبًا لِـ (pour éviter)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-khawfan-min",
+         "kind": "grammar",
+         "front": "خَوْفًا مِنْ",
+         "reading": "khawfan min",
+         "romaji": null,
+         "meaning": "par crainte de"
+        },
+        {
+         "slug": "gram-ar-sayan-ila",
+         "kind": "grammar",
+         "front": "سَعْيًا إِلَى",
+         "reading": "saʿyan ilā",
+         "romaji": null,
+         "meaning": "dans le but d’obtenir"
+        },
+        {
+         "slug": "gram-ar-hifazan-ala",
+         "kind": "grammar",
+         "front": "حِفَاظًا عَلَى",
+         "reading": "ḥifāẓan ʿalā",
+         "romaji": null,
+         "meaning": "pour préserver"
+        },
+        {
+         "slug": "gram-ar-tajannuban",
+         "kind": "grammar",
+         "front": "تَجَنُّبًا لِـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "afin d’éviter"
+        },
+        {
+         "slug": "ar-haraba",
+         "kind": "vocabulary",
+         "front": "هَرَبَ",
+         "reading": "haraba",
+         "romaji": null,
+         "meaning": "fuir (il a fui)"
+        },
+        {
+         "slug": "ar-tawus",
+         "kind": "vocabulary",
+         "front": "طَاوُوس",
+         "reading": "ṭāwūs",
+         "romaji": null,
+         "meaning": "paon"
+        },
+        {
+         "slug": "ar-iwazza",
+         "kind": "vocabulary",
+         "front": "إِوَزَّة",
+         "reading": "iwazza",
+         "romaji": null,
+         "meaning": "oie"
+        },
+        {
+         "slug": "ar-asad",
+         "kind": "vocabulary",
+         "front": "أَسَد",
+         "reading": "asad",
+         "romaji": null,
+         "meaning": "lion"
+        },
+        {
+         "slug": "ar-himar",
+         "kind": "vocabulary",
+         "front": "حِمَار",
+         "reading": "ḥimār",
+         "romaji": null,
+         "meaning": "âne"
+        },
+        {
+         "slug": "ar-fakhkh",
+         "kind": "vocabulary",
+         "front": "فَخّ",
+         "reading": "fakhkh",
+         "romaji": null,
+         "meaning": "piège"
+        },
+        {
+         "slug": "ar-makir",
+         "kind": "vocabulary",
+         "front": "مَاكِر",
+         "reading": "mākir",
+         "romaji": null,
+         "meaning": "rusé"
+        },
+        {
+         "slug": "ar-malja",
+         "kind": "vocabulary",
+         "front": "مَلْجَأ",
+         "reading": "maljaʾ",
+         "romaji": null,
+         "meaning": "refuge, abri"
+        },
+        {
+         "slug": "ar-raghba",
+         "kind": "vocabulary",
+         "front": "رَغْبَة",
+         "reading": "raghba",
+         "romaji": null,
+         "meaning": "désir, envie"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "هَرَبَتِ الإِوَزَّةُ خَوْفًا مِنَ الصَّيَّاد.",
+         "reading": "harabati l-iwazzatu khawfan mina ṣ-ṣayyād.",
+         "fr": "L’oie s’enfuit par peur du chasseur."
+        },
+        {
+         "jp": "مُنِعَتِ السَّيَّارَاتُ حِفَاظًا عَلَى المَدِينَةِ القَدِيمَة.",
+         "reading": "muniʿati s-sayyārātu ḥifāẓan ʿalā l-madīnati l-qadīma.",
+         "fr": "Les voitures ont été interdites pour préserver la vieille ville."
+        },
+        {
+         "jp": "سَكَتَ تَجَنُّبًا لِلْمَشَاكِل.",
+         "reading": "sakata tajannuban li-l-mashākil.",
+         "fr": "Il s’est tu pour éviter les problèmes."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "وَقَفَ التَّلَامِيذُ ＿ لِلْمُعَلِّمَة.",
+         "choices": [
+          "اِحْتِرَامًا",
+          "الاِحْتِرَامُ",
+          "مُحْتَرَمٍ"
+         ],
+         "answer": "اِحْتِرَامًا",
+         "explanation": "Le motif : nom d’action à l’accusatif indéfini.",
+         "translation": "Les élèves se sont levés par respect pour l’enseignante."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هَاجَرَ سَعْيًا ＿ حَيَاةٍ أَفْضَل.",
+         "choices": [
+          "إِلَى",
+          "مِنْ",
+          "عَلَى"
+         ],
+         "answer": "إِلَى",
+         "explanation": "سَعَى إِلَى → سَعْيًا إِلَى.",
+         "translation": "Il a émigré en quête d’une vie meilleure."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَغْلَقَتِ البَلَدِيَّةُ الشَّاطِئَ ＿ عَلَى الطُّيُور.",
+         "choices": [
+          "حِفَاظًا",
+          "خَوْفًا",
+          "تَجَنُّبًا"
+         ],
+         "answer": "حِفَاظًا",
+         "explanation": "Avec عَلَى : حِفَاظًا عَلَى, pour préserver.",
+         "translation": "La municipalité a fermé la plage pour préserver les oiseaux."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "وَقَعَ الأَسَدُ فِي الفَخّ.",
+         "translation": "Le lion a été pris au piège.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "فَخّ = piège ; وَقَعَ فِي = tomber dans."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Il a menti par crainte de la punition. »",
+         "answer": [
+          "كَذَبَ",
+          "خَوْفًا",
+          "مِنَ",
+          "العُقُوبَة."
+         ],
+         "explanation": "خَوْفًا مِنْ ; مِنْ devient مِنَ devant l’article."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-fausse-annexion",
+       "title": "Beau de plumage, dur de cœur",
+       "objective": "Composer un adjectif avec un nom : طَوِيلُ العُنُق.",
+       "minutes": 12,
+       "explanation": [
+        "Adjectif + nom défini au cas indirect = « au… » : طَوِيلُ العُنُقِ, au long cou ; أَزْرَقُ العَيْنَيْنِ, aux yeux bleus ; وَاسِعُ الاِنْتِشَارِ, très répandu.",
+        "L’adjectif s’accorde avec la personne ou la chose décrite, pas avec le nom qui suit : طَائِرٌ جَمِيلُ الرِّيشِ, اِمْرَأَةٌ طَوِيلَةُ الشَّعْرِ.",
+        "Si le nom décrit est défini, l’adjectif prend l’article, chose unique dans une annexion : الطَّائِرُ الجَمِيلُ الرِّيشِ. Tu liras partout مُتَعَدِّدُ الـ (multi-), قَلِيلُ الـ (peu), سَرِيعُ الـ (vite…)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-jamil-rish",
+         "kind": "grammar",
+         "front": "جَمِيلُ الرِّيشِ",
+         "reading": "jamīlu r-rīshi",
+         "romaji": null,
+         "meaning": "au beau plumage (adjectif + nom défini)"
+        },
+        {
+         "slug": "ar-mutaaddid-lughat",
+         "kind": "vocabulary",
+         "front": "مُتَعَدِّدُ اللُّغَات",
+         "reading": "mutaʿaddidu l-lughāt",
+         "romaji": null,
+         "meaning": "multilingue"
+        },
+        {
+         "slug": "ar-wasi-intishar",
+         "kind": "vocabulary",
+         "front": "وَاسِعُ الاِنْتِشَار",
+         "reading": "wāsiʿu l-intishār",
+         "romaji": null,
+         "meaning": "très répandu"
+        },
+        {
+         "slug": "ar-sari-ghadab",
+         "kind": "vocabulary",
+         "front": "سَرِيعُ الغَضَب",
+         "reading": "sarīʿu l-ghaḍab",
+         "romaji": null,
+         "meaning": "colérique"
+        },
+        {
+         "slug": "ar-qasir-mada",
+         "kind": "vocabulary",
+         "front": "قَصِيرُ المَدَى",
+         "reading": "qaṣīru l-madā",
+         "romaji": null,
+         "meaning": "à court terme"
+        },
+        {
+         "slug": "ar-tawil-mada",
+         "kind": "vocabulary",
+         "front": "طَوِيلُ المَدَى",
+         "reading": "ṭawīlu l-madā",
+         "romaji": null,
+         "meaning": "à long terme"
+        },
+        {
+         "slug": "ar-hassas",
+         "kind": "vocabulary",
+         "front": "حَسَّاس",
+         "reading": "ḥassās",
+         "romaji": null,
+         "meaning": "sensible, susceptible"
+        },
+        {
+         "slug": "ar-unuq",
+         "kind": "vocabulary",
+         "front": "عُنُق",
+         "reading": "ʿunuq",
+         "romaji": null,
+         "meaning": "cou"
+        },
+        {
+         "slug": "ar-dhayl",
+         "kind": "vocabulary",
+         "front": "ذَيْل",
+         "reading": "dhayl",
+         "romaji": null,
+         "meaning": "queue"
+        },
+        {
+         "slug": "ar-janah",
+         "kind": "vocabulary",
+         "front": "جَنَاح",
+         "reading": "janāḥ",
+         "romaji": null,
+         "meaning": "aile"
+        },
+        {
+         "slug": "ar-qasin",
+         "kind": "vocabulary",
+         "front": "قَاسٍ",
+         "reading": "qāsin",
+         "romaji": null,
+         "meaning": "dur, cruel"
+        },
+        {
+         "slug": "ar-naqi",
+         "kind": "vocabulary",
+         "front": "نَقِيّ",
+         "reading": "naqiyy",
+         "romaji": null,
+         "meaning": "pur"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "الطَّاوُوسُ طَائِرٌ جَمِيلُ الرِّيش، طَوِيلُ الذَّيْل.",
+         "reading": "aṭ-ṭāwūsu ṭāʾirun jamīlu r-rīsh, ṭawīlu dh-dhayl.",
+         "fr": "Le paon est un oiseau au beau plumage et à la longue queue."
+        },
+        {
+         "jp": "نَحْتَاجُ إِلَى خُطَّةٍ طَوِيلَةِ المَدَى.",
+         "reading": "naḥtāju ilā khuṭṭatin ṭawīlati l-madā.",
+         "fr": "Nous avons besoin d’un plan à long terme."
+        },
+        {
+         "jp": "المُدِيرَةُ سَرِيعَةُ الغَضَب، لٰكِنَّهَا طَيِّبَةُ القَلْب.",
+         "reading": "al-mudīratu sarīʿatu l-ghaḍab, lākinnahā ṭayyibatu l-qalb.",
+         "fr": "La directrice est colérique, mais elle a bon cœur."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هِيَ فَتَاةٌ ＿ الشَّعْر.",
+         "choices": [
+          "طَوِيلَةُ",
+          "طَوِيلُ",
+          "طَوِيلٌ"
+         ],
+         "answer": "طَوِيلَةُ",
+         "explanation": "L’adjectif s’accorde avec فَتَاة, au féminin.",
+         "translation": "C’est une jeune fille aux cheveux longs."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "سِوِيسْرَا بَلَدٌ مُتَعَدِّدُ ＿.",
+         "choices": [
+          "اللُّغَات",
+          "لُغَةٍ",
+          "لُغَاتٍ"
+         ],
+         "answer": "اللُّغَات",
+         "explanation": "Le second nom porte toujours l’article.",
+         "translation": "La Suisse est un pays multilingue."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "هذا المرض واسع ＿ في الشتاء.",
+         "choices": [
+          "الانتشار",
+          "الغضب",
+          "الريش"
+         ],
+         "answer": "الانتشار",
+         "explanation": "واسع الانتشار = très répandu.",
+         "translation": "Cette maladie est très répandue en hiver."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "جَارُنَا قَلِيلُ الكَلَام.",
+         "translation": "Notre voisin est bavard.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "قَلِيلُ الكَلَام : peu de paroles, donc taciturne."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Décris : « un homme au grand cœur »",
+         "answer": [
+          "رَجُلٌ",
+          "كَبِيرُ",
+          "القَلْب."
+         ],
+         "explanation": "Nom, adjectif sans article, nom avec article."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w4-c2",
+     "title": "Plaidoyer pour l’île",
+     "lessons": [
+      {
+       "slug": "ar5-biodiversite",
+       "title": "Le vivant en danger",
+       "objective": "Alerter sur la disparition des espèces et proposer des actions.",
+       "minutes": 11,
+       "explanation": [
+        "La forme VII (اِنْـ) décrit souvent ce qui se produit tout seul : اِنْقَرَضَ (disparaître, pour une espèce), اِنْخَفَضَ, اِنْقَطَعَ, اِنْدَثَرَ (tomber dans l’oubli).",
+        "Le conte des animaux est l’une des plus vieilles fables écologiques : au Xe siècle, les Frères de la pureté imaginèrent même un procès intenté aux humains par les animaux.",
+        "Pour alerter : مُهَدَّدٌ بِـ (menacé de), آنَ الأَوَانُ لِـ (il est temps de), قَبْلَ فَوَاتِ الأَوَانِ (avant qu’il ne soit trop tard)."
+       ],
+       "items": [
+        {
+         "slug": "ar-tanawwu",
+         "kind": "vocabulary",
+         "front": "تَنَوُّع",
+         "reading": "tanawwuʿ",
+         "romaji": null,
+         "meaning": "diversité"
+        },
+        {
+         "slug": "ar-inqirad",
+         "kind": "vocabulary",
+         "front": "اِنْقِرَاض",
+         "reading": "inqirāḍ",
+         "romaji": null,
+         "meaning": "extinction"
+        },
+        {
+         "slug": "ar-muhaddad",
+         "kind": "vocabulary",
+         "front": "مُهَدَّد",
+         "reading": "muhaddad",
+         "romaji": null,
+         "meaning": "menacé"
+        },
+        {
+         "slug": "ar-fasila",
+         "kind": "vocabulary",
+         "front": "فَصِيلَة",
+         "reading": "faṣīla",
+         "romaji": null,
+         "meaning": "espèce, famille (d’animaux)"
+        },
+        {
+         "slug": "ar-mawarid",
+         "kind": "vocabulary",
+         "front": "مَوَارِد",
+         "reading": "mawārid",
+         "romaji": null,
+         "meaning": "ressources"
+        },
+        {
+         "slug": "ar-jafaf",
+         "kind": "vocabulary",
+         "front": "جَفَاف",
+         "reading": "jafāf",
+         "romaji": null,
+         "meaning": "sécheresse"
+        },
+        {
+         "slug": "ar-fayadan",
+         "kind": "vocabulary",
+         "front": "فَيَضَان",
+         "reading": "fayaḍān",
+         "romaji": null,
+         "meaning": "inondation"
+        },
+        {
+         "slug": "ar-ihtibas",
+         "kind": "vocabulary",
+         "front": "اِحْتِبَاس حَرَارِيّ",
+         "reading": "iḥtibās ḥarāriyy",
+         "romaji": null,
+         "meaning": "le réchauffement climatique"
+        },
+        {
+         "slug": "ar-mustadam",
+         "kind": "vocabulary",
+         "front": "مُسْتَدَام",
+         "reading": "mustadām",
+         "romaji": null,
+         "meaning": "durable (écologique)"
+        },
+        {
+         "slug": "ar-tawazun",
+         "kind": "vocabulary",
+         "front": "تَوَازُن",
+         "reading": "tawāzun",
+         "romaji": null,
+         "meaning": "équilibre"
+        },
+        {
+         "slug": "ar-sayd",
+         "kind": "vocabulary",
+         "front": "صَيْد",
+         "reading": "ṣayd",
+         "romaji": null,
+         "meaning": "chasse ; pêche"
+        },
+        {
+         "slug": "ar-fawat-awan",
+         "kind": "vocabulary",
+         "front": "قَبْلَ فَوَاتِ الأَوَان",
+         "reading": "qabla fawāti l-awān",
+         "romaji": null,
+         "meaning": "avant qu’il ne soit trop tard"
+        },
+        {
+         "slug": "ar-nahl",
+         "kind": "vocabulary",
+         "front": "نَحْل",
+         "reading": "naḥl",
+         "romaji": null,
+         "meaning": "abeilles"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "مِئَاتُ الأَنْوَاعِ مُهَدَّدَةٌ بِالاِنْقِرَاض.",
+         "reading": "miʾātu l-anwāʿi muhaddadatun bi-l-inqirāḍ.",
+         "fr": "Des centaines d’espèces sont menacées d’extinction."
+        },
+        {
+         "jp": "عَلَيْنَا أَنْ نَتَحَرَّكَ قَبْلَ فَوَاتِ الأَوَان.",
+         "reading": "ʿalaynā an nataḥarraka qabla fawāti l-awān.",
+         "fr": "Nous devons agir avant qu’il ne soit trop tard."
+        },
+        {
+         "jp": "لَوْلَا النَّحْلُ لَاخْتَفَتْ فَوَاكِهُ كَثِيرَة.",
+         "reading": "lawlā n-naḥlu lākhtafat fawākihu kathīra.",
+         "fr": "Sans les abeilles, beaucoup de fruits disparaîtraient."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَدَّى ＿ إِلَى مَوْتِ الأَشْجَار، فَلَمْ يَنْزِلِ المَطَرُ مُنْذُ سَنَة.",
+         "choices": [
+          "الجَفَافُ",
+          "الفَيَضَانُ",
+          "التَّوَازُنُ"
+         ],
+         "answer": "الجَفَافُ",
+         "explanation": "Pas de pluie depuis un an : la sécheresse.",
+         "translation": "La sécheresse a fait mourir les arbres : il n’a pas plu depuis un an."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا الطَّائِرُ ＿ بِالاِنْقِرَاض.",
+         "choices": [
+          "مُهَدَّدٌ",
+          "مُسْتَدَامٌ",
+          "مَاكِرٌ"
+         ],
+         "answer": "مُهَدَّدٌ",
+         "explanation": "مُهَدَّدٌ بِـ = menacé de.",
+         "translation": "Cet oiseau est menacé d’extinction."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "منع ＿ في هذه الغابة حماية للحيوانات.",
+         "choices": [
+          "الصيد",
+          "النحل",
+          "التنوع"
+         ],
+         "answer": "الصيد",
+         "explanation": "Pour protéger les animaux, on interdit la chasse.",
+         "translation": "La chasse a été interdite dans cette forêt pour protéger les animaux."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "تدعو الجمعية إلى استخدام مستدام للموارد.",
+         "translation": "L’association défend un usage durable des ressources.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "مستدام = durable ; موارد = ressources."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Il est temps de protéger la nature. »",
+         "answer": [
+          "آنَ",
+          "الأَوَانُ",
+          "لِحِمَايَةِ",
+          "الطَّبِيعَة."
+         ],
+         "explanation": "آنَ الأَوَانُ لِـ + nom d’action."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-w5",
+   "title": "Le prince Ahmed et les trois cadeaux",
+   "region": "Fès",
+   "description": "Dire « les deux », lire les grands nombres et les dates, et imaginer la ville de demain.",
+   "boss": {
+    "name": "La Fée Péri-Banou",
+    "glyph": "٣",
+    "intro": "Un tapis qui vole, un tube qui voit au loin, une pomme qui guérit : trois princes, trois merveilles, une seule princesse à sauver. Ahmed perd sa flèche et trouve la Fée Péri-Banou, dont la tente abrite une armée et tient dans la main. Compte juste : elle adore les énigmes de nombres."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w5-c1",
+     "title": "Le tapis, le tube et la pomme",
+     "lessons": [
+      {
+       "slug": "ar5-les-deux",
+       "title": "Tous les deux ont raison",
+       "objective": "Employer كِلَا et كِلْتَا, et comparer deux choses.",
+       "minutes": 11,
+       "explanation": [
+        "كِلَا (masculin) et كِلْتَا (féminin) + duel défini = « les deux » : كِلَا الأَمِيرَيْنِ, les deux princes ; كِلْتَا المَدِينَتَيْنِ, les deux villes.",
+        "L’accord se fait au singulier : كِلَا الرَّأْيَيْنِ صَحِيحٌ, les deux avis sont justes. Avec un pronom : كِلَاهُمَا, tous les deux ; à l’accusatif et au cas indirect, كِلَيْهِمَا.",
+        "Pour départager : الأَوَّلُ … أَمَّا الثَّانِي فَـ …, « le premier… quant au second… » ; عَلَى حِدَةٍ, séparément ; عَلَى حَدٍّ سَوَاءٍ, à égalité."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-kila",
+         "kind": "grammar",
+         "front": "كِلَا",
+         "reading": "kilā",
+         "romaji": null,
+         "meaning": "les deux (masculin, + duel)"
+        },
+        {
+         "slug": "gram-ar-kilta",
+         "kind": "grammar",
+         "front": "كِلْتَا",
+         "reading": "kiltā",
+         "romaji": null,
+         "meaning": "les deux (féminin, + duel)"
+        },
+        {
+         "slug": "gram-ar-kilahuma",
+         "kind": "grammar",
+         "front": "كِلَاهُمَا",
+         "reading": "kilāhumā",
+         "romaji": null,
+         "meaning": "tous les deux (eux)"
+        },
+        {
+         "slug": "gram-ar-ala-hadd-sawa",
+         "kind": "grammar",
+         "front": "عَلَى حَدٍّ سَوَاء",
+         "reading": "ʿalā ḥaddin sawāʾ",
+         "romaji": null,
+         "meaning": "à égalité, aussi bien l’un que l’autre"
+        },
+        {
+         "slug": "gram-ar-ala-hida",
+         "kind": "grammar",
+         "front": "عَلَى حِدَة",
+         "reading": "ʿalā ḥida",
+         "romaji": null,
+         "meaning": "séparément"
+        },
+        {
+         "slug": "ar-sahm",
+         "kind": "vocabulary",
+         "front": "سَهْم",
+         "reading": "sahm",
+         "romaji": null,
+         "meaning": "flèche ; action (en Bourse)"
+        },
+        {
+         "slug": "ar-khayma",
+         "kind": "vocabulary",
+         "front": "خَيْمَة",
+         "reading": "khayma",
+         "romaji": null,
+         "meaning": "tente"
+        },
+        {
+         "slug": "ar-unbub",
+         "kind": "vocabulary",
+         "front": "أُنْبُوب",
+         "reading": "unbūb",
+         "romaji": null,
+         "meaning": "tube, tuyau"
+        },
+        {
+         "slug": "ar-sibaq",
+         "kind": "vocabulary",
+         "front": "سِبَاق",
+         "reading": "sibāq",
+         "romaji": null,
+         "meaning": "course, compétition"
+        },
+        {
+         "slug": "ar-faiz",
+         "kind": "vocabulary",
+         "front": "فَائِز",
+         "reading": "fāʾiz",
+         "romaji": null,
+         "meaning": "gagnant"
+        },
+        {
+         "slug": "ar-taadala",
+         "kind": "vocabulary",
+         "front": "تَعَادَلَ",
+         "reading": "taʿādala",
+         "romaji": null,
+         "meaning": "faire match nul (ils ont été à égalité)"
+        },
+        {
+         "slug": "ar-istahaqqa",
+         "kind": "vocabulary",
+         "front": "اِسْتَحَقَّ",
+         "reading": "istaḥaqqa",
+         "romaji": null,
+         "meaning": "mériter (il a mérité)"
+        },
+        {
+         "slug": "ar-mawhiba",
+         "kind": "vocabulary",
+         "front": "مَوْهِبَة",
+         "reading": "mawhiba",
+         "romaji": null,
+         "meaning": "talent, don"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "كِلَا الأَخَوَيْنِ يَسْتَحِقُّ الجَائِزَة.",
+         "reading": "kilā l-akhawayni yastaḥiqqu l-jāʾiza.",
+         "fr": "Les deux frères méritent le prix."
+        },
+        {
+         "jp": "قَرَأْتُ كِلْتَا الرِّوَايَتَيْن.",
+         "reading": "qaraʾtu kiltā r-riwāyatayn.",
+         "fr": "J’ai lu les deux romans."
+        },
+        {
+         "jp": "يُفِيدُ هٰذَا القَانُونُ الأَغْنِيَاءَ وَالفُقَرَاءَ عَلَى حَدٍّ سَوَاء.",
+         "reading": "yufīdu hādhā l-qānūnu l-aghniyāʾa wa-l-fuqarāʾa ʿalā ḥaddin sawāʾ.",
+         "fr": "Cette loi profite aux riches comme aux pauvres."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ المَدِينَتَيْنِ جَمِيلَة.",
+         "choices": [
+          "كِلْتَا",
+          "كِلَا",
+          "كُلُّ"
+         ],
+         "answer": "كِلْتَا",
+         "explanation": "مَدِينَة est féminin : كِلْتَا.",
+         "translation": "Les deux villes sont belles."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "كِلَا الرَّأْيَيْنِ ＿.",
+         "choices": [
+          "صَحِيحٌ",
+          "صَحِيحَانِ جِدًّا",
+          "صَحِيحَةٌ"
+         ],
+         "answer": "صَحِيحٌ",
+         "explanation": "Après كِلَا, l’accord se fait au singulier.",
+         "translation": "Les deux avis sont justes."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "سَنَدْرُسُ كُلَّ طَلَبٍ عَلَى ＿.",
+         "choices": [
+          "حِدَةٍ",
+          "سَوَاءٍ",
+          "سِبَاقٍ"
+         ],
+         "answer": "حِدَةٍ",
+         "explanation": "عَلَى حِدَةٍ = séparément.",
+         "translation": "Nous étudierons chaque demande séparément."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "تَعَادَلَ الفَرِيقَانِ فِي المُبَارَاة.",
+         "translation": "Une des deux équipes a gagné.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "تَعَادَلَ = faire match nul."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Je les connais tous les deux. »",
+         "answer": [
+          "أَعْرِفُ",
+          "كِلَيْهِمَا."
+         ],
+         "explanation": "Complément d’objet : كِلَيْهِمَا."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-nombres",
+       "title": "En l’an huit cent cinquante-neuf",
+       "objective": "Lire à voix haute dates, grands nombres et pourcentages.",
+       "minutes": 12,
+       "explanation": [
+        "Une année se lit centaines, puis unités, puis dizaines : عَامَ ثَمَانِمِئَةٍ وَتِسْعَةٍ وَخَمْسِينَ, 859 : la fondation de la mosquée al-Qarawiyyin de Fès, attribuée à Fatima al-Fihriya.",
+        "C’est le dernier élément qui commande le nom : مِئَةُ كِتَابٍ (100, singulier), خَمْسَةٌ وَعِشْرُونَ كِتَابًا (25, singulier en -an), مِئَةٌ وَثَلَاثَةُ كُتُبٍ (103, pluriel).",
+        "Pourcentage : عِشْرُونَ فِي المِئَةِ, 20 %. Approximations : نَحْوَ, حَوَالَيْ (environ), مَا يُقَارِبُ (près de), بِضْعُ (quelques, de 3 à 9), عَشَرَاتُ, مِئَاتُ, آلَافُ (des dizaines, centaines, milliers de)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-fil-mia",
+         "kind": "grammar",
+         "front": "فِي المِئَة",
+         "reading": "fī l-miʾa",
+         "romaji": null,
+         "meaning": "pour cent"
+        },
+        {
+         "slug": "gram-ar-hawalay",
+         "kind": "grammar",
+         "front": "حَوَالَيْ",
+         "reading": "ḥawālay",
+         "romaji": null,
+         "meaning": "environ (devant un nombre)"
+        },
+        {
+         "slug": "gram-ar-ma-yuqarib",
+         "kind": "grammar",
+         "front": "مَا يُقَارِبُ",
+         "reading": "mā yuqāribu",
+         "romaji": null,
+         "meaning": "près de (un nombre)"
+        },
+        {
+         "slug": "gram-ar-bid",
+         "kind": "grammar",
+         "front": "بِضْعُ",
+         "reading": "biḍʿu",
+         "romaji": null,
+         "meaning": "quelques (de 3 à 9)"
+        },
+        {
+         "slug": "ar-alaf",
+         "kind": "vocabulary",
+         "front": "آلَافُ",
+         "reading": "ālāfu",
+         "romaji": null,
+         "meaning": "des milliers de"
+        },
+        {
+         "slug": "ar-milyar",
+         "kind": "vocabulary",
+         "front": "مِلْيَار",
+         "reading": "milyār",
+         "romaji": null,
+         "meaning": "milliard"
+        },
+        {
+         "slug": "ar-kammiyya",
+         "kind": "vocabulary",
+         "front": "كَمِّيَّة",
+         "reading": "kammiyya",
+         "romaji": null,
+         "meaning": "quantité"
+        },
+        {
+         "slug": "ar-muaddal",
+         "kind": "vocabulary",
+         "front": "مُعَدَّل",
+         "reading": "muʿaddal",
+         "romaji": null,
+         "meaning": "moyenne, taux"
+        },
+        {
+         "slug": "ar-ihsaa",
+         "kind": "vocabulary",
+         "front": "إِحْصَاء",
+         "reading": "iḥṣāʾ",
+         "romaji": null,
+         "meaning": "statistique, recensement"
+        },
+        {
+         "slug": "ar-dif",
+         "kind": "vocabulary",
+         "front": "ضِعْف",
+         "reading": "ḍiʿf",
+         "romaji": null,
+         "meaning": "double (d’une quantité)"
+        },
+        {
+         "slug": "ar-decennie",
+         "kind": "vocabulary",
+         "front": "عَقْد زَمَنِيّ",
+         "reading": "ʿaqd zamaniyy",
+         "romaji": null,
+         "meaning": "décennie"
+        },
+        {
+         "slug": "ar-taqribiyyan",
+         "kind": "vocabulary",
+         "front": "تَقْرِيبِيّ",
+         "reading": "taqrībiyy",
+         "romaji": null,
+         "meaning": "approximatif"
+        },
+        {
+         "slug": "ar-ghalibiyya",
+         "kind": "vocabulary",
+         "front": "غَالِبِيَّة",
+         "reading": "ghālibiyya",
+         "romaji": null,
+         "meaning": "majorité"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "زَارَ المَدِينَةَ مَا يُقَارِبُ مِلْيُونَ سَائِح.",
+         "reading": "zāra l-madīnata mā yuqāribu milyūna sāʾiḥ.",
+         "fr": "Près d’un million de touristes ont visité la ville."
+        },
+        {
+         "jp": "وَافَقَ سَبْعُونَ فِي المِئَةِ مِنَ السُّكَّانِ عَلَى المَشْرُوع.",
+         "reading": "wāfaqa sabʿūna fī l-miʾati mina s-sukkāni ʿalā l-mashrūʿ.",
+         "fr": "Soixante-dix pour cent des habitants ont approuvé le projet."
+        },
+        {
+         "jp": "بُنِيَ المَسْجِدُ عَامَ ثَمَانِمِئَةٍ وَتِسْعَةٍ وَخَمْسِين.",
+         "reading": "buniya l-masjidu ʿāma thamānimiʾatin wa-tisʿatin wa-khamsīn.",
+         "fr": "La mosquée a été construite en 859."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "فِي المَكْتَبَةِ خَمْسَةٌ وَعِشْرُونَ ＿.",
+         "choices": [
+          "حَاسُوبًا",
+          "حَوَاسِيبَ",
+          "حَاسُوبٍ"
+         ],
+         "answer": "حَاسُوبًا",
+         "explanation": "De 11 à 99 : singulier en -an.",
+         "translation": "Il y a vingt-cinq ordinateurs à la bibliothèque."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "اِشْتَرَيْتُ مِئَةً وَثَلَاثَةَ ＿.",
+         "choices": [
+          "كُتُبٍ",
+          "كِتَابًا",
+          "كِتَابٍ"
+         ],
+         "answer": "كُتُبٍ",
+         "explanation": "Le dernier nombre est trois : pluriel.",
+         "translation": "J’ai acheté cent trois livres."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "عَادَ بَعْدَ ＿ سَنَوَاتٍ.",
+         "choices": [
+          "بِضْعِ",
+          "مَا يُقَارِبُ",
+          "فِي المِئَةِ"
+         ],
+         "answer": "بِضْعِ",
+         "explanation": "« Quelques » + pluriel : بِضْع.",
+         "translation": "Il est revenu après quelques années."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "اِرْتَفَعَ العَدَدُ إِلَى الضِّعْف.",
+         "translation": "Le nombre a doublé.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "ضِعْف = le double."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Des milliers de gens ont manifesté. » (« sont sortis »)",
+         "answer": [
+          "خَرَجَ",
+          "آلَافُ",
+          "النَّاسِ",
+          "إِلَى",
+          "الشَّارِع."
+         ],
+         "explanation": "آلَافُ + nom défini au cas indirect."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w5-c2",
+     "title": "La tente qui abrite une armée",
+     "lessons": [
+      {
+       "slug": "ar5-ville",
+       "title": "Une ville où vivre",
+       "objective": "Débattre d’urbanisme, de logement et de transports.",
+       "minutes": 11,
+       "explanation": [
+        "La médina de Fès compte des milliers de ruelles, et ni voitures ni camions n’y passent : on y livre à dos de mulet. Les urbanistes la citent souvent quand ils rêvent d’une ville sans voitures.",
+        "Le schéma فُعْلَان et تَفَعُّل : عُمْرَان (urbanisme, peuplement), تَوَسُّع (extension), تَحَضُّر (urbanisation), تَنَقُّل (déplacement, mobilité).",
+        "Pour proposer dans un débat : مِنَ الأَجْدَرِ أَنْ (il vaudrait mieux), يَنْبَغِي أَنْ (il convient de), لَا يُعْقَلُ أَنْ (il est inconcevable que), tous suivis du subjonctif."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-yanbaghi",
+         "kind": "grammar",
+         "front": "يَنْبَغِي أَنْ",
+         "reading": "yanbaghī an",
+         "romaji": null,
+         "meaning": "il convient de (+ subjonctif arabe)"
+        },
+        {
+         "slug": "gram-ar-la-yuqalu",
+         "kind": "grammar",
+         "front": "لَا يُعْقَلُ أَنْ",
+         "reading": "lā yuʿqalu an",
+         "romaji": null,
+         "meaning": "il est inconcevable que"
+        },
+        {
+         "slug": "ar-umran",
+         "kind": "vocabulary",
+         "front": "عُمْرَان",
+         "reading": "ʿumrān",
+         "romaji": null,
+         "meaning": "urbanisme, vie urbaine"
+        },
+        {
+         "slug": "ar-dahiya",
+         "kind": "vocabulary",
+         "front": "ضَاحِيَة",
+         "reading": "ḍāḥiya",
+         "romaji": null,
+         "meaning": "banlieue"
+        },
+        {
+         "slug": "ar-zuqaq",
+         "kind": "vocabulary",
+         "front": "زُقَاق",
+         "reading": "zuqāq",
+         "romaji": null,
+         "meaning": "ruelle"
+        },
+        {
+         "slug": "ar-mushat",
+         "kind": "vocabulary",
+         "front": "مُشَاة",
+         "reading": "mushāh",
+         "romaji": null,
+         "meaning": "piétons"
+        },
+        {
+         "slug": "ar-tanaqqul",
+         "kind": "vocabulary",
+         "front": "تَنَقُّل",
+         "reading": "tanaqqul",
+         "romaji": null,
+         "meaning": "déplacement, mobilité"
+        },
+        {
+         "slug": "ar-baladiyya",
+         "kind": "vocabulary",
+         "front": "بَلَدِيَّة",
+         "reading": "baladiyya",
+         "romaji": null,
+         "meaning": "municipalité"
+        },
+        {
+         "slug": "ar-sakan",
+         "kind": "vocabulary",
+         "front": "سَكَن",
+         "reading": "sakan",
+         "romaji": null,
+         "meaning": "logement"
+        },
+        {
+         "slug": "ar-tawassu",
+         "kind": "vocabulary",
+         "front": "تَوَسُّع",
+         "reading": "tawassuʿ",
+         "romaji": null,
+         "meaning": "extension, expansion"
+        },
+        {
+         "slug": "ar-iktizaz",
+         "kind": "vocabulary",
+         "front": "اِكْتِظَاظ",
+         "reading": "iktiẓāẓ",
+         "romaji": null,
+         "meaning": "surpeuplement"
+        },
+        {
+         "slug": "ar-marafiq",
+         "kind": "vocabulary",
+         "front": "مَرَافِق",
+         "reading": "marāfiq",
+         "romaji": null,
+         "meaning": "équipements publics"
+        },
+        {
+         "slug": "ar-bunya",
+         "kind": "vocabulary",
+         "front": "بُنْيَة تَحْتِيَّة",
+         "reading": "bunya taḥtiyya",
+         "romaji": null,
+         "meaning": "infrastructure"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "يَنْبَغِي أَنْ تُصْبِحَ المَدِينَةُ أَفْضَلَ لِلْمُشَاة.",
+         "reading": "yanbaghī an tuṣbiḥa l-madīnatu afḍala li-l-mushāh.",
+         "fr": "Il convient que la ville devienne meilleure pour les piétons."
+        },
+        {
+         "jp": "تَفْتَقِرُ الضَّاحِيَةُ إِلَى المَرَافِق.",
+         "reading": "taftaqiru ḍ-ḍāḥiyatu ilā l-marāfiq.",
+         "fr": "La banlieue manque d’équipements publics."
+        },
+        {
+         "jp": "لَا يُعْقَلُ أَنْ يَسْتَغْرِقَ الطَّرِيقُ سَاعَتَيْن.",
+         "reading": "lā yuʿqalu an yastaghriqa ṭ-ṭarīqu sāʿatayn.",
+         "fr": "Il est inconcevable que le trajet prenne deux heures."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "يَنْبَغِي أَنْ ＿ البَلَدِيَّةُ مَسَاكِنَ جَدِيدَة.",
+         "choices": [
+          "تَبْنِيَ",
+          "تَبْنِي",
+          "بَنَتْ"
+         ],
+         "answer": "تَبْنِيَ",
+         "explanation": "أَنْ + subjonctif : la finale devient -iya.",
+         "translation": "La municipalité devrait construire de nouveaux logements."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "هٰذَا الشَّارِعُ ＿ فَقَطْ، لَا تَدْخُلُهُ السَّيَّارَات.",
+         "choices": [
+          "لِلْمُشَاةِ",
+          "لِلضَّاحِيَةِ",
+          "لِلتَّوَسُّعِ"
+         ],
+         "answer": "لِلْمُشَاةِ",
+         "explanation": "Sans voitures : réservée aux piétons.",
+         "translation": "Cette rue est réservée aux piétons, les voitures n’y entrent pas."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "يعيش معظم العمال في ＿ لأن الإيجار أرخص.",
+         "choices": [
+          "الضاحية",
+          "الخيمة",
+          "البلدية"
+         ],
+         "answer": "الضاحية",
+         "explanation": "Loyers plus bas : en banlieue.",
+         "translation": "La plupart des travailleurs vivent en banlieue, car le loyer y est moins cher."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "يعاني وسط المدينة من الاكتظاظ.",
+         "translation": "Le centre-ville est presque vide.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "اكتظاظ = surpeuplement."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Les enfants jouent dans la ruelle étroite. »",
+         "answer": [
+          "يَلْعَبُ",
+          "الأَطْفَالُ",
+          "فِي",
+          "الزُّقَاقِ",
+          "الضَّيِّق."
+         ],
+         "explanation": "زُقَاق est masculin : الضَّيِّق."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-w6",
+   "title": "Zumurrud, la reine sous le turban",
+   "region": "Fès",
+   "description": "Articuler une argumentation avec des connecteurs soutenus et parler du monde du travail.",
+   "boss": {
+    "name": "Zumurrud sur le trône",
+    "glyph": "لا",
+    "intro": "Enlevée, évadée, déguisée en cavalier, Zumurrud arrive devant une ville sans roi : la coutume couronne le premier voyageur venu. La voilà souveraine ! Chaque mois, elle invite toute la ville à sa table et observe les convives. Zumurrud reconnaît un beau parleur dès la première bouchée."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w6-c1",
+     "title": "Le banquet du mois",
+     "lessons": [
+      {
+       "slug": "ar5-connecteurs-soutenus",
+       "title": "Toutefois, sans parler de…",
+       "objective": "Nuancer et renforcer avec les connecteurs de la langue soutenue.",
+       "minutes": 12,
+       "explanation": [
+        "Opposer : بَيْدَ أَنَّ et غَيْرَ أَنَّ (toutefois), suivis d’un nom à l’accusatif : غَيْرَ أَنَّ المَلِكَةَ رَفَضَتْ. Ils remplacent لٰكِنَّ dans un texte soigné.",
+        "Insister : لَا سِيَّمَا (surtout, en particulier), نَاهِيكَ عَنْ (sans parler de), فَضْلًا عَنْ (outre).",
+        "Justifier : إِذْ (car, puisque), نَظَرًا لِـ (compte tenu de), بِحُكْمِ (en raison de, de par). بِمَا أَنَّ … فَـ … = puisque… alors… ."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-bayda-anna",
+         "kind": "grammar",
+         "front": "بَيْدَ أَنَّ",
+         "reading": "bayda anna",
+         "romaji": null,
+         "meaning": "toutefois (soutenu)"
+        },
+        {
+         "slug": "gram-ar-ghayra-anna",
+         "kind": "grammar",
+         "front": "غَيْرَ أَنَّ",
+         "reading": "ghayra anna",
+         "romaji": null,
+         "meaning": "sauf que, mais (soutenu)"
+        },
+        {
+         "slug": "gram-ar-la-siyyama",
+         "kind": "grammar",
+         "front": "لَا سِيَّمَا",
+         "reading": "lā siyyamā",
+         "romaji": null,
+         "meaning": "surtout, en particulier"
+        },
+        {
+         "slug": "gram-ar-nahika",
+         "kind": "grammar",
+         "front": "نَاهِيكَ عَنْ",
+         "reading": "nāhīka ʿan",
+         "romaji": null,
+         "meaning": "sans parler de"
+        },
+        {
+         "slug": "gram-ar-fadlan-an",
+         "kind": "grammar",
+         "front": "فَضْلًا عَنْ",
+         "reading": "faḍlan ʿan",
+         "romaji": null,
+         "meaning": "outre, en plus de (soutenu)"
+        },
+        {
+         "slug": "gram-ar-nazaran",
+         "kind": "grammar",
+         "front": "نَظَرًا لِـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "compte tenu de"
+        },
+        {
+         "slug": "gram-ar-idh",
+         "kind": "grammar",
+         "front": "إِذْ",
+         "reading": "idh",
+         "romaji": null,
+         "meaning": "car, puisque (soutenu)"
+        },
+        {
+         "slug": "gram-ar-bima-anna",
+         "kind": "grammar",
+         "front": "بِمَا أَنَّ",
+         "reading": "bi-mā anna",
+         "romaji": null,
+         "meaning": "puisque (en tête de phrase)"
+        },
+        {
+         "slug": "ar-amama",
+         "kind": "vocabulary",
+         "front": "عِمَامَة",
+         "reading": "ʿimāma",
+         "romaji": null,
+         "meaning": "turban"
+        },
+        {
+         "slug": "ar-taj",
+         "kind": "vocabulary",
+         "front": "تَاج",
+         "reading": "tāj",
+         "romaji": null,
+         "meaning": "couronne"
+        },
+        {
+         "slug": "ar-hakama",
+         "kind": "vocabulary",
+         "front": "حَكَمَ",
+         "reading": "ḥakama",
+         "romaji": null,
+         "meaning": "gouverner ; juger (il a gouverné)"
+        },
+        {
+         "slug": "ar-khatafa",
+         "kind": "vocabulary",
+         "front": "خَطَفَ",
+         "reading": "khaṭafa",
+         "romaji": null,
+         "meaning": "enlever, kidnapper (il a enlevé)"
+        },
+        {
+         "slug": "ar-muhtal",
+         "kind": "vocabulary",
+         "front": "مُحْتَال",
+         "reading": "muḥtāl",
+         "romaji": null,
+         "meaning": "escroc"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "المَدِينَةُ غَنِيَّة، بَيْدَ أَنَّ شَعْبَهَا فَقِير.",
+         "reading": "al-madīnatu ghaniyya, bayda anna shaʿbahā faqīr.",
+         "fr": "La ville est riche ; toutefois, son peuple est pauvre."
+        },
+        {
+         "jp": "أُحِبُّ الفَاكِهَة، لَا سِيَّمَا التِّين.",
+         "reading": "uḥibbu l-fākiha, lā siyyamā t-tīn.",
+         "fr": "J’aime les fruits, surtout les figues."
+        },
+        {
+         "jp": "بِمَا أَنَّ المَلِكَ مَاتَ فَسَيَحْكُمُ أَوَّلُ مُسَافِر.",
+         "reading": "bi-mā anna l-malika māta fasayaḥkumu awwalu musāfir.",
+         "fr": "Puisque le roi est mort, le premier voyageur régnera."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "السَّفَرُ مُتْعِب، ＿ عَنْ ثَمَنِه.",
+         "choices": [
+          "نَاهِيكَ",
+          "بَيْدَ",
+          "إِذْ"
+         ],
+         "answer": "نَاهِيكَ",
+         "explanation": "Avec عَنْ : نَاهِيكَ عَنْ, sans parler de.",
+         "translation": "Le voyage est fatigant, sans parler de son prix."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الخُطَّةُ جَيِّدَة، ＿ أَنَّ تَنْفِيذَهَا صَعْب.",
+         "choices": [
+          "غَيْرَ",
+          "نَظَرًا",
+          "فَضْلًا"
+         ],
+         "answer": "غَيْرَ",
+         "explanation": "Opposition : غَيْرَ أَنَّ.",
+         "translation": "Le plan est bon, sauf que son exécution est difficile."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أُلْغِيَتِ الرِّحْلَةُ ＿ لِسُوءِ الطَّقْس.",
+         "choices": [
+          "نَظَرًا",
+          "نَاهِيكَ",
+          "لَا سِيَّمَا"
+         ],
+         "answer": "نَظَرًا",
+         "explanation": "Cause : نَظَرًا لِـ.",
+         "translation": "Le vol a été annulé compte tenu du mauvais temps."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "يُحِبُّ الجَمِيعُ المَلِكَة، لَا سِيَّمَا الفُقَرَاء.",
+         "translation": "Les pauvres n’aiment pas la reine.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "لَا سِيَّمَا = surtout : les pauvres l’aiment plus encore."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Il a refusé, car il savait la vérité. »",
+         "answer": [
+          "رَفَضَ",
+          "إِذْ",
+          "كَانَ",
+          "يَعْرِفُ",
+          "الحَقِيقَة."
+         ],
+         "explanation": "إِذْ + phrase verbale : car, puisque."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-emphase",
+       "title": "C’est bien elle !",
+       "objective": "Insister avec إِنَّ… لَـ, نَفْسُهُ, قَدْ et le pronom de séparation.",
+       "minutes": 11,
+       "explanation": [
+        "إِنَّ + nom à l’accusatif, puis لَـ devant l’attribut, renforce l’affirmation : إِنَّ الأَمْرَ لَخَطِيرٌ, l’affaire est vraiment grave.",
+        "نَفْس et ذَات après le nom, avec un pronom = « même, en personne » : المَلِكَةُ نَفْسُهَا, la reine elle-même. Placé avant, نَفْس veut dire « le même » : نَفْسُ المَلِكَةِ.",
+        "Le pronom de séparation souligne qui est qui : العَدْلُ هُوَ الأَسَاسُ, c’est la justice qui est la base. Sans هُوَ, on lirait « la justice de base »."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-inna-la",
+         "kind": "grammar",
+         "front": "إِنَّ … لَـ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "vraiment, assurément (double insistance)"
+        },
+        {
+         "slug": "gram-ar-nafsuha",
+         "kind": "grammar",
+         "front": "نَفْسُهَا",
+         "reading": "nafsuhā",
+         "romaji": null,
+         "meaning": "elle-même, en personne"
+        },
+        {
+         "slug": "gram-ar-huwa-fasl",
+         "kind": "grammar",
+         "front": "هُوَ (الفَصْل)",
+         "reading": "huwa (l-faṣl)",
+         "romaji": null,
+         "meaning": "c’est… qui (pronom de séparation)"
+        },
+        {
+         "slug": "gram-ar-ajmain",
+         "kind": "grammar",
+         "front": "أَجْمَعِينَ",
+         "reading": "ajmaʿīna",
+         "romaji": null,
+         "meaning": "tous sans exception"
+        },
+        {
+         "slug": "ar-fiilan",
+         "kind": "vocabulary",
+         "front": "فِعْلًا",
+         "reading": "fiʿlan",
+         "romaji": null,
+         "meaning": "en effet, réellement"
+        },
+        {
+         "slug": "ar-khatir-grave",
+         "kind": "vocabulary",
+         "front": "خَطِير",
+         "reading": "khaṭīr",
+         "romaji": null,
+         "meaning": "grave, dangereux"
+        },
+        {
+         "slug": "ar-asas",
+         "kind": "vocabulary",
+         "front": "أَسَاس",
+         "reading": "asās",
+         "romaji": null,
+         "meaning": "base, fondement"
+        },
+        {
+         "slug": "ar-haqqan",
+         "kind": "vocabulary",
+         "front": "حَقًّا",
+         "reading": "ḥaqqan",
+         "romaji": null,
+         "meaning": "vraiment"
+        },
+        {
+         "slug": "ar-jawhari",
+         "kind": "vocabulary",
+         "front": "جَوْهَرِيّ",
+         "reading": "jawhariyy",
+         "romaji": null,
+         "meaning": "essentiel, indispensable"
+        },
+        {
+         "slug": "ar-haybah",
+         "kind": "vocabulary",
+         "front": "هَيْبَة",
+         "reading": "hayba",
+         "romaji": null,
+         "meaning": "prestance, prestige"
+        },
+        {
+         "slug": "ar-rasa",
+         "kind": "vocabulary",
+         "front": "رِئَاسَة",
+         "reading": "riʾāsa",
+         "romaji": null,
+         "meaning": "présidence"
+        },
+        {
+         "slug": "ar-sulta",
+         "kind": "vocabulary",
+         "front": "سُلْطَة",
+         "reading": "sulṭa",
+         "romaji": null,
+         "meaning": "pouvoir, autorité"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "إِنَّ هٰذِهِ المَلِكَةَ لَعَادِلَةٌ حَقًّا.",
+         "reading": "inna hādhihi l-malikata laʿādilatun ḥaqqan.",
+         "fr": "Cette reine est vraiment juste."
+        },
+        {
+         "jp": "فَتَحَتِ المَلِكَةُ نَفْسُهَا بَابَ المَدِينَة.",
+         "reading": "fataḥati l-malikatu nafsuhā bāba l-madīna.",
+         "fr": "La reine en personne ouvrit la porte de la ville."
+        },
+        {
+         "jp": "الجَهْلُ هُوَ العَدُوُّ الحَقِيقِيّ.",
+         "reading": "al-jahlu huwa l-ʿaduwwu l-ḥaqīqiyy.",
+         "fr": "C’est l’ignorance qui est le véritable ennemi."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "إِنَّ الوَضْعَ ＿ حَقًّا.",
+         "choices": [
+          "لَخَطِيرٌ",
+          "خَطِيرًا",
+          "خَطِيرٍ"
+         ],
+         "answer": "لَخَطِيرٌ",
+         "explanation": "إِنَّ… لَـ + attribut au nominatif.",
+         "translation": "La situation est vraiment grave."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَجَابَنِي الوَزِيرُ ＿ عَنِ الرِّسَالَة.",
+         "choices": [
+          "نَفْسُهُ",
+          "نَفْسُهَا",
+          "أَجْمَعِينَ"
+         ],
+         "answer": "نَفْسُهُ",
+         "explanation": "« Le ministre lui-même » : نَفْسُهُ après le nom.",
+         "translation": "Le ministre en personne m’a répondu."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الثِّقَةُ ＿ أَسَاسُ العَمَل.",
+         "choices": [
+          "هِيَ",
+          "هُوَ",
+          "هُمْ"
+         ],
+         "answer": "هِيَ",
+         "explanation": "Le pronom s’accorde avec ثِقَة, féminin.",
+         "translation": "C’est la confiance qui est la base du travail."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "جَلَسْنَا فِي نَفْسِ المَقْهَى.",
+         "translation": "Nous étions dans le même café.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "نَفْس avant le nom = le même."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « C’est l’honnêteté qui est la solution. »",
+         "answer": [
+          "الصِّدْقُ",
+          "هُوَ",
+          "الحَلّ."
+         ],
+         "explanation": "Deux noms définis séparés par هُوَ."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w6-c2",
+     "title": "Gouverner, c’est travailler",
+     "lessons": [
+      {
+       "slug": "ar5-travail",
+       "title": "Le travail de demain",
+       "objective": "Discuter du télétravail, de l’égalité et des conditions de travail.",
+       "minutes": 11,
+       "explanation": [
+        "Le nom de métier féminin ajoute ة : مُدِيرَة, وَزِيرَة, مُهَنْدِسَة. Dans les offres d’emploi, on lit de plus en plus المُوَظَّفُونَ وَالمُوَظَّفَاتُ, les employés et les employées.",
+        "عَنْ بُعْدٍ, à distance, sert pour tout : العَمَلُ عَنْ بُعْدٍ, التَّعْلِيمُ عَنْ بُعْدٍ. جُزْئِيّ, partiel ; كَامِل, complet ; مَرِن, flexible.",
+        "طَالَبَ بِـ = réclamer (un droit), طَلَبَ = demander. La préposition change le ton : طَالَبَ العُمَّالُ بِزِيَادَةِ الأُجُورِ."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-an-bud",
+         "kind": "grammar",
+         "front": "عَنْ بُعْد",
+         "reading": "ʿan buʿd",
+         "romaji": null,
+         "meaning": "à distance"
+        },
+        {
+         "slug": "ar-talaba-bi",
+         "kind": "vocabulary",
+         "front": "طَالَبَ بِـ",
+         "reading": "ṭālaba bi",
+         "romaji": null,
+         "meaning": "réclamer (un droit)"
+        },
+        {
+         "slug": "ar-idrab",
+         "kind": "vocabulary",
+         "front": "إِضْرَاب",
+         "reading": "iḍrāb",
+         "romaji": null,
+         "meaning": "grève"
+        },
+        {
+         "slug": "ar-naqaba",
+         "kind": "vocabulary",
+         "front": "نَقَابَة",
+         "reading": "naqāba",
+         "romaji": null,
+         "meaning": "syndicat"
+        },
+        {
+         "slug": "ar-ujur",
+         "kind": "vocabulary",
+         "front": "أُجُور",
+         "reading": "ujūr",
+         "romaji": null,
+         "meaning": "salaires (des ouvriers)"
+        },
+        {
+         "slug": "ar-taqaud",
+         "kind": "vocabulary",
+         "front": "تَقَاعُد",
+         "reading": "taqāʿud",
+         "romaji": null,
+         "meaning": "retraite"
+        },
+        {
+         "slug": "ar-istaqala",
+         "kind": "vocabulary",
+         "front": "اِسْتَقَالَ",
+         "reading": "istaqāla",
+         "romaji": null,
+         "meaning": "démissionner (il a démissionné)"
+        },
+        {
+         "slug": "ar-wazzafa",
+         "kind": "vocabulary",
+         "front": "وَظَّفَ",
+         "reading": "waẓẓafa",
+         "romaji": null,
+         "meaning": "embaucher (il a embauché)"
+        },
+        {
+         "slug": "ar-marin",
+         "kind": "vocabulary",
+         "front": "مَرِن",
+         "reading": "marin",
+         "romaji": null,
+         "meaning": "flexible, souple"
+        },
+        {
+         "slug": "ar-intajiyya",
+         "kind": "vocabulary",
+         "front": "إِنْتَاجِيَّة",
+         "reading": "intājiyya",
+         "romaji": null,
+         "meaning": "productivité"
+        },
+        {
+         "slug": "ar-kafaa",
+         "kind": "vocabulary",
+         "front": "كَفَاءَة",
+         "reading": "kafāʾa",
+         "romaji": null,
+         "meaning": "compétence, efficacité"
+        },
+        {
+         "slug": "ar-mansib",
+         "kind": "vocabulary",
+         "front": "مَنْصِب",
+         "reading": "manṣib",
+         "romaji": null,
+         "meaning": "fonction, poste"
+        },
+        {
+         "slug": "ar-qiyada",
+         "kind": "vocabulary",
+         "front": "قِيَادَة",
+         "reading": "qiyāda",
+         "romaji": null,
+         "meaning": "conduite ; direction"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "طَالَبَتِ النَّقَابَةُ بِزِيَادَةِ الأُجُور.",
+         "reading": "ṭālabati n-naqābatu bi-ziyādati l-ujūr.",
+         "fr": "Le syndicat a réclamé une hausse des salaires."
+        },
+        {
+         "jp": "العَمَلُ عَنْ بُعْدٍ يُوَفِّرُ الوَقْت، غَيْرَ أَنَّهُ يَزِيدُ العُزْلَة.",
+         "reading": "al-ʿamalu ʿan buʿdin yuwaffiru l-waqt, ghayra annahu yazīdu l-ʿuzla.",
+         "fr": "Le télétravail fait gagner du temps, mais il accroît l’isolement."
+        },
+        {
+         "jp": "وُظِّفَتْ لِكَفَاءَتِهَا لَا لِاسْمِ عَائِلَتِهَا.",
+         "reading": "wuẓẓifat li-kafāʾatihā lā li-smi ʿāʾilatihā.",
+         "fr": "Elle a été embauchée pour sa compétence, non pour son nom de famille."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَعْلَنَ العُمَّالُ ＿ وَتَوَقَّفَتِ القِطَارَات.",
+         "choices": [
+          "الإِضْرَابَ",
+          "التَّقَاعُدَ",
+          "المَنْصِبَ"
+         ],
+         "answer": "الإِضْرَابَ",
+         "explanation": "Les trains s’arrêtent : la grève.",
+         "translation": "Les ouvriers ont déclaré la grève, et les trains se sont arrêtés."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ المُدِيرُ مِنْ مَنْصِبِهِ بَعْدَ الفَضِيحَة.",
+         "choices": [
+          "اِسْتَقَالَ",
+          "وَظَّفَ",
+          "طَالَبَ"
+         ],
+         "answer": "اِسْتَقَالَ",
+         "explanation": "Quitter son poste : démissionner.",
+         "translation": "Le directeur a démissionné de son poste après le scandale."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "أعمل ＿ بعد يومين في الأسبوع.",
+         "choices": [
+          "عن",
+          "في",
+          "على"
+         ],
+         "answer": "عن",
+         "explanation": "عن بعد = à distance.",
+         "translation": "Je travaille à distance deux jours par semaine."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "يبدأ التقاعد في سن الخامسة والستين.",
+         "translation": "On prend sa retraite à cinquante-six ans.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "الخامسة والستين = soixante-cinq : les unités d’abord !"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Nous réclamons l’égalité au travail. »",
+         "answer": [
+          "نُطَالِبُ",
+          "بِالمُسَاوَاةِ",
+          "فِي",
+          "العَمَل."
+         ],
+         "explanation": "طَالَبَ se construit avec بِـ."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-w7",
+   "title": "Anis al-Jalis et les vers",
+   "region": "Fès",
+   "description": "Lire une image poétique, s’exclamer avec élégance et rédiger une critique.",
+   "boss": {
+    "name": "Le Calife en pêcheur",
+    "glyph": "ـّ",
+    "intro": "Un soir, dans un jardin de Bagdad, Anis al-Jalis chante si bien que le calife échange son manteau contre celui d’un pêcheur pour l’écouter de près. Le Calife en pêcheur ne se laissera convaincre que par des mots justes : trouve l’image exacte."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w7-c1",
+     "title": "Le jardin aux quatre-vingts lampes",
+     "lessons": [
+      {
+       "slug": "ar5-image",
+       "title": "Un visage comme la lune",
+       "objective": "Distinguer comparaison, métaphore et opposition.",
+       "minutes": 12,
+       "explanation": [
+        "Comparaison : l’outil est visible (كَـ, كَأَنَّ, مِثْلَ, يُشْبِهُ) : وَجْهُهَا كَالقَمَرِ, son visage est comme la lune. C’est le تَشْبِيه.",
+        "Métaphore, اِسْتِعَارَة, « emprunt » : l’outil disparaît, une chose agit comme une autre : ضَحِكَ الرَّبِيعُ, le printemps a ri.",
+        "L’antithèse, طِبَاق, rapproche deux contraires (اللَّيْلُ وَالنَّهَارُ) ; la prose rimée, سَجْع, fait rimer les fins de phrase : c’est la musique des Mille et Une Nuits."
+       ],
+       "items": [
+        {
+         "slug": "ar-tashbih",
+         "kind": "vocabulary",
+         "front": "تَشْبِيه",
+         "reading": "tashbīh",
+         "romaji": null,
+         "meaning": "comparaison (image)"
+        },
+        {
+         "slug": "ar-istiara",
+         "kind": "vocabulary",
+         "front": "اِسْتِعَارَة",
+         "reading": "istiʿāra",
+         "romaji": null,
+         "meaning": "métaphore (« emprunt »)"
+        },
+        {
+         "slug": "ar-tibaq",
+         "kind": "vocabulary",
+         "front": "طِبَاق",
+         "reading": "ṭibāq",
+         "romaji": null,
+         "meaning": "l’antithèse"
+        },
+        {
+         "slug": "ar-saj",
+         "kind": "vocabulary",
+         "front": "سَجْع",
+         "reading": "sajʿ",
+         "romaji": null,
+         "meaning": "prose rimée"
+        },
+        {
+         "slug": "ar-balagha",
+         "kind": "vocabulary",
+         "front": "بَلَاغَة",
+         "reading": "balāgha",
+         "romaji": null,
+         "meaning": "rhétorique, éloquence"
+        },
+        {
+         "slug": "ar-qafiya",
+         "kind": "vocabulary",
+         "front": "قَافِيَة",
+         "reading": "qāfiya",
+         "romaji": null,
+         "meaning": "rime"
+        },
+        {
+         "slug": "ar-bayt-shir",
+         "kind": "vocabulary",
+         "front": "بَيْتُ شِعْر",
+         "reading": "baytu shiʿr",
+         "romaji": null,
+         "meaning": "vers (de poésie)"
+        },
+        {
+         "slug": "ar-qasida",
+         "kind": "vocabulary",
+         "front": "قَصِيدَة",
+         "reading": "qaṣīda",
+         "romaji": null,
+         "meaning": "poème"
+        },
+        {
+         "slug": "ar-wasafa",
+         "kind": "vocabulary",
+         "front": "وَصَفَ",
+         "reading": "waṣafa",
+         "romaji": null,
+         "meaning": "décrire (il a décrit)"
+        },
+        {
+         "slug": "ar-khayal",
+         "kind": "vocabulary",
+         "front": "خَيَال",
+         "reading": "khayāl",
+         "romaji": null,
+         "meaning": "imagination"
+        },
+        {
+         "slug": "ar-ghazal",
+         "kind": "vocabulary",
+         "front": "غَزَل",
+         "reading": "ghazal",
+         "romaji": null,
+         "meaning": "poésie amoureuse"
+        },
+        {
+         "slug": "ar-nasim",
+         "kind": "vocabulary",
+         "front": "نَسِيم",
+         "reading": "nasīm",
+         "romaji": null,
+         "meaning": "brise"
+        },
+        {
+         "slug": "ar-dama",
+         "kind": "vocabulary",
+         "front": "دَمْعَة",
+         "reading": "damʿa",
+         "romaji": null,
+         "meaning": "larme"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "صَوْتُهَا كَنَسِيمِ الصَّبَاح.",
+         "reading": "ṣawtuhā kanasīmi ṣ-ṣabāḥ.",
+         "fr": "Sa voix est comme la brise du matin."
+        },
+        {
+         "jp": "بَكَتِ السَّمَاءُ وَضَحِكَتِ الأَرْض.",
+         "reading": "bakati s-samāʾu waḍaḥikati l-arḍ.",
+         "fr": "Le ciel a pleuré et la terre a ri."
+        },
+        {
+         "jp": "فِي هٰذَا البَيْتِ طِبَاقٌ بَيْنَ النُّورِ وَالظَّلَام.",
+         "reading": "fī hādhā l-bayti ṭibāqun bayna n-nūri wa-ẓ-ẓalām.",
+         "fr": "Il y a dans ce vers une antithèse entre la lumière et l’obscurité."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "« الجَهْلُ لَيْلٌ وَالعِلْمُ نَهَار »: فِي الجُمْلَةِ ＿.",
+         "choices": [
+          "طِبَاقٌ",
+          "نَسِيمٌ",
+          "دَمْعَةٌ"
+         ],
+         "answer": "طِبَاقٌ",
+         "explanation": "Nuit et jour, ignorance et savoir : deux oppositions.",
+         "translation": "« L’ignorance est une nuit, le savoir un jour » : la phrase contient une antithèse."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "« عَيْنَاهَا ＿ نَجْمَتَان »: هٰذَا تَشْبِيه.",
+         "choices": [
+          "كَأَنَّهُمَا",
+          "لَيْسَتَا",
+          "لَوْلَا"
+         ],
+         "answer": "كَأَنَّهُمَا",
+         "explanation": "L’outil de comparaison : كَأَنَّ + pronom duel.",
+         "translation": "« Ses yeux sont comme deux étoiles » : c’est une comparaison."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "لِكُلِّ بَيْتٍ فِي القَصِيدَةِ نَفْسُ ＿.",
+         "choices": [
+          "القَافِيَةِ",
+          "العِمَامَةِ",
+          "الخَيْمَةِ"
+         ],
+         "answer": "القَافِيَةِ",
+         "explanation": "Le poème arabe classique garde une seule rime.",
+         "translation": "Tous les vers du poème ont la même rime."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "رَكَضَ الوَقْتُ أَمَامِي.",
+         "translation": "C’est une métaphore : le temps agit comme un être vivant.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "Pas de كَـ : l’image est directe, « le temps a couru devant moi »."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Le poète a décrit la nuit. »",
+         "answer": [
+          "وَصَفَ",
+          "الشَّاعِرُ",
+          "اللَّيْل."
+         ],
+         "explanation": "Verbe, sujet, complément."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-exclamation",
+       "title": "Quelle voix !",
+       "objective": "S’exclamer, louer et blâmer dans un style littéraire.",
+       "minutes": 11,
+       "explanation": [
+        "يَا لَـ + nom au cas indirect, souvent suivi de مِنْ : يَا لَهُ مِنْ صَوْتٍ!, quelle voix ! ; يَا لَلْجَمَالِ!, quelle beauté !",
+        "نِعْمَ (louange) et بِئْسَ (blâme) + nom défini au nominatif : نِعْمَ الصَّدِيقُ!, l’excellent ami ! ; بِئْسَ المَصِيرُ!, le triste sort !",
+        "كَمْ + مِنْ (sans question) = « que de… » : كَمْ مِنْ لَيْلَةٍ سَهِرْتُ!, que de nuits j’ai veillé ! رُبَّ + nom = maint(e), il arrive que : رُبَّ أَخٍ لَمْ تَلِدْهُ أُمُّكَ, il est des frères que ta mère n’a pas mis au monde."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-ya-la",
+         "kind": "grammar",
+         "front": "يَا لَهُ مِنْ",
+         "reading": "yā lahu min",
+         "romaji": null,
+         "meaning": "quel… ! (exclamation, + nom)"
+        },
+        {
+         "slug": "gram-ar-nima",
+         "kind": "grammar",
+         "front": "نِعْمَ",
+         "reading": "niʿma",
+         "romaji": null,
+         "meaning": "l’excellent… ! (louange)"
+        },
+        {
+         "slug": "gram-ar-bisa",
+         "kind": "grammar",
+         "front": "بِئْسَ",
+         "reading": "biʾsa",
+         "romaji": null,
+         "meaning": "le triste, le mauvais… ! (blâme)"
+        },
+        {
+         "slug": "gram-ar-kam-min",
+         "kind": "grammar",
+         "front": "كَمْ مِنْ",
+         "reading": "kam min",
+         "romaji": null,
+         "meaning": "que de… ! combien de… !"
+        },
+        {
+         "slug": "gram-ar-rubba",
+         "kind": "grammar",
+         "front": "رُبَّ",
+         "reading": "rubba",
+         "romaji": null,
+         "meaning": "maint, plus d’un"
+        },
+        {
+         "slug": "ar-sahira",
+         "kind": "vocabulary",
+         "front": "سَهِرَ",
+         "reading": "sahira",
+         "romaji": null,
+         "meaning": "veiller tard (il a veillé)"
+        },
+        {
+         "slug": "ar-sinnara",
+         "kind": "vocabulary",
+         "front": "سِنَّارَة",
+         "reading": "sinnāra",
+         "romaji": null,
+         "meaning": "hameçon, canne à pêche"
+        },
+        {
+         "slug": "ar-abaa",
+         "kind": "vocabulary",
+         "front": "عَبَاءَة",
+         "reading": "ʿabāʾa",
+         "romaji": null,
+         "meaning": "manteau ample, abaya"
+        },
+        {
+         "slug": "ar-jariya",
+         "kind": "vocabulary",
+         "front": "جَارِيَة",
+         "reading": "jāriya",
+         "romaji": null,
+         "meaning": "esclave, servante (dans les contes)"
+        },
+        {
+         "slug": "ar-ud",
+         "kind": "vocabulary",
+         "front": "عُود",
+         "reading": "ʿūd",
+         "romaji": null,
+         "meaning": "oud, luth"
+        },
+        {
+         "slug": "ar-lahn",
+         "kind": "vocabulary",
+         "front": "لَحْن",
+         "reading": "laḥn",
+         "romaji": null,
+         "meaning": "mélodie"
+        },
+        {
+         "slug": "ar-fatin",
+         "kind": "vocabulary",
+         "front": "فَاتِن",
+         "reading": "fātin",
+         "romaji": null,
+         "meaning": "envoûtant, charmant"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "يَا لَهَا مِنْ لَيْلَةٍ جَمِيلَة!",
+         "reading": "yā lahā min laylatin jamīla!",
+         "fr": "Quelle belle nuit !"
+        },
+        {
+         "jp": "نِعْمَ الجَارُ أَنْت!",
+         "reading": "niʿma l-jāru ant!",
+         "fr": "Quel excellent voisin tu fais !"
+        },
+        {
+         "jp": "كَمْ مِنْ قَصِيدَةٍ كُتِبَتْ فِي هٰذِهِ الحَدِيقَة!",
+         "reading": "kam min qaṣīdatin kutibat fī hādhihi l-ḥadīqa!",
+         "fr": "Que de poèmes furent écrits dans ce jardin !"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "يَا لَهُ ＿ لَحْنٍ فَاتِن!",
+         "choices": [
+          "مِنْ",
+          "عَنْ",
+          "إِلَى"
+         ],
+         "answer": "مِنْ",
+         "explanation": "يَا لَهُ مِنْ + nom.",
+         "translation": "Quelle mélodie envoûtante !"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "سَاعَدَنِي طُولَ اللَّيْل، ＿ الصَّدِيقُ!",
+         "choices": [
+          "نِعْمَ",
+          "بِئْسَ",
+          "كَمْ"
+         ],
+         "answer": "نِعْمَ",
+         "explanation": "Louange : نِعْمَ.",
+         "translation": "Il m’a aidé toute la nuit, l’excellent ami !"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "كَمْ ＿ مَرَّةٍ حَذَّرْتُك!",
+         "choices": [
+          "مِنْ",
+          "فِي",
+          "عَلَى"
+         ],
+         "answer": "مِنْ",
+         "explanation": "كَمْ مِنْ + nom : que de fois…",
+         "translation": "Que de fois je t’ai averti !"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "لَيْلَى",
+           "jp": "هَلْ أَعْجَبَكِ عَزْفُ العُودِ مَسَاءَ أَمْس؟"
+          }
+         ],
+         "translation": "Le concert d’oud d’hier soir t’a plu ?",
+         "choices": [
+          "يَا لَهُ مِنْ لَحْنٍ فَاتِن!",
+          "بِئْسَ المِعْطَف!",
+          "رُبَّ صَيَّادٍ سَهِر!"
+         ],
+         "answer": "يَا لَهُ مِنْ لَحْنٍ فَاتِن!",
+         "explanation": "On loue la musique : « quelle mélodie envoûtante ! »"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Exclame-toi : « Quel triste sort ! »",
+         "answer": [
+          "بِئْسَ",
+          "المَصِيرُ",
+          "مَصِيرُه!"
+         ],
+         "explanation": "بِئْسَ + nom défini, puis ce dont on parle."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w7-c2",
+     "title": "L’avis du calife",
+     "lessons": [
+      {
+       "slug": "ar5-critique",
+       "title": "Écrire une critique",
+       "objective": "Rendre compte d’un livre, louer et critiquer avec mesure.",
+       "minutes": 11,
+       "explanation": [
+        "Une critique suit trois temps : présenter (يَرْوِي الكِتَابُ, le livre raconte), analyser (يَتَمَيَّزُ بِـ, il se distingue par), juger (يُؤْخَذُ عَلَيْهِ, on peut lui reprocher).",
+        "يُؤْخَذُ عَلَى est un passif impersonnel : la critique reste courtoise, car personne ne l’assume. Compare : أَنْتَقِدُهُ, je le critique.",
+        "Attention : النَّقْد, la critique, est aussi l’argent liquide, et نَاقِد, le critique, vient de l’orfèvre qui triait les bonnes pièces des fausses."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-yukhadh-alayhi",
+         "kind": "grammar",
+         "front": "يُؤْخَذُ عَلَيْهِ",
+         "reading": "yuʾkhadhu ʿalayhi",
+         "romaji": null,
+         "meaning": "on peut lui reprocher"
+        },
+        {
+         "slug": "ar-naqd",
+         "kind": "vocabulary",
+         "front": "نَقْد",
+         "reading": "naqd",
+         "romaji": null,
+         "meaning": "critique (nom) ; argent liquide"
+        },
+        {
+         "slug": "ar-naqid",
+         "kind": "vocabulary",
+         "front": "نَاقِد",
+         "reading": "nāqid",
+         "romaji": null,
+         "meaning": "critique (personne)"
+        },
+        {
+         "slug": "ar-rawa",
+         "kind": "vocabulary",
+         "front": "رَوَى",
+         "reading": "rawā",
+         "romaji": null,
+         "meaning": "raconter (il a raconté)"
+        },
+        {
+         "slug": "ar-rawi",
+         "kind": "vocabulary",
+         "front": "رَاوٍ",
+         "reading": "rāwin",
+         "romaji": null,
+         "meaning": "narrateur, conteur"
+        },
+        {
+         "slug": "ar-habka",
+         "kind": "vocabulary",
+         "front": "حَبْكَة",
+         "reading": "ḥabka",
+         "romaji": null,
+         "meaning": "intrigue (d’un récit)"
+        },
+        {
+         "slug": "ar-shakhsiyya",
+         "kind": "vocabulary",
+         "front": "شَخْصِيَّة",
+         "reading": "shakhṣiyya",
+         "romaji": null,
+         "meaning": "personnage ; personnalité"
+        },
+        {
+         "slug": "ar-tamayyaza",
+         "kind": "vocabulary",
+         "front": "تَمَيَّزَ بِـ",
+         "reading": "tamayyaza bi",
+         "romaji": null,
+         "meaning": "se distinguer par"
+        },
+        {
+         "slug": "ar-radi",
+         "kind": "vocabulary",
+         "front": "رَدِيء",
+         "reading": "radīʾ",
+         "romaji": null,
+         "meaning": "mauvais, médiocre"
+        },
+        {
+         "slug": "ar-tashwiq",
+         "kind": "vocabulary",
+         "front": "تَشْوِيق",
+         "reading": "tashwīq",
+         "romaji": null,
+         "meaning": "suspense"
+        },
+        {
+         "slug": "ar-mubtadhal",
+         "kind": "vocabulary",
+         "front": "مُبْتَذَل",
+         "reading": "mubtadhal",
+         "romaji": null,
+         "meaning": "banal, éculé"
+        },
+        {
+         "slug": "ar-ibda",
+         "kind": "vocabulary",
+         "front": "إِبْدَاع",
+         "reading": "ibdāʿ",
+         "romaji": null,
+         "meaning": "créativité"
+        },
+        {
+         "slug": "ar-taba",
+         "kind": "vocabulary",
+         "front": "طَبْعَة",
+         "reading": "ṭabʿa",
+         "romaji": null,
+         "meaning": "édition (d’un livre)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "يَرْوِي الكِتَابُ حَيَاةَ شَاعِرَةٍ مِنْ فَاس.",
+         "reading": "yarwī l-kitābu ḥayāta shāʿiratin min fās.",
+         "fr": "Le livre raconte la vie d’une poétesse de Fès."
+        },
+        {
+         "jp": "تَتَمَيَّزُ الرِّوَايَةُ بِحَبْكَةٍ مُمْتِعَة.",
+         "reading": "tatamayyazu r-riwāyatu bi-ḥabkatin mumtiʿa.",
+         "fr": "Le roman se distingue par une intrigue captivante."
+        },
+        {
+         "jp": "يُؤْخَذُ عَلَى الفِيلْمِ طُولُه.",
+         "reading": "yuʾkhadhu ʿalā l-fīlmi ṭūluh.",
+         "fr": "On peut reprocher au film sa longueur."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "＿ هُوَ الَّذِي يَحْكِي القِصَّةَ فِي الرِّوَايَة.",
+         "choices": [
+          "الرَّاوِي",
+          "النَّاقِدُ",
+          "القَارِئُ"
+         ],
+         "answer": "الرَّاوِي",
+         "explanation": "Celui qui raconte dans le roman : le narrateur.",
+         "translation": "C’est le narrateur qui raconte l’histoire dans le roman."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "يُؤْخَذُ ＿ الكَاتِبِ أَنَّ أُسْلُوبَهُ مُعَقَّد.",
+         "choices": [
+          "عَلَى",
+          "بِـ",
+          "مِنَ"
+         ],
+         "answer": "عَلَى",
+         "explanation": "يُؤْخَذُ عَلَى : on reproche à.",
+         "translation": "On reproche à l’auteur son style compliqué."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "النهاية ＿، فقد قرأناها مئة مرة.",
+         "choices": [
+          "مبتذلة",
+          "ممتعة",
+          "مرنة"
+         ],
+         "answer": "مبتذلة",
+         "explanation": "Déjà lue cent fois : une fin éculée.",
+         "translation": "La fin est éculée, on l’a déjà lue cent fois."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "أشاد النقاد بإبداع المخرجة.",
+         "translation": "Les critiques ont salué la créativité de la réalisatrice.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "أشاد بـ = saluer, louer ; نقاد = critiques (pluriel)."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « Les personnages sont proches de la réalité. »",
+         "answer": [
+          "الشَّخْصِيَّاتُ",
+          "قَرِيبَةٌ",
+          "مِنَ",
+          "الوَاقِع."
+         ],
+         "explanation": "قَرِيب مِنْ ; pluriel de choses : accord au féminin singulier."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-w8",
+   "title": "Hatim, l’hôte d’outre-tombe",
+   "region": "Fès",
+   "description": "S’engager solennellement, manier les proverbes et réfléchir à la langue arabe.",
+   "boss": {
+    "name": "Le Chameau de Hatim",
+    "glyph": "ا",
+    "intro": "Un roi campe près de la tombe de Hatim Taï, le plus généreux des Arabes, et lance par moquerie : « Hatim, nous sommes tes invités, et nous avons faim ! » Au matin, le Chameau de Hatim apparaît, offert par un mort. Réponds à sa générosité par la tienne : des mots choisis."
+   },
+   "chapters": [
+    {
+     "slug": "cimac1-w8-c1",
+     "title": "La promesse et le proverbe",
+     "lessons": [
+      {
+       "slug": "ar5-serment",
+       "title": "Je le ferai, je le jure",
+       "objective": "S’engager avec le nūn d’insistance et reconnaître لَمَّا et أَلَّا.",
+       "minutes": 12,
+       "explanation": [
+        "لَـ + présent en -anna = un engagement solennel : لَأَفْعَلَنَّ, je le ferai, je le jure ; لَأُكْرِمَنَّ ضَيْفِي, j’honorerai mon hôte, sois-en sûr.",
+        "أَلَّا (أَنْ + لَا) + subjonctif = ne pas (faire) : أَرْجُو أَلَّا تَنْسَى, j’espère que tu n’oublieras pas ; حَتَّى لَا et لِئَلَّا = pour ne pas.",
+        "لَمَّا + apocopé = pas encore (littéraire) : لَمَّا يَصِلْ, il n’est pas encore arrivé, mais on l’attend. Devant un passé, لَمَّا veut dire « lorsque »."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-la-anna",
+         "kind": "grammar",
+         "front": "لَأَفْعَلَنَّ",
+         "reading": "laʾafʿalanna",
+         "romaji": null,
+         "meaning": "je le ferai, je le jure (nūn d’insistance)"
+        },
+        {
+         "slug": "gram-ar-alla",
+         "kind": "grammar",
+         "front": "أَلَّا",
+         "reading": "allā",
+         "romaji": null,
+         "meaning": "de ne pas, que… ne pas (أَنْ + لَا)"
+        },
+        {
+         "slug": "gram-ar-lialla",
+         "kind": "grammar",
+         "front": "لِئَلَّا",
+         "reading": "li-ʾallā",
+         "romaji": null,
+         "meaning": "pour ne pas, de peur que"
+        },
+        {
+         "slug": "gram-ar-lamma-pas-encore",
+         "kind": "grammar",
+         "front": "لَمَّا يَصِلْ",
+         "reading": "lammā yaṣil",
+         "romaji": null,
+         "meaning": "il n’est pas encore arrivé (littéraire)"
+        },
+        {
+         "slug": "ar-karam",
+         "kind": "vocabulary",
+         "front": "كَرَم",
+         "reading": "karam",
+         "romaji": null,
+         "meaning": "générosité"
+        },
+        {
+         "slug": "ar-bukhl",
+         "kind": "vocabulary",
+         "front": "بُخْل",
+         "reading": "bukhl",
+         "romaji": null,
+         "meaning": "avarice"
+        },
+        {
+         "slug": "ar-qabr",
+         "kind": "vocabulary",
+         "front": "قَبْر",
+         "reading": "qabr",
+         "romaji": null,
+         "meaning": "tombe"
+        },
+        {
+         "slug": "ar-jamal",
+         "kind": "vocabulary",
+         "front": "جَمَل",
+         "reading": "jamal",
+         "romaji": null,
+         "meaning": "chameau"
+        },
+        {
+         "slug": "ar-aqsama",
+         "kind": "vocabulary",
+         "front": "أَقْسَمَ",
+         "reading": "aqsama",
+         "romaji": null,
+         "meaning": "jurer (il a juré)"
+        },
+        {
+         "slug": "ar-mayyit",
+         "kind": "vocabulary",
+         "front": "مَيِّت",
+         "reading": "mayyit",
+         "romaji": null,
+         "meaning": "mort (adjectif)"
+        },
+        {
+         "slug": "ar-dhabaha",
+         "kind": "vocabulary",
+         "front": "ذَبَحَ",
+         "reading": "dhabaḥa",
+         "romaji": null,
+         "meaning": "abattre (un animal)"
+        },
+        {
+         "slug": "ar-akrama",
+         "kind": "vocabulary",
+         "front": "أَكْرَمَ",
+         "reading": "akrama",
+         "romaji": null,
+         "meaning": "honorer (un invité)"
+        },
+        {
+         "slug": "ar-sakhira",
+         "kind": "vocabulary",
+         "front": "سَخِرَ مِنْ",
+         "reading": "sakhira min",
+         "romaji": null,
+         "meaning": "se moquer de (il s’est moqué)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "لَأُكْرِمَنَّ ضُيُوفِي وَلَوْ كُنْتُ فَقِيرًا.",
+         "reading": "laʾukrimanna ḍuyūfī wa-law kuntu faqīran.",
+         "fr": "J’honorerai mes invités, fussé-je pauvre."
+        },
+        {
+         "jp": "أَرْجُو أَلَّا تَسْخَرَ مِنَ المَيِّت.",
+         "reading": "arjū allā taskhara mina l-mayyit.",
+         "fr": "J’espère que tu ne te moqueras pas du mort."
+        },
+        {
+         "jp": "تَكَلَّمَ هَمْسًا لِئَلَّا يَسْتَيْقِظَ الطِّفْل.",
+         "reading": "takallama hamsan li-ʾallā yastayqiẓa ṭ-ṭifl.",
+         "fr": "Il parla tout bas pour ne pas réveiller l’enfant."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَقْسَمَ المَلِك: « ＿ ثَمَنَ الجَمَل! »",
+         "choices": [
+          "لَأَدْفَعَنَّ",
+          "لَمْ أَدْفَعْ",
+          "أَلَّا أَدْفَعَ"
+         ],
+         "answer": "لَأَدْفَعَنَّ",
+         "explanation": "Un serment : لَـ + présent en -anna.",
+         "translation": "Le roi jura : « Je paierai le prix du chameau ! »"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "طَلَبَ مِنِّي ＿ أُخْبِرَ أَحَدًا.",
+         "choices": [
+          "أَلَّا",
+          "لَمَّا",
+          "لَوْلَا"
+         ],
+         "answer": "أَلَّا",
+         "explanation": "« De ne pas » + subjonctif : أَلَّا.",
+         "translation": "Il m’a demandé de ne le dire à personne."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "كَتَبْتُ المَوْعِدَ ＿ أَنْسَى.",
+         "choices": [
+          "لِئَلَّا",
+          "لِكَيْ",
+          "وَلَوْ"
+         ],
+         "answer": "لِئَلَّا",
+         "explanation": "« Pour ne pas » : لِئَلَّا.",
+         "translation": "J’ai noté le rendez-vous pour ne pas l’oublier."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "اِبْتَدَأَ الدَّرْسُ وَلَمَّا يَصِلِ المُعَلِّم.",
+         "translation": "Le professeur est déjà là.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "لَمَّا + apocopé = pas encore : il est attendu."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « J’ai décidé de ne pas voyager. »",
+         "answer": [
+          "قَرَّرْتُ",
+          "أَلَّا",
+          "أُسَافِرَ."
+         ],
+         "explanation": "أَلَّا + subjonctif en -a."
+        }
+       ]
+      },
+      {
+       "slug": "ar5-proverbes",
+       "title": "Ce que disent les Anciens",
+       "objective": "Placer un proverbe au bon moment.",
+       "minutes": 11,
+       "explanation": [
+        "أَكْرَمُ مِنْ حَاتِمٍ, « plus généreux que Hatim » : on le dit encore de quelqu’un qui donne sans compter. Le modèle « plus… que… » a donné des centaines de proverbes.",
+        "Les proverbes (أَمْثَال, singulier مَثَل) gardent une grammaire ancienne et brève : مَنْ جَدَّ وَجَدَ, qui s’applique trouve ; رُبَّ ضَارَّةٍ نَافِعَةٌ, à quelque chose malheur est bon.",
+        "Pour l’introduire : كَمَا يَقُولُ المَثَلُ (comme dit le proverbe), عَلَى حَدِّ قَوْلِهِ (selon ses propres mots)."
+       ],
+       "items": [
+        {
+         "slug": "gram-ar-ala-hadd-qawl",
+         "kind": "grammar",
+         "front": "عَلَى حَدِّ قَوْلِهِ",
+         "reading": "ʿalā ḥaddi qawlihi",
+         "romaji": null,
+         "meaning": "selon ses propres mots"
+        },
+        {
+         "slug": "ar-mathal",
+         "kind": "vocabulary",
+         "front": "مَثَل",
+         "reading": "mathal",
+         "romaji": null,
+         "meaning": "proverbe ; exemple"
+        },
+        {
+         "slug": "ar-man-jadda",
+         "kind": "vocabulary",
+         "front": "مَنْ جَدَّ وَجَدَ",
+         "reading": "man jadda wajada",
+         "romaji": null,
+         "meaning": "qui s’applique réussit (proverbe)"
+        },
+        {
+         "slug": "ar-rubba-darra",
+         "kind": "vocabulary",
+         "front": "رُبَّ ضَارَّةٍ نَافِعَة",
+         "reading": "rubba ḍārratin nāfiʿa",
+         "romaji": null,
+         "meaning": "à quelque chose malheur est bon (proverbe)"
+        },
+        {
+         "slug": "ar-as-sabr-miftah",
+         "kind": "vocabulary",
+         "front": "الصَّبْرُ مِفْتَاحُ الفَرَج",
+         "reading": "aṣ-ṣabru miftāḥu l-faraj",
+         "romaji": null,
+         "meaning": "la patience est la clé de la délivrance (proverbe)"
+        },
+        {
+         "slug": "ar-fi-taanni",
+         "kind": "vocabulary",
+         "front": "فِي التَّأَنِّي السَّلَامَة",
+         "reading": "fī t-taʾannī s-salāma",
+         "romaji": null,
+         "meaning": "qui va lentement va sûrement (proverbe)"
+        },
+        {
+         "slug": "ar-faraj",
+         "kind": "vocabulary",
+         "front": "فَرَج",
+         "reading": "faraj",
+         "romaji": null,
+         "meaning": "délivrance, soulagement"
+        },
+        {
+         "slug": "ar-hasada",
+         "kind": "vocabulary",
+         "front": "حَصَدَ",
+         "reading": "ḥaṣada",
+         "romaji": null,
+         "meaning": "récolter (il a récolté)"
+        },
+        {
+         "slug": "ar-zaraa",
+         "kind": "vocabulary",
+         "front": "زَرَعَ",
+         "reading": "zaraʿa",
+         "romaji": null,
+         "meaning": "semer, planter (il a semé)"
+        },
+        {
+         "slug": "ar-ajala",
+         "kind": "vocabulary",
+         "front": "عَجَلَة",
+         "reading": "ʿajala",
+         "romaji": null,
+         "meaning": "précipitation, hâte"
+        },
+        {
+         "slug": "ar-nadama",
+         "kind": "vocabulary",
+         "front": "نَدَامَة",
+         "reading": "nadāma",
+         "romaji": null,
+         "meaning": "regret, repentir"
+        },
+        {
+         "slug": "ar-min-dhahab",
+         "kind": "vocabulary",
+         "front": "مِنْ ذَهَب",
+         "reading": "min dhahab",
+         "romaji": null,
+         "meaning": "en or"
+        },
+        {
+         "slug": "ar-fidda",
+         "kind": "vocabulary",
+         "front": "فِضَّة",
+         "reading": "fiḍḍa",
+         "romaji": null,
+         "meaning": "argent (métal)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "مَنْ زَرَعَ حَصَد.",
+         "reading": "man zaraʿa ḥaṣad.",
+         "fr": "Qui sème récolte."
+        },
+        {
+         "jp": "إِذَا كَانَ الكَلَامُ مِنْ فِضَّةٍ فَالسُّكُوتُ مِنْ ذَهَب.",
+         "reading": "idhā kāna l-kalāmu min fiḍḍatin fa-s-sukūtu min dhahab.",
+         "fr": "Si la parole est d’argent, le silence est d’or."
+        },
+        {
+         "jp": "خَسِرَ عَمَلَهُ ثُمَّ وَجَدَ أَفْضَلَ مِنْه، وَرُبَّ ضَارَّةٍ نَافِعَة.",
+         "reading": "khasira ʿamalahu thumma wajada afḍala minh, wa-rubba ḍārratin nāfiʿa.",
+         "fr": "Il a perdu son travail puis en a trouvé un meilleur : à quelque chose malheur est bon."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "فِي العَجَلَةِ ＿ وَفِي التَّأَنِّي السَّلَامَة.",
+         "choices": [
+          "النَّدَامَةُ",
+          "الفِضَّةُ",
+          "الفَرَجُ"
+         ],
+         "answer": "النَّدَامَةُ",
+         "explanation": "Le proverbe oppose la hâte, qui apporte le regret, et le calme.",
+         "translation": "La hâte mène au regret, la lenteur à la sécurité."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "الصَّبْرُ ＿ الفَرَج.",
+         "choices": [
+          "مِفْتَاحُ",
+          "قَبْرُ",
+          "سَيْفُ"
+         ],
+         "answer": "مِفْتَاحُ",
+         "explanation": "La patience est la clé.",
+         "translation": "La patience est la clé de la délivrance."
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "Que réponds-tu ?",
+         "lines": [
+          {
+           "speaker": "كَرِيم",
+           "jp": "دَرَسْتُ سَنَةً كَامِلَةً وَنَجَحْت!"
+          }
+         ],
+         "translation": "J’ai étudié toute une année, et j’ai réussi !",
+         "choices": [
+          "مَنْ جَدَّ وَجَد!",
+          "فِي العَجَلَةِ النَّدَامَة!",
+          "السُّكُوتُ مِنْ ذَهَب!"
+         ],
+         "answer": "مَنْ جَدَّ وَجَد!",
+         "explanation": "Qui s’applique réussit : le proverbe salue l’effort."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "هِيَ أَكْرَمُ مِنْ حَاتِم.",
+         "translation": "On la trouve avare.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "Hatim est le modèle de la générosité."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Dis : « Comme dit le proverbe : qui sème récolte. »",
+         "answer": [
+          "كَمَا",
+          "يَقُولُ",
+          "المَثَل:",
+          "مَنْ",
+          "زَرَعَ",
+          "حَصَد."
+         ],
+         "explanation": "Annonce d’abord le proverbe, puis cite-le."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "cimac1-w8-c2",
+     "title": "La langue en partage",
+     "lessons": [
+      {
+       "slug": "ar5-langue",
+       "title": "La langue du ḍād",
+       "objective": "Parler de la langue arabe, de ses dialectes et de la traduction.",
+       "minutes": 12,
+       "explanation": [
+        "Les Arabes appellent leur langue لُغَةُ الضَّادِ, « la langue du ḍād », d’après une lettre qu’ils jugeaient unique. Le 18 décembre est la Journée mondiale de la langue arabe.",
+        "Deux registres vivent ensemble : الفُصْحَى, la langue écrite et officielle, que tu apprends ; العَامِّيَّة, la langue de tous les jours, qui change d’un pays à l’autre.",
+        "L’arabe a donné au français algèbre, sucre, magasin, hasard ; il emprunte à son tour (تِلِفِزْيُون) ou forge ses mots : حَاسُوب, « calculateur », vient de la racine ح س ب, compter."
+       ],
+       "items": [
+        {
+         "slug": "ar-fusha",
+         "kind": "vocabulary",
+         "front": "فُصْحَى",
+         "reading": "fuṣḥā",
+         "romaji": null,
+         "meaning": "arabe littéraire"
+        },
+        {
+         "slug": "ar-ammiyya",
+         "kind": "vocabulary",
+         "front": "عَامِّيَّة",
+         "reading": "ʿāmmiyya",
+         "romaji": null,
+         "meaning": "arabe parlé, dialectal"
+        },
+        {
+         "slug": "ar-tarjama",
+         "kind": "vocabulary",
+         "front": "تَرْجَمَة",
+         "reading": "tarjama",
+         "romaji": null,
+         "meaning": "traduction"
+        },
+        {
+         "slug": "ar-mutarjim",
+         "kind": "vocabulary",
+         "front": "مُتَرْجِم",
+         "reading": "mutarjim",
+         "romaji": null,
+         "meaning": "traducteur"
+        },
+        {
+         "slug": "ar-mustalah",
+         "kind": "vocabulary",
+         "front": "مُصْطَلَح",
+         "reading": "muṣṭalaḥ",
+         "romaji": null,
+         "meaning": "terme (technique)"
+        },
+        {
+         "slug": "ar-mufrada",
+         "kind": "vocabulary",
+         "front": "مُفْرَدَات",
+         "reading": "mufradāt",
+         "romaji": null,
+         "meaning": "vocabulaire"
+        },
+        {
+         "slug": "ar-mujam",
+         "kind": "vocabulary",
+         "front": "مُعْجَم",
+         "reading": "muʿjam",
+         "romaji": null,
+         "meaning": "dictionnaire (ouvrage)"
+        },
+        {
+         "slug": "ar-iqtabasa",
+         "kind": "vocabulary",
+         "front": "اِقْتَبَسَ",
+         "reading": "iqtabasa",
+         "romaji": null,
+         "meaning": "emprunter, citer (il a cité)"
+        },
+        {
+         "slug": "ar-fasih",
+         "kind": "vocabulary",
+         "front": "فَصِيح",
+         "reading": "faṣīḥ",
+         "romaji": null,
+         "meaning": "éloquent, pur (langue)"
+        },
+        {
+         "slug": "ar-nutq",
+         "kind": "vocabulary",
+         "front": "نُطْق",
+         "reading": "nuṭq",
+         "romaji": null,
+         "meaning": "prononciation"
+        },
+        {
+         "slug": "ar-lisan",
+         "kind": "vocabulary",
+         "front": "لِسَان",
+         "reading": "lisān",
+         "romaji": null,
+         "meaning": "langue (organe ; idiome)"
+        },
+        {
+         "slug": "ar-naql",
+         "kind": "vocabulary",
+         "front": "نَقَلَ",
+         "reading": "naqala",
+         "romaji": null,
+         "meaning": "transmettre, transporter (il a transmis)"
+        },
+        {
+         "slug": "ar-atqana",
+         "kind": "vocabulary",
+         "front": "أَتْقَنَ",
+         "reading": "atqana",
+         "romaji": null,
+         "meaning": "maîtriser (il a maîtrisé)"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "المُتَرْجِمُ يَنْقُلُ المَعْنَى لَا الكَلِمَات.",
+         "reading": "al-mutarjimu yanqulu l-maʿnā lā l-kalimāt.",
+         "fr": "Le traducteur transmet le sens, non les mots."
+        },
+        {
+         "jp": "يَفْهَمُ العَرَبُ الفُصْحَى عَلَى الرَّغْمِ مِنِ اخْتِلَافِ لَهَجَاتِهِم.",
+         "reading": "yafhamu l-ʿarabu l-fuṣḥā ʿalā r-raghmi mini khtilāfi lahajātihim.",
+         "fr": "Les Arabes comprennent la langue littéraire malgré la diversité de leurs dialectes."
+        },
+        {
+         "jp": "أَتْقَنَتِ الطَّالِبَةُ العَرَبِيَّةَ فِي أَرْبَعِ سَنَوَات.",
+         "reading": "atqanati ṭ-ṭālibatu l-ʿarabiyyata fī arbaʿi sanawāt.",
+         "fr": "L’étudiante a maîtrisé l’arabe en quatre ans."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "تُكْتَبُ الصُّحُفُ ＿ لَا بِالعَامِّيَّة.",
+         "choices": [
+          "بِالفُصْحَى",
+          "بِالنُّطْقِ",
+          "بِالمُعْجَمِ"
+         ],
+         "answer": "بِالفُصْحَى",
+         "explanation": "Les journaux s’écrivent en arabe littéraire.",
+         "translation": "Les journaux s’écrivent en arabe littéraire, pas en dialecte."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Complète la phrase.",
+         "sentence": "أَبْحَثُ عَنْ مَعْنَى الكَلِمَةِ فِي ＿.",
+         "choices": [
+          "المُعْجَم",
+          "اللِّسَان",
+          "الفَرَج"
+         ],
+         "answer": "المُعْجَم",
+         "explanation": "On cherche un mot dans le dictionnaire.",
+         "translation": "Je cherche le sens du mot dans le dictionnaire."
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "Lis sans voyelles et complète.",
+         "sentence": "خسرت القصيدة موسيقاها في ＿ الفرنسية.",
+         "choices": [
+          "الترجمة",
+          "العمامة",
+          "المحكمة"
+         ],
+         "answer": "الترجمة",
+         "explanation": "الترجمة الفرنسية = la traduction française.",
+         "translation": "Le poème a perdu sa musique dans la traduction française."
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "اقتبس الكاتب بيتا من قصيدة قديمة.",
+         "translation": "L’écrivain a acheté une vieille maison.",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "بيت من قصيدة = un vers ; اقتبس = citer."
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "Écris : « La langue est la mémoire du peuple. »",
+         "answer": [
+          "اللُّغَةُ",
+          "هِيَ",
+          "ذَاكِرَةُ",
+          "الشَّعْب."
+         ],
+         "explanation": "Pronom de séparation هِيَ, puis annexion."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cimac1-final",
+   "title": "La nuit des mille lampes",
+   "region": "Fès",
+   "description": "Examen blanc d’après le format du CIMA, au niveau C1 : écoute et lecture à trois choix, documents entendus une seule fois et textes sans voyelles brèves, puis une épreuve d’écriture. Réussite à partir de 60 %.",
+   "exam": "cimac1-official",
+   "chapters": []
+  }
+ ]
+}

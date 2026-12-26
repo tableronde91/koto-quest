@@ -10,6 +10,8 @@ import type { ReactNode } from 'react';
  * Tawaddud, ruelle de Dalila, plage du Singe aux trésors, salle des neuf statues, café du conteur à Damas.
  * CIMA B2 : tour aux serrures, cheval d'ébène en vol, porte aux lettres d'or, puits de la Reine des serpents, livre du
  * médecin Douban, barque du Faux Calife, trône de Boudour, tribune des sept vizirs, bibliothèque de Cordoue.
+ * CIMA C1 : dîner du Bossu, noyer du Djinn, montagne d'aimant, île du Paon, les trois cadeaux et la tente de la Fée,
+ * banquet de Zumurrud, jardin aux lampes d'Anis al-Jalis, tombe et chameau de Hatim, terrasses de Fès.
  * Dessins originaux, centrés sur (0, 0).
  */
 const CLAY = '#E3BE8A';
@@ -660,6 +662,139 @@ function BookShelf({ calm = false, ...p }: P & { calm?: boolean }) {
   );
 }
 
+/** Dîner du Bossu : l'arête dans la gorge, puis le Bossu debout qui réclame du poisson. */
+function HunchbackDinner({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <ellipse cx="0" cy="3" rx="30" ry="5" fill="#8A3B2E" /><path d="M-26 3 H26" stroke={GOLD} strokeWidth="1.2" strokeDasharray="3 2" />
+      <path d="M4 2 V-4 H26 V2" fill="none" stroke={WOOD} strokeWidth="2.4" /><rect x="2" y="-7" width="26" height="3.4" rx="1.4" fill={BRASS} />
+      <ellipse cx="15" cy="-8" rx="8" ry="2" fill="#FFFFFF" />
+      {calm
+        ? <path d="M9 -9 Q15 -14 20 -9 L24 -12 V-6 L20 -9 Q15 -5 9 -9Z" fill="#6FA8C8" />
+        : <path d="M9 -9 H22 M12 -11.4 V-6.6 M15 -11.4 V-6.6 M18 -11.4 V-6.6" stroke="#9A94A8" strokeWidth="1.3" strokeLinecap="round" />}
+      {calm
+        ? <g transform="translate(-10 0)"><path d="M-9 2 Q-15 -14 -6 -18 Q2 -20 7 -10 L7 2Z" fill={PALM} /><circle cx="4" cy="-20" r="5" fill="#C8986A" /><path d="M-2 -21 Q-1 -28 5 -27 Q10 -26 9.6 -21 Q4 -24 -2 -21Z" fill={RED} /><path d="M5 -12 L13 -17" stroke="#C8986A" strokeWidth="2.6" strokeLinecap="round" /></g>
+        : <g transform="translate(-10 1)"><path d="M-14 1 Q-12 -13 -2 -11 Q8 -9 8 1Z" fill={PALM} /><circle cx="-17" cy="-3" r="4.8" fill="#C8986A" /><path d="M-21.6 -5 Q-24 0 -19 2 L-20.6 -6Z" fill={RED} /><path d="M-13 -20 h4 l-4 5 h4 M-6 -27 h3 l-3 4 h3" fill="none" stroke={LIME} strokeWidth="1.2" /></g>}
+    </g>
+  );
+}
+
+/** Noyer du marchand : le Djinn sort en fumée, puis le noyau germe. */
+function WalnutDjinn({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-20 3 Q-17 -10 -20 -20 H-13 Q-15 -8 -11 3Z" fill={WOOD} /><circle cx="-23" cy="-25" r="10" fill={PALM_DARK} /><circle cx="-10" cy="-25" r="10" fill={PALM} /><circle cx="-17" cy="-32" r="10" fill={PALM} />
+      {calm
+        ? <><ellipse cx="13" cy="2.4" rx="9" ry="2.4" fill={CLAY_DARK} /><path d="M13 1 V-10" stroke={PALM} strokeWidth="2" strokeLinecap="round" /><path d="M13 -5 Q5 -6 5 -12 Q12 -12 13 -5Z M13 -8 Q21 -9 21 -15 Q14 -15 13 -8Z" fill={PALM} /></>
+        : <><ellipse cx="13" cy="2.6" rx="3" ry="1.6" fill={WOOD} /><path d="M12 1 Q4 -5 11 -10 Q0 -20 8 -28 H20 Q28 -18 18 -10 Q22 -4 14 1Z" fill="#5A7FB8" /><circle cx="14" cy="-32" r="6" fill="#7FA2D0" /><path d="M8.6 -35 L6 -41 L11.6 -37.6 M19.4 -35 L22 -41 L16.4 -37.6" fill="#7FA2D0" /><circle cx="12" cy="-32.4" r="1" fill={RED} /><circle cx="16" cy="-32.4" r="1" fill={RED} /><path d="M23 -20 L34 -36 Q37 -30 26 -18Z" fill="#E8EEF4" /><path d="M21 -21 L27 -16" stroke={GOLD} strokeWidth="2" strokeLinecap="round" /></>}
+    </g>
+  );
+}
+
+/** Montagne d'aimant : les clous s'envolent vers le Cavalier ; il tombe, et le navire passe. */
+function MagnetMountain({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <ellipse cx="0" cy="3" rx="34" ry="7" fill="#2F6F8A" />
+      <path d="M-4 3 L4 -18 L9 -22 L20 -22 L25 -10 L32 3Z" fill="#3A3A4A" /><path d="M9 -22 L12 -8 L6 3 M20 -22 L18 -10 L24 3" stroke="#5A5A70" strokeWidth="1.4" fill="none" />
+      {!calm && <><path d="M9 -22 Q14.5 -30 20 -22Z" fill={BRASS} /><path d="M10 -27 L11 -32 H18 L20 -36 L22 -33 L20 -29 L19 -27 M12 -27 V-31 M17 -27 V-31" stroke="#B8642E" strokeWidth="2" fill="none" strokeLinecap="round" /><path d="M14 -32 V-38" stroke="#B8642E" strokeWidth="2.6" strokeLinecap="round" /><circle cx="14" cy="-40" r="1.9" fill="#B8642E" /></>}
+      <g transform="translate(-19 0)"><path d="M-10 -5 H10 L7 3 H-7Z" fill={WOOD} /><path d="M0 -5 V-22" stroke={WOOD} strokeWidth="1.8" />{calm ? <path d="M1 -21 Q12 -15 1 -8Z" fill="#FFF8EC" /> : <path d="M1 -21 L8 -17 L3 -14 L7 -11 L1 -8Z" fill="#FFF8EC" />}</g>
+      {!calm && [[-8, -8, -28], [-5, -15, -24], [-1, -11, -30], [-11, -14, -20]].map(([x, y, r]) => <path key={`${x}${y}`} transform={`translate(${x} ${y}) rotate(${r})`} d="M-3 0 H3 M-3 -1.6 V1.6" stroke="#D8DCE4" strokeWidth="1.2" strokeLinecap="round" />)}
+    </g>
+  );
+}
+
+/** Paon : queue fermée et méfiante, puis la roue. */
+function PeacockIsle({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {calm
+        ? [-72, -48, -24, 0, 24, 48, 72].map((r) => <g key={r} transform={`translate(0 -8) rotate(${r})`}><path d="M-1 0 Q-6 -16 0 -30 Q6 -16 1 0Z" fill={PALM} /><circle cy="-24" r="3.2" fill={GOLD} /><circle cy="-24" r="1.8" fill="#2B4FA3" /></g>)
+        : <path d="M4 -6 Q18 -6 34 3 Q18 5 4 0Z" fill={PALM} />}
+      {!calm && [[14, -1], [21, 0.6], [28, 2]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="1.7" fill="#2B4FA3" stroke={GOLD} strokeWidth="0.8" />)}
+      <path d="M-8 -4 Q-9 -14 -5 -20 Q-4 -25 0 -25 Q4 -25 3 -20 Q1 -14 7 -9 Q9 1 0 2 Q-7 2 -8 -4Z" fill="#2B4FA3" />
+      <path d="M-3.4 -22 L-8 -20.6 L-3.4 -19.6Z" fill={GOLD} /><circle cx="-0.8" cy="-21.6" r="1" fill="#FFFFFF" /><path d="M0 -25 V-30 M-1 -25 L-3.4 -29 M1 -25 L3.4 -29" stroke="#6FC2C8" strokeWidth="1.2" strokeLinecap="round" /><path d="M-2 2 V5 M2 2 V5" stroke={BRASS} strokeWidth="1.4" />
+    </g>
+  );
+}
+
+/** Tente de la Fée Péri-Banou, pliée dans la main puis grande ouverte. */
+function FairyTent({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {calm
+        ? <><path d="M-24 3 L-18 -14 Q0 -20 0 -34 Q0 -20 18 -14 L24 3Z" fill="#6A4C93" /><path d="M-10 3 L-7 -16 Q0 -20 0 -34 Q0 -20 7 -16 L10 3Z" fill="#E8C8F0" /><path d="M-5 3 Q-4 -10 0 -13 Q4 -10 5 3Z" fill={NIGHT} /><path d="M-18 -14 q3 4 6 0 q3 4 6 0 q3 4 6 0 q3 4 6 0 q3 4 6 0 q3 4 6 0" stroke={GOLD} strokeWidth="1.4" fill="none" /><path d="M0 -34 V-41 L8 -38 L0 -36" fill={RED} stroke={RED} strokeWidth="1" /></>
+        : <><path d="M-9 3 H9 V-3 Q0 -7 -9 -3Z" fill="#6A4C93" /><path d="M-9 -1 H9" stroke={GOLD} strokeWidth="1.3" /><path d="M0 -10 V-14 M-9 -8 L-12 -11 M9 -8 L12 -11" stroke="#FFE9A8" strokeWidth="1.6" strokeLinecap="round" /></>}
+    </g>
+  );
+}
+
+/** Le tapis volant, avec le tube d'ivoire et la pomme. */
+function GiftCarpet({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-18 0 Q-9 -6 0 -1 Q9 4 18 -2 L16 4 Q8 9 0 4 Q-8 0 -16 6Z" fill={RED} stroke={GOLD} strokeWidth="1.3" />
+      <path d="M-11 -4 L-2 -10" stroke="#FFF3DC" strokeWidth="3.6" strokeLinecap="round" /><path d="M-9.4 -5 L-8 -6" stroke={BRASS} strokeWidth="3.8" />
+      <circle cx="8" cy="-3.6" r="4.2" fill="#C8323F" /><path d="M8 -7.6 q1 -3 3.4 -3.4" stroke={PALM} strokeWidth="1.4" fill="none" strokeLinecap="round" />
+    </g>
+  );
+}
+
+/** Banquet de Zumurrud : grand plat de riz, trône au turban puis à la couronne. */
+function ZumurrudFeast({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-9 -4 V-30 Q0 -38 9 -30 V-4Z" fill="#1F6B57" stroke={GOLD} strokeWidth="1.6" />
+      <path d="M-6 -4 Q-7 -16 0 -17 Q7 -16 6 -4Z" fill={RED} /><circle cy="-20" r="4" fill="#D8A878" />
+      {calm
+        ? <><path d="M-4.4 -19 Q-5 -25 0 -25 Q5 -25 4.4 -19 L6 -10 M-4.4 -19 L-6 -10" fill="none" stroke="#2A1A14" strokeWidth="2.2" strokeLinecap="round" /><path d="M-4.6 -23 L-5 -29 L-2 -26 L0 -30 L2 -26 L5 -29 L4.6 -23Z" fill={GOLD} /></>
+        : <path d="M-6 -20.6 Q-7 -28 0 -28 Q7 -28 6 -20.6 Q0 -24 -6 -20.6Z" fill="#FFFFFF" />}
+      <ellipse cx="0" cy="1" rx="31" ry="5.4" fill={WOOD} /><ellipse cx="0" cy="0" rx="29" ry="4.6" fill="#FFF3DC" />
+      <path d="M-9 -1 Q0 -12 9 -1Z" fill="#FFFFFF" stroke="#D8CDB4" strokeWidth="0.8" /><circle cx="-2" cy="-5" r="1" fill={RED} /><circle cx="3" cy="-4" r="1" fill={GOLD} />
+      {[-22, -16, 16, 22].map((x) => <g key={x}><ellipse cx={x} cy="0" rx="2.8" ry="1.3" fill={TILE} />{calm && <path d={`M${x - 2} -0.4 q2 -4 4 0Z`} fill="#FFFFFF" />}</g>)}
+    </g>
+  );
+}
+
+/** Oud et bassin d'Anis al-Jalis ; les notes montent quand le vers est trouvé. */
+function OudGarden({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <ellipse cx="0" cy="3" rx="26" ry="5" fill="#4FA8B8" stroke={LIME} strokeWidth="1.6" /><path d="M-14 3 h6 M6 4 h8" stroke="#D8F0F4" strokeWidth="1" strokeLinecap="round" />
+      <g transform="translate(-2 -9) rotate(28)"><path d="M0 -8 Q11 -4 10 6 Q8 14 0 14 Q-8 14 -10 6 Q-11 -4 0 -8Z" fill="#B8762E" stroke={WOOD} strokeWidth="1.2" /><circle cy="3" r="3.2" fill="#3A2418" /><path d="M-1.8 -7 V-22 H1.8 V-7Z" fill={WOOD} /><path d="M-1.8 -22 L-7 -25 M1.8 -22 L-4 -26" stroke={WOOD} strokeWidth="2.4" strokeLinecap="round" /><path d="M-1 10 V-21 M1 10 V-21" stroke="#FFF3DC" strokeWidth="0.5" /></g>
+      {calm && <g fill={GOLD} stroke={GOLD} strokeWidth="1.4"><ellipse cx="14" cy="-18" rx="2.4" ry="1.8" /><path d="M16 -18 V-27 L21 -29" fill="none" /><ellipse cx="22" cy="-10" rx="2.4" ry="1.8" /><path d="M24 -10 V-19" fill="none" /></g>}
+    </g>
+  );
+}
+
+/** Tombe de Hatim et feu éteint ; au matin, son chameau attend, la marmite fume. */
+function HatimCamel({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-32 3 V-8 Q-32 -15 -25 -15 Q-18 -15 -18 -8 V3Z" fill="#C8BFB0" /><path d="M-29 -6 h8 M-29 -2 h8" stroke="#8A8274" strokeWidth="1.2" />
+      {calm
+        ? <g transform="translate(12 0)"><path d="M-14 -10 Q-13 -18 -7 -17 Q-5 -25 0 -25 Q5 -25 7 -16 Q12 -12 15 -22 L16 -28 Q18 -32 23 -29 L26 -26 L20 -24 Q19 -10 10 -7 H-12Z" fill="#C9954E" /><path d="M-12 -8 V3 M-7 -8 V3 M5 -8 V3 M10 -8 V3" stroke="#B07F3C" strokeWidth="2.8" strokeLinecap="round" /><path d="M-7 -17 Q-4 -25 0 -25 Q4 -25 7 -16 L8 -10 H-8Z" fill={RED} /><path d="M-7.6 -12 H7.6" stroke={GOLD} strokeWidth="1.6" /><circle cx="20" cy="-28" r="0.9" fill={NIGHT} /></g>
+        : <><path d="M4 2 L16 -3 M4 -3 L16 2" stroke={WOOD} strokeWidth="2.6" strokeLinecap="round" /><path d="M2 -5 H18 Q18 -14 10 -14 Q2 -14 2 -5Z" fill="#4A4A54" /><path d="M23 -20 a5 5 0 1 0 4 8 a4.4 4.4 0 0 1 -4 -8Z" fill="#FFE9A8" /></>}
+    </g>
+  );
+}
+
+/** Terrasses de Fès, l'une au-dessus de l'autre ; toutes les lampes s'allument à la fin. */
+function FezRoofs({ calm = false, ...p }: P & { calm?: boolean }) {
+  const roofs: [number, number, number, string][] = [[-28, -12, 20, CLAY_DARK], [-6, -18, 18, CLAY], [14, -13, 20, CLAY_DARK], [-34, -2, 24, CLAY], [-9, -6, 22, LIME], [14, -1, 22, CLAY]];
+  return (
+    <g transform={at(p)}>
+      {roofs.map(([x, y, w, c], i) => (
+        <g key={x + y * 100}>
+          <rect x={x} y={y} width={w} height={14 - y - 10} fill={c} /><rect x={x - 1} y={y - 2.4} width={w + 2} height="2.8" fill={i % 2 ? '#1F6B57' : BRASS} />
+          <rect x={x + w / 2 - 1.6} y={y + 3} width="3.2" height="3.6" rx="1.6" fill={calm ? '#FFD978' : NIGHT} />
+          <circle cx={x + 4} cy={y - 5} r="2" fill={calm ? '#FFE9A8' : '#8A8274'} />{calm && <circle cx={x + 4} cy={y - 5} r="4" fill="#FFD978" opacity="0.35" />}
+        </g>
+      ))}
+    </g>
+  );
+}
+
 export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Bagdad : la maison du marchand et la cage du Perroquet
   'cimaa1-w1': (calm) => (<><ClayHouse x={-14} y={12} s={1.1} /><Cage x={11} y={14} calm={calm} /><DatePalm x={28} y={12} s={0.8} /></>),
@@ -733,4 +868,22 @@ export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'cimab2-w8': (calm) => (<VizierBench x={0} y={12} calm={calm} />),
   // La bibliothèque de Cordoue
   'cimab2-final': (calm) => (<><CordobaArches x={0} y={12} s={1.1} /><BookShelf x={0} y={15} s={0.8} calm={calm} /><Lanterns x={0} y={-24} calm={calm} /></>),
+  // ── CIMA C1 ── Le dîner du Bossu
+  'cimac1-w1': (calm) => (<HunchbackDinner x={0} y={13} calm={calm} />),
+  // Le noyer du marchand et le Djinn
+  'cimac1-w2': (calm) => (<WalnutDjinn x={-2} y={13} calm={calm} />),
+  // La montagne d'aimant
+  'cimac1-w3': (calm) => (<MagnetMountain x={0} y={12} calm={calm} />),
+  // L'île du Paon
+  'cimac1-w4': (calm) => (<><DatePalm x={-31} y={10} s={0.7} /><PeacockIsle x={6} y={12} s={0.92} calm={calm} /></>),
+  // Les trois cadeaux et la tente de la Fée
+  'cimac1-w5': (calm) => (<><FairyTent x={12} y={13} s={0.9} calm={calm} /><GiftCarpet x={-16} y={2} /></>),
+  // Le banquet de Zumurrud
+  'cimac1-w6': (calm) => (<ZumurrudFeast x={0} y={13} calm={calm} />),
+  // Le jardin d'Anis al-Jalis
+  'cimac1-w7': (calm) => (<><DatePalm x={-28} y={11} s={0.8} /><OudGarden x={2} y={13} calm={calm} /><Lanterns x={0} y={-22} calm={calm} /></>),
+  // La tombe de Hatim
+  'cimac1-w8': (calm) => (<HatimCamel x={0} y={13} calm={calm} />),
+  // Les terrasses de Fès
+  'cimac1-final': (calm) => (<><Minaret x={2} y={0} s={0.85} /><FezRoofs x={0} y={9} calm={calm} /></>),
 };
