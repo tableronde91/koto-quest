@@ -12,6 +12,8 @@ import type { ReactNode } from 'react';
  * médecin Douban, barque du Faux Calife, trône de Boudour, tribune des sept vizirs, bibliothèque de Cordoue.
  * CIMA C1 : dîner du Bossu, noyer du Djinn, montagne d'aimant, île du Paon, les trois cadeaux et la tente de la Fée,
  * banquet de Zumurrud, jardin aux lampes d'Anis al-Jalis, tombe et chameau de Hatim, terrasses de Fès.
+ * CIMA C2 : coffre des trois pommes, sept portes de Judar, boîte d'onguent, milan au turban, Iram aux colonnes, pupitre de
+ * l'enfant vizir, chambre close d'Ibrahim, chambre du roi Shahrayar, Ville ronde de Bagdad.
  * Dessins originaux, centrés sur (0, 0).
  */
 const CLAY = '#E3BE8A';
@@ -795,6 +797,128 @@ function FezRoofs({ calm = false, ...p }: P & { calm?: boolean }) {
   );
 }
 
+/** Coffre des trois pommes : scellé et ruisselant, puis ouvert, avec les trois pommes. */
+function AppleChest({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <ellipse cx="0" cy="4" rx="31" ry="5" fill="#2F6F8A" /><path d="M-25 4 h9 M12 5 h12" stroke="#9FD0DC" strokeWidth="1.2" strokeLinecap="round" />
+      {calm && <path d="M-16 -12 L-19 -26 Q0 -34 19 -26 L16 -12Z" fill="#5A3320" stroke={GOLD} strokeWidth="1.4" />}
+      <rect x="-17" y="-13" width="34" height="16" rx="1.6" fill={WOOD} /><path d="M-17 -5 H17 M-10 -13 V3 M10 -13 V3" stroke={BRASS} strokeWidth="1.8" />
+      {calm
+        ? <>{[[-8, -14], [0, -16], [8, -14]].map(([x, y]) => <g key={x}><circle cx={x} cy={y} r="4.6" fill="#C8323F" /><path d={`M${x} ${y - 4} q0.6 -3 2.8 -3.4`} stroke={PALM} strokeWidth="1.4" fill="none" strokeLinecap="round" /></g>)}</>
+        : <><path d="M-17 -13 Q-17 -23 0 -23 Q17 -23 17 -13Z" fill="#8A5530" /><path d="M-10 -13 V-21.4 M10 -13 V-21.4" stroke={BRASS} strokeWidth="1.8" /><circle cx="0" cy="-10" r="3.8" fill={RED} /><path d="M-20 -20 q-2.6 4 0 5.4 q2.6 -1.4 0 -5.4Z M21 -14 q-2.4 4 0 5.2 q2.4 -1.2 0 -5.2Z" fill="#6FB6D0" /></>}
+    </g>
+  );
+}
+
+/** Les sept portes de Judar, emboîtées ; la dernière laisse voir l'ombre, puis la lumière. */
+function SevenGates({ calm = false, ...p }: P & { calm?: boolean }) {
+  const tones = ['#4A3A6A', '#5A477C', '#6B568F', '#7D66A2', '#9078B4', '#A48CC6'];
+  return (
+    <g transform={at(p)}>
+      {tones.map((c, i) => { const w = 30 - i * 4, h = 38 - i * 4.4; return <path key={c} d={`M${-w} 3 V${-h * 0.55} Q${-w} ${-h} 0 ${-h} Q${w} ${-h} ${w} ${-h * 0.55} V3Z`} fill={c} stroke={GOLD} strokeWidth="0.9" />; })}
+      <path d="M-7 3 V-6 Q-7 -12 0 -12 Q7 -12 7 -6 V3Z" fill={calm ? '#FFE9A8' : '#14102A'} />
+      {calm
+        ? <><path d="M-3.4 2 H3.4 L2.6 -3 Q0 -5 -2.6 -3Z" fill={BRASS} /><path d="M0 -14 V-19 M-8 -12 L-11 -16 M8 -12 L11 -16" stroke="#FFE9A8" strokeWidth="1.6" strokeLinecap="round" /></>
+        : <><path d="M-4 3 Q-4.6 -4 0 -5 Q4.6 -4 4 3Z" fill="#6A5F8A" /><circle cy="-7" r="2.4" fill="#6A5F8A" /></>}
+    </g>
+  );
+}
+
+/** Boîte d'onguent : fermée devant l'or, puis ouverte sur l'œil qui voit. */
+function OintmentBox({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-20 3 Q-12 -9 0 -9 Q12 -9 20 3Z" fill={GOLD} />{[[-9, -2], [-2, -5], [6, -3], [12, 0], [0, 0]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="2" fill="#F8D878" stroke={BRASS} strokeWidth="0.7" />)}
+      <path d="M-7 -8 H7 V-16 H-7Z" fill="#2F7F78" stroke={BRASS} strokeWidth="1.2" />
+      {calm
+        ? <><path d="M-7 -16 L-12 -23 H2 L7 -16Z" fill="#46A096" stroke={BRASS} strokeWidth="1.2" /><path d="M-9 -32 Q0 -40 9 -32 Q0 -25 -9 -32Z" fill="#FFFFFF" stroke={NIGHT} strokeWidth="1.4" /><circle cy="-32" r="3" fill="#2F7F78" /><circle cy="-32" r="1.3" fill={NIGHT} /></>
+        : <><path d="M-8 -16 H8 L6 -20 H-6Z" fill="#46A096" stroke={BRASS} strokeWidth="1.2" /><circle cy="-22" r="1.8" fill={GOLD} /><path d="M-9 -30 Q0 -25 9 -30 M-6 -28 l-2 3 M0 -27 v3.4 M6 -28 l2 3" fill="none" stroke={NIGHT} strokeWidth="1.6" strokeLinecap="round" /></>}
+    </g>
+  );
+}
+
+/** Milan voleur : il emporte le turban ; à la fin, le turban est un nid plein de pièces. */
+function KiteTurban({ calm = false, ...p }: P & { calm?: boolean }) {
+  const turban = (x: number, y: number) => <g transform={`translate(${x} ${y})`}><path d="M-8 3 Q-10 -5 0 -6 Q10 -5 8 3 Q0 6 -8 3Z" fill="#FFF8EC" /><path d="M-8 0 Q0 -5 8 1 M-7 -3 Q1 1 7 -3" stroke="#D8CDB4" strokeWidth="1.2" fill="none" /></g>;
+  return (
+    <g transform={at(p)}>
+      <path d="M13 3 Q16 -10 13 -20 L17 -20 Q19 -8 21 3Z" fill={WOOD} /><path d="M15 -14 L2 -19" stroke={WOOD} strokeWidth="2.6" strokeLinecap="round" /><circle cx="18" cy="-25" r="9" fill={PALM} /><circle cx="25" cy="-19" r="7" fill={PALM_DARK} />
+      <ellipse cx="-17" cy="0" rx="8" ry="3.6" fill={CLAY_DARK} /><ellipse cx="-17" cy="-3" rx="6" ry="3" fill="none" stroke="#F0D8A8" strokeWidth="2.4" />
+      {calm
+        ? <>{turban(3, -22)}{[[-1, -27], [3, -28.6], [7, -27]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2.2" fill={GOLD} stroke={BRASS} strokeWidth="0.7" />)}</>
+        : <>{turban(-11, -20)}<path d="M-11 -31 Q-22 -42 -33 -34 Q-22 -34 -14 -27 Q-11 -25 -8 -27 Q0 -35 10 -37 Q0 -44 -11 -31Z" fill="#8A4A28" /><path d="M-14 -28 L-16 -22 L-11 -25 L-6 -22 L-8 -28Z" fill="#6A3418" /><circle cx="-11" cy="-32" r="2.6" fill="#D8B088" /><path d="M-13 -31.4 l-2.6 1.4 l2.8 0.6Z" fill={GOLD} /></>}
+    </g>
+  );
+}
+
+/** Iram aux colonnes : à demi ensablée, puis dégagée et brillante. */
+function IramColumns({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-30 -25 H30 L26 -30 H-26Z" fill={GOLD} /><path d="M-8 -30 Q-8 -41 0 -41 Q8 -41 8 -30Z" fill={TILE} stroke={GOLD} strokeWidth="1.4" /><path d="M0 -41 V-45" stroke={GOLD} strokeWidth="1.6" />
+      {[-25, -14, 14, 25].map((x) => <g key={x}><rect x={x - 3} y="-24" width="6" height="27" fill={LIME} /><path d={`M${x - 1} -22 V2 M${x + 1.2} -22 V2`} stroke="#D8C49A" strokeWidth="0.8" /><rect x={x - 4.4} y="-25" width="8.8" height="3" fill={BRASS} /></g>)}
+      <path d="M-7 3 V-12 Q-7 -19 0 -19 Q7 -19 7 -12 V3Z" fill={calm ? '#FFE9A8' : NIGHT} />
+      {calm ? <path d="M-34 4 Q0 -1 34 4Z" fill={CLAY} /> : <><path d="M-36 4 Q-26 -14 -12 -5 Q0 2 12 -8 Q24 -16 36 4Z" fill={CLAY} /><path d="M-24 -5 q6 -3 11 1 M14 -7 q6 -4 11 0" stroke={CLAY_DARK} strokeWidth="1.2" fill="none" strokeLinecap="round" /></>}
+    </g>
+  );
+}
+
+/** Pupitre de l'enfant vizir : la lettre menaçante, puis la réponse scellée et la colombe. */
+function ChildDesk({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-22 3 L-18 -8 H18 L22 3 M-10 3 L-8 -8 M10 3 L8 -8" stroke={WOOD} strokeWidth="2.6" fill="none" strokeLinecap="round" /><rect x="-23" y="-11" width="46" height="4" rx="1.6" fill={BRASS} />
+      <path d="M12 -11 Q11 -17 15 -17 Q19 -17 18 -11Z" fill={TILE} /><path d="M15 -16 Q19 -27 25 -29 Q23 -21 16 -16Z" fill="#FFFFFF" stroke="#C8C0B0" strokeWidth="0.8" />
+      {calm
+        ? <><path d="M-14 -12 H6 V-24 H-14Z" fill="#FFF8EC" stroke="#D8C49A" strokeWidth="1" /><path d="M-11 -21 H3 M-11 -18 H-1" stroke={NIGHT} strokeWidth="1.1" strokeLinecap="round" /><circle cx="3" cy="-14.6" r="2.4" fill={RED} /><path d="M-12 -32 Q-6 -37 -2 -33 L4 -40 Q6 -32 0 -29 Q-7 -26 -12 -32Z" fill="#FFFFFF" /><path d="M-12 -32 l-3 1" stroke={GOLD} strokeWidth="1.6" strokeLinecap="round" /><circle cx="-9" cy="-32.6" r="0.7" fill={NIGHT} /></>
+        : <><path d="M-16 -12 L-13 -36 L8 -33 L5 -12Z" fill="#E8D0A0" stroke="#A8844A" strokeWidth="1" /><path d="M-9 -31 L4 -29 M-10 -27 L2 -25.4 M-10.6 -23 L2 -21.6 M-11 -19 L-3 -18" stroke="#8A1F1F" strokeWidth="1.5" strokeLinecap="round" /><path d="M-18 -30 L6 -17" stroke="#C8D0D8" strokeWidth="2" strokeLinecap="round" /><path d="M-20 -31 L-15 -28.4" stroke={RED} strokeWidth="3.4" strokeLinecap="round" /></>}
+    </g>
+  );
+}
+
+/** Chambre d'Ibrahim : l'oud joue seul, porte verrouillée ; puis la mélodie reste dans l'air. */
+function LockedOud({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-28 3 V-22 Q-28 -34 -18 -34 Q-8 -34 -8 -22 V3Z" fill="#6A4C93" stroke={GOLD} strokeWidth="1.4" /><path d="M-18 -34 V3" stroke={GOLD} strokeWidth="1" />{!calm && <><rect x="-21.6" y="-14" width="7.2" height="6" rx="1" fill={GOLD} /><path d="M-20 -14 v-2.6 a2 2 0 0 1 4 0 v2.6" stroke={GOLD} strokeWidth="1.3" fill="none" /></>}
+      <ellipse cx="13" cy="3" rx="16" ry="4" fill={RED} /><path d="M0 3 H26" stroke={GOLD} strokeWidth="1" strokeDasharray="2.4 2" />
+      <g transform="translate(13 -8) rotate(-24)"><path d="M0 -8 Q10 -4 9 5 Q7 12 0 12 Q-7 12 -9 5 Q-10 -4 0 -8Z" fill="#B8762E" stroke={WOOD} strokeWidth="1.2" /><circle cy="3" r="2.8" fill="#3A2418" /><path d="M-1.6 -7 V-20 H1.6 V-7Z" fill={WOOD} /><path d="M-1.6 -20 L-6 -23 M1.6 -20 L-3.4 -24" stroke={WOOD} strokeWidth="2.2" strokeLinecap="round" /></g>
+      {calm
+        ? <g fill={GOLD} stroke={GOLD} strokeWidth="1.3">{[[-1, -26], [9, -36], [22, -30]].map(([x, y]) => <g key={x}><ellipse cx={x} cy={y} rx="2.3" ry="1.7" /><path d={`M${x + 2} ${y} v-8 l4 -1.6`} fill="none" /></g>)}</g>
+        : <path d="M20 -13 Q24 -22 18 -27 Q22 -36 29 -31 Q35 -25 28 -20 Q32 -12 27 -6" fill="none" stroke="#FFFFFF" strokeWidth="2" strokeDasharray="1 3.2" strokeLinecap="round" />}
+    </g>
+  );
+}
+
+/** Chambre du roi : sabre et couronne ; puis le sabre posé, le thé et deux coussins. */
+function LastListener({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-15 -8 V-24 Q-15 -38 0 -38 Q15 -38 15 -24 V-8Z" fill={NIGHT} stroke={GOLD} strokeWidth="1.6" /><path d="M5 -32 a5 5 0 1 0 4 8 a4.4 4.4 0 0 1 -4 -8Z" fill="#FFE9A8" /><circle cx="-7" cy="-28" r="0.9" fill="#FFFFFF" /><circle cx="-3" cy="-20" r="0.9" fill="#FFFFFF" />
+      <ellipse cx="0" cy="3" rx="32" ry="5" fill="#8A3B4E" /><path d="M-27 3 H27" stroke={GOLD} strokeWidth="1.2" strokeDasharray="3 2" />
+      <ellipse cx="-18" cy="-3" rx="8" ry="4.4" fill="#4A3A7A" /><circle cx="-25.6" cy="-3" r="1.4" fill={GOLD} /><circle cx="-10.4" cy="-3" r="1.4" fill={GOLD} />
+      {calm
+        ? <><ellipse cx="18" cy="-3" rx="8" ry="4.4" fill="#1F6B57" /><circle cx="10.4" cy="-3" r="1.4" fill={GOLD} /><circle cx="25.6" cy="-3" r="1.4" fill={GOLD} /><path d="M-4 1 Q-6 -8 0 -9 Q6 -8 4 1Z M3.6 -4 L8.6 -8" fill={BRASS} stroke={BRASS} strokeWidth="1.6" strokeLinecap="round" /><path d="M9 -10 q2.4 -3 0 -6" stroke="#FFFFFF" strokeWidth="1.3" fill="none" strokeLinecap="round" opacity="0.8" /></>
+        : <><path d="M-24 -7 L-25 -14 L-21 -10 L-18 -16 L-15 -10 L-11 -14 L-12 -7Z" fill={GOLD} /><path d="M10 2 Q24 -6 24 -26 Q30 -10 14 4Z" fill="#E8EEF4" stroke="#A8B4C0" strokeWidth="0.8" /><path d="M8 -1 L16 5" stroke={GOLD} strokeWidth="2.4" strokeLinecap="round" /></>}
+    </g>
+  );
+}
+
+/** La Ville ronde de Bagdad vue de haut : murailles, quatre portes, dôme vert ; l'aube la dore. */
+function RoundCity({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {calm && <><circle cx="0" cy="-26" r="13" fill="#FFD978" /><path d="M0 -42 V-46 M-13 -37 L-16 -40 M13 -37 L16 -40 M-18 -27 H-22 M18 -27 H22" stroke="#FFE9A8" strokeWidth="1.8" strokeLinecap="round" /></>}
+      <ellipse cx="0" cy="-3" rx="35" ry="13" fill={CLAY_DARK} /><ellipse cx="0" cy="-6" rx="35" ry="13" fill={CLAY} /><ellipse cx="0" cy="-6" rx="29" ry="10" fill="#A97C48" /><ellipse cx="0" cy="-5" rx="29" ry="9.4" fill={LIME} />
+      <path d="M-29 -5 H29 M0 -14 V4" stroke={CLAY} strokeWidth="2.4" />
+      {[[-19, -9], [-11, -11], [12, -11], [20, -8], [-18, -1], [-9, 1], [9, 1], [18, -1]].map(([x, y]) => <g key={x}><rect x={x - 3} y={y - 4} width="6" height="5" fill={CLAY} /><rect x={x - 0.9} y={y - 2.6} width="1.8" height="2" fill={calm ? '#FFD978' : NIGHT} /></g>)}
+      <rect x="-6" y="-14" width="12" height="9" fill="#FFF8EC" /><path d="M-7 -14 Q-7 -25 0 -25 Q7 -25 7 -14Z" fill="#2F8A6A" stroke={GOLD} strokeWidth="1" /><path d="M0 -25 V-29" stroke={GOLD} strokeWidth="1.6" /><path d="M-1.8 -5 V-9 Q0 -11.4 1.8 -9 V-5Z" fill={NIGHT} />
+      {[[-35, -5], [35, -5], [0, 8]].map(([x, y]) => <g key={x}><rect x={x - 4} y={y - 8} width="8" height="9" fill={BRASS} /><path d={`M${x - 1.8} ${y + 1} v-4 q1.8 -2.6 3.6 0 v4Z`} fill={NIGHT} /></g>)}
+    </g>
+  );
+}
+
 export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Bagdad : la maison du marchand et la cage du Perroquet
   'cimaa1-w1': (calm) => (<><ClayHouse x={-14} y={12} s={1.1} /><Cage x={11} y={14} calm={calm} /><DatePalm x={28} y={12} s={0.8} /></>),
@@ -886,4 +1010,22 @@ export const ARABIC_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'cimac1-w8': (calm) => (<HatimCamel x={0} y={13} calm={calm} />),
   // Les terrasses de Fès
   'cimac1-final': (calm) => (<><Minaret x={2} y={0} s={0.85} /><FezRoofs x={0} y={9} calm={calm} /></>),
+  // ── CIMA C2 ── Le coffre des trois pommes, sorti du Tigre
+  'cimac2-w1': (calm) => (<AppleChest x={0} y={12} s={1.1} calm={calm} />),
+  // Les sept portes de Judar
+  'cimac2-w2': (calm) => (<SevenGates x={0} y={13} calm={calm} />),
+  // La boîte d'onguent et les chameaux chargés d'or
+  'cimac2-w3': (calm) => (<><Camel x={-23} y={12} s={0.72} load={GOLD} /><OintmentBox x={13} y={13} s={0.95} calm={calm} /></>),
+  // Le milan au turban
+  'cimac2-w4': (calm) => (<KiteTurban x={2} y={14} s={0.95} calm={calm} />),
+  // Iram aux colonnes
+  'cimac2-w5': (calm) => (<IramColumns x={0} y={14} s={0.95} calm={calm} />),
+  // Le pupitre de l'enfant vizir
+  'cimac2-w6': (calm) => (<ChildDesk x={0} y={13} calm={calm} />),
+  // La chambre close d'Ibrahim
+  'cimac2-w7': (calm) => (<LockedOud x={0} y={13} calm={calm} />),
+  // La chambre du roi Shahrayar
+  'cimac2-w8': (calm) => (<LastListener x={0} y={13} calm={calm} />),
+  // La Ville ronde, à l'aube
+  'cimac2-final': (calm) => (<RoundCity x={0} y={10} calm={calm} />),
 };

@@ -154,7 +154,7 @@ export function StatsPage() {
   const { data: s, isLoading, error, refetch } = useStats();
   const { data: d } = useDashboard();
   const { data: ach } = useAchievements();
-  // Gardiens de la langue étudiée : N5 et N4 en japonais, TOPIK 1 à 6 en coréen, HSK 1 à 6 en chinois, DELE A1 à C2 en espagnol, Goethe A1 à C2 en allemand, CIMA A1 à C1 en arabe.
+  // Gardiens de la langue étudiée : N5 et N4 en japonais, TOPIK 1 à 6 en coréen, HSK 1 à 6 en chinois, DELE A1 à C2 en espagnol, Goethe A1 à C2 en allemand, CIMA A1 à C2 en arabe.
   const words = useStudyLang();
   const ko = words.ko;
   const zh = words.zh;
@@ -167,9 +167,9 @@ export function StatsPage() {
   const third = ko || zh || words.es || words.de || words.ar ? topik3 : undefined;
   const fourth = ko || zh || words.es || words.de || words.ar ? topik4 : undefined;
   const { data: topik5 } = usePath(zh ? 'HSK5' : words.es ? 'DELEC1' : words.de ? 'GOETHEC1' : words.ar ? 'CIMAC1' : 'TOPIK5');
-  const { data: topik6 } = usePath(zh ? 'HSK6' : words.es ? 'DELEC2' : words.de ? 'GOETHEC2' : 'TOPIK6');
+  const { data: topik6 } = usePath(zh ? 'HSK6' : words.es ? 'DELEC2' : words.de ? 'GOETHEC2' : words.ar ? 'CIMAC2' : 'TOPIK6');
   const fifth = ko || zh || words.es || words.de || words.ar ? topik5 : undefined;
-  const sixth = ko || zh || words.es || words.de ? topik6 : undefined;
+  const sixth = ko || zh || words.es || words.de || words.ar ? topik6 : undefined;
   if (isLoading) return <Spinner />;
   if (error || !s) return <ErrorBox error={error} onRetry={refetch} />;
 

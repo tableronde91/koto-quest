@@ -804,6 +804,72 @@ const SPECIES: Record<string, Species> = {
     face: <><path d="M62 74 Q78 62 94 76 M138 74 Q122 62 106 76" stroke="#5A3816" strokeWidth="6" fill="none" strokeLinecap="round" /><path d="M66 106 Q100 88 134 106 Q140 138 100 140 Q60 138 66 106Z" fill="#E4C088" /><path d="M86 108 l6 5 M114 108 l-6 5" stroke="#5A3816" strokeWidth="4" strokeLinecap="round" /><path d="M100 114 V122 M80 128 Q92 120 100 122 Q108 120 120 128" stroke="#5A3816" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
     front: <><path d="M62 150 H138 L132 184 H68Z" fill="#B8323F" /><path d="M64 160 H136 M67 174 H133" stroke="#E8B84A" strokeWidth="4" /><path d="M100 162 L107 167 L100 172 L93 167Z" fill="#2B7FA3" /><g transform="translate(158 160)"><path d="M-16 -8 H16 Q17 14 0 14 Q-17 14 -16 -8Z" fill="#4A4A54" /><ellipse cy="-8" rx="16" ry="4.5" fill="#E8D8A8" /><path d="M-6 -18 q-4 -6 0 -11 M5 -18 q-4 -6 0 -11" stroke="#FFFFFF" strokeWidth="3" fill="none" strokeLinecap="round" opacity={0.8} /></g></>,
   },
+  // ───── Arabe, CIMA C2 : les contes de la Ville ronde ─────
+  // Le Vizir aux trois jours : turban noir abbasside, sablier et pomme rouge
+  '؟': {
+    body: '#2A2A34', belly: '#C8BFA8', head: '#D8A574', eye: '#2A1A10',
+    back: <path d="M46 116 Q16 160 32 190 H168 Q184 160 154 116Z" fill="#1C1C26" />,
+    top: <><path d="M46 72 Q34 38 70 26 Q102 6 132 26 Q168 38 154 72 Q128 52 100 52 Q72 52 46 72Z" fill="#2F2F3C" stroke="#50505F" strokeWidth="2" /><path d="M54 60 Q98 24 146 48 M58 40 Q106 26 150 60" stroke="#5F5F72" strokeWidth="4" fill="none" /><circle cx="100" cy="34" r="8" fill="#C8323F" stroke="#E8B84A" strokeWidth="3" /></>,
+    face: <><path d="M64 68 Q76 58 90 70 M136 68 Q124 58 110 70" stroke="#2A1A10" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M72 104 Q100 94 128 104 Q126 134 100 146 Q74 134 72 104Z" fill="#3A2A1E" /><path d="M90 116 Q100 110 110 116" stroke="#E8B08A" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M146 74 q-6 9 0 13 q6 -4 0 -13Z" fill="#8FD0E8" /></>,
+    front: <><g transform="translate(48 154)"><path d="M-14 -20 H14 M-14 20 H14" stroke="#C98F3A" strokeWidth="6" strokeLinecap="round" /><path d="M-10 -18 H10 Q10 -6 2 0 Q10 6 10 18 H-10 Q-10 6 -2 0 Q-10 -6 -10 -18Z" fill="#E8F4F8" stroke="#8FB0BC" strokeWidth="2" /><path d="M-8 17 Q0 6 8 17Z M-4 -8 H4 L0 -2Z" fill="#E8B84A" /></g><circle cx="154" cy="156" r="14" fill="#C8323F" stroke="#8A1F2A" strokeWidth="2" /><path d="M154 143 q1 -9 9 -10" stroke="#3F7A3A" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+  },
+  // L'Ombre de la septième porte : silhouette voilée violette, larme et arche derrière
+  '٧': {
+    body: '#4A3F6E', belly: '#7A6CA6', head: '#5C5086', eye: '#E8D8FF',
+    back: <><path d="M20 190 V84 Q20 8 100 8 Q180 8 180 84 V190 H156 V88 Q156 32 100 32 Q44 32 44 88 V190Z" fill="#2A2348" stroke="#E8B84A" strokeWidth="3" /><path d="M100 10 V30 M44 40 L56 54 M156 40 L144 54" stroke="#E8B84A" strokeWidth="3" /></>,
+    top: <><path d="M44 126 Q30 34 100 26 Q170 34 156 126 Q152 66 100 60 Q48 66 44 126Z" fill="#372D5C" /><path d="M54 74 Q100 46 146 74" stroke="#9A8AC8" strokeWidth="4" fill="none" /></>,
+    face: <><path d="M62 74 L88 68 M138 74 L112 68" stroke="#E8D8FF" strokeWidth="4" strokeLinecap="round" /><path d="M88 116 Q100 107 112 116" stroke="#E8D8FF" strokeWidth="4.5" fill="none" strokeLinecap="round" /><path d="M66 98 q-7 11 0 16 q7 -5 0 -16Z" fill="#8FD0F0" /></>,
+    front: <path d="M44 168 q9 -12 18 0 q9 12 18 0 q9 -12 18 0 q9 12 18 0 q9 -12 18 0 q9 12 18 0 M54 184 q8 -10 16 0 q8 10 16 0 q8 -10 16 0 q8 10 16 0 q8 -10 16 0" stroke="#9A8AC8" strokeWidth="4" fill="none" strokeLinecap="round" opacity={0.7} />,
+  },
+  // Le Derviche à l'onguent : haut bonnet de feutre, manteau rapiécé, boîte turquoise
+  '٨٠': {
+    body: '#8A6A44', belly: '#E0CDA4', head: '#C88F5E', eye: '#1F4A48',
+    back: <><path d="M166 190 V40" stroke="#6A4422" strokeWidth="7" strokeLinecap="round" /><path d="M166 40 Q190 30 184 14 Q168 8 162 26" stroke="#6A4422" strokeWidth="7" fill="none" strokeLinecap="round" /></>,
+    top: <><path d="M62 58 L70 -2 Q100 -14 130 -2 L138 58 Q100 40 62 58Z" fill="#C8A878" stroke="#8A6A3E" strokeWidth="2.5" /><path d="M62 58 Q100 40 138 58 L137 46 Q100 28 63 46Z" fill="#2F7F78" /></>,
+    face: <><path d="M62 70 Q76 62 91 72 M138 70 Q124 62 109 72" stroke="#EDE6D8" strokeWidth="6" fill="none" strokeLinecap="round" /><path d="M66 102 Q100 92 134 102 Q138 142 100 168 Q62 142 66 102Z" fill="#EDE6D8" /><path d="M86 114 Q100 126 114 114" stroke="#A8543A" strokeWidth="4.5" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M40 150 h20 v18 h-20Z" fill="#B8402E" /><path d="M40 150 h20 v18 h-20Z" fill="none" stroke="#F4E6C0" strokeWidth="2" strokeDasharray="4 3" /><path d="M58 176 h16 v12 h-16Z" fill="#2F6F8A" /><g transform="translate(144 158)"><ellipse cy="10" rx="20" ry="7" fill="#1F5F58" /><path d="M-20 -4 V10 M20 -4 V10" stroke="#1F5F58" strokeWidth="2" /><path d="M-20 -4 H20 V10 Q0 18 -20 10Z" fill="#2F9A90" /><ellipse cy="-4" rx="20" ry="7" fill="#E8F4E0" stroke="#E8B84A" strokeWidth="3" /><path d="M-8 -5 q8 -4 15 1" stroke="#9FCFA8" strokeWidth="3" fill="none" strokeLinecap="round" /></g></>,
+  },
+  // Le Milan au turban : ailes rousses, bec crochu, turban volé d'où tombent des pièces
+  '٢': {
+    body: '#8A4A28', belly: '#E0B888', head: '#A8623A', eye: '#C8761E',
+    back: <><path d="M62 128 Q-4 96 4 40 Q22 58 34 58 Q30 74 48 76 Q48 92 76 100Z M138 128 Q204 96 196 40 Q178 58 166 58 Q170 74 152 76 Q152 92 124 100Z" fill="#6A3418" /><path d="M86 176 L70 200 L100 188 L130 200 L114 176Z" fill="#6A3418" /></>,
+    top: <><path d="M44 58 Q34 20 72 14 Q100 -6 130 14 Q168 20 156 58 Q128 42 100 42 Q72 42 44 58Z" fill="#FFF8EC" stroke="#D0C4A4" strokeWidth="2" /><path d="M52 48 Q96 10 146 38 M58 26 Q104 16 150 50" stroke="#D0C4A4" strokeWidth="4" fill="none" />{[[78, 8], [122, 10]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="8" fill="#E8B84A" stroke="#A8761E" strokeWidth="2.5" />)}</>,
+    under: <><ellipse cx="78" cy="86" rx="20" ry="17" fill="#F0DCC0" /><ellipse cx="122" cy="86" rx="20" ry="17" fill="#F0DCC0" /></>,
+    face: <><path d="M58 68 L92 78 M142 68 L108 78" stroke="#4A2410" strokeWidth="6" strokeLinecap="round" /><path d="M86 98 Q100 90 114 98 Q116 116 100 130 Q102 116 86 98Z" fill="#E8B84A" stroke="#A8701E" strokeWidth="2.5" /></>,
+    front: <>{[146, 160, 174].map((y, i) => <path key={y} d={`M${76 + i * 3} ${y} q8 9 16 0 q8 9 16 0 q8 9 ${16 - i * 2} 0`} stroke="#A8623A" strokeWidth="3.5" fill="none" strokeLinecap="round" />)}</>,
+  },
+  // Le Roi d'Iram : visage de sable, couronne-colonnade, bijoux d'or
+  'ـٰ': {
+    body: '#C9A05A', belly: '#F0DCA8', head: '#DDBB7C', eye: '#6A4A1E',
+    back: <path d="M34 190 Q20 128 58 112 H142 Q180 128 166 190Z" fill="#A87E3C" />,
+    top: <><path d="M46 60 V46 H154 V60 Q100 44 46 60Z" fill="#E8B84A" stroke="#A8761E" strokeWidth="2.5" />{[56, 78, 100, 122, 144].map((x) => <g key={x}><rect x={x - 5} y="14" width="10" height="34" fill="#FFF3DC" stroke="#C9A05A" strokeWidth="2" /><rect x={x - 8} y="9" width="16" height="6" fill="#E8B84A" /></g>)}<path d="M80 9 Q80 -12 100 -12 Q120 -12 120 9Z" fill="#2B7FA3" stroke="#E8B84A" strokeWidth="3" /></>,
+    face: <><path d="M62 70 L90 74 M138 70 L110 74" stroke="#7A561E" strokeWidth="5" strokeLinecap="round" /><path d="M74 106 H126 L120 140 H80Z" fill="#8A6426" /><path d="M78 118 H122 M80 128 H120" stroke="#E8B84A" strokeWidth="3" /><path d="M88 111 H112" stroke="#F4DCA8" strokeWidth="4" strokeLinecap="round" /></>,
+    front: <><path d="M58 146 Q100 172 142 146" stroke="#E8B84A" strokeWidth="9" fill="none" /><path d="M100 152 L112 164 L100 178 L88 164Z" fill="#2B7FA3" stroke="#FFF3DC" strokeWidth="2.5" /><path d="M30 190 Q50 168 72 184 Q100 200 128 182 Q152 168 172 190Z" fill="#E8CB8E" /></>,
+  },
+  // L'Enfant vizir : turban trop grand, joues rondes, plume et lettre scellée
+  '؛': {
+    body: '#2B6A8A', belly: '#CFE4EC', head: '#D9A06C', eye: '#2A1A10',
+    back: <path d="M50 116 Q26 156 38 190 H162 Q174 156 150 116Z" fill="#1F506A" />,
+    top: <><path d="M36 74 Q16 22 68 10 Q102 -14 136 10 Q184 22 164 74 Q130 50 100 50 Q70 50 36 74Z" fill="#FFF3DC" stroke="#D0BC90" strokeWidth="2.5" /><path d="M44 58 Q98 6 156 42 M50 28 Q108 10 158 58" stroke="#D8C49A" strokeWidth="5" fill="none" /><path d="M100 4 Q92 -18 108 -22 Q112 -8 104 6Z" fill="#C8323F" /><circle cx="101" cy="24" r="8" fill="#2F8A6A" stroke="#E8B84A" strokeWidth="3" /></>,
+    face: <><path d="M66 70 Q78 64 88 70 M134 70 Q122 64 112 70" stroke="#3A2414" strokeWidth="3.6" fill="none" strokeLinecap="round" /><path d="M86 108 Q100 122 114 108" stroke="#8A3A2A" strokeWidth="4.5" fill="none" strokeLinecap="round" /><circle cx="62" cy="102" r="8" fill="#E8785A" opacity={0.5} /><circle cx="138" cy="102" r="8" fill="#E8785A" opacity={0.5} /></>,
+    front: <><path d="M46 178 Q34 142 50 112 Q64 136 54 178Z" fill="#FFFFFF" stroke="#B8C4CC" strokeWidth="2" /><path d="M50 190 V122" stroke="#8A9AA4" strokeWidth="2.5" /><g transform="translate(146 158) rotate(8)"><rect x="-22" y="-15" width="44" height="30" fill="#FFF8EC" stroke="#C9A878" strokeWidth="2" /><path d="M-22 -15 L0 3 L22 -15" stroke="#C9A878" strokeWidth="2.5" fill="none" /><circle cy="4" r="7" fill="#C8323F" /></g></>,
+  },
+  // Le Musicien invisible : corps translucide, barbe de fumée, oud bien réel
+  'ـً': {
+    body: '#8FA8C8', belly: '#C8D8EC', head: '#A8BEDA', eye: '#7A2F6A',
+    back: <><path d="M58 176 Q14 172 26 140 Q10 118 34 104 M142 176 Q186 172 174 140 Q190 118 166 104" stroke="#D8E4F4" strokeWidth="12" fill="none" strokeLinecap="round" opacity={0.6} /><path d="M20 60 V34 L38 28 V54" stroke="#E8B84A" strokeWidth="4" fill="none" /><ellipse cx="15" cy="61" rx="7" ry="5" fill="#E8B84A" /><ellipse cx="33" cy="55" rx="7" ry="5" fill="#E8B84A" /></>,
+    top: <><path d="M50 64 Q44 28 80 20 Q104 4 128 22 Q158 32 150 64 Q100 42 50 64Z" fill="#6A4C93" stroke="#8F74B4" strokeWidth="2" /><path d="M56 54 Q100 26 146 52" stroke="#A890C8" strokeWidth="4" fill="none" /><path d="M66 40 L56 18 L76 30Z M134 40 L144 18 L124 30Z" fill="#C8323F" /></>,
+    face: <><path d="M62 72 Q74 58 92 74 M138 72 Q126 58 108 74" stroke="#FFFFFF" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M74 104 Q100 96 126 104 Q122 134 108 146 Q112 156 100 166 Q90 154 92 146 Q78 134 74 104Z" fill="#F4F8FF" opacity={0.9} /><path d="M86 112 Q102 124 116 110" stroke="#7A2F6A" strokeWidth="4.5" fill="none" strokeLinecap="round" /></>,
+    front: <g transform="translate(122 164) rotate(58)"><path d="M0 -20 Q24 -12 22 8 Q18 26 0 26 Q-18 26 -22 8 Q-24 -12 0 -20Z" fill="#B8762E" stroke="#6A3A16" strokeWidth="2.5" /><circle cy="6" r="7" fill="#3A2418" /><path d="M-4 -18 V-56 H4 V-18Z" fill="#7A4A2A" /><path d="M-4 -56 L-16 -62 M4 -56 L-8 -66" stroke="#7A4A2A" strokeWidth="5" strokeLinecap="round" /><path d="M-1.6 20 V-54 M1.6 20 V-54" stroke="#FFF3DC" strokeWidth="1.2" /></g>,
+  },
+  // Le roi Shahrayar : cheveux et barbe blancs, couronne posée au bras, tasse de thé
+  '١': {
+    body: '#5A3A6E', belly: '#E8D8B8', head: '#D2A074', eye: '#3A2A4A',
+    back: <path d="M46 114 Q14 158 30 190 H170 Q186 158 154 114Z" fill="#3F2850" />,
+    top: <><path d="M42 98 Q30 26 100 20 Q170 26 158 98 Q154 60 128 52 Q100 42 72 52 Q46 60 42 98Z" fill="#EDEAF0" /><path d="M58 52 Q80 30 104 32 M96 40 Q124 32 144 56" stroke="#C8C2D2" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    face: <><path d="M64 73 Q78 66 91 74 M136 73 Q122 66 109 74" stroke="#EDEAF0" strokeWidth="6" fill="none" strokeLinecap="round" /><path d="M68 102 Q100 94 132 102 Q132 136 100 154 Q68 136 68 102Z" fill="#EDEAF0" /><path d="M86 113 Q100 124 114 113" stroke="#A8543A" strokeWidth="4.5" fill="none" strokeLinecap="round" /></>,
+    front: <><g transform="translate(46 158) rotate(-14)"><path d="M-19 13 L-21 -12 L-10 0 L0 -17 L10 0 L21 -12 L19 13Z" fill="#E8B84A" stroke="#A8761E" strokeWidth="2.5" /><circle cy="5" r="4" fill="#C8323F" /></g><g transform="translate(150 160)"><path d="M-12 -10 H12 Q11 12 0 14 Q-11 12 -12 -10Z" fill="#F4F8F0" stroke="#2F8A6A" strokeWidth="2.5" /><path d="M-10 -8 H10 Q9 -2 0 -1 Q-9 -2 -10 -8Z" fill="#A8641E" /><path d="M-4 -18 q-4 -6 0 -11 M5 -18 q-4 -6 0 -11" stroke="#FFFFFF" strokeWidth="3" fill="none" strokeLinecap="round" opacity={0.85} /></g></>,
+  },
   // La Sorcière de pain d'épices : chapeau noir, nez crochu, bonhomme de pain d'épices
   ä: {
     body: '#4A3A5A', belly: '#7A6A8A', head: '#C8D8A8', eye: '#2A1A10',

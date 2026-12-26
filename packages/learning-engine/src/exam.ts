@@ -602,6 +602,8 @@ export const EXAM_CIMAB2 = CIMA_OFFICIAL('CIMAB2', 105, 26, 26, 8);
 export const EXAM_CIMAB2_MOCK = CIMA_MOCK('CIMAB2');
 export const EXAM_CIMAC1 = CIMA_OFFICIAL('CIMAC1', 120, 28, 28, 9);
 export const EXAM_CIMAC1_MOCK = CIMA_MOCK('CIMAC1');
+export const EXAM_CIMAC2 = CIMA_OFFICIAL('CIMAC2', 135, 30, 30, 10);
+export const EXAM_CIMAC2_MOCK = CIMA_MOCK('CIMAC2');
 export const EXAM_GOETHEA1 = GOETHE_OFFICIAL('GOETHEA1', 65, 15, 15, 5);
 export const EXAM_GOETHEA1_MOCK = GOETHE_MOCK('GOETHEA1');
 export const EXAM_GOETHEA2 = GOETHE_OFFICIAL('GOETHEA2', 90, 20, 20, 5);
@@ -651,6 +653,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_CIMAB2.slug]: EXAM_CIMAB2,
   [EXAM_CIMAC1_MOCK.slug]: EXAM_CIMAC1_MOCK,
   [EXAM_CIMAC1.slug]: EXAM_CIMAC1,
+  [EXAM_CIMAC2_MOCK.slug]: EXAM_CIMAC2_MOCK,
+  [EXAM_CIMAC2.slug]: EXAM_CIMAC2,
   [EXAM_GOETHEA1_MOCK.slug]: EXAM_GOETHEA1_MOCK,
   [EXAM_GOETHEA1.slug]: EXAM_GOETHEA1,
   [EXAM_GOETHEA2_MOCK.slug]: EXAM_GOETHEA2_MOCK,
@@ -1046,6 +1050,12 @@ const TIPS_CIMA_C1: Partial<Record<ExamSectionId, string>> = {
   writing: 'Expression écrite : relis les leçons sur les connecteurs soutenus, la critique et la langue, puis écris un article nuancé avec نَظَرًا لِـ, غَيْرَ أَنَّ et يَنْبَغِي أَنْ, sans voyelles.',
 };
 
+/** Conseils propres au CIMA C2 : la phrase juste, le registre, l'art de dire moins. */
+const TIPS_CIMA_C2: Partial<Record<ExamSectionId, string>> = {
+  grammar: 'Grammaire : reprends les leçons sur la mise en garde (إِيَّاكَ وَ), طَالَمَا et قَلَّمَا, مَا لَمْ, رَيْثَمَا, le style nominal (كَوْنُهُ) et la négation d’insistance (مَا هُوَ بِـ), puis entraîne-toi dans l’atelier CIMA.',
+  writing: 'Expression écrite : relis les leçons sur les registres, la litote et la synthèse, puis réécris un même texte dans deux tons, l’un solennel, l’autre simple, sans voyelles.',
+};
+
 /** Conseils Goethe-Zertifikat (communs aux niveaux : les leçons et contes du niveau étudié). */
 const TIPS_GOETHE: Partial<Record<ExamSectionId, string>> = {
   vocab: 'Vocabulaire : refais les leçons du niveau et joue à Word Rush ; apprends chaque nom avec son article (der, die, das) et son pluriel.',
@@ -1098,7 +1108,7 @@ export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
   if (/^CIMA[ABC][12]$/.test(level)) {
     const weakAr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakAr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
-    const tipsAr = { ...TIPS_CIMA, ...(level === 'CIMAA1' ? {} : level === 'CIMAA2' ? TIPS_CIMA_A2 : level === 'CIMAB1' ? TIPS_CIMA_B1 : level === 'CIMAB2' ? TIPS_CIMA_B2 : TIPS_CIMA_C1) };
+    const tipsAr = { ...TIPS_CIMA, ...(level === 'CIMAA1' ? {} : level === 'CIMAA2' ? TIPS_CIMA_A2 : level === 'CIMAB1' ? TIPS_CIMA_B1 : level === 'CIMAB2' ? TIPS_CIMA_B2 : level === 'CIMAC1' ? TIPS_CIMA_C1 : TIPS_CIMA_C2) };
     return weakAr.map((s) => tipsAr[s.id] ?? tipsAr.grammar!).filter(Boolean);
   }
   if (/^GOETHE[ABC][12]$/.test(level)) {

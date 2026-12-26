@@ -1246,8 +1246,8 @@ test('hors ligne : apprendre l’arabe littéraire pour le CIMA (alphabet, droit
   await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
   await page.getByRole('button', { name: 'Suivant' }).click();
   await expect(page.getByRole('radio', { name: /CIMA A1 — découverte/ })).toHaveAttribute('aria-checked', 'true');
-  // Les niveaux suivants sont annoncés mais pas encore ouverts
-  await expect(page.getByRole('radio', { name: /CIMA C2 — maîtrise/ })).toBeDisabled();
+  // Les six niveaux sont ouverts
+  await expect(page.getByRole('radio', { name: /CIMA C2 — maîtrise/ })).toBeEnabled();
   for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
   await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
 
@@ -1312,6 +1312,9 @@ test('hors ligne : apprendre l’arabe littéraire pour le CIMA (alphabet, droit
   await page.goto(FILE + '#/exam/cimac1-official');
   await expect(page.getByRole('heading', { name: /Examen blanc CIMA C1/ })).toBeVisible();
   await expect(page.getByText(/65 questions en 120 minutes/)).toBeVisible();
+  await page.goto(FILE + '#/exam/cimac2-official');
+  await expect(page.getByRole('heading', { name: /Examen blanc CIMA C2/ })).toBeVisible();
+  await expect(page.getByText(/70 questions en 135 minutes/)).toBeVisible();
   await page.goto(FILE + '#/lecture/hulm-1');
   await expect(page.locator('[lang="ar"]', { hasText: 'القَاهِرَة' }).first()).toBeVisible();
 });
