@@ -7,8 +7,8 @@ import { scriptAccents, textLanguage } from '@koto/shared';
  * un court délai quand une lecture était en cours (l'arrêt est asynchrone et coupait la phrase
  * suivante), et seule la dernière demande est jouée.
  */
-type Lang = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar';
-const LOCALE: Record<Lang, string> = { ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', zh: 'zh-CN', es: 'es-ES', de: 'de-DE', ar: 'ar-SA' };
+type Lang = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr';
+const LOCALE: Record<Lang, string> = { ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', zh: 'zh-CN', es: 'es-ES', de: 'de-DE', ar: 'ar-SA', fr: 'fr-FR' };
 const voiceId: Partial<Record<Lang, string>> = {};
 /** Voix par variante régionale de l'anglais (en-US, en-GB, en-AU, en-CA) pour les écoutes TOEIC */
 const localeVoiceId: Record<string, string | undefined> = {};
@@ -19,7 +19,7 @@ let request = 0;
 function loadVoice(): Promise<void> {
   voiceLoad ??= Speech.getAvailableVoicesAsync()
     .then((voices) => {
-      for (const lang of ['ja', 'ko', 'en', 'zh', 'es', 'de', 'ar'] as const) {
+      for (const lang of ['ja', 'ko', 'en', 'zh', 'es', 'de', 'ar', 'fr'] as const) {
         // Chinois : mandarin (zh-CN, zh-TW), pas le cantonais (zh-HK)
         const mine = voices.filter((v) => v.language.toLowerCase().replace('_', '-').startsWith(lang) && !/zh-hk|yue/.test(v.language.toLowerCase().replace('_', '-')));
         const best = mine.sort((a, b) => (b.quality === Speech.VoiceQuality.Enhanced ? 1 : 0) - (a.quality === Speech.VoiceQuality.Enhanced ? 1 : 0))[0];

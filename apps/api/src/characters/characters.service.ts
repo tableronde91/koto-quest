@@ -30,6 +30,8 @@ const CATALOG_PATHS: Record<StudyLanguage, string | null> = {
   de: null,
   // Arabe : les lettres, leurs formes dans le mot et les signes de vocalisation
   ar: resolve(__dirname, '../../../../content/characters/arabic.json'),
+  // Le français aussi : les accents et les lettres muettes s'apprennent dans la première île
+  fr: null,
 };
 
 @Injectable()

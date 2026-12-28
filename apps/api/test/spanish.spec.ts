@@ -70,6 +70,8 @@ describe('Espagnol : préparer le DELE', () => {
   it('une leçon se joue en espagnol, sans mélanger les langues dans les révisions', async () => {
     const { agent } = await signUpSpanish(ctx);
     const { start } = await completeFirstLesson(ctx, agent, 'es-hola');
+    // La consigne nomme la bonne langue
+    for (const q of start.questions.filter((x: any) => x.type === 'reverse_choice')) expect(q.prompt).toContain('en espagnol');
     expect(start.questions.some((q: any) => q.display?.jp === 'hola' || q.choices?.includes('hola'))).toBe(true);
     const userId = (await agent.get('/api/me').expect(200)).body.id;
     expect(await ctx.prisma.reviewCard.count({ where: { userId, item: { levelCode: 'DELEA1' } } })).toBeGreaterThanOrEqual(6);

@@ -1,0 +1,331 @@
+{
+ "contentVersion": "2026.12.28",
+ "language": "fr",
+ "notice": "Expressions françaises courantes sélectionnées par Koto Quest (français de France) ; le registre (poli, familier…) aide à choisir la bonne formule selon la situation.",
+ "themes": [
+  {
+   "slug": "fr-politesse",
+   "glyph": "«",
+   "title": "Politesse à la française",
+   "description": "Les petites formules qui changent tout : en France, on dit bonjour avant toute question.",
+   "expressions": [
+    {
+     "slug": "frx-je-vous-en-prie",
+     "kind": "vocabulary",
+     "front": "Je vous en prie.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠you’re welcome; please, go ahead⁠",
+     "note": "⁠Polite answer to merci, or what you say when letting someone go first. With a friend: Je t’en prie.⁠",
+     "register": "polite",
+     "example": {
+      "jp": "Merci, monsieur. — Je vous en prie.",
+      "fr": "⁠Thank you, sir. — You’re welcome.⁠"
+     }
+    },
+    {
+     "slug": "frx-de-rien",
+     "kind": "vocabulary",
+     "front": "De rien.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠no problem, don’t mention it⁠",
+     "note": "⁠Literally “of nothing”. The everyday answer to merci.⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "Merci pour le café ! — De rien.",
+      "fr": "⁠Thanks for the coffee! — Don’t mention it.⁠"
+     }
+    },
+    {
+     "slug": "frx-bonne-journee",
+     "kind": "vocabulary",
+     "front": "Bonne journée !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠have a nice day!⁠",
+     "note": "⁠Said when leaving, never when arriving. In the evening: Bonne soirée !⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "Au revoir, madame. Bonne journée !",
+      "fr": "⁠Goodbye, madam. Have a nice day!⁠"
+     }
+    },
+    {
+     "slug": "frx-bon-appetit",
+     "kind": "vocabulary",
+     "front": "Bon appétit !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠enjoy your meal!⁠",
+     "note": "⁠Said at the start of a meal, even to strangers sitting next to you.⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "Voici votre plat. Bon appétit !",
+      "fr": "⁠Here is your dish. Enjoy your meal!⁠"
+     }
+    },
+    {
+     "slug": "frx-a-vos-souhaits",
+     "kind": "vocabulary",
+     "front": "À vos souhaits !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠bless you! (after a sneeze)⁠",
+     "note": "⁠Literally “to your wishes”. With a friend: À tes souhaits !⁠",
+     "register": "polite"
+    },
+    {
+     "slug": "frx-ca-ne-fait-rien",
+     "kind": "vocabulary",
+     "front": "Ça ne fait rien.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠it doesn’t matter⁠",
+     "note": "⁠Used to reassure someone who apologises.⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "Désolé, je suis en retard. — Ça ne fait rien.",
+      "fr": "⁠Sorry, I’m late. — It doesn’t matter.⁠"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "fr-quotidien",
+   "glyph": "!",
+   "title": "La vie de tous les jours",
+   "description": "Les mots que l’on entend partout, au café, au bureau et dans la rue.",
+   "expressions": [
+    {
+     "slug": "frx-on-y-va",
+     "kind": "vocabulary",
+     "front": "On y va !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠let’s go!⁠",
+     "note": "⁠Also works as a question: On y va ? (Shall we go?)⁠",
+     "register": "casual",
+     "example": {
+      "jp": "Tu as ton manteau ? On y va !",
+      "fr": "⁠Do you have your coat? Let’s go!⁠"
+     }
+    },
+    {
+     "slug": "frx-ca-marche",
+     "kind": "vocabulary",
+     "front": "Ça marche !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠sounds good, that works⁠",
+     "note": "⁠Literally “it walks”. In a restaurant, the waiter says it to confirm your order.⁠",
+     "register": "casual",
+     "example": {
+      "jp": "Rendez-vous à huit heures ? — Ça marche !",
+      "fr": "⁠Shall we meet at eight? — Sounds good!⁠"
+     }
+    },
+    {
+     "slug": "frx-bof",
+     "kind": "vocabulary",
+     "front": "Bof.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠meh, not really⁠",
+     "note": "⁠One small word for a total lack of enthusiasm, usually with a shrug.⁠",
+     "register": "casual",
+     "example": {
+      "jp": "Tu aimes ce film ? — Bof.",
+      "fr": "⁠Do you like this film? — Meh.⁠"
+     }
+    },
+    {
+     "slug": "frx-n-importe-quoi",
+     "kind": "vocabulary",
+     "front": "N’importe quoi !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠that’s nonsense!⁠",
+     "note": "⁠Literally “no matter what”. Said when something is absurd.⁠",
+     "register": "casual"
+    },
+    {
+     "slug": "frx-tant-pis",
+     "kind": "vocabulary",
+     "front": "Tant pis !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠too bad, never mind⁠",
+     "note": "⁠The opposite is Tant mieux ! (so much the better).⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "Le musée est fermé. — Tant pis !",
+      "fr": "⁠The museum is closed. — Never mind!⁠"
+     }
+    },
+    {
+     "slug": "frx-bon-courage",
+     "kind": "vocabulary",
+     "front": "Bon courage !",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠hang in there, good luck with it⁠",
+     "note": "⁠For someone facing a hard task. For an exam or a game, people also say Bonne chance !⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "J’ai un examen demain. — Bon courage !",
+      "fr": "⁠I have an exam tomorrow. — Hang in there!⁠"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "fr-images",
+   "glyph": "»",
+   "title": "Expressions imagées",
+   "description": "Chats, pommes et lapins : le français adore les images.",
+   "expressions": [
+    {
+     "slug": "frx-coute-les-yeux",
+     "kind": "vocabulary",
+     "front": "Ça coûte les yeux de la tête.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠it costs a fortune⁠",
+     "note": "⁠Literally “it costs the eyes of the head”.⁠",
+     "register": "casual",
+     "example": {
+      "jp": "Cette robe coûte les yeux de la tête !",
+      "fr": "⁠This dress costs a fortune!⁠"
+     }
+    },
+    {
+     "slug": "frx-tomber-dans-les-pommes",
+     "kind": "vocabulary",
+     "front": "tomber dans les pommes",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠to faint⁠",
+     "note": "⁠Literally “to fall into the apples”.⁠",
+     "register": "casual"
+    },
+    {
+     "slug": "frx-poser-un-lapin",
+     "kind": "vocabulary",
+     "front": "poser un lapin à quelqu’un",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠to stand someone up⁠",
+     "note": "⁠Literally “to put down a rabbit for someone”: not to turn up for an appointment.⁠",
+     "register": "casual"
+    },
+    {
+     "slug": "frx-avoir-un-chat",
+     "kind": "vocabulary",
+     "front": "avoir un chat dans la gorge",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠to have a frog in one’s throat⁠",
+     "note": "⁠Literally “to have a cat in the throat”. Puss in Boots is not amused.⁠",
+     "register": "neutral"
+    },
+    {
+     "slug": "frx-pleuvoir-des-cordes",
+     "kind": "vocabulary",
+     "front": "il pleut des cordes",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠it’s pouring with rain⁠",
+     "note": "⁠Literally “it’s raining ropes”.⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "Prends ton parapluie, il pleut des cordes !",
+      "fr": "⁠Take your umbrella, it’s pouring!⁠"
+     }
+    },
+    {
+     "slug": "frx-bottes-sept-lieues",
+     "kind": "vocabulary",
+     "front": "mettre ses bottes de sept lieues",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠to go very fast, to make giant strides⁠",
+     "note": "⁠Comes straight from Perrault: the Ogre’s boots cross seven leagues in a single step.⁠",
+     "register": "neutral"
+    }
+   ]
+  },
+  {
+   "slug": "fr-proverbes",
+   "glyph": "…",
+   "title": "Proverbes et contes",
+   "description": "La sagesse populaire et les phrases célèbres de Perrault.",
+   "expressions": [
+    {
+     "slug": "frx-il-etait-une-fois",
+     "kind": "vocabulary",
+     "front": "Il était une fois…",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠once upon a time…⁠",
+     "note": "⁠The opening of Perrault’s tales, and of almost every French tale since.⁠",
+     "register": "neutral",
+     "example": {
+      "jp": "Il était une fois un roi et une reine…",
+      "fr": "⁠Once upon a time there were a king and a queen…⁠"
+     }
+    },
+    {
+     "slug": "frx-petit-a-petit",
+     "kind": "vocabulary",
+     "front": "Petit à petit, l’oiseau fait son nid.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠little by little, things get done⁠",
+     "note": "⁠Literally “little by little, the bird builds its nest”. A good motto for learning French.⁠",
+     "register": "neutral"
+    },
+    {
+     "slug": "frx-qui-vivra-verra",
+     "kind": "vocabulary",
+     "front": "Qui vivra verra.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠time will tell⁠",
+     "note": "⁠Literally “who will live will see”.⁠",
+     "register": "neutral"
+    },
+    {
+     "slug": "frx-la-nuit-chats",
+     "kind": "vocabulary",
+     "front": "La nuit, tous les chats sont gris.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠in the dark you can’t tell things apart⁠",
+     "note": "⁠Literally “at night, all cats are grey”.⁠",
+     "register": "neutral"
+    },
+    {
+     "slug": "frx-mieux-vaut-tard",
+     "kind": "vocabulary",
+     "front": "Mieux vaut tard que jamais.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠better late than never⁠",
+     "note": "⁠Mieux vaut… que… = … is better than…⁠",
+     "register": "neutral"
+    },
+    {
+     "slug": "frx-bobinette",
+     "kind": "vocabulary",
+     "front": "Tire la chevillette, la bobinette cherra.",
+     "reading": null,
+     "romaji": null,
+     "meaning": "⁠pull the peg and the latch will fall⁠",
+     "note": "⁠The grandmother’s famous line in Little Red Riding Hood. Cherra is an old future of choir (to fall) that nobody uses today, but every French person knows this sentence.⁠",
+     "register": "literary"
+    }
+   ]
+  }
+ ]
+}

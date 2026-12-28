@@ -6,7 +6,7 @@ import { studyWords } from '../components/StudyLanguage';
 import { put } from '../api/client';
 import { qk } from '../api/hooks';
 import { ProgressBar } from '../components/ui';
-import { T, locale } from '../i18n';
+import { T, locale, setLocale } from '../i18n';
 import { LanguageSwitch } from '../components/LanguageSwitch';
 import { SiteFooter } from './Legal';
 
@@ -42,6 +42,10 @@ const LEVELS: Record<StudyLanguage, { value: SelfLevel; label: string; hint: str
     { value: 'beginner', label: T("Je pars de zéro"), hint: T("On commence par l’alphabet arabe, lettre après lettre, de droite à gauche.") },
     { value: 'kana', label: T("Je lis l’alphabet arabe"), hint: T("On passe directement aux premières phrases.") },
     { value: 'basics', label: T("Je connais quelques bases de grammaire"), hint: T("Les îles de l’alphabet restent accessibles en révision.") },
+  ],
+  fr: [
+    { value: 'beginner', label: T("Je pars de zéro ou presque"), hint: T("On commence par saluer, se présenter et prononcer les accents et les lettres muettes.") },
+    { value: 'basics', label: T("Je me débrouille dans les situations simples"), hint: T("Le test de positionnement validera les îles du A1 que tu maîtrises déjà.") },
   ],
 };
 /** Niveaux visés : seuls les niveaux dont le parcours existe sont proposés comme disponibles. */
@@ -99,6 +103,14 @@ const TARGETS: Record<StudyLanguage, { value: JlptCode; label: string; ready: bo
     { value: 'CIMAB2', label: T("CIMA B2 — avancé"), ready: true },
     { value: 'CIMAC1', label: T("CIMA C1 — autonome"), ready: true },
     { value: 'CIMAC2', label: T("CIMA C2 — maîtrise"), ready: true },
+  ],
+  fr: [
+    { value: 'DELFA1', label: T("DELF A1 — découverte"), ready: true },
+    { value: 'DELFA2', label: T("DELF A2 — survie"), ready: false },
+    { value: 'DELFB1', label: T("DELF B1 — seuil"), ready: false },
+    { value: 'DELFB2', label: T("DELF B2 — avancé"), ready: false },
+    { value: 'DALFC1', label: T("DALF C1 — autonome"), ready: false },
+    { value: 'DALFC2', label: T("DALF C2 — maîtrise"), ready: false },
   ],
 };
 const AREAS: { value: DifficultArea; label: string }[] = [
@@ -169,11 +181,17 @@ export function OnboardingPage({ me }: { me: MeDto }) {
                 <span lang={l.code} aria-hidden="true" className="jp flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-ink text-3xl font-black text-paper">{l.glyph}</span>
                 <span>
                   <span className="block text-lg font-bold">{T(l.name)} <span lang={l.code} className="jp font-normal text-ink-soft">{l.native}</span></span>
-                  <span className="text-sm text-ink-soft">{l.code === 'ko' ? T("Préparation au TOPIK, en commençant par le hangeul") : l.code === 'en' ? T("Préparation au TOEIC, du niveau A1 au C1") : l.code === 'zh' ? T("Préparation au HSK, du niveau 1 au 6, avec le pinyin") : l.code === 'es' ? T("Préparation au DELE, en commençant par le niveau A1") : l.code === 'de' ? T("Préparation au Goethe-Zertifikat, en commençant par le niveau A1") : l.code === 'ar' ? T("Préparation au CIMA, en commençant par l’alphabet") : T("Préparation au JLPT, du N5 au N1")}</span>
+                  <span className="text-sm text-ink-soft">{l.code === 'ko' ? T("Préparation au TOPIK, en commençant par le hangeul") : l.code === 'en' ? T("Préparation au TOEIC, du niveau A1 au C1") : l.code === 'zh' ? T("Préparation au HSK, du niveau 1 au 6, avec le pinyin") : l.code === 'es' ? T("Préparation au DELE, en commençant par le niveau A1") : l.code === 'de' ? T("Préparation au Goethe-Zertifikat, en commençant par le niveau A1") : l.code === 'ar' ? T("Préparation au CIMA, en commençant par l’alphabet") : l.code === 'fr' ? T("Préparation au DELF, en commençant par le niveau A1 (leçons expliquées en anglais)") : T("Préparation au JLPT, du N5 au N1")}</span>
                 </span>
               </button>
             ))}
           </div>
+          {lang === 'fr' && locale === 'fr' && (
+            <div className="mt-4 flex flex-wrap items-center gap-3 rounded-2xl bg-surface-2 p-4 text-sm" data-testid="french-in-english">
+              <p className="min-w-0 flex-1">{T("Les leçons de français sont expliquées et traduites en anglais, pour les débutants. Le reste du site peut rester en français.")}</p>
+              <button type="button" lang="en" className="btn btn-quiet min-h-10 px-3 text-sm" onClick={() => setLocale('en')}>Switch the site to English</button>
+            </div>
+          )}
           <h2 className="mt-8 text-2xl">{T("Où en es-tu en {0} ?", [words.adjective])}</h2>
           <div className="mt-4">
             <Choices
@@ -199,6 +217,7 @@ export function OnboardingPage({ me }: { me: MeDto }) {
           {lang === 'es' && <p className="mt-3 text-sm text-ink-soft">{T("Le DELE compte six niveaux, du A1 au C2, comme le cadre européen (CECRL) : les six parcours sont prêts.")}</p>}
           {lang === 'de' && <p className="mt-3 text-sm text-ink-soft">{T("Le Goethe-Zertifikat compte six niveaux, du A1 au C2, comme le cadre européen (CECRL) : les six parcours sont prêts.")}</p>}
           {lang === 'ar' && <p className="mt-3 text-sm text-ink-soft">{T("L’arabe littéraire (fusha) est celui des livres, des journaux et des discours, compris dans tout le monde arabe ; au quotidien, chaque pays parle aussi son dialecte. Le CIMA donne un niveau de A1 à C2 : les six parcours sont prêts.")}</p>}
+          {lang === 'fr' && <p className="mt-3 text-sm text-ink-soft">{T("Le DELF va du A1 au B2 et le DALF couvre le C1 et le C2, comme le cadre européen (CECRL). Le parcours A1 est prêt ; les suivants arrivent.")}</p>}
           {lang === 'ko' && <p className="mt-3 text-sm text-ink-soft">{T("Le TOPIK I regroupe les niveaux 1 et 2 (parcours {0} et {1}), le TOPIK II les niveaux 3 à 6 (parcours {2}, {3}, {4} et {5}) : tous les parcours sont prêts.", [levelLabel('TOPIK1'), levelLabel('TOPIK2'), levelLabel('TOPIK3'), levelLabel('TOPIK4'), levelLabel('TOPIK5'), levelLabel('TOPIK6')])}</p>}
         </>
       ),
@@ -209,7 +228,7 @@ export function OnboardingPage({ me }: { me: MeDto }) {
         <div className="flex flex-col gap-3">
           <label className="flex flex-col gap-1 font-bold">{T("Date de l’examen (facultatif)")}<input type="date" className="field max-w-xs font-normal" value={data.examDate ?? ''} onChange={(e) => set({ examDate: e.target.value || null })} />
           </label>
-          <p className="text-sm text-ink-soft">{lang === 'en' ? T("Le TOEIC se passe toute l’année, dans des centres agréés ou en ligne selon les pays. Sans date, tu avances à ton rythme.") : lang === 'es' ? T("Le DELE est organisé plusieurs fois par an par l’Instituto Cervantes, dans des centres d’examen agréés. Sans date, tu avances à ton rythme.") : lang === 'de' ? T("Le Goethe-Zertifikat se passe toute l’année dans les Goethe-Instituts et leurs centres partenaires. Sans date, tu avances à ton rythme.") : lang === 'zh' ? T("Le HSK est organisé presque tous les mois, sur papier ou sur ordinateur, dans les centres agréés (souvent les Instituts Confucius). Sans date, tu avances à ton rythme.") : lang === 'ko' ? T("Le TOPIK est organisé plusieurs fois par an, à des dates qui varient selon les pays. Sans date, tu avances à ton rythme.") : lang === 'ar' ? T("Le CIMA est organisé par l’Institut du monde arabe, à Paris et dans des centres partenaires : les dates sont sur son site. Sans date, tu avances à ton rythme.") : T("Le JLPT a lieu en juillet et en décembre dans la plupart des pays. Sans date, tu avances à ton rythme.")}</p>
+          <p className="text-sm text-ink-soft">{lang === 'en' ? T("Le TOEIC se passe toute l’année, dans des centres agréés ou en ligne selon les pays. Sans date, tu avances à ton rythme.") : lang === 'es' ? T("Le DELE est organisé plusieurs fois par an par l’Instituto Cervantes, dans des centres d’examen agréés. Sans date, tu avances à ton rythme.") : lang === 'de' ? T("Le Goethe-Zertifikat se passe toute l’année dans les Goethe-Instituts et leurs centres partenaires. Sans date, tu avances à ton rythme.") : lang === 'zh' ? T("Le HSK est organisé presque tous les mois, sur papier ou sur ordinateur, dans les centres agréés (souvent les Instituts Confucius). Sans date, tu avances à ton rythme.") : lang === 'ko' ? T("Le TOPIK est organisé plusieurs fois par an, à des dates qui varient selon les pays. Sans date, tu avances à ton rythme.") : lang === 'ar' ? T("Le CIMA est organisé par l’Institut du monde arabe, à Paris et dans des centres partenaires : les dates sont sur son site. Sans date, tu avances à ton rythme.") : lang === 'fr' ? T("Le DELF et le DALF sont organisés plusieurs fois par an dans des centres d’examen agréés du monde entier. Sans date, tu avances à ton rythme.") : T("Le JLPT a lieu en juillet et en décembre dans la plupart des pays. Sans date, tu avances à ton rythme.")}</p>
         </div>
       ),
     },
@@ -227,7 +246,7 @@ export function OnboardingPage({ me }: { me: MeDto }) {
       title: T("Qu’est-ce qui te semble difficile ?"),
       body: (
         <div className="flex flex-wrap gap-3">
-          {AREAS.filter((a) => ((lang !== 'ko' && lang !== 'ar') || a.value !== 'kanji') && ((lang !== 'en' && lang !== 'es' && lang !== 'de') || (a.value !== 'kanji' && a.value !== 'kana')) && (lang !== 'zh' || a.value !== 'kana')).map((a) => {
+          {AREAS.filter((a) => ((lang !== 'ko' && lang !== 'ar') || a.value !== 'kanji') && ((lang !== 'en' && lang !== 'es' && lang !== 'de' && lang !== 'fr') || (a.value !== 'kanji' && a.value !== 'kana')) && (lang !== 'zh' || a.value !== 'kana')).map((a) => {
             const on = data.difficultAreas.includes(a.value);
             return (
               <button

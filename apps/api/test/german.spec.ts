@@ -77,6 +77,8 @@ describe('Allemand : préparer le Goethe-Zertifikat', () => {
   it('une leçon se joue en allemand, sans mélanger les langues dans les révisions', async () => {
     const { agent } = await signUpGerman(ctx);
     const { start } = await completeFirstLesson(ctx, agent, 'de-hallo');
+    // La consigne nomme la bonne langue
+    for (const q of start.questions.filter((x: any) => x.type === 'reverse_choice')) expect(q.prompt).toContain('en allemand');
     expect(start.questions.some((q: any) => q.display?.jp === 'danke' || q.choices?.includes('danke'))).toBe(true);
     const userId = (await agent.get('/api/me').expect(200)).body.id;
     expect(await ctx.prisma.reviewCard.count({ where: { userId, item: { levelCode: 'GOETHEA1' } } })).toBeGreaterThanOrEqual(6);

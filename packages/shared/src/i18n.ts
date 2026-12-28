@@ -7,6 +7,8 @@
  * (« Que signifie « 水 » ? » → « What does "水" mean? »). Un texte sans traduction reste en français.
  */
 
+import { isVerbatim } from '@koto/learning-engine';
+
 export type Locale = 'fr' | 'en';
 
 export const LOCALES: { code: Locale; label: string; short: string }[] = [
@@ -90,6 +92,8 @@ export class Translator {
 
   /** Texte venu des données (cours, réponses de l'API) : correspondance exacte, puis par motif. */
   tr(text: string, depth = 0): string {
+    // Français à apprendre (« la maison ») : c'est aussi une clé du dictionnaire, il ne faut surtout pas le traduire.
+    if (isVerbatim(text)) return text;
     const hit = this.exact.get(text);
     if (hit !== undefined) return hit;
     if ((!LETTERS.test(text) && !text.includes('«')) || depth > 4) return text;

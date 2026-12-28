@@ -83,7 +83,7 @@ function blob(cx: number, cy: number, rx: number, ry: number, seed: number, wobb
 // ───────────── Ambiance de chaque niveau ─────────────
 // N5 : printemps lumineux (cerisiers, soleil). N4 : automne au crépuscule, plus sobre (érables, pins, lune, brume).
 interface MapTheme {
-  id: 'spring' | 'summer' | 'autumn' | 'winter' | 'newyear' | 'korea' | 'albion' | 'china' | 'spain' | 'germany' | 'arabia';
+  id: 'spring' | 'summer' | 'autumn' | 'winter' | 'newyear' | 'korea' | 'albion' | 'china' | 'spain' | 'germany' | 'arabia' | 'france';
   sea: [string, string, string];
   waves: number;
   horizon: string;
@@ -362,6 +362,31 @@ const GERMANY: MapTheme = {
   dusk: false,
 };
 
+// DELF et DALF : les contes de Perrault (Loire claire, prés tendres, toits d'ardoise des châteaux, lys et roses, bleu et or).
+const FRANCE: MapTheme = {
+  id: 'france',
+  sea: ['#5B8FC0', '#6FA3CF', '#86B7DC'],
+  waves: 0.14,
+  horizon: '#4A7AAA',
+  shallow: '#CFE8F2',
+  shallowOpacity: 0.3,
+  grass: ['#8FBF5E', '#74A84A'],
+  sand: '#F0E4C4',
+  blossom: '#E58FA8',
+  blossomDark: '#C8506E',
+  leaf: '#4F8A4A',
+  leafDark: '#356636',
+  cloud: '#FFFFFF',
+  cloudOpacity: 0.9,
+  foam: 0.6,
+  path: '#FBF1D2',
+  particles: ['#F2C94C', '#E58FA8', '#FFFFFF'],
+  banner: { fill: '#26407A', stroke: '#E2B84A', text: '#FFF8E6', seal: '#C8506E' },
+  plaque: { fill: '#FFF8E6', stroke: '#26407A', text: '#1E2A44', accent: '#C8506E' },
+  sail: '#26407A',
+  dusk: false,
+};
+
 // CIMA : les Mille et Une Nuits (mer de nuit bleue, îles de sable doré, palmiers, coupoles turquoise, lanternes qui montent dans le ciel).
 const ARABIA: MapTheme = {
   id: 'arabia',
@@ -557,7 +582,7 @@ const KOREA_DAWN: MapTheme = {
 
 const ThemeCtx = createContext<MapTheme>(SPRING);
 const useMapTheme = () => useContext(ThemeCtx);
-export const mapThemeFor = (level: string) => (/^HSK/i.test(level) ? CHINA : /^DELE/i.test(level) ? SPAIN : /^GOETHE/i.test(level) ? GERMANY : /^CIMAA2$/i.test(level) ? ARABIA_CAIRO : /^CIMAB1$/i.test(level) ? ARABIA_DAMASCUS : /^CIMAB2$/i.test(level) ? ARABIA_CORDOBA : /^CIMAC1$/i.test(level) ? ARABIA_FEZ : /^CIMAC2$/i.test(level) ? ARABIA_ROUND_CITY : /^CIMA/i.test(level) ? ARABIA : /^[ABC][12]$/i.test(level) ? ALBION : /^TOPIK2$/i.test(level) ? KOREA_SPRING : /^TOPIK3$/i.test(level) ? KOREA_SUMMER : /^TOPIK4$/i.test(level) ? KOREA_WINTER : /^TOPIK5$/i.test(level) ? KOREA_SPIRIT : /^TOPIK6$/i.test(level) ? KOREA_DAWN : /^TOPIK/i.test(level) ? KOREA : /N1/i.test(level) ? NEWYEAR : /N2/i.test(level) ? SUMMER : /N3/i.test(level) ? WINTER : /N4/i.test(level) ? AUTUMN : SPRING);
+export const mapThemeFor = (level: string) => (/^HSK/i.test(level) ? CHINA : /^DELE/i.test(level) ? SPAIN : /^GOETHE/i.test(level) ? GERMANY : /^(DELF|DALF)/i.test(level) ? FRANCE : /^CIMAA2$/i.test(level) ? ARABIA_CAIRO : /^CIMAB1$/i.test(level) ? ARABIA_DAMASCUS : /^CIMAB2$/i.test(level) ? ARABIA_CORDOBA : /^CIMAC1$/i.test(level) ? ARABIA_FEZ : /^CIMAC2$/i.test(level) ? ARABIA_ROUND_CITY : /^CIMA/i.test(level) ? ARABIA : /^[ABC][12]$/i.test(level) ? ALBION : /^TOPIK2$/i.test(level) ? KOREA_SPRING : /^TOPIK3$/i.test(level) ? KOREA_SUMMER : /^TOPIK4$/i.test(level) ? KOREA_WINTER : /^TOPIK5$/i.test(level) ? KOREA_SPIRIT : /^TOPIK6$/i.test(level) ? KOREA_DAWN : /^TOPIK/i.test(level) ? KOREA : /N1/i.test(level) ? NEWYEAR : /N2/i.test(level) ? SUMMER : /N3/i.test(level) ? WINTER : /N4/i.test(level) ? AUTUMN : SPRING);
 
 
 function Tree({ x, y, s = 1, pink = false }: { x: number; y: number; s?: number; pink?: boolean }) {
@@ -1202,7 +1227,7 @@ export function WorldMap({ worlds, avatar, region, level = 'N5', saga }: { world
           {worlds.map((w, i) => {
             const p = pts[i];
             const st = states[i];
-            const glyph = w.exam ? (t.id === 'korea' ? '시' : t.id === 'albion' ? 'T' : t.id === 'china' ? '考' : t.id === 'spain' ? 'E' : t.id === 'germany' ? 'P' : t.id === 'arabia' ? 'ع' : '試') : w.boss?.glyph ?? String(w.order);
+            const glyph = w.exam ? (t.id === 'korea' ? '시' : t.id === 'albion' ? 'T' : t.id === 'china' ? '考' : t.id === 'spain' ? 'E' : t.id === 'germany' ? 'P' : t.id === 'france' ? 'E' : t.id === 'arabia' ? 'ع' : '試') : w.boss?.glyph ?? String(w.order);
             const detail = w.exam && w.progress.total === 0 ? (w.exam.passed ? T("examen blanc réussi") : 'examen blanc') : T("{0} leçons sur {1}", [w.progress.completed, w.progress.total]);
             const label = T("Île {0} : {1}, {2}", [w.order, w.title, st === 'done' ? T("terminée") : st === 'current' ? T("en cours") : st === 'soon' ? T("bientôt") : detail]);
             const title = w.title.length > 20 ? `${w.title.slice(0, 19).trimEnd()}…` : w.title;
@@ -1284,7 +1309,7 @@ export function WorldMap({ worlds, avatar, region, level = 'N5', saga }: { world
           <g transform="translate(24 24)" pointerEvents="none">
             <rect width={(saga?.title ?? region).length * 10.5 + 60} height="44" rx="10" fill={t.banner.fill} stroke={t.banner.stroke} strokeWidth="2.5" />
             <circle cx="24" cy="22" r="11" fill={t.banner.seal} />
-            <text x="24" y="22" dy="0.36em" textAnchor="middle" fontSize="12" fontWeight="900" className="jp" fill="#FFFFFF">{saga?.glyph ?? (t.id === 'korea' ? '한' : t.id === 'china' ? '中' : t.id === 'spain' ? 'Ñ' : t.id === 'germany' ? 'ß' : t.id === 'arabia' ? 'ع' : t.id === 'newyear' ? '新' : t.id === 'winter' ? '冬' : t.id === 'summer' ? '夏' : t.dusk ? '秋' : '島')}</text>
+            <text x="24" y="22" dy="0.36em" textAnchor="middle" fontSize="12" fontWeight="900" className="jp" fill="#FFFFFF">{saga?.glyph ?? (t.id === 'korea' ? '한' : t.id === 'china' ? '中' : t.id === 'spain' ? 'Ñ' : t.id === 'germany' ? 'ß' : t.id === 'france' ? 'É' : t.id === 'arabia' ? 'ع' : t.id === 'newyear' ? '新' : t.id === 'winter' ? '冬' : t.id === 'summer' ? '夏' : t.dusk ? '秋' : '島')}</text>
             <text x="44" y="22" dy="0.35em" fontSize="20" className="font-display" fill={t.banner.text}>{saga?.title ?? region}</text>
           </g>
 

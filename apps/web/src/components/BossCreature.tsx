@@ -35,6 +35,74 @@ const ear = (x: number, flip: boolean, color: string, inner: string) => (
 );
 
 const SPECIES: Record<string, Species> = {
+  // ───── Gardiens français (DELF A1 — les contes de Perrault, de Paris à Chambord) ─────
+  // Le Chat botté : pelage roux, chapeau à plume, moustaches et besace
+  À: {
+    body: '#C9803A', belly: '#F4E2C4', head: '#D8924A', eye: '#2F5A2A',
+    back: <path d="M142 164 Q190 170 184 122 Q180 104 168 112 Q176 144 140 146Z" fill="#C9803A" />,
+    top: <>{ear(56, false, '#C9803A', '#F2C4B0')}{ear(144, true, '#C9803A', '#F2C4B0')}</>,
+    under: <ellipse cx="100" cy="112" rx="20" ry="13" fill="#F4E2C4" />,
+    face: <><path d="M95 102 H105 L100 108Z" fill="#B85A5A" /><path d="M80 108 L52 102 M80 113 L52 116 M120 108 L148 102 M120 113 L148 116" stroke="#6A3A1A" strokeWidth="2" strokeLinecap="round" /></>,
+    front: <g><ellipse cx="100" cy="55" rx="52" ry="10" fill="#2F5FA8" /><path d="M70 54 Q72 24 100 24 Q128 24 130 54Z" fill="#2F5FA8" /><path d="M70 47 H130 V54 H70Z" fill="#E8BE4A" /><path d="M124 46 Q136 8 172 14 Q160 38 130 52Z" fill="#FFFFFF" stroke="#C9D4E4" strokeWidth="1.5" /><path d="M62 164 H92 V186 Q76 194 60 186Z M108 164 H138 L140 186 Q124 194 108 186Z" fill="#7A3E1C" /><path d="M60 162 H93 V170 H60Z M107 162 H140 V170 H107Z" fill="#A85E2E" /></g>,
+  },
+  // L'Ogre aux bottes de sept lieues : barbe hirsute, gourdin, grandes bottes
+  Ê: {
+    body: '#7A8A4A', belly: '#C4CC92', head: '#A8B46A', eye: '#3A1A10',
+    top: <path d="M58 66 Q56 34 74 44 Q82 22 98 38 Q112 20 124 42 Q144 32 142 66Z" fill="#4A3020" />,
+    under: <path d="M56 98 Q60 146 80 134 Q90 150 100 136 Q110 150 120 134 Q140 146 144 98 Q124 116 100 116 Q76 116 56 98Z" fill="#4A3020" />,
+    face: <><ellipse cx="100" cy="100" rx="9" ry="7" fill="#8A9650" /><path d="M88 117 L91 109 L94 117 M106 117 L109 109 L112 117" fill="#FFFFFF" stroke="#C9C4B0" strokeWidth="1" /></>,
+    front: <g><path d="M160 178 L172 104 Q182 92 190 106 L172 180Z" fill="#7A4A2A" /><circle cx="180" cy="118" r="3" fill="#4A2A14" /><path d="M54 158 H94 V186 Q72 198 50 188Z M106 158 H146 L150 188 Q128 198 106 186Z" fill="#8A4A22" /><path d="M52 156 H95 V165 H52Z M105 156 H148 V165 H105Z" fill="#C9803A" /></g>,
+  },
+  // Le Loup du Petit Chaperon rouge : pelage brun, chaperon volé, galette
+  È: {
+    body: '#5E5248', belly: '#B8A898', head: '#6E6256', eye: '#F2C94E',
+    back: <path d="M44 100 Q30 160 48 186 H152 Q170 160 156 100Z" fill="#B8323F" />,
+    top: <><path d="M46 96 Q44 34 100 28 Q156 34 154 96 Q140 58 100 54 Q60 58 46 96Z" fill="#B8323F" stroke="#7E1B26" strokeWidth="2" />{ear(58, false, '#5E5248', '#C99A8A')}{ear(142, true, '#5E5248', '#C99A8A')}</>,
+    under: <ellipse cx="100" cy="112" rx="23" ry="16" fill="#B8A898" />,
+    face: <><ellipse cx="100" cy="101" rx="8" ry="5.5" fill="#1F1A18" /><path d="M84 116 L89 124 L94 116 L99 124 L104 116 L109 124 L114 116" fill="#FFFFFF" stroke="#1F1A18" strokeWidth="1.5" strokeLinejoin="round" /></>,
+    front: <g transform="translate(156 156)"><ellipse cx="0" cy="0" rx="19" ry="8" fill="#E8BE4A" stroke="#B8862A" strokeWidth="2" /><path d="M-10 -3 L8 4 M-2 -6 L13 0 M-13 1 L0 6" stroke="#B8862A" strokeWidth="1.5" /></g>,
+  },
+  // Le Bûcheron des souhaits ridicules : bonnet, hache, boudin au bout du nez
+  Œ: {
+    body: '#A8442E', belly: '#E8D2B4', head: '#E8C8A8', eye: '#2A1A10',
+    top: <path d="M56 70 Q58 26 104 28 Q146 30 144 70 Q100 54 56 70Z" fill="#4E6A3A" stroke="#334A26" strokeWidth="2" />,
+    under: <path d="M70 108 Q100 142 130 108 Q116 120 100 120 Q84 120 70 108Z" fill="#7A4A2A" />,
+    face: <><path d="M100 98 Q118 92 122 112 Q126 134 146 128 Q156 124 154 112" stroke="#5A1E2A" strokeWidth="11" fill="none" strokeLinecap="round" /><path d="M103 95 Q116 92 119 106" stroke="#A85A68" strokeWidth="2.5" fill="none" strokeLinecap="round" /></>,
+    front: <g><path d="M36 192 L52 112" stroke="#7A4A2A" strokeWidth="6" strokeLinecap="round" /><path d="M50 106 Q28 100 26 122 Q38 128 52 128Z" fill="#B4BCC8" stroke="#7E8794" strokeWidth="2" /></g>,
+  },
+  // La Vieille Fée au fuseau : hennin sombre, cheveux gris, fuseau et étoiles
+  Â: {
+    body: '#5A4A7A', belly: '#9A8ABA', head: '#E8D4C4', eye: '#4A2A6A',
+    back: <g fill="#D8E4F4" opacity="0.8"><path d="M52 122 Q8 92 16 140 Q22 164 54 152Z" /><path d="M148 122 Q192 92 184 140 Q178 164 146 152Z" /></g>,
+    top: <><path d="M56 70 L112 -8 L142 66Z" fill="#3E3060" /><path d="M112 -8 Q152 10 158 60" stroke="#C9BEE0" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M54 88 Q50 58 66 52 M146 88 Q150 58 134 52" stroke="#C4C4CC" strokeWidth="11" fill="none" strokeLinecap="round" /></>,
+    face: <path d="M100 94 Q110 104 101 109" stroke="#C49A84" strokeWidth="4" fill="none" strokeLinecap="round" />,
+    front: <g><path d="M164 196 V106" stroke="#7A4A2A" strokeWidth="4" strokeLinecap="round" /><path d="M164 112 Q180 132 164 154 Q148 132 164 112Z" fill="#F4EDDC" stroke="#C9B890" strokeWidth="2" /><path d="M156 126 H172 M155 134 H173 M157 142 H171" stroke="#C9B890" strokeWidth="1.5" /><path d="M34 60 l2.5 6 l6 2.5 l-6 2.5 l-2.5 6 l-2.5 -6 l-6 -2.5 l6 -2.5Z" fill="#E8BE4A" /></g>,
+  },
+  // L'Âne aux écus d'or : longues oreilles, crinière, pièces d'or
+  Ô: {
+    body: '#8A8E9A', belly: '#D8DAE2', head: '#9CA0AC', eye: '#2A2A34',
+    top: <><path d="M66 60 Q34 14 50 -4 Q76 8 84 50Z" fill="#8A8E9A" /><path d="M66 50 Q46 18 54 6 Q70 18 76 46Z" fill="#E4B8B0" /><path d="M134 60 Q166 14 150 -4 Q124 8 116 50Z" fill="#8A8E9A" /><path d="M134 50 Q154 18 146 6 Q130 18 124 46Z" fill="#E4B8B0" /><path d="M82 52 Q86 18 100 26 Q114 18 118 52Z" fill="#3E4250" /></>,
+    under: <ellipse cx="100" cy="112" rx="27" ry="18" fill="#D8DAE2" />,
+    face: <><ellipse cx="90" cy="106" rx="3" ry="4" fill="#4A4E5C" /><ellipse cx="110" cy="106" rx="3" ry="4" fill="#4A4E5C" /></>,
+    front: <g stroke="#B8862A" strokeWidth="2" fill="#E8BE4A"><circle cx="156" cy="180" r="11" /><circle cx="176" cy="184" r="10" /><circle cx="166" cy="166" r="10" /><circle cx="32" cy="184" r="10" /><path d="M156 175 V185 M166 161 V171 M176 179 V189 M32 179 V189" /></g>,
+  },
+  // Le Rat cocher : tricorne, livrée, longues moustaches et fouet
+  Î: {
+    body: '#2F6B5A', belly: '#F4EDDC', head: '#9A8A7E', eye: '#1F1A18',
+    back: <path d="M136 172 Q196 190 188 146 Q184 128 174 136" stroke="#D8A8A0" strokeWidth="6" fill="none" strokeLinecap="round" />,
+    top: <><circle cx="58" cy="56" r="19" fill="#9A8A7E" /><circle cx="58" cy="56" r="11" fill="#E4B8B0" /><circle cx="142" cy="56" r="19" fill="#9A8A7E" /><circle cx="142" cy="56" r="11" fill="#E4B8B0" /></>,
+    under: <ellipse cx="100" cy="110" rx="18" ry="13" fill="#D8CCC0" />,
+    face: <><circle cx="100" cy="101" r="6" fill="#D87A8A" /><path d="M82 108 Q62 98 48 106 M82 113 Q62 112 50 122 M118 108 Q138 98 152 106 M118 113 Q138 112 150 122" stroke="#5A4A40" strokeWidth="2.2" fill="none" strokeLinecap="round" /></>,
+    front: <g><path d="M52 54 Q100 20 148 54 Q124 46 100 58 Q76 46 52 54Z" fill="#24303E" stroke="#E8BE4A" strokeWidth="3" strokeLinejoin="round" /><path d="M88 134 h24 M88 148 h24 M88 162 h24" stroke="#E8BE4A" strokeWidth="3" strokeLinecap="round" /><path d="M42 186 L30 96" stroke="#7A4A2A" strokeWidth="4" strokeLinecap="round" /><path d="M30 96 Q8 70 26 48 Q36 40 40 52" stroke="#4A3020" strokeWidth="2" fill="none" /></g>,
+  },
+  // Barbe bleue : longue barbe bleue, turban, trousseau de clés
+  Û: {
+    body: '#6A2A3A', belly: '#E8BE4A', head: '#E8C8A8', eye: '#1F2A4A',
+    top: <><path d="M52 66 Q56 24 100 24 Q144 24 148 66 Q100 44 52 66Z" fill="#F4EDDC" stroke="#C9B890" strokeWidth="2" /><path d="M62 48 Q100 28 142 54 M76 32 Q112 30 146 60" stroke="#C9B890" strokeWidth="2" fill="none" /><circle cx="100" cy="38" r="7" fill="#B8323F" stroke="#E8BE4A" strokeWidth="2.5" /></>,
+    under: <><path d="M55 92 Q56 158 100 178 Q144 158 145 92 Q132 116 100 114 Q68 116 55 92Z" fill="#2F5FA8" /><path d="M76 122 Q84 148 96 162 M100 122 V166 M124 122 Q116 148 104 162" stroke="#1F4076" strokeWidth="2.5" fill="none" strokeLinecap="round" /></>,
+    face: <><path d="M72 66 Q80 60 90 67 M110 67 Q120 60 128 66" stroke="#2F5FA8" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M100 103 Q88 98 76 108 M100 103 Q112 98 124 108" stroke="#1F4076" strokeWidth="5" fill="none" strokeLinecap="round" /></>,
+    front: <g transform="translate(160 138)" stroke="#E8BE4A" fill="none" strokeWidth="4" strokeLinecap="round"><circle r="13" /><path d="M-6 12 L-14 40 M-14 40 l-6 -2 M-11 31 l-6 -2 M2 13 V46 M2 46 h7 M2 37 h6 M9 10 L20 34 M20 34 l6 -3" /></g>,
+  },
   // ───── Gardiens chinois (HSK 1 — Royaumes combattants, bêtes du Classique des monts et des mers) ─────
   // Nian : bête du Nouvel An, rouge, corne unique, crinière dorée, pétards
   年: {
@@ -2360,7 +2428,7 @@ export function BossCreature({ glyph, mood = 'idle', size = 180, title }: { glyp
       {sp.under}
       <Eyes mood={mood} color={sp.eye ?? INK} />
       {sp.face}
-      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر'].includes(glyph) && <Mouth mood={mood} />}
+      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È'].includes(glyph) && <Mouth mood={mood} />}
       {sp.front}
     </svg>
   );

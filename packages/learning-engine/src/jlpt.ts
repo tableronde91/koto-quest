@@ -1,5 +1,6 @@
 import { AuthoredExercise, EngineItem, Question, authoredToQuestion, generateQuestion, isArabic } from './exercises';
 import { Rng, shuffle } from './random';
+import { verbatim } from './verbatim';
 
 /**
  * Exercices au format du JLPT, générés à partir des notions apprises :
@@ -322,7 +323,28 @@ export function cimaListeningFromDialogue(ex: AuthoredExercise, rng: Rng): Quest
 }
 
 /** Langue étudiée (même valeurs que StudyLanguage dans @koto/shared). */
-export type EngineLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar';
+/** Consignes du DELF et du DALF (France Éducation international), en français comme sur la copie. */
+export const DELF_PROMPTS = {
+  grammar: verbatim('Complétez la phrase avec la bonne réponse.'),
+  listening: verbatim('Écoutez et choisissez la bonne réponse.'),
+} as const;
+
+/** Compréhension des écrits du DELF : compléter la phrase à partir d'un exercice de grammaire rédigé. */
+export function delfGrammarQuestion(ex: AuthoredExercise, rng: Rng): Question | null {
+  if (ex.type !== 'particle_choice' && ex.type !== 'fill_blank') return null;
+  const q = authoredToQuestion(ex, rng);
+  return { ...q, prompt: DELF_PROMPTS.grammar, display: { ...q.display, reading: undefined, part: verbatim('Compréhension des écrits') } };
+}
+
+/** Compréhension de l'oral du DELF : la réplique est lue, on choisit la réponse. */
+export function delfListeningFromDialogue(ex: AuthoredExercise, rng: Rng): Question | null {
+  if (ex.type !== 'dialogue_choice' || !ex.lines?.length) return null;
+  const q = authoredToQuestion(ex, rng);
+  const script = ex.lines.map((l, i) => `${i % 2 === 0 ? 'F' : 'M'}|${l.jp}`).join('\n');
+  return { ...q, type: 'listening_choice', prompt: DELF_PROMPTS.listening, display: { text: verbatim('Que répondez-vous ?'), part: verbatim('Compréhension de l’oral') }, audio: script, answerAudio: undefined };
+}
+
+export type EngineLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr';
 
 export type JlptDrillPart = 'kanji' | 'writing' | 'grammar' | 'star' | 'listening';
 
@@ -364,7 +386,13 @@ export const CIMA_DRILLS: Partial<Record<JlptDrillPart, { title: string; jpTitle
 };
 
 /** Épreuves de l'atelier selon la langue étudiée. */
-export const drillsFor = (lang: EngineLanguage) => (lang === 'ko' ? TOPIK_DRILLS : lang === 'en' ? TOEIC_DRILLS : lang === 'zh' ? HSK_DRILLS : lang === 'es' ? DELE_DRILLS : lang === 'de' ? GOETHE_DRILLS : lang === 'ar' ? CIMA_DRILLS : JLPT_DRILLS);
+/** Atelier DELF : compréhension des écrits (phrases à compléter) et de l'oral, consignes en français. */
+export const DELF_DRILLS: Partial<Record<JlptDrillPart, { title: string; jpTitle: string; description: string }>> = {
+  grammar: { title: 'Phrases à compléter', jpTitle: verbatim('Compréhension des écrits'), description: 'Complète la phrase avec le bon mot ou la bonne forme, consigne en français comme au DELF.' },
+  listening: { title: 'Écoute', jpTitle: verbatim('Compréhension de l’oral'), description: 'Écoute une réplique et choisis la réponse qui convient, sans texte à lire.' },
+};
+
+export const drillsFor = (lang: EngineLanguage) => (lang === 'ko' ? TOPIK_DRILLS : lang === 'en' ? TOEIC_DRILLS : lang === 'zh' ? HSK_DRILLS : lang === 'es' ? DELE_DRILLS : lang === 'de' ? GOETHE_DRILLS : lang === 'ar' ? CIMA_DRILLS : lang === 'fr' ? DELF_DRILLS : JLPT_DRILLS);
 
 export const JLPT_DRILLS: Record<JlptDrillPart, { title: string; jpTitle: string; description: string }> = {
   kanji: { title: 'Lecture des kanji', jpTitle: '漢字読み', description: 'Lis le mot souligné. Attention aux pièges : voyelle longue, ten-ten, petit っ.' },
@@ -383,9 +411,9 @@ export const JLPT_DRILL_SIZE = 10;
 export function planJlptDrill(part: JlptDrillPart, learned: EngineItem[], authored: AuthoredExercise[], pool: readonly EngineItem[], rng: Rng, examples: Map<string, string> = new Map(), lang: EngineLanguage = 'ja'): Question[] {
   const n = JLPT_DRILL_SIZE;
   const fromItems = (make: (it: EngineItem) => Question | null) => shuffle(learned, rng).map(make).filter((q): q is Question => !!q).slice(0, n);
-  if (lang === 'ko' || lang === 'en' || lang === 'zh' || lang === 'es' || lang === 'de' || lang === 'ar') {
-    const grammarOf = lang === 'en' ? toeicGrammarQuestion : lang === 'zh' ? hskGrammarQuestion : lang === 'es' ? deleGrammarQuestion : lang === 'de' ? goetheGrammarQuestion : lang === 'ar' ? cimaGrammarQuestion : topikGrammarQuestion;
-    const listeningOf = lang === 'en' ? toeicListeningFromDialogue : lang === 'zh' ? hskListeningFromDialogue : lang === 'es' ? deleListeningFromDialogue : lang === 'de' ? goetheListeningFromDialogue : lang === 'ar' ? cimaListeningFromDialogue : topikListeningFromDialogue;
+  if (lang === 'ko' || lang === 'en' || lang === 'zh' || lang === 'es' || lang === 'de' || lang === 'ar' || lang === 'fr') {
+    const grammarOf = lang === 'en' ? toeicGrammarQuestion : lang === 'zh' ? hskGrammarQuestion : lang === 'es' ? deleGrammarQuestion : lang === 'de' ? goetheGrammarQuestion : lang === 'ar' ? cimaGrammarQuestion : lang === 'fr' ? delfGrammarQuestion : topikGrammarQuestion;
+    const listeningOf = lang === 'en' ? toeicListeningFromDialogue : lang === 'zh' ? hskListeningFromDialogue : lang === 'es' ? deleListeningFromDialogue : lang === 'de' ? goetheListeningFromDialogue : lang === 'ar' ? cimaListeningFromDialogue : lang === 'fr' ? delfListeningFromDialogue : topikListeningFromDialogue;
     if (lang === 'zh' && part === 'kanji')
       return fromItems((it) => {
         if (it.kind !== 'vocabulary' && it.kind !== 'kanji') return null;

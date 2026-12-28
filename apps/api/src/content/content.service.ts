@@ -267,6 +267,6 @@ export class ContentService {
   }
 }
 
-export function toEngineItem(row: { id: string; kind: string; front: string; reading: string | null; romaji: string | null; meaning: string }): EngineItem {
-  return { id: row.id, kind: row.kind as ItemKind, front: row.front, reading: row.reading, romaji: row.romaji, meaning: row.meaning };
+export function toEngineItem(row: { id: string; slug: string; kind: string; front: string; reading: string | null; romaji: string | null; meaning: string }): EngineItem {
+  return { id: row.id, slug: row.slug, kind: row.kind as ItemKind, front: row.front, reading: row.reading, romaji: row.romaji, meaning: row.meaning };
 }

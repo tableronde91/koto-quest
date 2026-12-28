@@ -1,0 +1,3834 @@
+{
+ "contentVersion": "2026.12.28",
+ "level": {
+  "code": "DELFA1",
+  "title": "DELF A1 : les contes de Perrault",
+  "region": "Val de Loire",
+  "order": 60
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau A1 du CECRL et préparent au DELF A1, mais ne sont pas des listes officielles de France Éducation international.",
+ "worlds": [
+  {
+   "slug": "delfa1-w1",
+   "title": "Bonjour ! À Paris",
+   "region": "Val de Loire",
+   "description": "Saluer et prendre congé, choisir entre tu et vous, se présenter avec être et s’appeler, épeler son nom et repérer les lettres muettes.",
+   "boss": {
+    "name": "Le Chat botté",
+    "glyph": "À",
+    "intro": "Chapeau à plume, bottes de cuir et moustache fière : le Chat botté cherche un·e secrétaire pour Monsieur Perrault. Salue-le comme il faut, présente-toi, et il te confiera sa besace."
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w1-c1",
+     "title": "Au bord de la Seine",
+     "lessons": [
+      {
+       "slug": "fr-bonjour",
+       "title": "Bonjour ! Saluer et prendre congé",
+       "objective": "Saluer quelqu’un, demander comment il va et dire au revoir.",
+       "minutes": 7,
+       "explanation": [
+        "⁠Bonjour works all day long, with everyone. In the evening, say bonsoir. Between friends, salut means both “hi” and “bye”. In France, always say bonjour when you enter a shop: it matters.⁠",
+        "⁠French has two words for “you”. Use tu with friends, family and children; use vous with adults you do not know, and with several people. So “How are you?” is Ça va ? (casual) or Comment allez-vous ? (polite).⁠",
+        "⁠When leaving: au revoir (goodbye), à bientôt (see you soon), à demain (see you tomorrow). In writing, French puts a space before ? and !: Ça va ?⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-bonjour",
+         "kind": "vocabulary",
+         "front": "bonjour",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠hello, good morning⁠"
+        },
+        {
+         "slug": "fr-bonsoir",
+         "kind": "vocabulary",
+         "front": "bonsoir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠good evening⁠"
+        },
+        {
+         "slug": "fr-salut",
+         "kind": "vocabulary",
+         "front": "salut",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠hi! / bye! (casual)⁠"
+        },
+        {
+         "slug": "fr-ca-va",
+         "kind": "vocabulary",
+         "front": "Ça va ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠How’s it going?⁠"
+        },
+        {
+         "slug": "fr-comment-allez-vous",
+         "kind": "vocabulary",
+         "front": "Comment allez-vous ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠How are you? (polite)⁠"
+        },
+        {
+         "slug": "fr-merci",
+         "kind": "vocabulary",
+         "front": "merci",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠thank you⁠"
+        },
+        {
+         "slug": "fr-au-revoir",
+         "kind": "vocabulary",
+         "front": "au revoir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠goodbye⁠"
+        },
+        {
+         "slug": "fr-a-bientot",
+         "kind": "vocabulary",
+         "front": "à bientôt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠see you soon⁠"
+        },
+        {
+         "slug": "fr-tu-vous",
+         "kind": "vocabulary",
+         "front": "tu / vous",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠you (casual) / you (polite or plural)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Bonjour, madame ! Comment allez-vous ?",
+         "reading": null,
+         "fr": "⁠Good morning, madam! How are you?⁠"
+        },
+        {
+         "jp": "Salut, Léa ! Ça va ? — Ça va bien, merci. Et toi ?",
+         "reading": null,
+         "fr": "⁠Hi, Léa! How’s it going? — Fine, thanks. And you?⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Chat⁠",
+           "jp": "Bonjour ! Comment allez-vous ?"
+          }
+         ],
+         "translation": "⁠Puss in Boots asks politely how you are.⁠",
+         "choices": [
+          "⁠Très bien, merci. Et vous ?⁠",
+          "⁠Au revoir, monsieur.⁠",
+          "⁠Je m’appelle Anna.⁠"
+         ],
+         "answer": "⁠Très bien, merci. Et vous ?⁠",
+         "explanation": "⁠Answer how you are, then ask back with Et vous ? because he used vous.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il est vingt heures. ＿, monsieur ! Entrez !",
+         "choices": [
+          "⁠Bonsoir⁠",
+          "⁠À demain⁠",
+          "⁠Merci⁠"
+         ],
+         "answer": "⁠Bonsoir⁠",
+         "explanation": "⁠At 8 pm you greet people with bonsoir.⁠",
+         "translation": "⁠It is 8 pm. Good evening, sir! Come in!⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Au revoir, à bientôt !",
+         "translation": "⁠The person is leaving.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Au revoir = goodbye, à bientôt = see you soon.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠You are talking to a friend. Complete the sentence.⁠",
+         "sentence": "Ça va bien, et ＿ ?",
+         "choices": [
+          "⁠toi⁠",
+          "⁠vous⁠",
+          "⁠merci⁠"
+         ],
+         "answer": "⁠toi⁠",
+         "explanation": "⁠With a friend you use tu, and after et it becomes toi.⁠",
+         "translation": "⁠I’m fine, and you?⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-etre",
+       "title": "Je suis, je m’appelle : se présenter",
+       "objective": "Dire son nom, sa nationalité et d’où l’on vient.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Être (to be): je suis, tu es, il / elle est, nous sommes, vous êtes, ils / elles sont. The pronoun is always needed. On also takes est and often means “we”: on est amis.⁠",
+        "⁠Je m’appelle… literally means “I call myself…”. To ask: Comment tu t’appelles ? (casual) or Comment vous appelez-vous ? (polite). Then say enchanté (a man speaking) or enchantée (a woman speaking).⁠",
+        "⁠Nationalities change with the person: il est français, elle est française; il est anglais, elle est anglaise. They take no capital letter. Je viens de… = I come from…⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-etre-sing",
+         "kind": "grammar",
+         "front": "je suis / tu es / il est",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I am / you are / he is (être)⁠"
+        },
+        {
+         "slug": "gram-fr-etre-plur",
+         "kind": "grammar",
+         "front": "nous sommes / vous êtes / ils sont",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠we are / you are / they are (être)⁠"
+        },
+        {
+         "slug": "fr-je-m-appelle",
+         "kind": "vocabulary",
+         "front": "je m’appelle…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠my name is…⁠"
+        },
+        {
+         "slug": "fr-comment-tu-t-appelles",
+         "kind": "vocabulary",
+         "front": "Comment tu t’appelles ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠What’s your name?⁠"
+        },
+        {
+         "slug": "fr-enchante",
+         "kind": "vocabulary",
+         "front": "enchanté / enchantée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠pleased to meet you⁠"
+        },
+        {
+         "slug": "fr-je-viens-de",
+         "kind": "vocabulary",
+         "front": "je viens de…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I come from…⁠"
+        },
+        {
+         "slug": "fr-francais",
+         "kind": "vocabulary",
+         "front": "français / française",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠French⁠"
+        },
+        {
+         "slug": "fr-anglais",
+         "kind": "vocabulary",
+         "front": "anglais / anglaise",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠English⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Je m’appelle Charles Perrault. Je suis français.",
+         "reading": null,
+         "fr": "⁠My name is Charles Perrault. I am French.⁠"
+        },
+        {
+         "jp": "Vous êtes anglaise ? — Non, je viens de Dublin.",
+         "reading": null,
+         "fr": "⁠Are you English? — No, I come from Dublin.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Nous ＿ à Paris.",
+         "choices": [
+          "⁠sommes⁠",
+          "⁠êtes⁠",
+          "⁠sont⁠"
+         ],
+         "answer": "⁠sommes⁠",
+         "explanation": "⁠With nous: sommes.⁠",
+         "translation": "⁠We are in Paris.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Marie est ＿.",
+         "choices": [
+          "⁠française⁠",
+          "⁠français⁠",
+          "⁠France⁠"
+         ],
+         "answer": "⁠française⁠",
+         "explanation": "⁠Marie is a woman, so the adjective takes -e: française. The s is then pronounced.⁠",
+         "translation": "⁠Marie is French.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “My name is Lucas.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠m’appelle⁠",
+          "⁠Lucas.⁠"
+         ],
+         "explanation": "⁠Je + m’appelle + name.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une dame⁠",
+           "jp": "Comment vous appelez-vous ?"
+          }
+         ],
+         "translation": "⁠A lady asks for your name.⁠",
+         "choices": [
+          "⁠Je m’appelle Tom Hill.⁠",
+          "⁠Je viens de Londres.⁠",
+          "⁠Très bien, merci.⁠"
+         ],
+         "answer": "⁠Je m’appelle Tom Hill.⁠",
+         "explanation": "⁠Give your name with je m’appelle.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w1-c2",
+     "title": "La plume de Monsieur Perrault",
+     "lessons": [
+      {
+       "slug": "fr-alphabet",
+       "title": "L’alphabet et les lettres muettes",
+       "objective": "Épeler un nom, lire les accents et savoir quelles lettres ne se prononcent pas.",
+       "minutes": 9,
+       "explanation": [
+        "⁠A final consonant is usually silent: Paris is “pa-ree”, petit is “puh-tee”, and in vous parlez you do not hear the z. A final -e without an accent is silent too, but it makes the consonant before it sound: petit / petite.⁠",
+        "⁠Accents: é (accent aigu) sounds like a crisp “ay”; è and ê sound like the e in “bed”; ç (cedilla) sounds like s: français. Some vowels go through the nose: an / en, on, in, as in enfant, bonjour, vin.⁠",
+        "⁠Before a vowel, a silent consonant often wakes up. This is the liaison: vous êtes sounds like “voo-zet”, les amis like “lay-za-mee”. To ask for spelling: Ça s’écrit comment ? Careful with letter names: e is “uh”, g is “zhay”, j is “zhee”.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-ca-s-ecrit",
+         "kind": "vocabulary",
+         "front": "Ça s’écrit comment ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠How is it spelled?⁠"
+        },
+        {
+         "slug": "fr-epeler",
+         "kind": "vocabulary",
+         "front": "épeler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to spell⁠"
+        },
+        {
+         "slug": "fr-la-lettre",
+         "kind": "vocabulary",
+         "front": "la lettre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the letter⁠"
+        },
+        {
+         "slug": "fr-le-nom",
+         "kind": "vocabulary",
+         "front": "le nom",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the surname, the name⁠"
+        },
+        {
+         "slug": "fr-le-prenom",
+         "kind": "vocabulary",
+         "front": "le prénom",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the first name⁠"
+        },
+        {
+         "slug": "fr-le-mot",
+         "kind": "vocabulary",
+         "front": "le mot",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the word⁠"
+        },
+        {
+         "slug": "fr-oui-non",
+         "kind": "vocabulary",
+         "front": "oui / non",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠yes / no⁠"
+        },
+        {
+         "slug": "fr-repeter",
+         "kind": "vocabulary",
+         "front": "Vous pouvez répéter ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Can you say that again?⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Mon nom est Martin. Ça s’écrit M, A, R, T, I, N.",
+         "reading": null,
+         "fr": "⁠My surname is Martin. It is spelled M, A, R, T, I, N.⁠"
+        },
+        {
+         "jp": "Vous pouvez répéter, s’il vous plaît ?",
+         "reading": null,
+         "fr": "⁠Can you say that again, please?⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Paris",
+         "translation": "⁠You pronounce the s at the end of this word in French.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Final consonants are usually silent: Paris sounds like “pa-ree”.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which word has a nasal vowel?⁠",
+         "sentence": "Le mot « ＿ » a une voyelle nasale.",
+         "choices": [
+          "⁠bon⁠",
+          "⁠café⁠",
+          "⁠salut⁠"
+         ],
+         "answer": "⁠bon⁠",
+         "explanation": "⁠In bon, on is pronounced through the nose and the n itself is not heard.⁠",
+         "translation": "⁠The word “bon” has a nasal vowel.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Chat⁠",
+           "jp": "Votre nom, ça s’écrit comment ?"
+          }
+         ],
+         "translation": "⁠Puss in Boots wants to write your name down.⁠",
+         "choices": [
+          "⁠H, I, deux L.⁠",
+          "⁠Je viens de Lyon.⁠",
+          "⁠Oui, ça va.⁠"
+         ],
+         "answer": "⁠H, I, deux L.⁠",
+         "explanation": "⁠You spell your name letter by letter. A double letter is deux L.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Mon ＿ est Anna et mon nom est Hill.",
+         "choices": [
+          "⁠prénom⁠",
+          "⁠mot⁠",
+          "⁠lettre⁠"
+         ],
+         "answer": "⁠prénom⁠",
+         "explanation": "⁠Le prénom is the first name, le nom is the surname.⁠",
+         "translation": "⁠My first name is Anna and my surname is Hill.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-w2",
+   "title": "Sept frères à Fontainebleau",
+   "region": "Val de Loire",
+   "description": "Présenter sa famille avec mon, ma, mes, dire son âge avec avoir, compter jusqu’à soixante et parler de son métier.",
+   "boss": {
+    "name": "L’Ogre aux bottes de sept lieues",
+    "glyph": "Ê",
+    "intro": "Dans la forêt, l’Ogre compte et recompte les frères du Petit Poucet sans jamais tomber juste. Nomme la famille, donne l’âge de chacun… et compte mieux que lui."
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w2-c1",
+     "title": "La maison du bûcheron",
+     "lessons": [
+      {
+       "slug": "fr-famille",
+       "title": "Ma famille : mon, ma, mes",
+       "objective": "Présenter les membres de sa famille.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Every French noun is masculine or feminine. “The” is le (masculine), la (feminine) or l’ before a vowel or a silent h; in the plural it is always les. Learn each noun with its article.⁠",
+        "⁠“My” agrees with the thing or person that follows, not with the owner: mon père, ma mère, mes parents. In the same way: ton, ta, tes (your, casual) and son, sa, ses (his or her). Son frère can mean “his brother” or “her brother”.⁠",
+        "⁠Before a feminine noun starting with a vowel, use mon, ton, son: mon amie, not “ma amie”. To introduce someone: C’est ma sœur. Ce sont mes parents.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-pere",
+         "kind": "vocabulary",
+         "front": "le père",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the father⁠"
+        },
+        {
+         "slug": "fr-la-mere",
+         "kind": "vocabulary",
+         "front": "la mère",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the mother⁠"
+        },
+        {
+         "slug": "fr-les-parents",
+         "kind": "vocabulary",
+         "front": "les parents",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the parents⁠"
+        },
+        {
+         "slug": "fr-le-frere",
+         "kind": "vocabulary",
+         "front": "le frère",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the brother⁠"
+        },
+        {
+         "slug": "fr-la-soeur",
+         "kind": "vocabulary",
+         "front": "la sœur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the sister⁠"
+        },
+        {
+         "slug": "fr-l-enfant",
+         "kind": "vocabulary",
+         "front": "l’enfant",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the child⁠"
+        },
+        {
+         "slug": "fr-le-fils-fille",
+         "kind": "vocabulary",
+         "front": "le fils / la fille",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the son / the daughter⁠"
+        },
+        {
+         "slug": "fr-l-ami",
+         "kind": "vocabulary",
+         "front": "l’ami / l’amie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the friend⁠"
+        },
+        {
+         "slug": "gram-fr-mon-ma-mes",
+         "kind": "grammar",
+         "front": "mon / ma / mes",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠my (masculine / feminine / plural)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Voici ma mère, mon père et mes six frères.",
+         "reading": null,
+         "fr": "⁠Here are my mother, my father and my six brothers.⁠"
+        },
+        {
+         "jp": "C’est la sœur de Paul ? — Oui, c’est sa sœur.",
+         "reading": null,
+         "fr": "⁠Is that Paul’s sister? — Yes, that’s his sister.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "C’est ＿ mère.",
+         "choices": [
+          "⁠ma⁠",
+          "⁠mon⁠",
+          "⁠mes⁠"
+         ],
+         "answer": "⁠ma⁠",
+         "explanation": "⁠Mère is feminine: ma mère.⁠",
+         "translation": "⁠It’s my mother.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Léa est ＿ amie.",
+         "choices": [
+          "⁠mon⁠",
+          "⁠ma⁠",
+          "⁠mes⁠"
+         ],
+         "answer": "⁠mon⁠",
+         "explanation": "⁠Amie is feminine but starts with a vowel, so ma becomes mon.⁠",
+         "translation": "⁠Léa is my friend.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Sophie et son frère sont à Paris.",
+         "translation": "⁠Sophie is in Paris with her brother.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Son agrees with frère (masculine), even though Sophie is a woman.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “Here are my parents.”⁠",
+         "answer": [
+          "⁠Voici⁠",
+          "⁠mes⁠",
+          "⁠parents.⁠"
+         ],
+         "explanation": "⁠Voici + mes + plural noun.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-avoir-age",
+       "title": "J’ai vingt ans : avoir et les nombres",
+       "objective": "Compter jusqu’à vingt, dire son âge et ce que l’on possède.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Avoir (to have): j’ai, tu as, il / elle a, nous avons, vous avez, ils / elles ont. In French you “have” your age: J’ai vingt ans (I am twenty). Never leave out ans.⁠",
+        "⁠One to ten: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix. Eleven to sixteen: onze, douze, treize, quatorze, quinze, seize. Then you add: dix-sept, dix-huit, dix-neuf, vingt.⁠",
+        "⁠To ask someone’s age: Tu as quel âge ? or Quel âge avez-vous ? The liaison is important: ils ont sounds like “eel-zon”, while ils sont (they are) sounds like “eel-son”.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-avoir-sing",
+         "kind": "grammar",
+         "front": "j’ai / tu as / il a",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I have / you have / he has (avoir)⁠"
+        },
+        {
+         "slug": "gram-fr-avoir-plur",
+         "kind": "grammar",
+         "front": "nous avons / vous avez / ils ont",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠we have / you have / they have (avoir)⁠"
+        },
+        {
+         "slug": "fr-quel-age",
+         "kind": "vocabulary",
+         "front": "Tu as quel âge ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠How old are you?⁠"
+        },
+        {
+         "slug": "fr-un-an",
+         "kind": "vocabulary",
+         "front": "l’an",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the year (of age)⁠"
+        },
+        {
+         "slug": "fr-sept",
+         "kind": "vocabulary",
+         "front": "sept",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠seven⁠"
+        },
+        {
+         "slug": "fr-dix",
+         "kind": "vocabulary",
+         "front": "dix",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠ten⁠"
+        },
+        {
+         "slug": "fr-douze",
+         "kind": "vocabulary",
+         "front": "douze",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠twelve⁠"
+        },
+        {
+         "slug": "fr-quinze",
+         "kind": "vocabulary",
+         "front": "quinze",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠fifteen⁠"
+        },
+        {
+         "slug": "fr-vingt",
+         "kind": "vocabulary",
+         "front": "vingt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠twenty⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le Petit Poucet a sept ans.",
+         "reading": null,
+         "fr": "⁠Little Thumb is seven years old.⁠"
+        },
+        {
+         "jp": "Vous avez des enfants ? — Oui, j’ai deux filles.",
+         "reading": null,
+         "fr": "⁠Do you have children? — Yes, I have two daughters.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "J’＿ dix-huit ans.",
+         "choices": [
+          "⁠ai⁠",
+          "⁠as⁠",
+          "⁠est⁠"
+         ],
+         "answer": "⁠ai⁠",
+         "explanation": "⁠Age uses avoir: j’ai … ans.⁠",
+         "translation": "⁠I am eighteen.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Sept et huit font ＿.",
+         "choices": [
+          "⁠quinze⁠",
+          "⁠douze⁠",
+          "⁠seize⁠"
+         ],
+         "answer": "⁠quinze⁠",
+         "explanation": "⁠7 + 8 = 15, quinze.⁠",
+         "translation": "⁠Seven and eight make fifteen.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠L’Ogre⁠",
+           "jp": "Tu as quel âge ?"
+          }
+         ],
+         "translation": "⁠The Ogre asks how old you are.⁠",
+         "choices": [
+          "⁠J’ai vingt ans.⁠",
+          "⁠Je suis vingt.⁠",
+          "⁠J’ai deux sœurs.⁠"
+         ],
+         "answer": "⁠J’ai vingt ans.⁠",
+         "explanation": "⁠In French you “have” years: j’ai vingt ans.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Ils ＿ une fille.",
+         "choices": [
+          "⁠ont⁠",
+          "⁠sont⁠",
+          "⁠avez⁠"
+         ],
+         "answer": "⁠ont⁠",
+         "explanation": "⁠They have = ils ont. Ils sont means “they are”.⁠",
+         "translation": "⁠They have a daughter.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w2-c2",
+     "title": "Des cailloux blancs",
+     "lessons": [
+      {
+       "slug": "fr-metiers",
+       "title": "Mon métier, mon numéro",
+       "objective": "Dire son métier, donner son numéro de téléphone et compter jusqu’à soixante.",
+       "minutes": 8,
+       "explanation": [
+        "⁠With a job, French uses no article: Je suis professeur (I am a teacher). Many jobs have two forms: étudiant / étudiante, vendeur / vendeuse, boulanger / boulangère.⁠",
+        "⁠Tens: vingt, trente (30), quarante (40), cinquante (50), soixante (60). Add the unit with a hyphen: vingt-deux, trente-cinq. With 1, say et un: vingt et un, trente et un.⁠",
+        "⁠French phone numbers have ten digits, read two by two: 06 12 25 40 31 is zéro six, douze, vingt-cinq, quarante, trente et un.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-metier",
+         "kind": "vocabulary",
+         "front": "le métier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the job, the trade⁠"
+        },
+        {
+         "slug": "fr-etudiant",
+         "kind": "vocabulary",
+         "front": "étudiant / étudiante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠student⁠"
+        },
+        {
+         "slug": "fr-professeur",
+         "kind": "vocabulary",
+         "front": "professeur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠teacher⁠"
+        },
+        {
+         "slug": "fr-medecin",
+         "kind": "vocabulary",
+         "front": "médecin",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠doctor⁠"
+        },
+        {
+         "slug": "fr-vendeur",
+         "kind": "vocabulary",
+         "front": "vendeur / vendeuse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠shop assistant⁠"
+        },
+        {
+         "slug": "fr-travailler",
+         "kind": "vocabulary",
+         "front": "travailler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to work⁠"
+        },
+        {
+         "slug": "fr-le-numero-tel",
+         "kind": "vocabulary",
+         "front": "le numéro de téléphone",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the phone number⁠"
+        },
+        {
+         "slug": "fr-trente",
+         "kind": "vocabulary",
+         "front": "trente",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠thirty⁠"
+        },
+        {
+         "slug": "fr-soixante",
+         "kind": "vocabulary",
+         "front": "soixante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠sixty⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Je suis étudiante et ma sœur est médecin.",
+         "reading": null,
+         "fr": "⁠I am a student and my sister is a doctor.⁠"
+        },
+        {
+         "jp": "Mon numéro de téléphone est le 06 30 21 45 60.",
+         "reading": null,
+         "fr": "⁠My phone number is 06 30 21 45 60.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I am a teacher.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠suis⁠",
+          "⁠professeur.⁠"
+         ],
+         "explanation": "⁠No article before a job after être.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Julie est ＿.",
+         "choices": [
+          "⁠vendeuse⁠",
+          "⁠vendeur⁠",
+          "⁠un vendeur⁠"
+         ],
+         "answer": "⁠vendeuse⁠",
+         "explanation": "⁠Vendeur becomes vendeuse for a woman, with no article.⁠",
+         "translation": "⁠Julie is a shop assistant.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Vingt et dix font ＿.",
+         "choices": [
+          "⁠trente⁠",
+          "⁠soixante⁠",
+          "⁠quarante⁠"
+         ],
+         "answer": "⁠trente⁠",
+         "explanation": "⁠20 + 10 = 30, trente.⁠",
+         "translation": "⁠Twenty and ten make thirty.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une employée⁠",
+           "jp": "Quel est votre numéro de téléphone ?"
+          }
+         ],
+         "translation": "⁠An employee asks for your phone number.⁠",
+         "choices": [
+          "⁠C’est le 06 14 52 33 20.⁠",
+          "⁠J’ai trente ans.⁠",
+          "⁠Je suis médecin.⁠"
+         ],
+         "answer": "⁠C’est le 06 14 52 33 20.⁠",
+         "explanation": "⁠You give it two digits at a time, starting with C’est le…⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-w3",
+   "title": "Le chemin d’Orléans",
+   "region": "Val de Loire",
+   "description": "Nommer les lieux de la ville avec un, une, des et il y a, demander son chemin, prendre un moyen de transport et dire où l’on va.",
+   "boss": {
+    "name": "Le Loup du Petit Chaperon rouge",
+    "glyph": "È",
+    "intro": "Au carrefour, le Loup montre toujours le chemin le plus long aux voyageurs. Demande ta route aux passants et arrive avant lui chez la grand-mère !"
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w3-c1",
+     "title": "Le plan de la ville",
+     "lessons": [
+      {
+       "slug": "fr-ville",
+       "title": "Dans la ville : un, une, des, il y a",
+       "objective": "Nommer les lieux et dire ce qu’il y a dans un quartier.",
+       "minutes": 8,
+       "explanation": [
+        "⁠“A” is un (masculine) or une (feminine). In the plural it becomes des, which English often leaves out: Il y a des magasins = There are shops.⁠",
+        "⁠Il y a means both “there is” and “there are”. It never changes: Il y a une gare. Il y a deux musées. For the negative: Il n’y a pas de gare (there is no station).⁠",
+        "⁠Most plurals just add a silent -s: le parc, les parcs. You hear the difference in the article: le / les, un / des.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-ville",
+         "kind": "vocabulary",
+         "front": "la ville",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the town, the city⁠"
+        },
+        {
+         "slug": "fr-la-rue",
+         "kind": "vocabulary",
+         "front": "la rue",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the street⁠"
+        },
+        {
+         "slug": "fr-la-gare",
+         "kind": "vocabulary",
+         "front": "la gare",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the station⁠"
+        },
+        {
+         "slug": "fr-la-boulangerie",
+         "kind": "vocabulary",
+         "front": "la boulangerie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the bakery⁠"
+        },
+        {
+         "slug": "fr-la-pharmacie",
+         "kind": "vocabulary",
+         "front": "la pharmacie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the pharmacy⁠"
+        },
+        {
+         "slug": "fr-le-musee",
+         "kind": "vocabulary",
+         "front": "le musée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the museum⁠"
+        },
+        {
+         "slug": "fr-le-marche",
+         "kind": "vocabulary",
+         "front": "le marché",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the market⁠"
+        },
+        {
+         "slug": "fr-l-ecole",
+         "kind": "vocabulary",
+         "front": "l’école",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the school⁠"
+        },
+        {
+         "slug": "gram-fr-il-y-a",
+         "kind": "grammar",
+         "front": "il y a…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠there is… / there are…⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Dans ma rue, il y a une boulangerie et des cafés.",
+         "reading": null,
+         "fr": "⁠In my street there is a bakery and there are cafés.⁠"
+        },
+        {
+         "jp": "Il y a un musée à Orléans ? — Oui, il y a trois musées.",
+         "reading": null,
+         "fr": "⁠Is there a museum in Orléans? — Yes, there are three museums.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Il y a ＿ pharmacie dans la rue.",
+         "choices": [
+          "⁠une⁠",
+          "⁠un⁠",
+          "⁠des⁠"
+         ],
+         "answer": "⁠une⁠",
+         "explanation": "⁠La pharmacie is feminine: une pharmacie.⁠",
+         "translation": "⁠There is a pharmacy in the street.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Il y a ＿ magasins près d’ici.",
+         "choices": [
+          "⁠des⁠",
+          "⁠un⁠",
+          "⁠une⁠"
+         ],
+         "answer": "⁠des⁠",
+         "explanation": "⁠Plural: des magasins.⁠",
+         "translation": "⁠There are shops near here.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il n’y a pas de gare dans ce village.",
+         "translation": "⁠This village has a station.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Il n’y a pas de… = there is no…⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “There is a market in the town.”⁠",
+         "answer": [
+          "⁠Il⁠",
+          "⁠y a⁠",
+          "⁠un marché⁠",
+          "⁠dans la ville.⁠"
+         ],
+         "explanation": "⁠Il y a + un + noun, then the place.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-directions",
+       "title": "Pardon, où est la gare ?",
+       "objective": "Demander son chemin et comprendre la réponse.",
+       "minutes": 8,
+       "explanation": [
+        "⁠To stop someone politely: Pardon, monsieur or Excusez-moi, madame. Then ask Où est la gare ? (Where is the station?) or Je cherche la gare (I’m looking for the station).⁠",
+        "⁠The answer often uses the vous form: Allez tout droit (go straight on), Tournez à gauche (turn left), Tournez à droite (turn right), Prenez la première rue (take the first street).⁠",
+        "⁠Do not mix up tout droit (straight on) and à droite (on the right). In droit the final t is silent; in droite you hear it.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-excusez-moi",
+         "kind": "vocabulary",
+         "front": "excusez-moi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠excuse me⁠"
+        },
+        {
+         "slug": "fr-ou-est",
+         "kind": "vocabulary",
+         "front": "Où est… ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Where is…?⁠"
+        },
+        {
+         "slug": "fr-a-gauche",
+         "kind": "vocabulary",
+         "front": "à gauche",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on the left⁠"
+        },
+        {
+         "slug": "fr-a-droite",
+         "kind": "vocabulary",
+         "front": "à droite",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on the right⁠"
+        },
+        {
+         "slug": "fr-tout-droit",
+         "kind": "vocabulary",
+         "front": "tout droit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠straight on⁠"
+        },
+        {
+         "slug": "fr-pres-de",
+         "kind": "vocabulary",
+         "front": "près de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠near⁠"
+        },
+        {
+         "slug": "fr-loin-de",
+         "kind": "vocabulary",
+         "front": "loin de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠far from⁠"
+        },
+        {
+         "slug": "fr-chercher",
+         "kind": "vocabulary",
+         "front": "chercher",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to look for⁠"
+        },
+        {
+         "slug": "fr-le-plan",
+         "kind": "vocabulary",
+         "front": "le plan",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the map (of a town)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Excusez-moi, je cherche le musée. — Allez tout droit, puis tournez à gauche.",
+         "reading": null,
+         "fr": "⁠Excuse me, I’m looking for the museum. — Go straight on, then turn left.⁠"
+        },
+        {
+         "jp": "La gare est loin ? — Non, elle est près du marché.",
+         "reading": null,
+         "fr": "⁠Is the station far? — No, it’s near the market.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un touriste⁠",
+           "jp": "Pardon, où est la gare, s’il vous plaît ?"
+          }
+         ],
+         "translation": "⁠A tourist is looking for the station.⁠",
+         "choices": [
+          "⁠Tout droit, puis à droite.⁠",
+          "⁠Oui, j’ai un plan.⁠",
+          "⁠Je suis à Paris.⁠"
+         ],
+         "answer": "⁠Tout droit, puis à droite.⁠",
+         "explanation": "⁠You answer a question with où by giving directions.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "La boulangerie n’est pas loin : elle est ＿ de la gare.",
+         "choices": [
+          "⁠près⁠",
+          "⁠loin⁠",
+          "⁠gauche⁠"
+         ],
+         "answer": "⁠près⁠",
+         "explanation": "⁠Pas loin means close: près de.⁠",
+         "translation": "⁠The bakery isn’t far: it’s near the station.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Tournez à gauche après l’école.",
+         "translation": "⁠You have to turn right.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠À gauche = left, à droite = right.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "＿ est la pharmacie ?",
+         "choices": [
+          "⁠Où⁠",
+          "⁠Quel⁠",
+          "⁠Comment⁠"
+         ],
+         "answer": "⁠Où⁠",
+         "explanation": "⁠Où (with an accent) = where.⁠",
+         "translation": "⁠Where is the pharmacy?⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w3-c2",
+     "title": "Le chemin le plus court",
+     "lessons": [
+      {
+       "slug": "fr-aller",
+       "title": "Je vais à… : aller et les transports",
+       "objective": "Dire où l’on va et comment on y va.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Aller (to go) is irregular: je vais, tu vas, il / elle va, nous allons, vous allez, ils / elles vont.⁠",
+        "⁠À (to, at) merges with le and les: à + le = au (au marché), à + les = aux. It stays à la (à la gare) and à l’ (à l’école). De does the same: de + le = du (près du musée), de + les = des.⁠",
+        "⁠Transport: en train, en bus, en voiture, en métro, but à pied (on foot) and à vélo (by bike). Countries: en France, en Italie (feminine), au Canada, au Japon (masculine); cities take à: à Paris.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-aller-sing",
+         "kind": "grammar",
+         "front": "je vais / tu vas / il va",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I go / you go / he goes (aller)⁠"
+        },
+        {
+         "slug": "gram-fr-aller-plur",
+         "kind": "grammar",
+         "front": "nous allons / vous allez / ils vont",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠we go / you go / they go (aller)⁠"
+        },
+        {
+         "slug": "gram-fr-au-a-la",
+         "kind": "grammar",
+         "front": "au / à la / à l’",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to the, at the⁠"
+        },
+        {
+         "slug": "fr-le-train",
+         "kind": "vocabulary",
+         "front": "le train",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the train⁠"
+        },
+        {
+         "slug": "fr-la-voiture",
+         "kind": "vocabulary",
+         "front": "la voiture",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the car⁠"
+        },
+        {
+         "slug": "fr-a-pied",
+         "kind": "vocabulary",
+         "front": "à pied",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on foot⁠"
+        },
+        {
+         "slug": "fr-le-velo",
+         "kind": "vocabulary",
+         "front": "le vélo",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the bicycle⁠"
+        },
+        {
+         "slug": "fr-le-billet",
+         "kind": "vocabulary",
+         "front": "le billet",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the ticket⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Je vais à l’école à pied et ma mère va au marché en bus.",
+         "reading": null,
+         "fr": "⁠I walk to school and my mother goes to the market by bus.⁠"
+        },
+        {
+         "jp": "Vous allez à Orléans en train ? — Oui, j’ai mon billet.",
+         "reading": null,
+         "fr": "⁠Are you going to Orléans by train? — Yes, I have my ticket.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Nous allons ＿ marché.",
+         "choices": [
+          "⁠au⁠",
+          "⁠à la⁠",
+          "⁠à le⁠"
+         ],
+         "answer": "⁠au⁠",
+         "explanation": "⁠À + le always becomes au.⁠",
+         "translation": "⁠We’re going to the market.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Tu ＿ à Paris ?",
+         "choices": [
+          "⁠vas⁠",
+          "⁠va⁠",
+          "⁠vais⁠"
+         ],
+         "answer": "⁠vas⁠",
+         "explanation": "⁠With tu: vas.⁠",
+         "translation": "⁠Are you going to Paris?⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I go to the station by bike.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠vais⁠",
+          "⁠à la gare⁠",
+          "⁠à vélo.⁠"
+         ],
+         "explanation": "⁠Subject, verb, place, then transport.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "La gare est loin : on y va ＿ voiture.",
+         "choices": [
+          "⁠en⁠",
+          "⁠à⁠",
+          "⁠au⁠"
+         ],
+         "answer": "⁠en⁠",
+         "explanation": "⁠En with vehicles you sit inside: en voiture, en train.⁠",
+         "translation": "⁠The station is far: we’ll go by car.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-w4",
+   "title": "Trois souhaits à Blois",
+   "region": "Val de Loire",
+   "description": "Parler de ce que l’on mange avec du, de la, des, commander au café et dire ce que l’on aime ou non.",
+   "boss": {
+    "name": "Le Bûcheron au boudin",
+    "glyph": "Œ",
+    "intro": "Trois souhaits, et le premier pour un boudin… qui s’est collé à son nez ! Le Bûcheron ne sait plus demander ce qu’il veut. Montre-lui comment on commande un vrai repas."
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w4-c1",
+     "title": "Le marché de Blois",
+     "lessons": [
+      {
+       "slug": "fr-nourriture",
+       "title": "Du pain, de la soupe : les partitifs",
+       "objective": "Dire ce que l’on mange et ce que l’on boit.",
+       "minutes": 9,
+       "explanation": [
+        "⁠To talk about an amount you do not count, French uses du (masculine), de la (feminine) or de l’ (before a vowel): du pain, de la soupe, de l’eau. English says “some bread” or just “bread”, but French always needs the little word.⁠",
+        "⁠For things you can count, use un, une, des: une pomme, des œufs. In œuf you hear the f, but in the plural œufs the f and s are silent: “uh”.⁠",
+        "⁠Manger (to eat): je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent. Boire (to drink): je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-pain",
+         "kind": "vocabulary",
+         "front": "le pain",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the bread⁠"
+        },
+        {
+         "slug": "fr-le-fromage",
+         "kind": "vocabulary",
+         "front": "le fromage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the cheese⁠"
+        },
+        {
+         "slug": "fr-l-eau",
+         "kind": "vocabulary",
+         "front": "l’eau",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the water⁠"
+        },
+        {
+         "slug": "fr-la-viande",
+         "kind": "vocabulary",
+         "front": "la viande",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the meat⁠"
+        },
+        {
+         "slug": "fr-le-legume",
+         "kind": "vocabulary",
+         "front": "le légume",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the vegetable⁠"
+        },
+        {
+         "slug": "fr-la-pomme",
+         "kind": "vocabulary",
+         "front": "la pomme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the apple⁠"
+        },
+        {
+         "slug": "fr-l-oeuf",
+         "kind": "vocabulary",
+         "front": "l’œuf",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the egg⁠"
+        },
+        {
+         "slug": "fr-manger",
+         "kind": "vocabulary",
+         "front": "manger",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to eat⁠"
+        },
+        {
+         "slug": "fr-boire",
+         "kind": "vocabulary",
+         "front": "boire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to drink⁠"
+        },
+        {
+         "slug": "gram-fr-partitif",
+         "kind": "grammar",
+         "front": "du / de la / de l’",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠some, any (uncounted amount)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Au petit déjeuner, je mange du pain et je bois du thé.",
+         "reading": null,
+         "fr": "⁠For breakfast I eat bread and drink tea.⁠"
+        },
+        {
+         "jp": "Il y a de la viande, des légumes et de l’eau.",
+         "reading": null,
+         "fr": "⁠There is meat, vegetables and water.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Je mange ＿ fromage.",
+         "choices": [
+          "⁠du⁠",
+          "⁠de la⁠",
+          "⁠de l’⁠"
+         ],
+         "answer": "⁠du⁠",
+         "explanation": "⁠Le fromage is masculine: du fromage.⁠",
+         "translation": "⁠I eat some cheese.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Vous buvez ＿ eau ?",
+         "choices": [
+          "⁠de l’⁠",
+          "⁠du⁠",
+          "⁠de la⁠"
+         ],
+         "answer": "⁠de l’⁠",
+         "explanation": "⁠Eau starts with a vowel: de l’eau.⁠",
+         "translation": "⁠Are you drinking water?⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le matin, je ＿ du café.",
+         "choices": [
+          "⁠bois⁠",
+          "⁠mange⁠",
+          "⁠suis⁠"
+         ],
+         "answer": "⁠bois⁠",
+         "explanation": "⁠You drink coffee: boire, je bois.⁠",
+         "translation": "⁠In the morning I drink coffee.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Elle mange une pomme.",
+         "translation": "⁠She is drinking something.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Manger = to eat; une pomme = an apple.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-cafe",
+       "title": "Je voudrais un café : commander",
+       "objective": "Commander au café ou au restaurant et demander l’addition.",
+       "minutes": 8,
+       "explanation": [
+        "⁠To order politely, say Je voudrais… (I would like…) and finish with s’il vous plaît (please). Je veux (I want) sounds abrupt.⁠",
+        "⁠The waiter may ask: Vous désirez ? (What would you like?), Et comme boisson ? (And to drink?), C’est tout ? (Is that all?). To pay: L’addition, s’il vous plaît.⁠",
+        "⁠A French menu often has une entrée (starter), un plat (main course) and un dessert. Careful: une entrée is not the main course. Le plat du jour is the dish of the day.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-je-voudrais",
+         "kind": "vocabulary",
+         "front": "je voudrais…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I would like…⁠"
+        },
+        {
+         "slug": "fr-s-il-vous-plait",
+         "kind": "vocabulary",
+         "front": "s’il vous plaît",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠please (polite)⁠"
+        },
+        {
+         "slug": "fr-l-addition",
+         "kind": "vocabulary",
+         "front": "l’addition",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the bill⁠"
+        },
+        {
+         "slug": "fr-la-carte",
+         "kind": "vocabulary",
+         "front": "la carte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the menu⁠"
+        },
+        {
+         "slug": "fr-l-entree",
+         "kind": "vocabulary",
+         "front": "l’entrée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the starter⁠"
+        },
+        {
+         "slug": "fr-le-plat",
+         "kind": "vocabulary",
+         "front": "le plat",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the main course⁠"
+        },
+        {
+         "slug": "fr-la-boisson",
+         "kind": "vocabulary",
+         "front": "la boisson",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the drink⁠"
+        },
+        {
+         "slug": "fr-le-serveur",
+         "kind": "vocabulary",
+         "front": "le serveur / la serveuse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the waiter / the waitress⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Bonjour, je voudrais une salade et un jus d’orange, s’il vous plaît.",
+         "reading": null,
+         "fr": "⁠Hello, I would like a salad and an orange juice, please.⁠"
+        },
+        {
+         "jp": "L’addition, s’il vous plaît ! — Oui, tout de suite.",
+         "reading": null,
+         "fr": "⁠The bill, please! — Yes, right away.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le serveur⁠",
+           "jp": "Bonjour ! Vous désirez ?"
+          }
+         ],
+         "translation": "⁠The waiter takes your order.⁠",
+         "choices": [
+          "⁠Je voudrais un café, s’il vous plaît.⁠",
+          "⁠Je m’appelle Café.⁠",
+          "⁠Le café est à gauche.⁠"
+         ],
+         "answer": "⁠Je voudrais un café, s’il vous plaît.⁠",
+         "explanation": "⁠Order with je voudrais… s’il vous plaît.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Nous avons fini. ＿, s’il vous plaît !",
+         "choices": [
+          "⁠L’addition⁠",
+          "⁠La carte⁠",
+          "⁠L’entrée⁠"
+         ],
+         "answer": "⁠L’addition⁠",
+         "explanation": "⁠At the end of the meal you ask for the bill: l’addition.⁠",
+         "translation": "⁠We’ve finished. The bill, please!⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I would like the dish of the day.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠voudrais⁠",
+          "⁠le plat⁠",
+          "⁠du jour.⁠"
+         ],
+         "explanation": "⁠Je voudrais + le plat du jour.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "L’entrée est une soupe.",
+         "translation": "⁠The soup is the first course.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠L’entrée is the starter, before le plat.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w4-c2",
+     "title": "Le nez et le boudin",
+     "lessons": [
+      {
+       "slug": "fr-gouts",
+       "title": "J’aime, je n’aime pas : les goûts et la négation",
+       "objective": "Dire ce que l’on aime et former une phrase négative.",
+       "minutes": 9,
+       "explanation": [
+        "⁠After aimer (to like, to love), adorer and détester, use le, la, les even for things in general: J’aime le chocolat = I like chocolate.⁠",
+        "⁠To make a sentence negative, put ne… pas around the verb: Je ne mange pas. Before a vowel, ne becomes n’: Je n’aime pas le café. In conversation many people drop the ne: J’aime pas.⁠",
+        "⁠After a negative verb, du, de la, un, une, des become de (or d’): Je mange de la viande → Je ne mange pas de viande. But le, la, les stay the same: Je n’aime pas la viande.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-aimer",
+         "kind": "vocabulary",
+         "front": "aimer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to like, to love⁠"
+        },
+        {
+         "slug": "fr-adorer",
+         "kind": "vocabulary",
+         "front": "adorer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to adore, to really love⁠"
+        },
+        {
+         "slug": "fr-detester",
+         "kind": "vocabulary",
+         "front": "détester",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to hate⁠"
+        },
+        {
+         "slug": "fr-preferer",
+         "kind": "vocabulary",
+         "front": "préférer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to prefer⁠"
+        },
+        {
+         "slug": "gram-fr-ne-pas",
+         "kind": "grammar",
+         "front": "ne… pas",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠not (around the verb)⁠"
+        },
+        {
+         "slug": "gram-fr-pas-de",
+         "kind": "grammar",
+         "front": "pas de / pas d’",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠no, not any⁠"
+        },
+        {
+         "slug": "fr-beaucoup",
+         "kind": "vocabulary",
+         "front": "beaucoup",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠a lot⁠"
+        },
+        {
+         "slug": "fr-bon",
+         "kind": "vocabulary",
+         "front": "bon / bonne",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠good⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "J’aime beaucoup le fromage, mais je n’aime pas le lait.",
+         "reading": null,
+         "fr": "⁠I like cheese a lot, but I don’t like milk.⁠"
+        },
+        {
+         "jp": "Je ne bois pas de café. Je préfère le thé.",
+         "reading": null,
+         "fr": "⁠I don’t drink coffee. I prefer tea.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Je ne mange pas ＿ viande.",
+         "choices": [
+          "⁠de⁠",
+          "⁠de la⁠",
+          "⁠la⁠"
+         ],
+         "answer": "⁠de⁠",
+         "explanation": "⁠After a negative, de la becomes de.⁠",
+         "translation": "⁠I don’t eat meat.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I don’t like coffee.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠n’aime⁠",
+          "⁠pas⁠",
+          "⁠le café.⁠"
+         ],
+         "explanation": "⁠Ne (n’) goes before the verb and pas after it.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "J’aime ＿ chocolat.",
+         "choices": [
+          "⁠le⁠",
+          "⁠du⁠",
+          "⁠de⁠"
+         ],
+         "answer": "⁠le⁠",
+         "explanation": "⁠After aimer, use le, la, les for things in general.⁠",
+         "translation": "⁠I like chocolate.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Bûcheron⁠",
+           "jp": "Vous aimez le boudin ?"
+          }
+         ],
+         "translation": "⁠The Woodcutter asks if you like black pudding.⁠",
+         "choices": [
+          "⁠Non, je n’aime pas ça.⁠",
+          "⁠Non, je suis bûcheron.⁠",
+          "⁠Oui, à gauche.⁠"
+         ],
+         "answer": "⁠Non, je n’aime pas ça.⁠",
+         "explanation": "⁠Je n’aime pas ça = I don’t like it.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-w5",
+   "title": "Cent ans de sommeil à Ussé",
+   "region": "Val de Loire",
+   "description": "Demander et dire l’heure, conjuguer les verbes en -er, raconter sa journée avec les verbes pronominaux et les jours de la semaine.",
+   "boss": {
+    "name": "La Vieille Fée au fuseau",
+    "glyph": "Â",
+    "intro": "On a oublié de l’inviter au baptême, et tout le château d’Ussé dort depuis cent ans. Lis l’heure, réveille les cuisiniers et raconte une journée entière pour que les horloges repartent."
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w5-c1",
+     "title": "Les horloges arrêtées",
+     "lessons": [
+      {
+       "slug": "fr-heure",
+       "title": "Quelle heure est-il ?",
+       "objective": "Demander et donner l’heure et un horaire.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Quelle heure est-il ? (or, more casual, Il est quelle heure ?). Answer with Il est… heure(s): Il est une heure, il est trois heures. The word heure is never left out.⁠",
+        "⁠Et quart = quarter past, et demie = half past, moins le quart = quarter to: huit heures et demie = 8:30; neuf heures moins le quart = 8:45. Noon is midi, midnight is minuit.⁠",
+        "⁠Timetables use the 24-hour clock: 18 h 30 is dix-huit heures trente. To say at what time: à huit heures. From… to…: de neuf heures à midi.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-quelle-heure",
+         "kind": "vocabulary",
+         "front": "Quelle heure est-il ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠What time is it?⁠"
+        },
+        {
+         "slug": "fr-l-heure",
+         "kind": "vocabulary",
+         "front": "l’heure",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the hour, the time⁠"
+        },
+        {
+         "slug": "fr-midi",
+         "kind": "vocabulary",
+         "front": "midi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠noon⁠"
+        },
+        {
+         "slug": "fr-minuit",
+         "kind": "vocabulary",
+         "front": "minuit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠midnight⁠"
+        },
+        {
+         "slug": "fr-et-demie",
+         "kind": "vocabulary",
+         "front": "et demie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠half past⁠"
+        },
+        {
+         "slug": "fr-et-quart",
+         "kind": "vocabulary",
+         "front": "et quart",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠quarter past⁠"
+        },
+        {
+         "slug": "fr-moins-le-quart",
+         "kind": "vocabulary",
+         "front": "moins le quart",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠quarter to⁠"
+        },
+        {
+         "slug": "fr-ouvert",
+         "kind": "vocabulary",
+         "front": "ouvert / ouverte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠open⁠"
+        },
+        {
+         "slug": "fr-ferme",
+         "kind": "vocabulary",
+         "front": "fermé / fermée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠closed⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Il est sept heures et demie : le château dort.",
+         "reading": null,
+         "fr": "⁠It is half past seven: the castle is asleep.⁠"
+        },
+        {
+         "jp": "Le musée est ouvert de dix heures à midi.",
+         "reading": null,
+         "fr": "⁠The museum is open from ten to noon.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un passant⁠",
+           "jp": "Pardon, quelle heure est-il ?"
+          }
+         ],
+         "translation": "⁠A passer-by asks for the time.⁠",
+         "choices": [
+          "⁠Il est midi et quart.⁠",
+          "⁠Elle est ouverte.⁠",
+          "⁠J’ai une heure.⁠"
+         ],
+         "answer": "⁠Il est midi et quart.⁠",
+         "explanation": "⁠You give the time with il est…⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠It is 8:30. Complete the sentence.⁠",
+         "sentence": "Il est huit heures ＿.",
+         "choices": [
+          "⁠et demie⁠",
+          "⁠et quart⁠",
+          "⁠moins le quart⁠"
+         ],
+         "answer": "⁠et demie⁠",
+         "explanation": "⁠Half past = et demie.⁠",
+         "translation": "⁠It is half past eight.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il est neuf heures moins le quart.",
+         "translation": "⁠It is 8:45.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Moins le quart = a quarter less: 9:00 minus 15 minutes.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "La boulangerie est ＿ le lundi : on achète du pain le mardi.",
+         "choices": [
+          "⁠fermée⁠",
+          "⁠ouverte⁠",
+          "⁠loin⁠"
+         ],
+         "answer": "⁠fermée⁠",
+         "explanation": "⁠If you buy bread on Tuesday, it’s because the bakery is closed on Mondays.⁠",
+         "translation": "⁠The bakery is closed on Mondays: we buy bread on Tuesdays.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-verbes-er",
+       "title": "Je parle, tu parles : les verbes en -er",
+       "objective": "Conjuguer les verbes réguliers au présent et poser des questions.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Most French verbs end in -er. Remove -er and add -e, -es, -e, -ons, -ez, -ent: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.⁠",
+        "⁠Good news: je parle, tu parles, il parle and ils parlent all sound exactly the same, because the endings are silent. Only -ons and -ez are heard. Before a vowel, je becomes j’: j’habite, j’écoute.⁠",
+        "⁠The French present covers both “I speak” and “I am speaking”. To ask a question, raise your voice (Tu parles français ?) or start with Est-ce que: Est-ce que tu parles français ?⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-er-present",
+         "kind": "grammar",
+         "front": "-e / -es / -e / -ons / -ez / -ent",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠present endings of -er verbs⁠"
+        },
+        {
+         "slug": "gram-fr-est-ce-que",
+         "kind": "grammar",
+         "front": "Est-ce que… ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠yes-or-no question opener⁠"
+        },
+        {
+         "slug": "fr-parler",
+         "kind": "vocabulary",
+         "front": "parler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to speak⁠"
+        },
+        {
+         "slug": "fr-habiter",
+         "kind": "vocabulary",
+         "front": "habiter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to live (somewhere)⁠"
+        },
+        {
+         "slug": "fr-ecouter",
+         "kind": "vocabulary",
+         "front": "écouter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to listen to⁠"
+        },
+        {
+         "slug": "fr-regarder",
+         "kind": "vocabulary",
+         "front": "regarder",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to watch, to look at⁠"
+        },
+        {
+         "slug": "fr-etudier",
+         "kind": "vocabulary",
+         "front": "étudier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to study⁠"
+        },
+        {
+         "slug": "fr-dormir",
+         "kind": "vocabulary",
+         "front": "dormir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to sleep⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "J’habite à Tours et j’étudie le français.",
+         "reading": null,
+         "fr": "⁠I live in Tours and I study French.⁠"
+        },
+        {
+         "jp": "Est-ce que vous parlez anglais ? — Oui, un peu.",
+         "reading": null,
+         "fr": "⁠Do you speak English? — Yes, a little.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Nous ＿ de la musique.",
+         "choices": [
+          "⁠écoutons⁠",
+          "⁠écoutez⁠",
+          "⁠écoutent⁠"
+         ],
+         "answer": "⁠écoutons⁠",
+         "explanation": "⁠With nous: -ons.⁠",
+         "translation": "⁠We are listening to music.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Mes parents ＿ à Blois.",
+         "choices": [
+          "⁠habitent⁠",
+          "⁠habite⁠",
+          "⁠habitons⁠"
+         ],
+         "answer": "⁠habitent⁠",
+         "explanation": "⁠Mes parents = ils: -ent, which is silent.⁠",
+         "translation": "⁠My parents live in Blois.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “Do you speak French?”⁠",
+         "answer": [
+          "⁠Est-ce que⁠",
+          "⁠tu⁠",
+          "⁠parles⁠",
+          "⁠français ?⁠"
+         ],
+         "explanation": "⁠Est-ce que + subject + verb.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Est-ce que tu ＿ la télévision ?",
+         "choices": [
+          "⁠regardes⁠",
+          "⁠regarde⁠",
+          "⁠regardez⁠"
+         ],
+         "answer": "⁠regardes⁠",
+         "explanation": "⁠With tu: -es.⁠",
+         "translation": "⁠Are you watching television?⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w5-c2",
+     "title": "Le réveil du château",
+     "lessons": [
+      {
+       "slug": "fr-journee",
+       "title": "Je me lève à sept heures : la journée",
+       "objective": "Raconter sa journée et sa semaine.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Many daily actions use a reflexive verb, with a small pronoun: je me lève (I get up), tu te lèves, il / elle se lève, nous nous levons, vous vous levez, ils / elles se lèvent. Before a vowel or silent h: je m’habille.⁠",
+        "⁠Days: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. They take no capital letter. With le it means every week: le samedi = on Saturdays. Without le, one day only: samedi = this Saturday.⁠",
+        "⁠Moments: le matin (in the morning), l’après-midi (in the afternoon), le soir (in the evening). No word for “in”: Le soir, je lis. Order your story with d’abord (first), puis or ensuite (then).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-se-lever",
+         "kind": "vocabulary",
+         "front": "se lever",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to get up⁠"
+        },
+        {
+         "slug": "fr-se-coucher",
+         "kind": "vocabulary",
+         "front": "se coucher",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to go to bed⁠"
+        },
+        {
+         "slug": "fr-s-habiller",
+         "kind": "vocabulary",
+         "front": "s’habiller",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to get dressed⁠"
+        },
+        {
+         "slug": "gram-fr-pronominaux",
+         "kind": "grammar",
+         "front": "je me… / tu te… / il se…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠myself / yourself / himself (reflexive verbs)⁠"
+        },
+        {
+         "slug": "fr-le-matin",
+         "kind": "vocabulary",
+         "front": "le matin",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the morning, in the morning⁠"
+        },
+        {
+         "slug": "fr-l-apres-midi",
+         "kind": "vocabulary",
+         "front": "l’après-midi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the afternoon, in the afternoon⁠"
+        },
+        {
+         "slug": "fr-le-soir",
+         "kind": "vocabulary",
+         "front": "le soir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the evening, in the evening⁠"
+        },
+        {
+         "slug": "fr-la-semaine",
+         "kind": "vocabulary",
+         "front": "la semaine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the week⁠"
+        },
+        {
+         "slug": "fr-lundi",
+         "kind": "vocabulary",
+         "front": "lundi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Monday⁠"
+        },
+        {
+         "slug": "fr-dimanche",
+         "kind": "vocabulary",
+         "front": "dimanche",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Sunday⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le matin, je me lève à sept heures et je m’habille.",
+         "reading": null,
+         "fr": "⁠In the morning I get up at seven and get dressed.⁠"
+        },
+        {
+         "jp": "Le dimanche, nous nous couchons tard.",
+         "reading": null,
+         "fr": "⁠On Sundays we go to bed late.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Tu ＿ à quelle heure ?",
+         "choices": [
+          "⁠te lèves⁠",
+          "⁠se lève⁠",
+          "⁠me lève⁠"
+         ],
+         "answer": "⁠te lèves⁠",
+         "explanation": "⁠With tu, the pronoun is te and the ending -es.⁠",
+         "translation": "⁠What time do you get up?⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Le lundi, je travaille.",
+         "translation": "⁠The person works every Monday.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Le lundi = on Mondays, every week.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I go to bed at eleven.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠me couche⁠",
+          "⁠à⁠",
+          "⁠onze heures.⁠"
+         ],
+         "explanation": "⁠Je + me + verb, then the time.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le ＿, je dîne avec ma famille.",
+         "choices": [
+          "⁠soir⁠",
+          "⁠matin⁠",
+          "⁠midi⁠"
+         ],
+         "answer": "⁠soir⁠",
+         "explanation": "⁠Dîner is the evening meal in France.⁠",
+         "translation": "⁠In the evening I have dinner with my family.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-w6",
+   "title": "Trois robes à Tours",
+   "region": "Val de Loire",
+   "description": "Décrire des vêtements et leurs couleurs, accorder les adjectifs, demander un prix et compter jusqu’à cent.",
+   "boss": {
+    "name": "L’Âne aux écus d’or",
+    "glyph": "Ô",
+    "intro": "L’Âne du roi garde les trois robes de Peau d’Âne : couleur du temps, couleur de lune et couleur de soleil. Nomme chaque couleur, accorde chaque adjectif et discute le prix."
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w6-c1",
+     "title": "Les soies de Tours",
+     "lessons": [
+      {
+       "slug": "fr-vetements",
+       "title": "Les vêtements et les couleurs",
+       "objective": "Dire ce que l’on porte et de quelle couleur.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Porter means “to wear” as well as “to carry”: Elle porte une robe bleue. Mettre (to put on): je mets, tu mets, il met, nous mettons, vous mettez, ils mettent.⁠",
+        "⁠Colours come after the noun and agree with it: un manteau vert, une robe verte, des manteaux verts, des robes vertes. White is irregular: blanc / blanche.⁠",
+        "⁠Colours that already end in -e do not change in the feminine: rouge, jaune, rose. Orange and marron never change at all: des chaussures marron.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-robe",
+         "kind": "vocabulary",
+         "front": "la robe",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the dress⁠"
+        },
+        {
+         "slug": "fr-le-pantalon",
+         "kind": "vocabulary",
+         "front": "le pantalon",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the trousers⁠"
+        },
+        {
+         "slug": "fr-la-chemise",
+         "kind": "vocabulary",
+         "front": "la chemise",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the shirt⁠"
+        },
+        {
+         "slug": "fr-le-manteau",
+         "kind": "vocabulary",
+         "front": "le manteau",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the coat⁠"
+        },
+        {
+         "slug": "fr-les-chaussures",
+         "kind": "vocabulary",
+         "front": "les chaussures",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the shoes⁠"
+        },
+        {
+         "slug": "fr-porter",
+         "kind": "vocabulary",
+         "front": "porter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to wear, to carry⁠"
+        },
+        {
+         "slug": "fr-rouge",
+         "kind": "vocabulary",
+         "front": "rouge",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠red⁠"
+        },
+        {
+         "slug": "fr-bleu",
+         "kind": "vocabulary",
+         "front": "bleu / bleue",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠blue⁠"
+        },
+        {
+         "slug": "fr-blanc",
+         "kind": "vocabulary",
+         "front": "blanc / blanche",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠white⁠"
+        },
+        {
+         "slug": "fr-noir",
+         "kind": "vocabulary",
+         "front": "noir / noire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠black⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Aujourd’hui, je porte un pantalon noir et une chemise blanche.",
+         "reading": null,
+         "fr": "⁠Today I am wearing black trousers and a white shirt.⁠"
+        },
+        {
+         "jp": "Le Petit Chaperon rouge met son manteau.",
+         "reading": null,
+         "fr": "⁠Little Red Riding Hood puts on her coat.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Elle porte une chemise ＿.",
+         "choices": [
+          "⁠blanche⁠",
+          "⁠blanc⁠",
+          "⁠blancs⁠"
+         ],
+         "answer": "⁠blanche⁠",
+         "explanation": "⁠Chemise is feminine: blanche.⁠",
+         "translation": "⁠She is wearing a white shirt.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "J’ai des chaussures ＿.",
+         "choices": [
+          "⁠noires⁠",
+          "⁠noir⁠",
+          "⁠noire⁠"
+         ],
+         "answer": "⁠noires⁠",
+         "explanation": "⁠Chaussures is feminine plural: noires.⁠",
+         "translation": "⁠I have black shoes.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “He is wearing a blue coat.”⁠",
+         "answer": [
+          "⁠Il⁠",
+          "⁠porte⁠",
+          "⁠un manteau⁠",
+          "⁠bleu.⁠"
+         ],
+         "explanation": "⁠The colour comes after the noun.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Marc met un pantalon.",
+         "translation": "⁠Marc is putting on trousers.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Mettre = to put on. Un pantalon is singular in French.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-adjectifs",
+       "title": "Grand, petit, beau : décrire",
+       "objective": "Décrire une personne ou un objet en accordant l’adjectif.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Most adjectives add -e for the feminine and -s for the plural: grand, grande, grands, grandes. The d is silent in grand but heard in grande.⁠",
+        "⁠Most adjectives come after the noun, but a few short, common ones come before: petit, grand, bon, beau, jeune, vieux, nouveau. Une petite robe, un grand château.⁠",
+        "⁠Three irregular ones to know: beau / belle (beautiful), nouveau / nouvelle (new), vieux / vieille (old). Très = very: très belle. Mais = but: petit mais beau.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-grand",
+         "kind": "vocabulary",
+         "front": "grand / grande",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠tall, big⁠"
+        },
+        {
+         "slug": "fr-petit",
+         "kind": "vocabulary",
+         "front": "petit / petite",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠small, short⁠"
+        },
+        {
+         "slug": "fr-beau",
+         "kind": "vocabulary",
+         "front": "beau / belle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠beautiful, handsome⁠"
+        },
+        {
+         "slug": "fr-vieux",
+         "kind": "vocabulary",
+         "front": "vieux / vieille",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠old⁠"
+        },
+        {
+         "slug": "fr-nouveau",
+         "kind": "vocabulary",
+         "front": "nouveau / nouvelle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠new⁠"
+        },
+        {
+         "slug": "fr-jeune",
+         "kind": "vocabulary",
+         "front": "jeune",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠young⁠"
+        },
+        {
+         "slug": "fr-gentil",
+         "kind": "vocabulary",
+         "front": "gentil / gentille",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠kind, nice⁠"
+        },
+        {
+         "slug": "fr-tres",
+         "kind": "vocabulary",
+         "front": "très",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠very⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "La princesse est jeune et très belle.",
+         "reading": null,
+         "fr": "⁠The princess is young and very beautiful.⁠"
+        },
+        {
+         "jp": "C’est un vieux château, mais il a une nouvelle porte.",
+         "reading": null,
+         "fr": "⁠It’s an old castle, but it has a new door.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Ma sœur est ＿.",
+         "choices": [
+          "⁠grande⁠",
+          "⁠grand⁠",
+          "⁠grands⁠"
+         ],
+         "answer": "⁠grande⁠",
+         "explanation": "⁠Sœur is feminine: grande.⁠",
+         "translation": "⁠My sister is tall.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "C’est une ＿ robe.",
+         "choices": [
+          "⁠belle⁠",
+          "⁠beau⁠",
+          "⁠bel⁠"
+         ],
+         "answer": "⁠belle⁠",
+         "explanation": "⁠Robe is feminine: belle.⁠",
+         "translation": "⁠It’s a beautiful dress.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “It’s a small house.”⁠",
+         "answer": [
+          "⁠C’est⁠",
+          "⁠une⁠",
+          "⁠petite⁠",
+          "⁠maison.⁠"
+         ],
+         "explanation": "⁠Petit comes before the noun and agrees: petite.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Mon grand-père est très vieux.",
+         "translation": "⁠My grandfather is young.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Vieux = old, the opposite of jeune.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w6-c2",
+     "title": "Le prix de la lune",
+     "lessons": [
+      {
+       "slug": "fr-prix",
+       "title": "C’est combien ? Les prix jusqu’à cent",
+       "objective": "Demander un prix, montrer un article et compter de 60 à 100.",
+       "minutes": 9,
+       "explanation": [
+        "⁠To ask a price: C’est combien ? or Ça coûte combien ? Answer: C’est dix euros. Ça coûte vingt euros cinquante (20,50 €: French uses a comma for decimals).⁠",
+        "⁠After 60, French counts differently. 70 is sixty-ten: soixante-dix, then soixante et onze (71), soixante-douze (72). 80 is four-twenties: quatre-vingts, quatre-vingt-un (81). 90 is quatre-vingt-dix, 91 is quatre-vingt-onze. 100 is cent.⁠",
+        "⁠“This” is ce before a masculine noun (ce pantalon), cet before a masculine noun starting with a vowel (cet homme), cette before a feminine noun (cette robe) and ces in the plural (ces chaussures).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-c-est-combien",
+         "kind": "vocabulary",
+         "front": "C’est combien ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠How much is it?⁠"
+        },
+        {
+         "slug": "fr-cher",
+         "kind": "vocabulary",
+         "front": "cher / chère",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠expensive, dear⁠"
+        },
+        {
+         "slug": "fr-acheter",
+         "kind": "vocabulary",
+         "front": "acheter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to buy⁠"
+        },
+        {
+         "slug": "fr-payer",
+         "kind": "vocabulary",
+         "front": "payer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to pay⁠"
+        },
+        {
+         "slug": "fr-le-magasin",
+         "kind": "vocabulary",
+         "front": "le magasin",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the shop⁠"
+        },
+        {
+         "slug": "fr-soixante-dix",
+         "kind": "vocabulary",
+         "front": "soixante-dix",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠seventy⁠"
+        },
+        {
+         "slug": "fr-quatre-vingts",
+         "kind": "vocabulary",
+         "front": "quatre-vingts",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠eighty⁠"
+        },
+        {
+         "slug": "fr-quatre-vingt-dix",
+         "kind": "vocabulary",
+         "front": "quatre-vingt-dix",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠ninety⁠"
+        },
+        {
+         "slug": "fr-cent",
+         "kind": "vocabulary",
+         "front": "cent",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠one hundred⁠"
+        },
+        {
+         "slug": "gram-fr-ce-cette-ces",
+         "kind": "grammar",
+         "front": "ce / cette / ces",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠this / these⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "C’est combien, cette robe ? — Quatre-vingts euros. — C’est trop cher !",
+         "reading": null,
+         "fr": "⁠How much is this dress? — Eighty euros. — That’s too expensive!⁠"
+        },
+        {
+         "jp": "Je voudrais acheter ces chaussures. Je paie par carte.",
+         "reading": null,
+         "fr": "⁠I would like to buy these shoes. I’m paying by card.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "J’aime ＿ chemise.",
+         "choices": [
+          "⁠cette⁠",
+          "⁠ce⁠",
+          "⁠ces⁠"
+         ],
+         "answer": "⁠cette⁠",
+         "explanation": "⁠Chemise is feminine: cette.⁠",
+         "translation": "⁠I like this shirt.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠The price is €75. Complete the sentence.⁠",
+         "sentence": "Ça coûte ＿ euros.",
+         "choices": [
+          "⁠soixante-quinze⁠",
+          "⁠soixante-cinq⁠",
+          "⁠quatre-vingt-cinq⁠"
+         ],
+         "answer": "⁠soixante-quinze⁠",
+         "explanation": "⁠75 = sixty-fifteen: soixante-quinze.⁠",
+         "translation": "⁠It costs 75 euros.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une cliente⁠",
+           "jp": "Pardon, c’est combien, ce manteau ?"
+          }
+         ],
+         "translation": "⁠A customer asks you for the price of a coat.⁠",
+         "choices": [
+          "⁠Quatre-vingt-dix euros.⁠",
+          "⁠Il est noir.⁠",
+          "⁠À neuf heures.⁠"
+         ],
+         "answer": "⁠Quatre-vingt-dix euros.⁠",
+         "explanation": "⁠Combien asks for a price or a number.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Cette robe est trop chère.",
+         "translation": "⁠The dress is cheap.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Trop cher = too expensive.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-w7",
+   "title": "Avant minuit à Chenonceau",
+   "region": "Val de Loire",
+   "description": "Parler du temps, des saisons et des dates, dire ce que l’on fait pendant ses loisirs, inviter quelqu’un et annoncer un projet.",
+   "boss": {
+    "name": "Le Rat cocher",
+    "glyph": "Î",
+    "intro": "La marraine de Cendrillon a changé un gros rat en cocher à moustaches. Il ne partira pour le bal que si tu lui dis quel temps il fait, quel jour on est… et ce que tu vas faire ce soir."
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w7-c1",
+     "title": "Le jardin de la marraine",
+     "lessons": [
+      {
+       "slug": "fr-meteo",
+       "title": "Il fait beau : le temps et les saisons",
+       "objective": "Parler du temps qu’il fait, des saisons et de la date.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Weather uses il fait (it makes): il fait beau (the weather is nice), il fait chaud (it’s hot), il fait froid (it’s cold). But il pleut (it’s raining) and il neige (it’s snowing).⁠",
+        "⁠For a person, use avoir: J’ai chaud, j’ai froid (I’m hot, I’m cold). Seasons: au printemps, en été, en automne, en hiver.⁠",
+        "⁠Dates: Nous sommes le 14 juillet. Use le and the plain number, except for the first: le premier mai. Months take no capital: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-il-fait-beau",
+         "kind": "vocabulary",
+         "front": "il fait beau",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the weather is nice⁠"
+        },
+        {
+         "slug": "fr-il-fait-chaud",
+         "kind": "vocabulary",
+         "front": "il fait chaud",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it’s hot⁠"
+        },
+        {
+         "slug": "fr-il-fait-froid",
+         "kind": "vocabulary",
+         "front": "il fait froid",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it’s cold⁠"
+        },
+        {
+         "slug": "fr-il-pleut",
+         "kind": "vocabulary",
+         "front": "il pleut",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it’s raining⁠"
+        },
+        {
+         "slug": "fr-le-printemps",
+         "kind": "vocabulary",
+         "front": "le printemps",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the spring⁠"
+        },
+        {
+         "slug": "fr-l-ete",
+         "kind": "vocabulary",
+         "front": "l’été",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the summer⁠"
+        },
+        {
+         "slug": "fr-l-hiver",
+         "kind": "vocabulary",
+         "front": "l’hiver",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the winter⁠"
+        },
+        {
+         "slug": "fr-le-mois",
+         "kind": "vocabulary",
+         "front": "le mois",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the month⁠"
+        },
+        {
+         "slug": "fr-aujourd-hui",
+         "kind": "vocabulary",
+         "front": "aujourd’hui",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠today⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Aujourd’hui, il fait froid et il pleut.",
+         "reading": null,
+         "fr": "⁠Today it’s cold and raining.⁠"
+        },
+        {
+         "jp": "En été, il fait chaud à Chenonceau.",
+         "reading": null,
+         "fr": "⁠In summer it’s hot in Chenonceau.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "En hiver, il ＿ froid.",
+         "choices": [
+          "⁠fait⁠",
+          "⁠est⁠",
+          "⁠a⁠"
+         ],
+         "answer": "⁠fait⁠",
+         "explanation": "⁠Weather uses faire: il fait froid.⁠",
+         "translation": "⁠In winter it’s cold.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Je prends mon parapluie : il ＿.",
+         "choices": [
+          "⁠pleut⁠",
+          "⁠fait chaud⁠",
+          "⁠fait beau⁠"
+         ],
+         "answer": "⁠pleut⁠",
+         "explanation": "⁠Le parapluie is an umbrella: it’s raining, il pleut.⁠",
+         "translation": "⁠I’m taking my umbrella: it’s raining.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Nous sommes le premier avril.",
+         "translation": "⁠It is the first of April.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠The first of the month is le premier.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Rat cocher⁠",
+           "jp": "Quel temps fait-il ?"
+          }
+         ],
+         "translation": "⁠The Rat coachman asks about the weather.⁠",
+         "choices": [
+          "⁠Il fait beau.⁠",
+          "⁠Il est deux heures.⁠",
+          "⁠J’ai chaud aux mains.⁠"
+         ],
+         "answer": "⁠Il fait beau.⁠",
+         "explanation": "⁠Quel temps fait-il ? asks about the weather, not the time.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-loisirs",
+       "title": "Faire du sport, jouer aux cartes : les loisirs",
+       "objective": "Dire ce que l’on fait pendant son temps libre.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Faire (to do, to make): je fais, tu fais, il fait, nous faisons, vous faites, ils font. With activities: faire du sport, faire de la danse, faire de l’équitation.⁠",
+        "⁠Jouer (to play): jouer à for games and sports (jouer au football, jouer aux cartes), jouer de for instruments (jouer du piano, jouer de la guitare).⁠",
+        "⁠How often? Souvent (often), parfois (sometimes), toujours (always). They come right after the verb: Je joue souvent au tennis. Ne… jamais = never: Je ne danse jamais.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-faire-pres",
+         "kind": "grammar",
+         "front": "je fais / nous faisons / ils font",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I do / we do / they do (faire)⁠"
+        },
+        {
+         "slug": "fr-faire-du-sport",
+         "kind": "vocabulary",
+         "front": "faire du sport",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to do sport⁠"
+        },
+        {
+         "slug": "fr-jouer",
+         "kind": "vocabulary",
+         "front": "jouer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to play⁠"
+        },
+        {
+         "slug": "fr-danser",
+         "kind": "vocabulary",
+         "front": "danser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to dance⁠"
+        },
+        {
+         "slug": "fr-lire",
+         "kind": "vocabulary",
+         "front": "lire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to read⁠"
+        },
+        {
+         "slug": "fr-la-musique",
+         "kind": "vocabulary",
+         "front": "la musique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the music⁠"
+        },
+        {
+         "slug": "fr-le-livre",
+         "kind": "vocabulary",
+         "front": "le livre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the book⁠"
+        },
+        {
+         "slug": "fr-souvent",
+         "kind": "vocabulary",
+         "front": "souvent",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠often⁠"
+        },
+        {
+         "slug": "fr-ne-jamais",
+         "kind": "vocabulary",
+         "front": "ne… jamais",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠never⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le samedi, je fais du vélo et je joue au tennis.",
+         "reading": null,
+         "fr": "⁠On Saturdays I go cycling and play tennis.⁠"
+        },
+        {
+         "jp": "Elle lit souvent, mais elle ne danse jamais.",
+         "reading": null,
+         "fr": "⁠She often reads, but she never dances.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Tu joues ＿ piano ?",
+         "choices": [
+          "⁠du⁠",
+          "⁠au⁠",
+          "⁠le⁠"
+         ],
+         "answer": "⁠du⁠",
+         "explanation": "⁠Jouer de + instrument: de + le = du.⁠",
+         "translation": "⁠Do you play the piano?⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Vous ＿ du sport ?",
+         "choices": [
+          "⁠faites⁠",
+          "⁠faisez⁠",
+          "⁠font⁠"
+         ],
+         "answer": "⁠faites⁠",
+         "explanation": "⁠Faire is irregular: vous faites.⁠",
+         "translation": "⁠Do you do sport?⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I often play football.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠joue⁠",
+          "⁠souvent⁠",
+          "⁠au football.⁠"
+         ],
+         "explanation": "⁠Souvent comes right after the verb.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il ne regarde jamais la télévision.",
+         "translation": "⁠He watches television every evening.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Ne… jamais = never.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w7-c2",
+     "title": "En route pour le bal",
+     "lessons": [
+      {
+       "slug": "fr-projets",
+       "title": "Je vais danser : inviter et faire des projets",
+       "objective": "Annoncer ce que l’on va faire, inviter, accepter ou refuser.",
+       "minutes": 9,
+       "explanation": [
+        "⁠For the near future, use aller + infinitive, just like “going to”: Je vais danser (I’m going to dance). Negative: Je ne vais pas danser.⁠",
+        "⁠To invite: Tu veux venir ? (Do you want to come?), Tu es libre samedi ? (Are you free on Saturday?). Vouloir (to want): je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent.⁠",
+        "⁠To accept: D’accord ! (OK!), Avec plaisir ! (With pleasure!). To decline: Désolé·e, je ne peux pas (Sorry, I can’t). Time words: ce soir (tonight), demain (tomorrow), ce week-end (this weekend).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-futur-proche",
+         "kind": "grammar",
+         "front": "je vais + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I am going to (do something)⁠"
+        },
+        {
+         "slug": "fr-demain",
+         "kind": "vocabulary",
+         "front": "demain",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠tomorrow⁠"
+        },
+        {
+         "slug": "fr-ce-soir",
+         "kind": "vocabulary",
+         "front": "ce soir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠tonight⁠"
+        },
+        {
+         "slug": "fr-d-accord",
+         "kind": "vocabulary",
+         "front": "d’accord",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠OK, agreed⁠"
+        },
+        {
+         "slug": "fr-avec-plaisir",
+         "kind": "vocabulary",
+         "front": "avec plaisir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠with pleasure⁠"
+        },
+        {
+         "slug": "fr-desole",
+         "kind": "vocabulary",
+         "front": "désolé / désolée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠sorry⁠"
+        },
+        {
+         "slug": "fr-la-fete",
+         "kind": "vocabulary",
+         "front": "la fête",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the party⁠"
+        },
+        {
+         "slug": "fr-venir",
+         "kind": "vocabulary",
+         "front": "venir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to come⁠"
+        },
+        {
+         "slug": "fr-libre",
+         "kind": "vocabulary",
+         "front": "libre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠free (available)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Ce soir, Cendrillon va danser au château.",
+         "reading": null,
+         "fr": "⁠Tonight Cinderella is going to dance at the castle.⁠"
+        },
+        {
+         "jp": "Tu es libre demain ? — Oui, avec plaisir !",
+         "reading": null,
+         "fr": "⁠Are you free tomorrow? — Yes, with pleasure!⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “We are going to eat at the restaurant.”⁠",
+         "answer": [
+          "⁠Nous⁠",
+          "⁠allons⁠",
+          "⁠manger⁠",
+          "⁠au restaurant.⁠"
+         ],
+         "explanation": "⁠Aller (nous allons) + infinitive (manger).⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Demain, je vais ＿ mes parents.",
+         "choices": [
+          "⁠inviter⁠",
+          "⁠invite⁠",
+          "⁠invitez⁠"
+         ],
+         "answer": "⁠inviter⁠",
+         "explanation": "⁠After je vais, the verb stays in the infinitive.⁠",
+         "translation": "⁠Tomorrow I’m going to invite my parents.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Cendrillon⁠",
+           "jp": "Tu veux venir à la fête samedi ?"
+          }
+         ],
+         "translation": "⁠Cinderella invites you to a party.⁠",
+         "choices": [
+          "⁠D’accord, avec plaisir !⁠",
+          "⁠Il fait beau samedi.⁠",
+          "⁠Oui, je m’appelle Paul.⁠"
+         ],
+         "answer": "⁠D’accord, avec plaisir !⁠",
+         "explanation": "⁠You accept with d’accord or avec plaisir.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Désolée, je ne suis pas libre ce soir.",
+         "translation": "⁠She accepts the invitation.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Désolée… pas libre = sorry, not free: she declines.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-w8",
+   "title": "La petite clé d’Amboise",
+   "region": "Val de Loire",
+   "description": "Décrire un logement et situer les objets, dire où l’on a mal, demander de l’aide et comprendre une interdiction.",
+   "boss": {
+    "name": "Barbe bleue",
+    "glyph": "Û",
+    "intro": "Il te confie toutes les clés du château, mais défend d’ouvrir une petite porte au bout du couloir. Décris les pièces, comprends chaque interdiction et trouve de l’aide avant son retour."
+   },
+   "chapters": [
+    {
+     "slug": "delfa1-w8-c1",
+     "title": "Le trousseau de clés",
+     "lessons": [
+      {
+       "slug": "fr-maison",
+       "title": "Dans la maison : les pièces et les meubles",
+       "objective": "Décrire son logement et dire où sont les objets.",
+       "minutes": 8,
+       "explanation": [
+        "⁠Une maison is a house, un appartement a flat. Une pièce is any room; une chambre is only a bedroom. A French ad for un deux-pièces means a flat with a living room and one bedroom.⁠",
+        "⁠Where is it? Dans (in), sur (on), sous (under), devant (in front of), derrière (behind), à côté de (next to). Sur and sous sound close: sur has the tight French u, sous has “oo”.⁠",
+        "⁠The ground floor is le rez-de-chaussée, so le premier étage is the floor above it. Louer = to rent: Je loue un appartement au deuxième étage.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-maison",
+         "kind": "vocabulary",
+         "front": "la maison",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the house, the home⁠"
+        },
+        {
+         "slug": "fr-l-appartement",
+         "kind": "vocabulary",
+         "front": "l’appartement",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the flat, the apartment⁠"
+        },
+        {
+         "slug": "fr-la-chambre",
+         "kind": "vocabulary",
+         "front": "la chambre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the bedroom⁠"
+        },
+        {
+         "slug": "fr-la-cuisine",
+         "kind": "vocabulary",
+         "front": "la cuisine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the kitchen⁠"
+        },
+        {
+         "slug": "fr-la-porte",
+         "kind": "vocabulary",
+         "front": "la porte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the door⁠"
+        },
+        {
+         "slug": "fr-la-cle",
+         "kind": "vocabulary",
+         "front": "la clé",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the key⁠"
+        },
+        {
+         "slug": "fr-le-lit",
+         "kind": "vocabulary",
+         "front": "le lit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the bed⁠"
+        },
+        {
+         "slug": "gram-fr-sur-sous",
+         "kind": "grammar",
+         "front": "sur / sous",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on / under⁠"
+        },
+        {
+         "slug": "gram-fr-devant-derriere",
+         "kind": "grammar",
+         "front": "devant / derrière",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in front of / behind⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "La clé est sur la table, à côté de la porte.",
+         "reading": null,
+         "fr": "⁠The key is on the table, next to the door.⁠"
+        },
+        {
+         "jp": "Il y a trois chambres et une grande cuisine.",
+         "reading": null,
+         "fr": "⁠There are three bedrooms and a big kitchen.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le lit est dans la ＿.",
+         "choices": [
+          "⁠chambre⁠",
+          "⁠cuisine⁠",
+          "⁠clé⁠"
+         ],
+         "answer": "⁠chambre⁠",
+         "explanation": "⁠La chambre is the bedroom.⁠",
+         "translation": "⁠The bed is in the bedroom.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠The cat is hiding. Complete the sentence.⁠",
+         "sentence": "Le chat est ＿ le lit : je ne le vois pas.",
+         "choices": [
+          "⁠sous⁠",
+          "⁠sur⁠",
+          "⁠à⁠"
+         ],
+         "answer": "⁠sous⁠",
+         "explanation": "⁠If you can’t see it, it is under the bed: sous.⁠",
+         "translation": "⁠The cat is under the bed: I can’t see it.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “The key is behind the door.”⁠",
+         "answer": [
+          "⁠La clé⁠",
+          "⁠est⁠",
+          "⁠derrière⁠",
+          "⁠la porte.⁠"
+         ],
+         "explanation": "⁠Place word + article + noun.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "J’habite dans un petit appartement.",
+         "translation": "⁠The person lives in a big house.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Petit = small, appartement = flat.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-corps",
+       "title": "J’ai mal à la tête : le corps et la santé",
+       "objective": "Dire où l’on a mal et parler au médecin.",
+       "minutes": 8,
+       "explanation": [
+        "⁠To say where it hurts: avoir mal à + body part. J’ai mal à la tête (I have a headache), au ventre (stomach ache), aux dents (toothache). French says “the head”, not “my head”.⁠",
+        "⁠Avoir is used for many feelings: j’ai faim (I’m hungry), j’ai soif (I’m thirsty), j’ai froid, j’ai peur (I’m afraid). Être for others: je suis malade (I’m ill), je suis fatigué·e (I’m tired).⁠",
+        "⁠The doctor asks: Qu’est-ce que vous avez ? (What’s the matter?) and may say: Prenez ce médicament (take this medicine), Reposez-vous (rest). Useful: le rendez-vous (the appointment).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-avoir-mal",
+         "kind": "vocabulary",
+         "front": "avoir mal à…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to have a pain in…⁠"
+        },
+        {
+         "slug": "fr-la-tete",
+         "kind": "vocabulary",
+         "front": "la tête",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the head⁠"
+        },
+        {
+         "slug": "fr-la-main",
+         "kind": "vocabulary",
+         "front": "la main",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the hand⁠"
+        },
+        {
+         "slug": "fr-le-ventre",
+         "kind": "vocabulary",
+         "front": "le ventre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the stomach, the belly⁠"
+        },
+        {
+         "slug": "fr-malade",
+         "kind": "vocabulary",
+         "front": "malade",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠ill, sick⁠"
+        },
+        {
+         "slug": "fr-fatigue",
+         "kind": "vocabulary",
+         "front": "fatigué / fatiguée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠tired⁠"
+        },
+        {
+         "slug": "fr-j-ai-faim",
+         "kind": "vocabulary",
+         "front": "j’ai faim",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I’m hungry⁠"
+        },
+        {
+         "slug": "fr-j-ai-soif",
+         "kind": "vocabulary",
+         "front": "j’ai soif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I’m thirsty⁠"
+        },
+        {
+         "slug": "fr-le-rendez-vous",
+         "kind": "vocabulary",
+         "front": "le rendez-vous",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the appointment⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Je suis malade : j’ai mal à la tête et j’ai chaud.",
+         "reading": null,
+         "fr": "⁠I’m ill: I have a headache and I’m hot.⁠"
+        },
+        {
+         "jp": "J’ai un rendez-vous chez le médecin à dix heures.",
+         "reading": null,
+         "fr": "⁠I have a doctor’s appointment at ten.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "J’ai mal ＿ ventre.",
+         "choices": [
+          "⁠au⁠",
+          "⁠à la⁠",
+          "⁠à le⁠"
+         ],
+         "answer": "⁠au⁠",
+         "explanation": "⁠À + le ventre = au ventre.⁠",
+         "translation": "⁠I have a stomach ache.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le médecin⁠",
+           "jp": "Bonjour. Qu’est-ce que vous avez ?"
+          }
+         ],
+         "translation": "⁠The doctor asks what the matter is.⁠",
+         "choices": [
+          "⁠J’ai mal à la main.⁠",
+          "⁠J’ai deux enfants.⁠",
+          "⁠Je suis français.⁠"
+         ],
+         "answer": "⁠J’ai mal à la main.⁠",
+         "explanation": "⁠You say where it hurts with j’ai mal à…⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Tu ＿ faim ?",
+         "choices": [
+          "⁠as⁠",
+          "⁠es⁠",
+          "⁠a⁠"
+         ],
+         "answer": "⁠as⁠",
+         "explanation": "⁠Hunger uses avoir: tu as faim.⁠",
+         "translation": "⁠Are you hungry?⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Elle est fatiguée et elle va dormir.",
+         "translation": "⁠She is going to sleep because she is tired.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Fatiguée = tired; elle va dormir = she is going to sleep.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfa1-w8-c2",
+     "title": "La porte interdite",
+     "lessons": [
+      {
+       "slug": "fr-pouvoir",
+       "title": "Pouvoir, devoir : demander et interdire",
+       "objective": "Demander de l’aide, dire ce qu’il faut faire et comprendre un panneau.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Pouvoir (can): je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent. Devoir (must): je dois, tu dois, il doit, nous devons, vous devez, ils doivent. Both are followed by an infinitive: Je dois partir.⁠",
+        "⁠To ask for something: Je peux entrer ? (Can I come in?), Vous pouvez m’aider ? (Can you help me?). On signs: Défense d’entrer, Interdit, Il est interdit de fumer = you must not.⁠",
+        "⁠To give an order or advice, use the verb without its pronoun: Écoute ! Ouvrez la porte ! With tu, -er verbs lose their final s: tu regardes → Regarde ! Negative: N’ouvre pas !⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-pouvoir-pres",
+         "kind": "grammar",
+         "front": "je peux / il peut / vous pouvez",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I can / he can / you can (pouvoir)⁠"
+        },
+        {
+         "slug": "gram-fr-devoir-pres",
+         "kind": "grammar",
+         "front": "je dois / il doit / vous devez",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I must / he must / you must (devoir)⁠"
+        },
+        {
+         "slug": "fr-aider",
+         "kind": "vocabulary",
+         "front": "aider",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to help⁠"
+        },
+        {
+         "slug": "fr-ouvrir",
+         "kind": "vocabulary",
+         "front": "ouvrir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to open⁠"
+        },
+        {
+         "slug": "fr-fermer",
+         "kind": "vocabulary",
+         "front": "fermer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to close⁠"
+        },
+        {
+         "slug": "fr-entrer",
+         "kind": "vocabulary",
+         "front": "entrer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to go in, to come in⁠"
+        },
+        {
+         "slug": "fr-interdit",
+         "kind": "vocabulary",
+         "front": "interdit / interdite",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠forbidden⁠"
+        },
+        {
+         "slug": "fr-attention",
+         "kind": "vocabulary",
+         "front": "Attention !",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Watch out!⁠"
+        },
+        {
+         "slug": "fr-au-secours",
+         "kind": "vocabulary",
+         "front": "Au secours !",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Help! (emergency)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Vous pouvez ouvrir toutes les portes, mais pas cette petite porte.",
+         "reading": null,
+         "fr": "⁠You can open all the doors, but not this little door.⁠"
+        },
+        {
+         "jp": "Au secours ! Vous pouvez m’aider ?",
+         "reading": null,
+         "fr": "⁠Help! Can you help me?⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Vous ＿ fermer la porte, s’il vous plaît ?",
+         "choices": [
+          "⁠pouvez⁠",
+          "⁠peux⁠",
+          "⁠peuvent⁠"
+         ],
+         "answer": "⁠pouvez⁠",
+         "explanation": "⁠With vous: pouvez. It is a polite request.⁠",
+         "translation": "⁠Can you close the door, please?⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il est interdit d’entrer.",
+         "translation": "⁠You may go in.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Interdit = forbidden.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I must help my brother.”⁠",
+         "answer": [
+          "⁠Je⁠",
+          "⁠dois⁠",
+          "⁠aider⁠",
+          "⁠mon frère.⁠"
+         ],
+         "explanation": "⁠Devoir + infinitive.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠You are talking to a friend. Complete the order.⁠",
+         "sentence": "＿ ! C’est une belle histoire.",
+         "choices": [
+          "⁠Écoute⁠",
+          "⁠Écoutes⁠",
+          "⁠Écouter⁠"
+         ],
+         "answer": "⁠Écoute⁠",
+         "explanation": "⁠With tu, an -er verb loses its s in an order: Écoute !⁠",
+         "translation": "⁠Listen! It’s a beautiful story.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfa1-final",
+   "title": "Le bal de Chambord",
+   "region": "Val de Loire",
+   "description": "Examen blanc au format du DELF A1, en français : compréhension de l’oral, compréhension des écrits et production écrite (l’oral n’est pas évalué). Réussite à partir de 50 %, avec au moins 20 % à chaque épreuve.",
+   "exam": "delfa1-official",
+   "chapters": []
+  }
+ ]
+}

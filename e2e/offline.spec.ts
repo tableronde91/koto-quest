@@ -752,7 +752,7 @@ test.describe('version anglaise', () => {
 
     // Retour au français depuis les réglages
     await page.goto(FILE + '#/settings');
-    await page.getByRole('radio', { name: 'Français' }).click();
+    await page.getByRole('radio', { name: 'Français', exact: true }).click();
     await expect(page.getByRole('heading', { name: 'Réglages', level: 1 })).toBeVisible();
     await expect(page.getByRole('link', { name: /Parcours/ }).first()).toBeVisible();
   });
@@ -1346,6 +1346,52 @@ const watchPlayer = () => {
     return play.call(this);
   };
 };
+
+test('hors ligne : apprendre le français pour le DELF (explications en anglais, contes de Perrault, examen)', async ({ page }) => {
+  await page.goto(FILE);
+  await page.getByRole('radio', { name: /Français/ }).click();
+  await expect(page.getByRole('heading', { name: 'Où en es-tu en français ?' })).toBeVisible();
+  await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
+  await page.getByRole('button', { name: 'Suivant' }).click();
+  await expect(page.getByRole('radio', { name: /DELF A1 — découverte/ })).toHaveAttribute('aria-checked', 'true');
+  await expect(page.getByRole('radio', { name: /DELF A2 — survie/ })).toBeDisabled();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+
+  // Première leçon : explications et sens en anglais, même quand le site est en français
+  await page.getByRole('link', { name: 'Commencer la leçon' }).click();
+  await expect(page.getByRole('heading', { name: 'Bonjour ! Saluer et prendre congé' })).toBeVisible();
+  await expect(page.getByText(/Bonjour works all day long/)).toBeVisible();
+  await expect(page.getByText('see you soon').first()).toBeVisible();
+  await page.getByRole('button', { name: 'Passer aux exercices' }).click();
+  await answerAll(page, /Sans faute|Leçon terminée/);
+
+  // Parcours : les contes de Perrault, sans japonais
+  await page.goto(FILE + '#/path');
+  await expect(page.getByRole('heading', { name: 'DELF A1 : Les Contes perdus de Perrault' })).toBeVisible();
+  await expect(page.locator('[data-theme-map="france"]')).toBeVisible();
+  await expect(page.getByText(/[぀-ヿ一-鿿]/)).toHaveCount(0);
+  await expect(page.getByText('Le Chat botté').first()).toBeVisible();
+
+  // Site en anglais : le français à apprendre reste en français, les titres passent en anglais
+  await page.evaluate(() => localStorage.setItem('koto-locale', 'en'));
+  await page.goto(FILE + '#/expressions');
+  await page.reload();
+  await page.getByRole('button', { name: /Everyday life/ }).click();
+  await expect(page.getByText('On y va !').first()).toBeVisible();
+  await expect(page.getByText('let’s go!').first()).toBeVisible();
+  await page.goto(FILE + '#/lecture');
+  await expect(page.getByText('Little Red Riding Hood').first()).toBeVisible();
+  await expect(page.getByText('Die Bremer Stadtmusikanten')).toHaveCount(0);
+
+  // Examen blanc : consignes et choix en français
+  await page.goto(FILE + '#/exam/delfa1-official');
+  await expect(page.getByRole('heading', { name: /DELF A1 mock exam/ })).toBeVisible();
+  await expect(page.getByText(/45 questions in 80 minutes/)).toBeVisible();
+  await page.getByRole('button', { name: 'Start the exam' }).click();
+  await expect(page.getByText(/Compréhension de l’oral/).first()).toBeVisible();
+  await expect(page.getByText(/Écoutez et choisissez la bonne réponse/).first()).toBeVisible();
+});
 
 test('hors ligne : caractères arabes, les sons de l’alphabet s’entendent sans voix arabe sur l’ordinateur', async ({ page }) => {
   await page.addInitScript(fakeSpeech, ['fr-FR', 'en-US']);

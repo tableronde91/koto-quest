@@ -1,11 +1,14 @@
 import { jlptReadingQuestion, jlptWritingQuestion } from './jlpt';
 import { Rng, pick, shuffle } from './random';
+import { isVerbatim, plainText, verbatim } from './verbatim';
 
 export type ItemKind = 'kana' | 'vocabulary' | 'kanji' | 'grammar';
 
 /** Représentation minimale d'une notion, indépendante de la base de données. */
 export interface EngineItem {
   id: string;
+  /** Slug du contenu (fr-bonjour), qui dit la langue. Absent quand `id` est déjà le slug (version hors ligne). */
+  slug?: string;
   kind: ItemKind;
   /** Forme japonaise affichée (猫, あ, 水, 〜は〜です). */
   front: string;
@@ -248,10 +251,16 @@ export function generateQuestion(
   if ((type === 'jlpt_reading' || type === 'jlpt_writing') && isChineseItem(item)) type = 'reading_choice';
   if (type === 'jlpt_reading') return jlptReadingQuestion(item, pool, rng, example);
   if (type === 'jlpt_writing') return jlptWritingQuestion(item, pool, rng, example);
+  // Français : les mots montrés dans les choix, la consigne et l'explication gardent leur repère « à ne pas traduire ».
+  const spokenFront = item.front;
+  if (isFrenchItem(item)) {
+    item = { ...item, front: verbatim(item.front) };
+    pool = pool.map((p) => ({ ...p, front: verbatim(p.front) }));
+  }
   const base = { itemId: item.id, explanation: describe(item), guessable: false };
   // La voix lit la lecture sans les parenthèses de l'okurigana (なが(い) → ながい).
   // En arabe, elle lit l'écriture arabe (jamais la translittération) et, pour une lettre, son nom.
-  const audio = item.kind === 'grammar' ? undefined : isChineseItem(item) || (isArabicItem(item) && item.kind !== 'kana') ? item.front : (item.reading ?? item.front).replace(/[()（）]/g, '');
+  const audio = item.kind === 'grammar' ? undefined : isChineseItem(item) || (isArabicItem(item) && item.kind !== 'kana') ? item.front : (item.reading ?? spokenFront).replace(/[()（）]/g, '');
   const choiceQuestion = (key: 'meaning' | 'front' | 'reading', prompt: string, display: Question['display'], extra: Partial<Question> = {}): Question | null => {
     const distractors = pickDistractors(item, pool, key, 3, rng, type === 'listening_choice');
     if (distractors.length < 2) return null;
@@ -269,13 +278,13 @@ export function generateQuestion(
       return choiceQuestion(
         'meaning',
         item.kind === 'kana' ? 'Comment se lit ce caractère ?' : `Que signifie ${labelOf(item)} ?`,
-        { jp: item.front, reading: item.kind === 'kana' ? undefined : (item.reading ?? undefined) },
+        { jp: spokenFront, reading: item.kind === 'kana' ? undefined : (item.reading ?? undefined) },
         { audio },
       );
     case 'reverse_choice':
       return choiceQuestion(
         'front',
-        item.kind === 'kana' ? `Quel caractère se lit « ${item.meaning} » ?` : isKorean(item.front) ? `Comment dit-on « ${item.meaning} » en coréen ?` : isChineseItem(item) ? `Comment dit-on « ${item.meaning} » en chinois ?` : isSpanishItem(item) ? `Comment dit-on « ${item.meaning} » en espagnol ?` : isGermanItem(item) ? `Comment dit-on « ${item.meaning} » en allemand ?` : isArabicItem(item) ? `Comment dit-on « ${item.meaning} » en arabe ?` : isEnglish(item.front) ? `Comment dit-on « ${item.meaning} » en anglais ?` : `Comment dit-on « ${item.meaning} » en japonais ?`,
+        item.kind === 'kana' ? `Quel caractère se lit « ${item.meaning} » ?` : isKorean(item.front) ? `Comment dit-on « ${item.meaning} » en coréen ?` : isChineseItem(item) ? `Comment dit-on « ${item.meaning} » en chinois ?` : isSpanishItem(item) ? `Comment dit-on « ${item.meaning} » en espagnol ?` : isGermanItem(item) ? `Comment dit-on « ${item.meaning} » en allemand ?` : isArabicItem(item) ? `Comment dit-on « ${item.meaning} » en arabe ?` : isFrenchItem(item) ? `Comment dit-on « ${item.meaning} » en français ?` : isEnglish(item.front) ? `Comment dit-on « ${item.meaning} » en anglais ?` : `Comment dit-on « ${item.meaning} » en japonais ?`,
         { text: item.meaning },
       );
     case 'reading_choice':
@@ -300,7 +309,7 @@ export function generateQuestion(
         type,
         guessable: true,
         prompt: 'Vrai ou faux ?',
-        display: { text: statement, jp: item.front },
+        display: { text: statement, jp: spokenFront },
         audio,
         choices: ['Vrai', 'Faux'],
         answer: truthful ? 'Vrai' : 'Faux',
@@ -336,10 +345,10 @@ export function generateMatching(items: readonly EngineItem[], rng: Rng): Questi
   const chosen = shuffle(unique, rng).slice(0, 5);
   return {
     type: 'matching',
-    prompt: chosen.some((i) => isKorean(i.front)) ? 'Associe chaque élément coréen à son sens.' : chosen.some(isChineseItem) ? 'Associe chaque élément chinois à son sens.' : chosen.some(isSpanishItem) ? 'Associe chaque mot espagnol à son sens.' : chosen.some(isGermanItem) ? 'Associe chaque mot allemand à son sens.' : chosen.some(isArabicItem) ? 'Associe chaque élément arabe à son sens.' : chosen.every((i) => isEnglish(i.front)) ? 'Associe chaque mot anglais à son sens.' : 'Associe chaque élément japonais à son sens.',
-    pairs: { left: chosen.map((i) => i.front), right: shuffle(chosen.map((i) => i.meaning), rng) },
+    prompt: chosen.some((i) => isKorean(i.front)) ? 'Associe chaque élément coréen à son sens.' : chosen.some(isChineseItem) ? 'Associe chaque élément chinois à son sens.' : chosen.some(isSpanishItem) ? 'Associe chaque mot espagnol à son sens.' : chosen.some(isGermanItem) ? 'Associe chaque mot allemand à son sens.' : chosen.some(isArabicItem) ? 'Associe chaque élément arabe à son sens.' : chosen.some(isFrenchItem) ? 'Associe chaque mot français à son sens.' : chosen.every((i) => isEnglish(i.front)) ? 'Associe chaque mot anglais à son sens.' : 'Associe chaque élément japonais à son sens.',
+    pairs: { left: chosen.map((i) => (isFrenchItem(i) ? verbatim(i.front) : i.front)), right: shuffle(chosen.map((i) => i.meaning), rng) },
     answer: chosen.map((i) => i.meaning),
-    explanation: chosen.map(describe).join(' '),
+    explanation: chosen.map((i) => describe(isFrenchItem(i) ? { ...i, front: verbatim(i.front) } : i)).join(' '),
     guessable: false,
   };
 }
@@ -385,13 +394,18 @@ export function isKorean(s: string | null | undefined): boolean {
 const hasJapaneseScript = (s: string) => /[\u3040-\u30ff\u3400-\u9fff]/.test(s) && !isKorean(s);
 
 /** Notion espagnole (slugs es-…, gram-es-…, esx-…) : l'alphabet latin ne suffit pas à la distinguer de l'anglais. */
-export function isSpanishItem(item: Pick<EngineItem, 'id'>): boolean {
-  return /^(es-|gram-es-|esx-)/.test(item.id);
+export function isSpanishItem(item: Pick<EngineItem, 'id' | 'slug'>): boolean {
+  return /^(es-|gram-es-|esx-)/.test(item.slug ?? item.id);
 }
 
 /** Notion allemande (slugs de-…, gram-de-…, dex-…). */
-export function isGermanItem(item: Pick<EngineItem, 'id'>): boolean {
-  return /^(de-|gram-de-|dex-)/.test(item.id);
+export function isGermanItem(item: Pick<EngineItem, 'id' | 'slug'>): boolean {
+  return /^(de-|gram-de-|dex-)/.test(item.slug ?? item.id);
+}
+
+/** Notion française (slugs fr-…, gram-fr-…, frx-…). */
+export function isFrenchItem(item: Pick<EngineItem, 'id' | 'slug'>): boolean {
+  return /^(fr-|gram-fr-|frx-)/.test(item.slug ?? item.id);
 }
 
 /** Texte en lettres arabes. */
@@ -440,6 +454,9 @@ export function authoredToQuestion(ex: AuthoredExercise, rng: Rng, itemId?: stri
   if (ex.type === 'dialogue_choice') answerAudio = [...(ex.lines ?? []).map((l) => (isArabic(l.jp) ? l.jp : (l.reading ?? l.jp))), BLANK].join('　');
   else if (spoken && hasBlank(spoken)) answerAudio = answerIsJp ? spoken : spoken.replace(BLANK_RE, '');
   else if (spoken) answerAudio = spoken;
+
+  // Français : la phrase lue après la réponse garde elle aussi son repère.
+  if (answerAudio && [ex.answer].flat().some(isVerbatim)) answerAudio = verbatim(plainText(answerAudio));
 
   const base: Question = {
     type: ex.type,

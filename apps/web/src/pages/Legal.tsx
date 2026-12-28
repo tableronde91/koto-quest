@@ -74,6 +74,7 @@ function notice(): Block[] {
           'DELE (Diplomas de Español como Lengua Extranjera) are awarded by the Instituto Cervantes on behalf of the Spanish Ministry of Education. Koto Quest is not affiliated with them: its DELE mock exams and lists are unofficial and do not guarantee any result.',
           'The Goethe-Zertifikat exams are run by the Goethe-Institut. Koto Quest is not affiliated with it: its Goethe-Zertifikat mock exams and lists are unofficial and do not guarantee any result.',
           'The CIMA (international certificate of proficiency in Arabic) is run by the Institut du monde arabe. Koto Quest is not affiliated with it: its CIMA mock exams and lists are unofficial and do not predict the level you would obtain.',
+          'The DELF and DALF are diplomas of the French Ministry of Education, run by France Éducation international. Koto Quest is not affiliated with it: its DELF and DALF mock exams and lists are unofficial and do not guarantee any result.',
         ],
       },
     ];
@@ -116,6 +117,7 @@ function notice(): Block[] {
         'Les DELE (Diplomas de Español como Lengua Extranjera) sont délivrés par l’Instituto Cervantes au nom du ministère espagnol de l’Éducation. Koto Quest n’est pas affilié à ces organismes : ses examens blancs DELE et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'Les examens Goethe-Zertifikat sont organisés par le Goethe-Institut. Koto Quest n’est pas affilié à cet organisme : ses examens blancs Goethe-Zertifikat et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
         'Le CIMA (certificat international de maîtrise en arabe) est organisé par l’Institut du monde arabe. Koto Quest n’est pas affilié à cet organisme : ses examens blancs CIMA et ses listes ne sont pas officiels et ne prédisent pas le niveau que tu obtiendrais.',
+        'Le DELF et le DALF sont des diplômes du ministère français de l’Éducation nationale, organisés par France Éducation international. Koto Quest n’est pas affilié à cet organisme : ses examens blancs DELF et DALF et ses listes ne sont pas officiels et ne garantissent aucun résultat.',
       ],
     },
   ];

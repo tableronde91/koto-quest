@@ -1,0 +1,902 @@
+{
+ "slug": "delfa1",
+ "level": "DELFA1",
+ "contentVersion": "2026.12.28",
+ "notice": "Questions rédigées par Koto Quest au format du DELF A1 (France Éducation international : consignes et documents en français, réussite à 50 sur 100 avec au moins 5 sur 25 par épreuve). La production écrite se fait ici en format à choix, et la production orale n’est pas évaluée. Ce n’est pas un sujet officiel.",
+ "parts": [
+  {
+   "id": "o-annonces",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 1⁠",
+   "title": "Annonces au public",
+   "prompt": "⁠Vous entendez une annonce. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠Voie 4⁠",
+      "⁠Voie 10⁠",
+      "⁠Voie 15⁠"
+     ],
+     "answer": "⁠Voie 4⁠",
+     "explanation": "⁠Transcript: Narrator: Mesdames et messieurs, le train pour Tours part à dix heures quinze, voie quatre.⁠",
+     "text": "⁠★ Le train part de quelle voie ?⁠",
+     "audio": "N|Mesdames et messieurs, le train pour Tours part à dix heures quinze, voie quatre."
+    },
+    {
+     "choices": [
+      "⁠Quinze minutes⁠",
+      "⁠Cinq minutes⁠",
+      "⁠Une heure⁠"
+     ],
+     "answer": "⁠Quinze minutes⁠",
+     "explanation": "⁠Transcript: Narrator: Chers clients, votre magasin ferme dans quinze minutes. Merci et bonne soirée.⁠",
+     "text": "⁠★ Le magasin ferme dans combien de temps ?⁠",
+     "audio": "N|Chers clients, votre magasin ferme dans quinze minutes. Merci et bonne soirée."
+    },
+    {
+     "choices": [
+      "⁠Devant la grande porte⁠",
+      "⁠Dans le jardin⁠",
+      "⁠À la gare⁠"
+     ],
+     "answer": "⁠Devant la grande porte⁠",
+     "explanation": "⁠Transcript: Narrator: Bienvenue au château de Chambord. La visite commence à onze heures devant la grande porte.⁠",
+     "text": "⁠★ Où commence la visite ?⁠",
+     "audio": "N|Bienvenue au château de Chambord. La visite commence à onze heures devant la grande porte."
+    },
+    {
+     "choices": [
+      "⁠Le bus 20⁠",
+      "⁠Le bus 12⁠",
+      "⁠Le bus 2⁠"
+     ],
+     "answer": "⁠Le bus 20⁠",
+     "explanation": "⁠Transcript: Narrator: Votre attention, s’il vous plaît. Le bus numéro douze ne passe pas aujourd’hui. Prenez le bus numéro vingt.⁠",
+     "text": "⁠★ Quel bus faut-il prendre ?⁠",
+     "audio": "N|Votre attention, s’il vous plaît. Le bus numéro douze ne passe pas aujourd’hui. Prenez le bus numéro vingt."
+    },
+    {
+     "choices": [
+      "⁠2 €⁠",
+      "⁠10 €⁠",
+      "⁠12 €⁠"
+     ],
+     "answer": "⁠2 €⁠",
+     "explanation": "⁠Transcript: Narrator: Aujourd’hui au marché, les pommes sont à deux euros le kilo.⁠",
+     "text": "⁠★ Combien coûte un kilo de pommes ?⁠",
+     "audio": "N|Aujourd’hui au marché, les pommes sont à deux euros le kilo."
+    },
+    {
+     "choices": [
+      "⁠Il pleut⁠",
+      "⁠Il fait beau⁠",
+      "⁠Il neige⁠"
+     ],
+     "answer": "⁠Il pleut⁠",
+     "explanation": "⁠Transcript: Narrator: Voici la météo de demain : il pleut le matin, et l’après-midi, il fait beau.⁠",
+     "text": "⁠★ Quel temps fait-il demain matin ?⁠",
+     "audio": "N|Voici la météo de demain : il pleut le matin, et l’après-midi, il fait beau."
+    },
+    {
+     "choices": [
+      "⁠Rouge⁠",
+      "⁠Bleu⁠",
+      "⁠Noir⁠"
+     ],
+     "answer": "⁠Rouge⁠",
+     "explanation": "⁠Transcript: Narrator: Le petit Lucas, cinq ans, attend sa maman à l’accueil du magasin. Il porte un manteau rouge.⁠",
+     "text": "⁠★ De quelle couleur est le manteau de Lucas ?⁠",
+     "audio": "N|Le petit Lucas, cinq ans, attend sa maman à l’accueil du magasin. Il porte un manteau rouge."
+    },
+    {
+     "choices": [
+      "⁠Le lundi⁠",
+      "⁠Le mardi⁠",
+      "⁠Le dimanche⁠"
+     ],
+     "answer": "⁠Le lundi⁠",
+     "explanation": "⁠Transcript: Narrator: La piscine est ouverte du mardi au dimanche. Elle est fermée le lundi.⁠",
+     "text": "⁠★ Quel jour la piscine est-elle fermée ?⁠",
+     "audio": "N|La piscine est ouverte du mardi au dimanche. Elle est fermée le lundi."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-messages",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 2⁠",
+   "title": "Messages téléphoniques",
+   "prompt": "⁠Vous entendez un message sur votre téléphone. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠Pour son anniversaire⁠",
+      "⁠Pour son mariage⁠",
+      "⁠Pour les vacances⁠"
+     ],
+     "answer": "⁠Pour son anniversaire⁠",
+     "explanation": "⁠Transcript: Woman: Salut, c’est Julie ! Samedi, je fais une fête pour mon anniversaire. Tu viens ? C’est chez moi, à dix-neuf heures. Bisous !⁠",
+     "text": "⁠★ Pourquoi Julie fait-elle une fête ?⁠",
+     "audio": "F|Salut, c’est Julie ! Samedi, je fais une fête pour mon anniversaire. Tu viens ? C’est chez moi, à dix-neuf heures. Bisous !"
+    },
+    {
+     "choices": [
+      "⁠Jeudi à 9 h 30⁠",
+      "⁠Mardi à 9 h 30⁠",
+      "⁠Jeudi à 19 h⁠"
+     ],
+     "answer": "⁠Jeudi à 9 h 30⁠",
+     "explanation": "⁠Transcript: Man: Bonjour, ici le cabinet du docteur Morel. Votre rendez-vous est jeudi à neuf heures trente. Au revoir.⁠",
+     "text": "⁠★ Quand est le rendez-vous ?⁠",
+     "audio": "M|Bonjour, ici le cabinet du docteur Morel. Votre rendez-vous est jeudi à neuf heures trente. Au revoir."
+    },
+    {
+     "choices": [
+      "⁠Du pain et des œufs⁠",
+      "⁠Du pain et du lait⁠",
+      "⁠De la viande et des œufs⁠"
+     ],
+     "answer": "⁠Du pain et des œufs⁠",
+     "explanation": "⁠Transcript: Woman: Bonsoir, c’est maman. Je suis au travail. Achète du pain et des œufs, s’il te plaît. À ce soir !⁠",
+     "text": "⁠★ Que faut-il acheter ?⁠",
+     "audio": "F|Bonsoir, c’est maman. Je suis au travail. Achète du pain et des œufs, s’il te plaît. À ce soir !"
+    },
+    {
+     "choices": [
+      "⁠Il est malade⁠",
+      "⁠Il travaille⁠",
+      "⁠Il est en vacances⁠"
+     ],
+     "answer": "⁠Il est malade⁠",
+     "explanation": "⁠Transcript: Man: Salut Karim, c’est Hugo. Je suis malade, je ne peux pas jouer au football ce soir. Désolé !⁠",
+     "text": "⁠★ Pourquoi Hugo ne vient-il pas ?⁠",
+     "audio": "M|Salut Karim, c’est Hugo. Je suis malade, je ne peux pas jouer au football ce soir. Désolé !"
+    },
+    {
+     "choices": [
+      "⁠Un livre⁠",
+      "⁠Un billet⁠",
+      "⁠Un manteau⁠"
+     ],
+     "answer": "⁠Un livre⁠",
+     "explanation": "⁠Transcript: Woman: Bonjour, c’est la librairie du Château. Votre livre est arrivé. Nous sommes ouverts jusqu’à dix-huit heures.⁠",
+     "text": "⁠★ Qu’est-ce qui est arrivé ?⁠",
+     "audio": "F|Bonjour, c’est la librairie du Château. Votre livre est arrivé. Nous sommes ouverts jusqu’à dix-huit heures."
+    },
+    {
+     "choices": [
+      "⁠42⁠",
+      "⁠32⁠",
+      "⁠43⁠"
+     ],
+     "answer": "⁠42⁠",
+     "explanation": "⁠Transcript: Man: Bonjour madame, votre numéro de chambre est le quarante-deux, au troisième étage.⁠",
+     "text": "⁠★ Quel est le numéro de la chambre ?⁠",
+     "audio": "M|Bonjour madame, votre numéro de chambre est le quarante-deux, au troisième étage."
+    },
+    {
+     "choices": [
+      "⁠Devant le musée⁠",
+      "⁠Au restaurant⁠",
+      "⁠Chez Emma⁠"
+     ],
+     "answer": "⁠Devant le musée⁠",
+     "explanation": "⁠Transcript: Woman: Coucou, c’est Emma. Rendez-vous demain à midi devant le musée. On mange au restaurant et après on visite l’exposition.⁠",
+     "text": "⁠★ Où est le rendez-vous ?⁠",
+     "audio": "F|Coucou, c’est Emma. Rendez-vous demain à midi devant le musée. On mange au restaurant et après on visite l’exposition."
+    },
+    {
+     "choices": [
+      "⁠Des clés⁠",
+      "⁠Un chat⁠",
+      "⁠Un vélo⁠"
+     ],
+     "answer": "⁠Des clés⁠",
+     "explanation": "⁠Transcript: Man: Bonjour, c’est Paul, votre voisin. J’ai vos clés chez moi. Je suis à la maison ce soir.⁠",
+     "text": "⁠★ Qu’est-ce que Paul a chez lui ?⁠",
+     "audio": "M|Bonjour, c’est Paul, votre voisin. J’ai vos clés chez moi. Je suis à la maison ce soir."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-dialogues",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 3⁠",
+   "title": "Dialogues courts",
+   "prompt": "⁠Vous entendez un dialogue. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 6,
+   "questions": [
+    {
+     "choices": [
+      "⁠Au café⁠",
+      "⁠À la gare⁠",
+      "⁠À la pharmacie⁠"
+     ],
+     "answer": "⁠Au café⁠",
+     "explanation": "⁠Transcript: Woman: Bonjour monsieur, vous désirez ? / Man: Un café et un croissant, s’il vous plaît.⁠",
+     "text": "⁠★ Où sont ces personnes ?⁠",
+     "audio": "F|Bonjour monsieur, vous désirez ?\nM|Un café et un croissant, s’il vous plaît."
+    },
+    {
+     "choices": [
+      "⁠À côté de la banque⁠",
+      "⁠À côté de l’école⁠",
+      "⁠En face du marché⁠"
+     ],
+     "answer": "⁠À côté de la banque⁠",
+     "explanation": "⁠Transcript: Man: Pardon madame, où est la poste ? / Woman: Allez tout droit, puis tournez à gauche. C’est à côté de la banque.⁠",
+     "text": "⁠★ Où est la poste ?⁠",
+     "audio": "M|Pardon madame, où est la poste ?\nF|Allez tout droit, puis tournez à gauche. C’est à côté de la banque."
+    },
+    {
+     "choices": [
+      "⁠70 €⁠",
+      "⁠60 €⁠",
+      "⁠17 €⁠"
+     ],
+     "answer": "⁠70 €⁠",
+     "explanation": "⁠Transcript: Woman: C’est combien, cette robe ? / Man: Soixante-dix euros, madame.⁠",
+     "text": "⁠★ Combien coûte la robe ?⁠",
+     "audio": "F|C’est combien, cette robe ?\nM|Soixante-dix euros, madame."
+    },
+    {
+     "choices": [
+      "⁠Avec sa sœur⁠",
+      "⁠Avec ses parents⁠",
+      "⁠Avec une amie⁠"
+     ],
+     "answer": "⁠Avec sa sœur⁠",
+     "explanation": "⁠Transcript: Man: Tu habites où ? / Woman: J’habite à Orléans, avec ma sœur.⁠",
+     "text": "⁠★ Avec qui la femme habite-t-elle ?⁠",
+     "audio": "M|Tu habites où ?\nF|J’habite à Orléans, avec ma sœur."
+    },
+    {
+     "choices": [
+      "⁠23 ans⁠",
+      "⁠33 ans⁠",
+      "⁠20 ans⁠"
+     ],
+     "answer": "⁠23 ans⁠",
+     "explanation": "⁠Transcript: Woman: Vous avez quel âge ? / Man: J’ai vingt-trois ans. Je suis étudiant.⁠",
+     "text": "⁠★ Quel âge a l’homme ?⁠",
+     "audio": "F|Vous avez quel âge ?\nM|J’ai vingt-trois ans. Je suis étudiant."
+    },
+    {
+     "choices": [
+      "⁠Du vélo⁠",
+      "⁠Du sport en salle⁠",
+      "⁠De la musique⁠"
+     ],
+     "answer": "⁠Du vélo⁠",
+     "explanation": "⁠Transcript: Man: Qu’est-ce que tu fais dimanche ? / Woman: Je vais faire du vélo avec mes enfants.⁠",
+     "text": "⁠★ Que va faire la femme dimanche ?⁠",
+     "audio": "M|Qu’est-ce que tu fais dimanche ?\nF|Je vais faire du vélo avec mes enfants."
+    },
+    {
+     "choices": [
+      "⁠À la tête⁠",
+      "⁠Au ventre⁠",
+      "⁠À la main⁠"
+     ],
+     "answer": "⁠À la tête⁠",
+     "explanation": "⁠Transcript: Woman: Bonjour docteur. J’ai mal à la tête et j’ai froid. / Man: D’accord. Prenez ce médicament et dormez bien.⁠",
+     "text": "⁠★ Où la femme a-t-elle mal ?⁠",
+     "audio": "F|Bonjour docteur. J’ai mal à la tête et j’ai froid.\nM|D’accord. Prenez ce médicament et dormez bien."
+    },
+    {
+     "choices": [
+      "⁠4 h 45⁠",
+      "⁠5 h 15⁠",
+      "⁠5 h 45⁠"
+     ],
+     "answer": "⁠4 h 45⁠",
+     "explanation": "⁠Transcript: Man: Quelle heure est-il, s’il te plaît ? / Woman: Il est cinq heures moins le quart.⁠",
+     "text": "⁠★ Quelle heure est-il ?⁠",
+     "audio": "M|Quelle heure est-il, s’il te plaît ?\nF|Il est cinq heures moins le quart."
+    },
+    {
+     "choices": [
+      "⁠Du poisson⁠",
+      "⁠De la viande⁠",
+      "⁠Du fromage⁠"
+     ],
+     "answer": "⁠Du poisson⁠",
+     "explanation": "⁠Transcript: Woman: Tu veux de la viande ou du poisson ? / Man: Du poisson, s’il te plaît. Je ne mange pas de viande.⁠",
+     "text": "⁠★ Que va manger l’homme ?⁠",
+     "audio": "F|Tu veux de la viande ou du poisson ?\nM|Du poisson, s’il te plaît. Je ne mange pas de viande."
+    },
+    {
+     "choices": [
+      "⁠Demain matin⁠",
+      "⁠Aujourd’hui⁠",
+      "⁠Demain soir⁠"
+     ],
+     "answer": "⁠Demain matin⁠",
+     "explanation": "⁠Transcript: Man: Un billet pour Paris, s’il vous plaît. / Woman: Vous partez aujourd’hui ? / Man: Non, demain matin.⁠",
+     "text": "⁠★ Quand l’homme part-il ?⁠",
+     "audio": "M|Un billet pour Paris, s’il vous plaît.\nF|Vous partez aujourd’hui ?\nM|Non, demain matin."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-situations",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 4⁠",
+   "title": "Trouver la situation",
+   "prompt": "⁠Vous entendez une ou deux phrases. Quelle est la situation ?⁠",
+   "count": 4,
+   "questions": [
+    {
+     "choices": [
+      "⁠Elle se présente⁠",
+      "⁠Elle demande l’heure⁠",
+      "⁠Elle achète un billet⁠"
+     ],
+     "answer": "⁠Elle se présente⁠",
+     "explanation": "⁠Transcript: Woman: Bonjour, je m’appelle Claire, et vous ?⁠",
+     "text": "⁠★ Que fait cette personne ?⁠",
+     "audio": "F|Bonjour, je m’appelle Claire, et vous ?"
+    },
+    {
+     "choices": [
+      "⁠Payer⁠",
+      "⁠Commander un plat⁠",
+      "⁠Partir en train⁠"
+     ],
+     "answer": "⁠Payer⁠",
+     "explanation": "⁠Transcript: Man: L’addition, s’il vous plaît !⁠",
+     "text": "⁠★ Que veut cette personne ?⁠",
+     "audio": "M|L’addition, s’il vous plaît !"
+    },
+    {
+     "choices": [
+      "⁠Elle refuse une invitation⁠",
+      "⁠Elle accepte une invitation⁠",
+      "⁠Elle invite un ami⁠"
+     ],
+     "answer": "⁠Elle refuse une invitation⁠",
+     "explanation": "⁠Transcript: Woman: Désolée, je ne peux pas venir samedi.⁠",
+     "text": "⁠★ Que fait cette personne ?⁠",
+     "audio": "F|Désolée, je ne peux pas venir samedi."
+    },
+    {
+     "choices": [
+      "⁠On ne peut pas entrer⁠",
+      "⁠On peut entrer⁠",
+      "⁠La porte est ouverte à tous⁠"
+     ],
+     "answer": "⁠On ne peut pas entrer⁠",
+     "explanation": "⁠Transcript: Man: Attention ! Il est interdit d’entrer ici.⁠",
+     "text": "⁠★ Que dit cette personne ?⁠",
+     "audio": "M|Attention ! Il est interdit d’entrer ici."
+    },
+    {
+     "choices": [
+      "⁠Elle demande son chemin⁠",
+      "⁠Elle demande un prix⁠",
+      "⁠Elle dit au revoir⁠"
+     ],
+     "answer": "⁠Elle demande son chemin⁠",
+     "explanation": "⁠Transcript: Woman: Pardon monsieur, je cherche la rue Perrault.⁠",
+     "text": "⁠★ Que fait cette personne ?⁠",
+     "audio": "F|Pardon monsieur, je cherche la rue Perrault."
+    },
+    {
+     "choices": [
+      "⁠Elle dit au revoir⁠",
+      "⁠Elle arrive à la fête⁠",
+      "⁠Elle commande un café⁠"
+     ],
+     "answer": "⁠Elle dit au revoir⁠",
+     "explanation": "⁠Transcript: Man: Merci pour cette soirée. Bonne nuit et à bientôt !⁠",
+     "text": "⁠★ Que fait cette personne ?⁠",
+     "audio": "M|Merci pour cette soirée. Bonne nuit et à bientôt !"
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "e-courriel",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 1⁠",
+   "title": "Un courriel d’amie",
+   "prompt": "⁠Vous recevez ce message. Lisez et choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠son frère⁠",
+      "⁠sa mère⁠",
+      "⁠Thomas⁠"
+     ],
+     "answer": "⁠son frère⁠",
+     "explanation": "⁠Answer: son frère⁠",
+     "text": "⁠★ Lucie est à Blois avec…⁠",
+     "passage": "⁠De : Lucie\nÀ : Thomas\nObjet : Week-end à Blois\n\nSalut Thomas,\nJe suis à Blois avec mon frère Paul. Notre hôtel est petit mais très beau, près du château. Le matin, nous visitons la ville à pied. L’après-midi, nous faisons du vélo au bord de la Loire. Il fait froid, mais il y a du soleil. J’adore le fromage d’ici ! Demain, nous allons visiter Chambord. Dimanche, nous rentrons à Paris en train.\nBises,\nLucie⁠"
+    },
+    {
+     "choices": [
+      "⁠près du château⁠",
+      "⁠loin du château⁠",
+      "⁠à côté de la gare⁠"
+     ],
+     "answer": "⁠près du château⁠",
+     "explanation": "⁠Answer: près du château⁠",
+     "text": "⁠★ L’hôtel est…⁠",
+     "passage": "⁠De : Lucie\nÀ : Thomas\nObjet : Week-end à Blois\n\nSalut Thomas,\nJe suis à Blois avec mon frère Paul. Notre hôtel est petit mais très beau, près du château. Le matin, nous visitons la ville à pied. L’après-midi, nous faisons du vélo au bord de la Loire. Il fait froid, mais il y a du soleil. J’adore le fromage d’ici ! Demain, nous allons visiter Chambord. Dimanche, nous rentrons à Paris en train.\nBises,\nLucie⁠"
+    },
+    {
+     "choices": [
+      "⁠Du vélo⁠",
+      "⁠De la danse⁠",
+      "⁠Du football⁠"
+     ],
+     "answer": "⁠Du vélo⁠",
+     "explanation": "⁠Answer: Du vélo⁠",
+     "text": "⁠★ Que fait Lucie l’après-midi ?⁠",
+     "passage": "⁠De : Lucie\nÀ : Thomas\nObjet : Week-end à Blois\n\nSalut Thomas,\nJe suis à Blois avec mon frère Paul. Notre hôtel est petit mais très beau, près du château. Le matin, nous visitons la ville à pied. L’après-midi, nous faisons du vélo au bord de la Loire. Il fait froid, mais il y a du soleil. J’adore le fromage d’ici ! Demain, nous allons visiter Chambord. Dimanche, nous rentrons à Paris en train.\nBises,\nLucie⁠"
+    },
+    {
+     "choices": [
+      "⁠Il fait froid⁠",
+      "⁠Il fait chaud⁠",
+      "⁠Il pleut⁠"
+     ],
+     "answer": "⁠Il fait froid⁠",
+     "explanation": "⁠Answer: Il fait froid⁠",
+     "text": "⁠★ Quel temps fait-il à Blois ?⁠",
+     "passage": "⁠De : Lucie\nÀ : Thomas\nObjet : Week-end à Blois\n\nSalut Thomas,\nJe suis à Blois avec mon frère Paul. Notre hôtel est petit mais très beau, près du château. Le matin, nous visitons la ville à pied. L’après-midi, nous faisons du vélo au bord de la Loire. Il fait froid, mais il y a du soleil. J’adore le fromage d’ici ! Demain, nous allons visiter Chambord. Dimanche, nous rentrons à Paris en train.\nBises,\nLucie⁠"
+    },
+    {
+     "choices": [
+      "⁠le fromage⁠",
+      "⁠la viande⁠",
+      "⁠le poisson⁠"
+     ],
+     "answer": "⁠le fromage⁠",
+     "explanation": "⁠Answer: le fromage⁠",
+     "text": "⁠★ Lucie aime beaucoup…⁠",
+     "passage": "⁠De : Lucie\nÀ : Thomas\nObjet : Week-end à Blois\n\nSalut Thomas,\nJe suis à Blois avec mon frère Paul. Notre hôtel est petit mais très beau, près du château. Le matin, nous visitons la ville à pied. L’après-midi, nous faisons du vélo au bord de la Loire. Il fait froid, mais il y a du soleil. J’adore le fromage d’ici ! Demain, nous allons visiter Chambord. Dimanche, nous rentrons à Paris en train.\nBises,\nLucie⁠"
+    },
+    {
+     "choices": [
+      "⁠En train⁠",
+      "⁠En voiture⁠",
+      "⁠À vélo⁠"
+     ],
+     "answer": "⁠En train⁠",
+     "explanation": "⁠Answer: En train⁠",
+     "text": "⁠★ Comment Lucie rentre-t-elle à Paris ?⁠",
+     "passage": "⁠De : Lucie\nÀ : Thomas\nObjet : Week-end à Blois\n\nSalut Thomas,\nJe suis à Blois avec mon frère Paul. Notre hôtel est petit mais très beau, près du château. Le matin, nous visitons la ville à pied. L’après-midi, nous faisons du vélo au bord de la Loire. Il fait froid, mais il y a du soleil. J’adore le fromage d’ici ! Demain, nous allons visiter Chambord. Dimanche, nous rentrons à Paris en train.\nBises,\nLucie⁠"
+    },
+    {
+     "choices": [
+      "⁠Demain⁠",
+      "⁠Dimanche⁠",
+      "⁠Aujourd’hui⁠"
+     ],
+     "answer": "⁠Demain⁠",
+     "explanation": "⁠Answer: Demain⁠",
+     "text": "⁠★ Quand Lucie va-t-elle visiter Chambord ?⁠",
+     "passage": "⁠De : Lucie\nÀ : Thomas\nObjet : Week-end à Blois\n\nSalut Thomas,\nJe suis à Blois avec mon frère Paul. Notre hôtel est petit mais très beau, près du château. Le matin, nous visitons la ville à pied. L’après-midi, nous faisons du vélo au bord de la Loire. Il fait froid, mais il y a du soleil. J’adore le fromage d’ici ! Demain, nous allons visiter Chambord. Dimanche, nous rentrons à Paris en train.\nBises,\nLucie⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-annonces",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 2⁠",
+   "title": "Petites annonces",
+   "prompt": "⁠Vous lisez une petite annonce. Choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠près de la gare⁠",
+      "⁠loin de la gare⁠",
+      "⁠au premier étage⁠"
+     ],
+     "answer": "⁠près de la gare⁠",
+     "explanation": "⁠Answer: près de la gare⁠",
+     "text": "⁠★ L’appartement est…⁠",
+     "passage": "⁠À LOUER\nAppartement, deux pièces, cuisine et salle de bains. Troisième étage. Près de la gare. 550 € par mois.\nTél. : 02 47 33 21 60⁠"
+    },
+    {
+     "choices": [
+      "⁠Il est gratuit⁠",
+      "⁠10 €⁠",
+      "⁠20 €⁠"
+     ],
+     "answer": "⁠Il est gratuit⁠",
+     "explanation": "⁠Answer: Il est gratuit⁠",
+     "text": "⁠★ Combien coûte le premier cours ?⁠",
+     "passage": "⁠COURS DE GUITARE\nPour enfants et adultes, le mercredi et le samedi.\nLe premier cours est gratuit.⁠"
+    },
+    {
+     "choices": [
+      "⁠Le soir⁠",
+      "⁠Le matin⁠",
+      "⁠À midi⁠"
+     ],
+     "answer": "⁠Le soir⁠",
+     "explanation": "⁠Answer: Le soir⁠",
+     "text": "⁠★ Quand peut-on appeler Nadia ?⁠",
+     "passage": "⁠À VENDRE\nVélo de femme, bleu, comme neuf : 80 €.\nAppelez Nadia après 18 heures.⁠"
+    },
+    {
+     "choices": [
+      "⁠Le lundi⁠",
+      "⁠Le mardi⁠",
+      "⁠Le samedi⁠"
+     ],
+     "answer": "⁠Le lundi⁠",
+     "explanation": "⁠Answer: Le lundi⁠",
+     "text": "⁠★ Quand le restaurant est-il fermé ?⁠",
+     "passage": "⁠LE CHAT BOTTÉ — Restaurant\nMenu du jour : 15 €\nEntrée + plat ou plat + dessert.\nFermé le dimanche soir et le lundi.⁠"
+    },
+    {
+     "choices": [
+      "⁠parler deux langues⁠",
+      "⁠travailler le soir⁠",
+      "⁠avoir une voiture⁠"
+     ],
+     "answer": "⁠parler deux langues⁠",
+     "explanation": "⁠Answer: parler deux langues⁠",
+     "text": "⁠★ Pour ce travail, il faut…⁠",
+     "passage": "⁠CHERCHE vendeur ou vendeuse pour boulangerie.\nTravail le matin, de 6 h à 13 h.\nParler français et anglais.⁠"
+    },
+    {
+     "choices": [
+      "⁠Un an⁠",
+      "⁠Deux ans⁠",
+      "⁠Dix ans⁠"
+     ],
+     "answer": "⁠Un an⁠",
+     "explanation": "⁠Answer: Un an⁠",
+     "text": "⁠★ Quel âge a le chat ?⁠",
+     "passage": "⁠PETIT CHAT PERDU\nIl est noir et blanc, il a un an. Il s’appelle Figaro.\nTéléphonez à Marc : 06 45 12 30 22⁠"
+    },
+    {
+     "choices": [
+      "⁠cherche un travail⁠",
+      "⁠cherche un appartement⁠",
+      "⁠vend un livre⁠"
+     ],
+     "answer": "⁠cherche un travail⁠",
+     "explanation": "⁠Answer: cherche un travail⁠",
+     "text": "⁠★ Cette personne…⁠",
+     "passage": "⁠GARDE D’ENFANTS\nÉtudiante, 21 ans, garde vos enfants le mercredi et le week-end.⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-panneaux",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 3⁠",
+   "title": "Panneaux et messages : vrai ou faux",
+   "prompt": "⁠Lisez le document. La phrase est-elle vraie ou fausse ?⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠Interdit = forbidden: you may not play ball games here.⁠",
+     "text": "⁠★ On peut jouer au football dans ce parc.⁠",
+     "passage": "⁠Au parc :\nIL EST INTERDIT DE JOUER AU BALLON.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vrai⁠",
+      "⁠Faux⁠"
+     ],
+     "answer": "⁠Vrai⁠",
+     "explanation": "⁠Wednesday falls between Tuesday and Saturday.⁠",
+     "text": "⁠★ La boulangerie est ouverte le mercredi.⁠",
+     "passage": "⁠Sur la porte de la boulangerie :\nOUVERT DU MARDI AU SAMEDI, DE 7 H À 19 H 30.⁠"
+    },
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠The 14:10 train is late: it leaves at 14:40.⁠",
+     "text": "⁠★ Le train part à 14 h 10 aujourd’hui.⁠",
+     "passage": "⁠À la gare :\nLe train de 14 h 10 pour Nantes part à 14 h 40.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vrai⁠",
+      "⁠Faux⁠"
+     ],
+     "answer": "⁠Vrai⁠",
+     "explanation": "⁠She comes home at 9 pm.⁠",
+     "text": "⁠★ Maman ne mange pas à la maison à 20 heures.⁠",
+     "passage": "⁠Sur la table de la cuisine :\nJe rentre à 21 heures. Il y a de la soupe et du fromage. Bon appétit ! Maman⁠"
+    },
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠Gratuit = free of charge, for children and students.⁠",
+     "text": "⁠★ Une étudiante paie son billet.⁠",
+     "passage": "⁠Au musée :\nGRATUIT POUR LES ENFANTS ET LES ÉTUDIANTS.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vrai⁠",
+      "⁠Faux⁠"
+     ],
+     "answer": "⁠Vrai⁠",
+     "explanation": "⁠Téléphones interdits = no phones.⁠",
+     "text": "⁠★ On ne peut pas téléphoner ici.⁠",
+     "passage": "⁠À la bibliothèque :\nParlez doucement, s’il vous plaît. Téléphones interdits.⁠"
+    },
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠Shoes are on the first floor, children’s clothes on the second.⁠",
+     "text": "⁠★ Les chaussures sont au deuxième étage.⁠",
+     "passage": "⁠Dans un magasin :\nVêtements pour enfants : deuxième étage. Chaussures : premier étage.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vrai⁠",
+      "⁠Faux⁠"
+     ],
+     "answer": "⁠Vrai⁠",
+     "explanation": "⁠Pas mercredi = not Wednesday.⁠",
+     "text": "⁠★ Le cours est jeudi.⁠",
+     "passage": "⁠Message de Léo :\nLe cours de français est jeudi, pas mercredi. À jeudi !⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-programmes",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 4⁠",
+   "title": "Programmes et menus",
+   "prompt": "⁠Vous lisez ce document. Choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠À 10 h⁠",
+      "⁠À 14 h⁠",
+      "⁠À 16 h⁠"
+     ],
+     "answer": "⁠À 10 h⁠",
+     "explanation": "⁠Answer: À 10 h⁠",
+     "text": "⁠★ À quelle heure est la visite du château ?⁠",
+     "passage": "⁠PROGRAMME DU SAMEDI — CHÂTEAU D’USSÉ\n10 h : visite du château (8 €)\n12 h 30 : pique-nique dans le jardin\n14 h : contes pour les enfants (gratuit)\n16 h : cours de danse (5 €)\n20 h : grand bal. Portez une belle robe ou un beau costume !⁠"
+    },
+    {
+     "choices": [
+      "⁠Les contes⁠",
+      "⁠La visite⁠",
+      "⁠Le cours de danse⁠"
+     ],
+     "answer": "⁠Les contes⁠",
+     "explanation": "⁠Answer: Les contes⁠",
+     "text": "⁠★ Qu’est-ce qui est gratuit ?⁠",
+     "passage": "⁠PROGRAMME DU SAMEDI — CHÂTEAU D’USSÉ\n10 h : visite du château (8 €)\n12 h 30 : pique-nique dans le jardin\n14 h : contes pour les enfants (gratuit)\n16 h : cours de danse (5 €)\n20 h : grand bal. Portez une belle robe ou un beau costume !⁠"
+    },
+    {
+     "choices": [
+      "⁠Dans le jardin⁠",
+      "⁠Dans la cuisine⁠",
+      "⁠Au restaurant⁠"
+     ],
+     "answer": "⁠Dans le jardin⁠",
+     "explanation": "⁠Answer: Dans le jardin⁠",
+     "text": "⁠★ Où est le pique-nique ?⁠",
+     "passage": "⁠PROGRAMME DU SAMEDI — CHÂTEAU D’USSÉ\n10 h : visite du château (8 €)\n12 h 30 : pique-nique dans le jardin\n14 h : contes pour les enfants (gratuit)\n16 h : cours de danse (5 €)\n20 h : grand bal. Portez une belle robe ou un beau costume !⁠"
+    },
+    {
+     "choices": [
+      "⁠Un bal⁠",
+      "⁠Une visite⁠",
+      "⁠Un cours de cuisine⁠"
+     ],
+     "answer": "⁠Un bal⁠",
+     "explanation": "⁠Answer: Un bal⁠",
+     "text": "⁠★ Qu’est-ce qu’il y a le soir ?⁠",
+     "passage": "⁠PROGRAMME DU SAMEDI — CHÂTEAU D’USSÉ\n10 h : visite du château (8 €)\n12 h 30 : pique-nique dans le jardin\n14 h : contes pour les enfants (gratuit)\n16 h : cours de danse (5 €)\n20 h : grand bal. Portez une belle robe ou un beau costume !⁠"
+    },
+    {
+     "choices": [
+      "⁠un thé⁠",
+      "⁠un jus de pomme⁠",
+      "⁠une tarte⁠"
+     ],
+     "answer": "⁠un thé⁠",
+     "explanation": "⁠A tea costs €3. The apple juice costs €3.50 and the tart €5.⁠",
+     "text": "⁠★ Vous avez soif et vous avez 3 €. Vous pouvez prendre…⁠",
+     "passage": "⁠CAFÉ DE LA LOIRE\nCafé : 2 €\nThé : 3 €\nJus de pomme : 3,50 €\nSalade du jardin : 9 €\nSandwich au fromage : 6 €\nTarte aux pommes : 5 €\nOuvert tous les jours de 8 h à 20 h⁠"
+    },
+    {
+     "choices": [
+      "⁠6 €⁠",
+      "⁠9 €⁠",
+      "⁠5 €⁠"
+     ],
+     "answer": "⁠6 €⁠",
+     "explanation": "⁠Answer: 6 €⁠",
+     "text": "⁠★ Combien coûte le sandwich ?⁠",
+     "passage": "⁠CAFÉ DE LA LOIRE\nCafé : 2 €\nThé : 3 €\nJus de pomme : 3,50 €\nSalade du jardin : 9 €\nSandwich au fromage : 6 €\nTarte aux pommes : 5 €\nOuvert tous les jours de 8 h à 20 h⁠"
+    },
+    {
+     "choices": [
+      "⁠tous les jours⁠",
+      "⁠le week-end⁠",
+      "⁠le soir après 20 h⁠"
+     ],
+     "answer": "⁠tous les jours⁠",
+     "explanation": "⁠Answer: tous les jours⁠",
+     "text": "⁠★ Le café est ouvert…⁠",
+     "passage": "⁠CAFÉ DE LA LOIRE\nCafé : 2 €\nThé : 3 €\nJus de pomme : 3,50 €\nSalade du jardin : 9 €\nSandwich au fromage : 6 €\nTarte aux pommes : 5 €\nOuvert tous les jours de 8 h à 20 h⁠"
+    },
+    {
+     "choices": [
+      "⁠Le sandwich⁠",
+      "⁠La salade⁠",
+      "⁠La tarte⁠"
+     ],
+     "answer": "⁠Le sandwich⁠",
+     "explanation": "⁠Answer: Le sandwich⁠",
+     "text": "⁠★ Quel plat est avec du fromage ?⁠",
+     "passage": "⁠CAFÉ DE LA LOIRE\nCafé : 2 €\nThé : 3 €\nJus de pomme : 3,50 €\nSalade du jardin : 9 €\nSandwich au fromage : 6 €\nTarte aux pommes : 5 €\nOuvert tous les jours de 8 h à 20 h⁠"
+    }
+   ]
+  },
+  {
+   "id": "p-formulaire",
+   "section": "writing",
+   "jpTitle": "⁠Production écrite — Exercice 1⁠",
+   "title": "Remplir un formulaire",
+   "prompt": "⁠Vous complétez le formulaire. Choisissez la bonne réponse.⁠",
+   "count": 3,
+   "questions": [
+    {
+     "choices": [
+      "⁠Rossi⁠",
+      "⁠Anna⁠",
+      "⁠Milan⁠",
+      "⁠Étudiante⁠"
+     ],
+     "answer": "⁠Rossi⁠",
+     "explanation": "⁠Le nom is the surname. Anna is the prénom.⁠",
+     "text": "⁠★ Nom :⁠",
+     "passage": "⁠Vous vous appelez Anna Rossi. Vous avez 24 ans. Vous êtes italienne et vous habitez à Milan. Vous êtes étudiante. Vous voulez apprendre le français à Tours.\n\nÉCOLE DE LANGUES DE TOURS — FICHE D’INSCRIPTION⁠"
+    },
+    {
+     "choices": [
+      "⁠Anna⁠",
+      "⁠Rossi⁠",
+      "⁠Tours⁠",
+      "⁠Italienne⁠"
+     ],
+     "answer": "⁠Anna⁠",
+     "explanation": "⁠Le prénom is the first name.⁠",
+     "text": "⁠★ Prénom :⁠",
+     "passage": "⁠Vous vous appelez Anna Rossi. Vous avez 24 ans. Vous êtes italienne et vous habitez à Milan. Vous êtes étudiante. Vous voulez apprendre le français à Tours.\n\nÉCOLE DE LANGUES DE TOURS — FICHE D’INSCRIPTION⁠"
+    },
+    {
+     "choices": [
+      "⁠24 ans⁠",
+      "⁠Vingt-quatre euros⁠",
+      "⁠Milan⁠",
+      "⁠Le 24⁠"
+     ],
+     "answer": "⁠24 ans⁠",
+     "explanation": "⁠You give an age with ans.⁠",
+     "text": "⁠★ Âge :⁠",
+     "passage": "⁠Vous vous appelez Anna Rossi. Vous avez 24 ans. Vous êtes italienne et vous habitez à Milan. Vous êtes étudiante. Vous voulez apprendre le français à Tours.\n\nÉCOLE DE LANGUES DE TOURS — FICHE D’INSCRIPTION⁠"
+    },
+    {
+     "choices": [
+      "⁠Italienne⁠",
+      "⁠Italie⁠",
+      "⁠Italien⁠",
+      "⁠Milan⁠"
+     ],
+     "answer": "⁠Italienne⁠",
+     "explanation": "⁠Anna is a woman, so the feminine form is needed: italienne.⁠",
+     "text": "⁠★ Nationalité :⁠",
+     "passage": "⁠Vous vous appelez Anna Rossi. Vous avez 24 ans. Vous êtes italienne et vous habitez à Milan. Vous êtes étudiante. Vous voulez apprendre le français à Tours.\n\nÉCOLE DE LANGUES DE TOURS — FICHE D’INSCRIPTION⁠"
+    },
+    {
+     "choices": [
+      "⁠Étudiante⁠",
+      "⁠Étudiant⁠",
+      "⁠Française⁠",
+      "⁠Tours⁠"
+     ],
+     "answer": "⁠Étudiante⁠",
+     "explanation": "⁠Feminine form: étudiante.⁠",
+     "text": "⁠★ Profession :⁠",
+     "passage": "⁠Vous vous appelez Anna Rossi. Vous avez 24 ans. Vous êtes italienne et vous habitez à Milan. Vous êtes étudiante. Vous voulez apprendre le français à Tours.\n\nÉCOLE DE LANGUES DE TOURS — FICHE D’INSCRIPTION⁠"
+    },
+    {
+     "choices": [
+      "⁠Milan⁠",
+      "⁠Italie⁠",
+      "⁠Rossi⁠",
+      "⁠Rue⁠"
+     ],
+     "answer": "⁠Milan⁠",
+     "explanation": "⁠She lives in Milan. Italie is the country.⁠",
+     "text": "⁠★ Ville :⁠",
+     "passage": "⁠Vous vous appelez Anna Rossi. Vous avez 24 ans. Vous êtes italienne et vous habitez à Milan. Vous êtes étudiante. Vous voulez apprendre le français à Tours.\n\nÉCOLE DE LANGUES DE TOURS — FICHE D’INSCRIPTION⁠"
+    }
+   ]
+  },
+  {
+   "id": "p-message",
+   "section": "writing",
+   "jpTitle": "⁠Production écrite — Exercice 2⁠",
+   "title": "Un message court",
+   "prompt": "⁠Lisez la situation et choisissez le meilleur message.⁠",
+   "count": 2,
+   "questions": [
+    {
+     "choices": [
+      "⁠Chère Emma, samedi, c’est mon anniversaire. Tu veux venir chez moi à 19 heures ? On va manger et danser. Bises, Tom⁠",
+      "⁠Chère Emma, samedi, c’est ma anniversaire. Tu veux viens chez moi à 19 heures ? On va mange et danse. Bises, Tom⁠",
+      "⁠Emma. Samedi anniversaire 19 heures manger danser.⁠",
+      "⁠Chère Emma, samedi, c’est ton anniversaire. Je ne veux pas venir. Au revoir, Tom⁠"
+     ],
+     "answer": "⁠Chère Emma, samedi, c’est mon anniversaire. Tu veux venir chez moi à 19 heures ? On va manger et danser. Bises, Tom⁠",
+     "explanation": "⁠The right message uses mon anniversaire and infinitives after vouloir and aller: tu veux venir, on va manger.⁠",
+     "text": "⁠★ Vous invitez votre amie Emma à votre anniversaire (jour, heure, lieu, activités).⁠"
+    },
+    {
+     "choices": [
+      "⁠Cher Paul, je suis à Tours avec ma famille. L’hôtel est très beau et il fait chaud. Demain, nous allons visiter un château. À bientôt, Sara⁠",
+      "⁠Cher Paul, je suis à Tours avec mon famille. L’hôtel est très belle et il est chaud. Demain, nous allons visitons un château. À bientôt, Sara⁠",
+      "⁠Paul : Tours, famille, hôtel, chaud, château.⁠",
+      "⁠Cher Paul, tu es à Tours avec ta famille. Il fait froid et chaud. Demain, je m’appelle Sara.⁠"
+     ],
+     "answer": "⁠Cher Paul, je suis à Tours avec ma famille. L’hôtel est très beau et il fait chaud. Demain, nous allons visiter un château. À bientôt, Sara⁠",
+     "explanation": "⁠The right card says ma famille, un hôtel très beau, il fait chaud, nous allons visiter.⁠",
+     "text": "⁠★ Vous êtes en vacances. Vous écrivez une carte postale à Paul (lieu, personnes, temps, projet).⁠"
+    },
+    {
+     "choices": [
+      "⁠Bonjour madame, je m’appelle Hugo Leroy. Je voudrais une chambre pour deux personnes, du 10 au 12 juillet. Merci beaucoup. Hugo Leroy⁠",
+      "⁠Bonjour madame, je m’appelle Hugo Leroy. Je voudrais un chambre pour deux personne, le 10 au 12 juillet. Merci beaucoup. Hugo Leroy⁠",
+      "⁠Salut ! Je veux chambre. Merci.⁠",
+      "⁠Bonjour madame, vous vous appelez Hugo Leroy. J’ai une chambre le 10 juillet. Au revoir.⁠"
+     ],
+     "answer": "⁠Bonjour madame, je m’appelle Hugo Leroy. Je voudrais une chambre pour deux personnes, du 10 au 12 juillet. Merci beaucoup. Hugo Leroy⁠",
+     "explanation": "⁠The right message is polite (je voudrais) and correct: une chambre, deux personnes, du 10 au 12.⁠",
+     "text": "⁠★ Vous écrivez à un hôtel pour demander une chambre (nom, personnes, dates).⁠"
+    },
+    {
+     "choices": [
+      "⁠Salut Léa, merci pour ton invitation ! Je suis désolé, je ne peux pas venir dimanche : je travaille. On se voit lundi ? Bises, Karim⁠",
+      "⁠Salut Léa, merci pour ta invitation ! Je suis désolé, je ne peux pas viens dimanche : je travailler. Bises, Karim⁠",
+      "⁠Léa : non dimanche. Travail.⁠",
+      "⁠Salut Léa, je ne viens pas dimanche avec plaisir. Merci pour mon invitation !⁠"
+     ],
+     "answer": "⁠Salut Léa, merci pour ton invitation ! Je suis désolé, je ne peux pas venir dimanche : je travaille. On se voit lundi ? Bises, Karim⁠",
+     "explanation": "⁠Ton invitation (before a vowel), je ne peux pas venir (infinitive), je travaille.⁠",
+     "text": "⁠★ Votre amie Léa vous invite dimanche. Vous refusez et vous proposez un autre jour.⁠"
+    }
+   ]
+  }
+ ]
+}

@@ -1,3 +1,4 @@
+export * from './verbatim';
 export * from './fsrs';
 export * from './mastery';
 export * from './time';

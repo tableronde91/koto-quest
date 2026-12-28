@@ -14,8 +14,9 @@ export function studyWords(lang: StudyLanguage) {
   const es = lang === 'es';
   const de = lang === 'de';
   const ar = lang === 'ar';
-  /** Valeur selon la langue étudiée : japonais, coréen, anglais, chinois, espagnol, allemand, arabe. */
-  const pick = <V,>(ja: V, kor: V, eng: V, chi: V, esp: V, ger: V, ara: V): V => (ko ? kor : en ? eng : zh ? chi : es ? esp : de ? ger : ar ? ara : ja);
+  const fr = lang === 'fr';
+  /** Valeur selon la langue étudiée : japonais, coréen, anglais, chinois, espagnol, allemand, arabe, français. */
+  const pick = <V,>(ja: V, kor: V, eng: V, chi: V, esp: V, ger: V, ara: V, fra: V): V => (ko ? kor : en ? eng : zh ? chi : es ? esp : de ? ger : ar ? ara : fr ? fra : ja);
   return {
     lang,
     ko,
@@ -24,26 +25,27 @@ export function studyWords(lang: StudyLanguage) {
     es,
     de,
     ar,
-    /** Langue à alphabet latin, sans onglet d'écriture : anglais, espagnol, allemand */
-    latin: en || es || de,
+    fr,
+    /** Langue à alphabet latin, sans onglet d'écriture : anglais, espagnol, allemand, français */
+    latin: en || es || de || fr,
     pick,
     info: languageInfo(lang),
     /** Nom de l'examen : JLPT, TOPIK, TOEIC ou HSK */
     exam: languageInfo(lang).exam,
     /** « le japonais », « le coréen », « l'anglais », « le chinois » */
-    theLanguage: pick(T('le japonais'), T('le coréen'), T('l’anglais'), T('le chinois'), T('l’espagnol'), T('l’allemand'), T('l’arabe')),
+    theLanguage: pick(T('le japonais'), T('le coréen'), T('l’anglais'), T('le chinois'), T('l’espagnol'), T('l’allemand'), T('l’arabe'), T('le français')),
     /** adjectif : « japonais », « coréen », « anglais », « chinois » */
-    adjective: pick(T('japonais'), T('coréen'), T('anglais'), T('chinois'), T('espagnol'), T('allemand'), T('arabe')),
+    adjective: pick(T('japonais'), T('coréen'), T('anglais'), T('chinois'), T('espagnol'), T('allemand'), T('arabe'), T('français')),
     /** Nom de l'écriture à apprendre en premier (l'anglais n'en a pas) */
-    script: pick(T('les kana'), T('le hangeul'), '', T('les caractères'), '', '', T('l’alphabet arabe')),
+    script: pick(T('les kana'), T('le hangeul'), '', T('les caractères'), '', '', T('l’alphabet arabe'), ''),
     /** Onglet Caractères (libellé court et glyphe) ; l'anglais n'a pas d'onglet d'écriture */
-    charsShort: pick(T('Kana'), T('Hangeul'), '', T('Hanzi'), '', '', T('Alphabet')),
-    charsGlyph: pick('あ', '한', '', '字', '', '', 'ع'),
-    hasCharacters: !en && !es && !de,
+    charsShort: pick(T('Kana'), T('Hangeul'), '', T('Hanzi'), '', '', T('Alphabet'), ''),
+    charsGlyph: pick('あ', '한', '', '字', '', '', 'ع', ''),
+    hasCharacters: !en && !es && !de && !fr,
     /** Atelier d'entraînement */
-    workshop: pick(T('Atelier JLPT'), T('Atelier TOPIK'), T('Atelier TOEIC'), T('Atelier HSK'), T('Atelier DELE'), T('Atelier Goethe'), T('Atelier CIMA')),
+    workshop: pick(T('Atelier JLPT'), T('Atelier TOPIK'), T('Atelier TOEIC'), T('Atelier HSK'), T('Atelier DELE'), T('Atelier Goethe'), T('Atelier CIMA'), T('Atelier DELF')),
     /** Glyphe des examens */
-    examGlyph: pick('試', '시', 'T', '考', 'E', 'P', 'ا'),
+    examGlyph: pick('試', '시', 'T', '考', 'E', 'P', 'ا', 'E'),
     /** Attribut lang des textes dans la langue étudiée */
     htmlLang: lang as string,
     levelLabel: examLevelLabel,
@@ -73,7 +75,7 @@ export async function switchStudyLanguage(lang: StudyLanguage, qc: ReturnType<ty
   return me;
 }
 
-/** Sélecteur de langue étudiée : 日本語 / 한국어 / English / 中文 / Español / Deutsch / العربية. */
+/** Sélecteur de langue étudiée : 日本語 / 한국어 / English / 中文 / Español / Deutsch / العربية / Français. */
 export function StudyLanguageSwitch({ className = '', compact = false }: { className?: string; compact?: boolean }) {
   const { data: me } = useMe();
   const qc = useQueryClient();

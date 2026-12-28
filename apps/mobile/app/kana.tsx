@@ -13,7 +13,7 @@ import { useStudyLang } from '../src/study';
 
 type Pane = string;
 // Libellés traduits à l'affichage avec T()
-const PANES: Record<'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar', { slug: Pane; glyph: string; label: string }[]> = {
+const PANES: Record<'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr', { slug: Pane; glyph: string; label: string }[]> = {
   ja: [
     { slug: 'hiragana', glyph: 'あ', label: 'Hiragana' },
     { slug: 'katakana', glyph: 'ア', label: 'Katakana' },
@@ -39,6 +39,7 @@ const PANES: Record<'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar', { slug: Pane
   de: [{ slug: 'expressions', glyph: '„“', label: 'Expressions' }],
   // Arabe : pas encore proposé sur mobile, seulement les expressions
   ar: [{ slug: 'expressions', glyph: 'ع', label: 'Expressions' }],
+  fr: [{ slug: 'expressions', glyph: '«»', label: 'Expressions' }],
 };
 
 // Traduits à l'affichage avec T()

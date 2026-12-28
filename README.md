@@ -1,6 +1,6 @@
 # Koto Quest
 
-Application web (PWA) d'apprentissage du japonais (JLPT N5 à N1), du coréen (TOPIK), de l'anglais (TOEIC), du chinois (HSK), de l'espagnol (DELE), de l'allemand (Goethe-Zertifikat) et de l'arabe littéraire (CIMA, niveaux A1 à C2) : leçons courtes, répétition espacée FSRS et petits défis envoyés au fil de la journée.
+Application web (PWA) d'apprentissage du japonais (JLPT N5 à N1), du coréen (TOPIK), de l'anglais (TOEIC), du chinois (HSK), de l'espagnol (DELE), de l'allemand (Goethe-Zertifikat) de l'arabe littéraire (CIMA, niveaux A1 à C2) et du français (DELF, niveau A1) : leçons courtes, répétition espacée FSRS et petits défis envoyés au fil de la journée.
 
 > **État : phase 1 (MVP web).** Les parcours N5 (43 leçons), N4 (39 leçons), N3, N2 et N1 (24 leçons chacun) sont complets, chacun avec son examen blanc. Mode histoire, moteur de révision, lecture, duels, rappels et statistiques sont fonctionnels. L'application mobile correspond à la phase suivante : voir [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
@@ -179,6 +179,14 @@ docs/ARCHITECTURE.md     Architecture, écrans, modèle de données, API, plan p
 - **Niveau C2** (`content/cimac2/cimac2.json`, `scripts/cimac2-level.py`) : « La mille et unième nuit », 8 îles, 24 leçons, 307 notions (طَالَمَا et قَلَّمَا, إِيَّاكَ, noms-verbes, مَا فَتِئَ, question rhétorique, رَيْثَمَا, style nominal, mise en relief, négations rares, litote, jeux de sons, registres). Examen blanc : `scripts/cimac2-exam.py`, banque de 92 questions, 30 + 30 + 10 par passage, 135 minutes.
 - **Examen blanc** (`content/exams/cimaa1.json`, `scripts/cimaa1-exam.py`) : banque de 70 questions, 20 d'écoute (une seule écoute), 20 de lecture et 5 d'écriture par passage, 60 minutes. Le vrai CIMA est une épreuve unique qui donne un niveau, sans réussite ni échec : le seuil de 60 % est propre à Koto Quest, et l'oral n'est pas évalué.
 - **Lecture et expressions** : 25 contes en 71 chapitres, 5 au A1, puis 4 par niveau jusqu'au C2 (`scripts/ar-reading.py`), 24 expressions (`scripts/ar-expressions.py`), sagas « Les Mille et Une Nuits », « Les nuits du Caire », « Les jardins de Damas », « La bibliothèque de Cordoue », « Les terrasses de Fès » et « La mille et unième nuit » (`scripts/gen-story.py`).
+
+### Français : préparation au DELF et au DALF (niveau A1)
+- **Huitième langue** : `fr`, niveaux `DELFA1` à `DELFB2` puis `DALFC1` et `DALFC2` (seul le A1 est publié), voix `fr-FR`. Web seulement : l'application mobile ne la propose pas encore (`MOBILE_LANGUAGES`, `apps/mobile/src/study.ts`).
+- **Leçons en anglais** : l'interface n'existe qu'en français et en anglais, et un débutant ne lit pas des consignes en français. Les explications, les sens et les traductions sont donc en anglais, quelle que soit la langue de l'interface ; les titres, objectifs et chapitres d'histoire suivent l'interface.
+- **Texte à ne pas traduire** : le dictionnaire anglais a le français pour clé, donc « la maison » s'afficherait « the house ». Le français à apprendre et l'anglais des leçons sont entourés d'un caractère invisible, U+2060 (`verbatim`, `packages/learning-engine/src/verbatim.ts` ; `vb` dans `scripts/fr_common.py`). Le traducteur laisse ces textes tels quels et la voix ignore le repère. Tout nouveau texte de leçon doit passer par `vb`.
+- **DELF A1** (`content/delfa1/delfa1.json`, `scripts/delfa1-level.py`) : 8 étapes de Paris à Amboise dans les contes de Perrault, 24 leçons, 213 notions. Décors dans `FrenchScenes.tsx`, gardiens dans `BossCreature.tsx`, saga dans `scripts/gen-story.py`.
+- **Examen blanc** (`content/exams/delfa1.json`, `scripts/delfa1-exam.py`) : 20 questions d'oral, 20 d'écrit et 5 de production écrite à choix, 80 minutes, réussite à 50 % avec au moins 20 % par épreuve ; la production orale n'est pas évaluée. Aucune question n'est officielle.
+- **Expressions et contes** : `scripts/fr-expressions.py` (4 thèmes, 24 expressions) et `scripts/fr-reading.py` (Le Petit Chaperon rouge, Le Chat botté, Les Fées).
 
 ### Examen blanc JLPT N5 au format officiel
 - Banque de 130 questions rédigées en japonais (`content/exams/n5-jlpt.json`), dans les 11 épreuves du JLPT N5 : 漢字読み, 表記, 文脈規定, 言い換え類義 ; 文法形式の判断, 文の組み立て (★), 読解 ; 聴解 (課題理解, ポイント理解, 発話表現, 即時応答). Chaque examen tire 67 questions (70 minutes), choix mélangés.

@@ -15,6 +15,7 @@
  * - deux lectures demandées coup sur coup se chevauchaient → seule la dernière demande est jouée.
  */
 import { arabicAudioId, arabicParts, hasArabic, scriptAccents, spokenArabic, textLanguage, type ArabicVoice } from '@koto/shared';
+import { plainText } from '@koto/learning-engine';
 import { arabicFile } from '../audio/files';
 
 export const speechSupported = () => typeof window !== 'undefined' && 'speechSynthesis' in window;
@@ -30,8 +31,8 @@ export interface SpeechPart {
   onStart?: () => void;
 }
 
-type VoiceLang = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar';
-const LOCALE: Record<VoiceLang, string> = { ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', zh: 'zh-CN', es: 'es-ES', de: 'de-DE', ar: 'ar-SA' };
+type VoiceLang = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr';
+const LOCALE: Record<VoiceLang, string> = { ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', zh: 'zh-CN', es: 'es-ES', de: 'de-DE', ar: 'ar-SA', fr: 'fr-FR' };
 const voices = new Map<VoiceLang, SpeechSynthesisVoice | null>();
 let voicesReady: Promise<void> | null = null;
 
@@ -189,7 +190,7 @@ async function sayArabic(list: SpeechPart[], my: number, onEnd?: () => void) {
 
 /** Lit une suite de phrases ; remplace toute lecture en cours. Renvoie false si le navigateur ne sait pas parler. */
 export function say(parts: SpeechPart[], onEnd?: () => void): boolean {
-  const list = parts.filter((p) => p.text.trim());
+  const list = parts.map((p) => ({ ...p, text: plainText(p.text) })).filter((p) => p.text.trim());
   if (!list.length) return false;
   const recorded = list.every((p) => hasArabic(p.text)) && list.some((p) => arabicSteps(p).some((s) => s.url));
   if (!recorded && !speechSupported()) return false;

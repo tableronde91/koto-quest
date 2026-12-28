@@ -56,8 +56,8 @@ export class AchievementsService implements OnModuleInit {
       this.prisma.bossResult.findMany({ where: { userId, firstVictoryAt: { not: null } }, select: { worldSlug: true } }),
       this.prisma.examAttempt.findMany({ where: { userId, passed: true }, select: { exam: { select: { slug: true } } } }),
     ]);
-    const bossesIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de' | 'ar') => jaBosses.filter((b) => languageOfSlug(b.worldSlug) === lang).length;
-    const passedIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de' | 'ar') => jlptPassed.filter((e) => languageOfSlug(e.exam.slug) === lang).length;
+    const bossesIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr') => jaBosses.filter((b) => languageOfSlug(b.worldSlug) === lang).length;
+    const passedIn = (lang: 'ja' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr') => jlptPassed.filter((e) => languageOfSlug(e.exam.slug) === lang).length;
     const enChapters = this.reading.chapterSlugs('en');
     const jaChapters = this.reading.chapterSlugs('ja');
     const koChapters = this.reading.chapterSlugs('ko');
@@ -65,6 +65,7 @@ export class AchievementsService implements OnModuleInit {
     const esChapters = this.reading.chapterSlugs('es');
     const deChapters = this.reading.chapterSlugs('de');
     const arChapters = this.reading.chapterSlugs('ar');
+    const frChapters = this.reading.chapterSlugs('fr');
     let masteredItems = 0;
     let masteredKanji = 0;
     let masteredHangul = 0;
@@ -118,6 +119,9 @@ export class AchievementsService implements OnModuleInit {
       arabicBosses: bossesIn('ar'),
       cimaPassed: passedIn('ar'),
       arabicChapters: chapters.filter((r) => arChapters.has(r.chapter)).length,
+      frenchBosses: bossesIn('fr'),
+      delfPassed: passedIn('fr'),
+      frenchChapters: chapters.filter((r) => frChapters.has(r.chapter)).length,
     };
   }
 

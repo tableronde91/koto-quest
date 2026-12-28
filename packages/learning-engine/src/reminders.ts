@@ -160,7 +160,15 @@ const MESSAGES_AR = [
   'Sésame, ouvre-toi ! Une révision express ? 🪔',
 ];
 
-export function reminderMessage(seed: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' = 'ja'): string {
-  const list = lang === 'ko' ? MESSAGES_KO : lang === 'en' ? MESSAGES_EN : lang === 'zh' ? MESSAGES_ZH : lang === 'es' ? MESSAGES_ES : lang === 'de' ? MESSAGES_DE : lang === 'ar' ? MESSAGES_AR : MESSAGES;
+const MESSAGES_FR = [
+  'Un petit défi de français t’attend ! 🥐',
+  'Trente secondes pour réveiller ta mémoire ? 🧠',
+  'Un mot veut te dire bonjour… Coucou ! 👋',
+  'Ta prochaine révision est prête ☕',
+  'Il était une fois… une révision express, avant minuit ! 🕛',
+];
+
+export function reminderMessage(seed: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr' = 'ja'): string {
+  const list = lang === 'ko' ? MESSAGES_KO : lang === 'en' ? MESSAGES_EN : lang === 'zh' ? MESSAGES_ZH : lang === 'es' ? MESSAGES_ES : lang === 'de' ? MESSAGES_DE : lang === 'ar' ? MESSAGES_AR : lang === 'fr' ? MESSAGES_FR : MESSAGES;
   return list[Math.abs(seed) % list.length];
 }

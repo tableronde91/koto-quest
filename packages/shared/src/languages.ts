@@ -1,9 +1,9 @@
-/** Langues étudiées et niveaux (JLPT, TOPIK, TOEIC/CECRL, HSK, DELE, Goethe-Zertifikat, CIMA). Sans dépendance : importé par index et reading. */
+/** Langues étudiées et niveaux (JLPT, TOPIK, TOEIC/CECRL, HSK, DELE, Goethe-Zertifikat, CIMA, DELF et DALF). Sans dépendance : importé par index et reading. */
 
 // ───────────────────────── Langues étudiées ─────────────────────────
 
-/** Langue étudiée : japonais (JLPT), coréen (TOPIK), anglais (TOEIC, niveaux du CECRL), chinois (HSK), espagnol (DELE), allemand (Goethe-Zertifikat) ou arabe littéraire (CIMA). */
-export type StudyLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar';
+/** Langue étudiée : japonais (JLPT), coréen (TOPIK), anglais (TOEIC, niveaux du CECRL), chinois (HSK), espagnol (DELE), allemand (Goethe-Zertifikat) arabe littéraire (CIMA) ou français (DELF et DALF). */
+export type StudyLanguage = 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr';
 
 export type JlptLevelCode = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
 export type TopikCode = 'TOPIK1' | 'TOPIK2' | 'TOPIK3' | 'TOPIK4' | 'TOPIK5' | 'TOPIK6';
@@ -18,7 +18,9 @@ export type DeleCode = 'DELEA1' | 'DELEA2' | 'DELEB1' | 'DELEB2' | 'DELEC1' | 'D
 export type GoetheCode = 'GOETHEA1' | 'GOETHEA2' | 'GOETHEB1' | 'GOETHEB2' | 'GOETHEC1' | 'GOETHEC2';
 /** Niveaux du CIMA (arabe littéraire, Institut du monde arabe), alignés sur le CECRL. */
 export type CimaCode = 'CIMAA1' | 'CIMAA2' | 'CIMAB1' | 'CIMAB2' | 'CIMAC1' | 'CIMAC2';
-export type JlptCode = JlptLevelCode | TopikCode | CefrCode | HskCode | DeleCode | GoetheCode | CimaCode;
+/** Niveaux du DELF (A1 à B2) et du DALF (C1, C2) : français, France Éducation international. */
+export type DelfCode = 'DELFA1' | 'DELFA2' | 'DELFB1' | 'DELFB2' | 'DALFC1' | 'DALFC2';
+export type JlptCode = JlptLevelCode | TopikCode | CefrCode | HskCode | DeleCode | GoetheCode | CimaCode | DelfCode;
 export type LevelCode = JlptCode;
 
 /** Niveaux du JLPT, du plus facile au plus difficile. */
@@ -37,8 +39,10 @@ export const DELE_LEVELS: DeleCode[] = ['DELEA1', 'DELEA2', 'DELEB1', 'DELEB2', 
 export const GOETHE_LEVELS: GoetheCode[] = ['GOETHEA1', 'GOETHEA2', 'GOETHEB1', 'GOETHEB2', 'GOETHEC1', 'GOETHEC2'];
 /** Niveaux du CIMA, du plus facile au plus difficile. */
 export const CIMA_LEVELS: CimaCode[] = ['CIMAA1', 'CIMAA2', 'CIMAB1', 'CIMAB2', 'CIMAC1', 'CIMAC2'];
+/** Niveaux du DELF puis du DALF, du plus facile au plus difficile. */
+export const DELF_LEVELS: DelfCode[] = ['DELFA1', 'DELFA2', 'DELFB1', 'DELFB2', 'DALFC1', 'DALFC2'];
 /** Tous les niveaux acceptés par l'API (le nom est historique). */
-export const JLPT_LEVELS: JlptCode[] = [...JLPT_ONLY_LEVELS, ...TOPIK_LEVELS, ...CEFR_LEVELS, ...HSK_LEVELS, ...DELE_LEVELS, ...GOETHE_LEVELS, ...CIMA_LEVELS];
+export const JLPT_LEVELS: JlptCode[] = [...JLPT_ONLY_LEVELS, ...TOPIK_LEVELS, ...CEFR_LEVELS, ...HSK_LEVELS, ...DELE_LEVELS, ...GOETHE_LEVELS, ...CIMA_LEVELS, ...DELF_LEVELS];
 export const ALL_LEVELS = JLPT_LEVELS;
 
 export interface StudyLanguageInfo {
@@ -50,7 +54,7 @@ export interface StudyLanguageInfo {
   /** Glyphe emblème */
   glyph: string;
   /** Examen préparé */
-  exam: 'JLPT' | 'TOPIK' | 'TOEIC' | 'HSK' | 'DELE' | 'Goethe' | 'CIMA';
+  exam: 'JLPT' | 'TOPIK' | 'TOEIC' | 'HSK' | 'DELE' | 'Goethe' | 'CIMA' | 'DELF';
   /** Code BCP 47 pour la synthèse vocale */
   speech: string;
   levels: JlptCode[];
@@ -66,6 +70,7 @@ export const STUDY_LANGUAGES: StudyLanguageInfo[] = [
   { code: 'es', name: 'Espagnol', native: 'Español', glyph: 'Ñ', exam: 'DELE', speech: 'es-ES', levels: DELE_LEVELS, firstLevel: 'DELEA1' },
   { code: 'de', name: 'Allemand', native: 'Deutsch', glyph: 'ß', exam: 'Goethe', speech: 'de-DE', levels: GOETHE_LEVELS, firstLevel: 'GOETHEA1' },
   { code: 'ar', name: 'Arabe littéraire', native: 'العربية', glyph: 'ع', exam: 'CIMA', speech: 'ar-SA', levels: CIMA_LEVELS, firstLevel: 'CIMAA1' },
+  { code: 'fr', name: 'Français', native: 'Français', glyph: 'É', exam: 'DELF', speech: 'fr-FR', levels: DELF_LEVELS, firstLevel: 'DELFA1' },
 ];
 export const STUDY_LANGUAGE_CODES: StudyLanguage[] = STUDY_LANGUAGES.map((l) => l.code);
 
@@ -88,13 +93,17 @@ export const isGoethe = (code: string | null | undefined): code is GoetheCode =>
 /** Vrai pour un niveau du CIMA (arabe littéraire) : CIMAA1…CIMAC2. */
 export const isCima = (code: string | null | undefined): code is CimaCode => !!code && /^CIMA[ABC][12]$/.test(code);
 
-/** Langue d'un niveau : CIMA → arabe, Goethe → allemand, TOPIK → coréen, A1…C1 → anglais, HSK → chinois, DELE → espagnol, les autres (N5…N1) → japonais. */
+/** Vrai pour un niveau du DELF ou du DALF (français) : DELFA1…DALFC2. */
+export const isDelf = (code: string | null | undefined): code is DelfCode => !!code && /^(DELF[AB][12]|DALFC[12])$/.test(code);
+
+/** Langue d'un niveau : DELF et DALF → français, CIMA → arabe, Goethe → allemand, TOPIK → coréen, A1…C1 → anglais, HSK → chinois, DELE → espagnol, les autres (N5…N1) → japonais. */
 export function languageOfLevel(code: string | null | undefined): StudyLanguage {
   if (code && code.startsWith('TOPIK')) return 'ko';
   if (isHsk(code)) return 'zh';
   if (isDele(code)) return 'es';
   if (isGoethe(code)) return 'de';
   if (isCima(code)) return 'ar';
+  if (isDelf(code)) return 'fr';
   return isCefr(code) ? 'en' : 'ja';
 }
 
@@ -104,6 +113,7 @@ export function levelLabel(code: string): string {
   if (isDele(code)) return `DELE ${code.slice(4)}`;
   if (isGoethe(code)) return `Goethe ${code.slice(6)}`;
   if (isCima(code)) return `CIMA ${code.slice(4)}`;
+  if (isDelf(code)) return `${code.slice(0, 4)} ${code.slice(4)}`;
   return code.startsWith('TOPIK') ? `TOPIK ${code.slice(5)}` : code;
 }
 
@@ -114,6 +124,7 @@ export function examLevelLabel(code: string): string {
   if (isDele(code)) return `DELE ${code.slice(4)}`;
   if (isGoethe(code)) return `Goethe ${code.slice(6)}`;
   if (isCima(code)) return `CIMA ${code.slice(4)}`;
+  if (isDelf(code)) return `${code.slice(0, 4)} ${code.slice(4)}`;
   return isCefr(code) ? `TOEIC ${code}` : `JLPT ${code}`;
 }
 
@@ -143,11 +154,11 @@ export const hasHan = (s: string) => /[\u3400-\u9fff]/.test(s);
  * japonais sinon. Fixée par l'application selon la langue étudiée (setHanLanguage).
  */
 let hanLanguage: 'ja' | 'zh' = 'ja';
-/** Langue des textes en lettres latines : l'espagnol ou l'allemand pour qui les étudie, l'anglais sinon. */
-let latinLanguage: 'en' | 'es' | 'de' = 'en';
+/** Langue des textes en lettres latines : l'espagnol, l'allemand ou le français pour qui les étudie, l'anglais sinon. */
+let latinLanguage: 'en' | 'es' | 'de' | 'fr' = 'en';
 export function setHanLanguage(lang: StudyLanguage | null | undefined) {
   hanLanguage = lang === 'zh' ? 'zh' : 'ja';
-  latinLanguage = lang === 'es' ? 'es' : lang === 'de' ? 'de' : 'en';
+  latinLanguage = lang === 'es' || lang === 'de' || lang === 'fr' ? lang : 'en';
 }
 export const currentLatinLanguage = () => latinLanguage;
 export const currentHanLanguage = () => hanLanguage;
@@ -158,6 +169,8 @@ export function textLanguage(s: string): StudyLanguage {
   if (hasArabic(s)) return 'ar';
   if (hasKana(s)) return 'ja';
   if (hasHan(s)) return hanLanguage;
+  // Qui étudie le français lit tout en français : ä, ö ou ñ n'y sont que dans des noms propres ou étrangers.
+  if (latinLanguage === 'fr' && /[A-Za-zÀ-ÿœŒ]/.test(s)) return 'fr';
   if (/[ñÑ¿¡]/.test(s)) return 'es';
   if (/[äöÄÖßẞ]/.test(s)) return 'de';
   return /[A-Za-z]/.test(s) ? latinLanguage : hanLanguage;

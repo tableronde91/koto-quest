@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'fs';
 import { createRng, generateQuestion, normalizeAnswer, questionTypesFor, soundKey, type EngineItem, type QuestionType } from '../src';
 
 /**
- * Passe en revue les questions générées pour toutes les notions de tous les niveaux (sept langues) :
+ * Passe en revue les questions générées pour toutes les notions de tous les niveaux (huit langues) :
  * une seule bonne réponse possible, y compris à l'oreille, et une consigne dans la bonne langue.
  */
 const root = new URL('../../../content/', import.meta.url);
@@ -27,8 +27,8 @@ const SOURCES = [...LEVELS.map((d) => `${d}/${d}.json`), 'characters/characters.
 const japanese = (file: string) => /^n\d\//.test(file) || file === 'characters/characters.json';
 
 describe('questions générées sur tout le contenu', () => {
-  it('couvre les sept langues', () => {
-    expect(LEVELS.length).toBe(40);
+  it('couvre les huit langues', () => {
+    expect(LEVELS.length).toBe(41);
   });
 
   it('une seule bonne réponse, même à l’oreille, et la consigne nomme la bonne langue', { timeout: 120_000 }, () => {

@@ -1,5 +1,6 @@
 import { AuthoredExercise, EngineItem, Question, QuestionType, authoredToQuestion, checkAnswer, generateQuestion } from './exercises';
 import { Rng, shuffle } from './random';
+import { verbatim } from './verbatim';
 
 /**
  * Examen blanc (phase 3) — format inspiré des épreuves du JLPT, sans prétendre les reproduire :
@@ -604,6 +605,44 @@ export const EXAM_CIMAC1 = CIMA_OFFICIAL('CIMAC1', 120, 28, 28, 9);
 export const EXAM_CIMAC1_MOCK = CIMA_MOCK('CIMAC1');
 export const EXAM_CIMAC2 = CIMA_OFFICIAL('CIMAC2', 135, 30, 30, 10);
 export const EXAM_CIMAC2_MOCK = CIMA_MOCK('CIMAC2');
+
+/**
+ * Examen blanc DELF au format officiel : compréhension de l'oral, compréhension des écrits et production écrite (en format à
+ * choix adapté) ; la production orale n'est pas évaluée. Réussite à 50 sur 100, avec au moins 5 sur 25 (20 %) par épreuve.
+ * Banques content/exams/<niveau>.json, en français.
+ */
+const DELF_OFFICIAL = (level: string, durationMin: number, listening: number, reading: number, writing: number): ExamDef => ({
+  slug: `${level.toLowerCase()}-official`,
+  level,
+  title: `Examen blanc ${level.slice(0, 4)} ${level.slice(4)} — format officiel`,
+  durationMin,
+  sections: [
+    { id: 'listening', title: 'Compréhension orale', jpTitle: verbatim('Compréhension de l’oral'), count: listening },
+    { id: 'reading', title: 'Compréhension écrite', jpTitle: verbatim('Compréhension des écrits'), count: reading },
+    { id: 'writing', title: 'Expression écrite', jpTitle: verbatim('Production écrite'), count: writing },
+  ],
+  passPercent: 50,
+  sectionMinPercent: 20,
+  bank: level.toLowerCase(),
+});
+
+/** Entraînement généré à partir des leçons d'un niveau du DELF ou du DALF. */
+const DELF_MOCK = (level: string): ExamDef => ({
+  slug: `${level.toLowerCase()}-mock`,
+  level,
+  title: `Entraînement ${level.slice(0, 4)} ${level.slice(4)}`,
+  durationMin: 25,
+  sections: [
+    { id: 'vocab', title: 'Vocabulaire', jpTitle: verbatim('Vocabulaire'), count: 12 },
+    { id: 'grammar', title: 'Grammaire', jpTitle: verbatim('Grammaire'), count: 10 },
+    { id: 'listening', title: 'Compréhension orale', jpTitle: verbatim('Écoute'), count: 8 },
+  ],
+  passPercent: 60,
+  sectionMinPercent: 40,
+});
+
+export const EXAM_DELFA1 = DELF_OFFICIAL('DELFA1', 80, 20, 20, 5);
+export const EXAM_DELFA1_MOCK = DELF_MOCK('DELFA1');
 export const EXAM_GOETHEA1 = GOETHE_OFFICIAL('GOETHEA1', 65, 15, 15, 5);
 export const EXAM_GOETHEA1_MOCK = GOETHE_MOCK('GOETHEA1');
 export const EXAM_GOETHEA2 = GOETHE_OFFICIAL('GOETHEA2', 90, 20, 20, 5);
@@ -655,6 +694,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_CIMAC1.slug]: EXAM_CIMAC1,
   [EXAM_CIMAC2_MOCK.slug]: EXAM_CIMAC2_MOCK,
   [EXAM_CIMAC2.slug]: EXAM_CIMAC2,
+  [EXAM_DELFA1_MOCK.slug]: EXAM_DELFA1_MOCK,
+  [EXAM_DELFA1.slug]: EXAM_DELFA1,
   [EXAM_GOETHEA1_MOCK.slug]: EXAM_GOETHEA1_MOCK,
   [EXAM_GOETHEA1.slug]: EXAM_GOETHEA1,
   [EXAM_GOETHEA2_MOCK.slug]: EXAM_GOETHEA2_MOCK,
@@ -1017,6 +1058,15 @@ const TIPS_DELE_C2: Partial<Record<ExamSectionId, string>> = {
   writing: 'Expression écrite : entraîne-toi à reformuler et à synthétiser fidèlement un texte, puis à rédiger un article d’opinion nuancé (cabría objetar, ahora bien, de ahí que + subjonctif).',
 };
 
+/** Conseils DELF : liaisons et lettres muettes, genre des noms, deux écoutes. */
+const TIPS_DELF: Partial<Record<ExamSectionId, string>> = {
+  vocab: 'Vocabulaire : refais les leçons du niveau et joue à Word Rush ; apprends chaque nom avec son article (un, une, le, la).',
+  grammar: 'Grammaire : reprends les leçons sur les articles et les partitifs, l’accord des adjectifs, la négation ne… pas et le présent, puis entraîne-toi dans l’atelier DELF.',
+  listening: 'Écoute : lis les questions avant de lancer le document, puis profite de la deuxième écoute. Entraîne-toi aux nombres, aux heures et aux liaisons (vous‿avez, les‿enfants).',
+  reading: 'Lecture : lis un chapitre de conte français chaque jour et entraîne-toi à trouver qui, quand et où dans un message ou une affiche.',
+  writing: 'Production écrite : entraîne-toi à remplir un formulaire et à écrire une courte carte postale, avec une formule au début (Cher…, Bonjour) et à la fin (Bises, À bientôt).',
+};
+
 /** Conseils CIMA : lettres et vocalisation, écoute unique, textes sans voyelles. */
 const TIPS_CIMA: Partial<Record<ExamSectionId, string>> = {
   vocab: 'Vocabulaire : lance une séance de révision, puis relis les mots en masquant les voyelles brèves pour les reconnaître à leur silhouette.',
@@ -1105,6 +1155,11 @@ const TIPS_GOETHE_C2: Partial<Record<ExamSectionId, string>> = {
 };
 
 export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
+  if (/^(DELF|DALF)/.test(level)) {
+    const weakFr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
+    if (!weakFr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
+    return weakFr.map((s) => TIPS_DELF[s.id] ?? TIPS_DELF.grammar!).filter(Boolean);
+  }
   if (/^CIMA[ABC][12]$/.test(level)) {
     const weakAr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakAr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];

@@ -10,7 +10,7 @@ import { Button, H1, H2, P, Screen } from '../src/ui';
 import { T, getLocale } from '../src/i18n';
 
 const LEVELS = (lang: StudyLanguage): { value: SelfLevel; label: string; hint: string }[] =>
-  lang === 'en' || lang === 'es' || lang === 'de' || lang === 'ar'
+  lang === 'en' || lang === 'es' || lang === 'de' || lang === 'ar' || lang === 'fr'
     ? [
         { value: 'beginner', label: T('Je pars de zéro ou presque'), hint: T('On commence par les salutations et les phrases de tous les jours.') },
         { value: 'basics', label: T('Je me débrouille un peu'), hint: T('Les premières îles restent ouvertes.') },
@@ -78,6 +78,8 @@ const TARGETS: Record<StudyLanguage, { code: JlptCode; hint: string }[]> = {
   de: [{ code: 'GOETHEA1', hint: 'Découverte' }, { code: 'GOETHEA2', hint: 'Survie' }, { code: 'GOETHEB1', hint: 'Seuil' }, { code: 'GOETHEB2', hint: 'Avancé' }, { code: 'GOETHEC1', hint: 'Autonome' }, { code: 'GOETHEC2', hint: 'Maîtrise' }],
   // Arabe : A1 à C2 sont prêts (pas encore proposé sur mobile)
   ar: [{ code: 'CIMAA1', hint: 'Découverte' }, { code: 'CIMAA2', hint: 'Survie' }, { code: 'CIMAB1', hint: 'Seuil' }, { code: 'CIMAB2', hint: 'Avancé' }, { code: 'CIMAC1', hint: 'Autonome' }, { code: 'CIMAC2', hint: 'Maîtrise' }],
+  // Idem pour le français, proposé seulement sur le web.
+  fr: [{ code: 'DELFA1', hint: 'Découverte' }],
 };
 
 function Choice({ selected, label, hint, glyph, onPress, testID }: { selected: boolean; label: string; hint?: string; glyph?: string; onPress: () => void; testID?: string }) {

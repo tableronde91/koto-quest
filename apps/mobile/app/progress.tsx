@@ -117,7 +117,7 @@ function duration(seconds: number) {
 /** Mon aventure : fiche du héros, compétences, jardin de la mémoire, carnet de route, examens. */
 export default function Progress() {
   const D = useDecor();
-  const { ko, en, zh, es, de } = useStudyLang();
+  const { ko, zh, en, es, de, fr, latin } = useStudyLang();
   const router = useRouter();
   const stats = useQuery({ queryKey: ['stats'], queryFn: () => api<StatsDto>('/stats') });
   const ach = useQuery({ queryKey: ['achievements'], queryFn: () => api<AchievementsDto>('/achievements') });
@@ -178,7 +178,7 @@ export default function Progress() {
 
       {/* Compétences */}
       <Section glyph={D('skills')} title={T('Compétences')}>
-        {(en || es || de ? SKILLS_EN : zh ? SKILLS_ZH : ko ? SKILLS_KO : SKILLS).map((k) => {
+        {(latin ? SKILLS_EN : zh ? SKILLS_ZH : ko ? SKILLS_KO : SKILLS).map((k) => {
           const v = s.byKind[k.kind];
           const lv = 1 + Math.floor(v.mastered / SKILL_STEP);
           const into = v.mastered % SKILL_STEP;

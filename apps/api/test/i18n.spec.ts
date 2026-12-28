@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'fs';
 import { resolve } from 'path';
 import { Translator } from '@koto/shared';
-import { authoredToQuestion, createRng, generateQuestion, questionTypesFor, type AuthoredExercise, type EngineItem, type Question } from '@koto/learning-engine';
+import { authoredToQuestion, createRng, generateMatching, generateQuestion, isFrenchItem, isVerbatim, plainText, questionTypesFor, verbatim, type AuthoredExercise, type EngineItem, type Question } from '@koto/learning-engine';
 
 /**
  * Version anglaise : tout le texte français des contenus et des exercices générés doit avoir
@@ -13,7 +13,7 @@ const en = new Translator(['ui', 'engine', 'api', 'content'].map((f) => json(`co
 const FRENCH = /[àâçéèêëîïôûùœ«»]|\b(le|la|les|des|du|une|est|et|pour|avec|ce|cette|signifie|quel|quelle|que|comment)\b/i;
 const JP_ONLY = /^[\s　-ヿ一-鿿＀-￯0-9０-９.,!?()「」『』…〜・ー/★＿:：;]+$/;
 
-const levels = ['content/n5/n5.json', 'content/n4/n4.json', 'content/n3/n3.json', 'content/n2/n2.json', 'content/n1/n1.json', 'content/topik1/topik1.json', 'content/topik2/topik2.json', 'content/topik3/topik3.json', 'content/topik4/topik4.json', 'content/topik5/topik5.json', 'content/topik6/topik6.json', 'content/a1/a1.json', 'content/a2/a2.json', 'content/b1/b1.json', 'content/b2/b2.json', 'content/c1/c1.json', 'content/hsk1/hsk1.json', 'content/hsk2/hsk2.json', 'content/hsk3/hsk3.json', 'content/hsk4/hsk4.json', 'content/hsk5/hsk5.json', 'content/hsk6/hsk6.json', 'content/delea1/delea1.json', 'content/delea2/delea2.json', 'content/deleb1/deleb1.json', 'content/deleb2/deleb2.json', 'content/delec1/delec1.json', 'content/delec2/delec2.json', 'content/goethea1/goethea1.json', 'content/goethea2/goethea2.json', 'content/goetheb1/goetheb1.json', 'content/goetheb2/goetheb2.json', 'content/goethec1/goethec1.json', 'content/goethec2/goethec2.json', 'content/cimaa1/cimaa1.json', 'content/cimaa2/cimaa2.json', 'content/cimab1/cimab1.json', 'content/cimab2/cimab2.json', 'content/cimac1/cimac1.json', 'content/cimac2/cimac2.json'].map(json);
+const levels = ['content/n5/n5.json', 'content/n4/n4.json', 'content/n3/n3.json', 'content/n2/n2.json', 'content/n1/n1.json', 'content/topik1/topik1.json', 'content/topik2/topik2.json', 'content/topik3/topik3.json', 'content/topik4/topik4.json', 'content/topik5/topik5.json', 'content/topik6/topik6.json', 'content/a1/a1.json', 'content/a2/a2.json', 'content/b1/b1.json', 'content/b2/b2.json', 'content/c1/c1.json', 'content/hsk1/hsk1.json', 'content/hsk2/hsk2.json', 'content/hsk3/hsk3.json', 'content/hsk4/hsk4.json', 'content/hsk5/hsk5.json', 'content/hsk6/hsk6.json', 'content/delea1/delea1.json', 'content/delea2/delea2.json', 'content/deleb1/deleb1.json', 'content/deleb2/deleb2.json', 'content/delec1/delec1.json', 'content/delec2/delec2.json', 'content/goethea1/goethea1.json', 'content/goethea2/goethea2.json', 'content/goetheb1/goetheb1.json', 'content/goetheb2/goetheb2.json', 'content/goethec1/goethec1.json', 'content/goethec2/goethec2.json', 'content/cimaa1/cimaa1.json', 'content/cimaa2/cimaa2.json', 'content/cimab1/cimab1.json', 'content/cimab2/cimab2.json', 'content/cimac1/cimac1.json', 'content/cimac2/cimac2.json', 'content/delfa1/delfa1.json'].map(json);
 const items: EngineItem[] = [];
 const authored: AuthoredExercise[] = [];
 for (const lvl of levels)
@@ -23,12 +23,12 @@ for (const lvl of levels)
         for (const it of l.items) items.push({ id: it.slug, kind: it.kind, front: it.front, reading: it.reading ?? null, romaji: it.romaji ?? null, meaning: it.meaning });
         for (const ex of l.exercises ?? []) authored.push(ex);
       }
-for (const t of [...json('content/expressions/expressions.json').themes, ...json('content/expressions/expressions-ko.json').themes, ...json('content/expressions/expressions-en.json').themes, ...json('content/expressions/expressions-zh.json').themes, ...json('content/expressions/expressions-es.json').themes, ...json('content/expressions/expressions-de.json').themes, ...json('content/expressions/expressions-ar.json').themes])
+for (const t of [...json('content/expressions/expressions.json').themes, ...json('content/expressions/expressions-ko.json').themes, ...json('content/expressions/expressions-en.json').themes, ...json('content/expressions/expressions-zh.json').themes, ...json('content/expressions/expressions-es.json').themes, ...json('content/expressions/expressions-de.json').themes, ...json('content/expressions/expressions-ar.json').themes, ...json('content/expressions/expressions-fr.json').themes])
   for (const it of t.expressions) items.push({ id: it.slug, kind: it.kind, front: it.front, reading: it.reading ?? null, romaji: it.romaji ?? null, meaning: it.meaning });
 
-// Espagnol et allemand : mots et choix des exercices, dans la langue étudiée (jamais traduits, même s'ils contiennent « la », « que » ou « du »).
+// Espagnol, allemand et français : mots et choix des exercices, dans la langue étudiée (jamais traduits, même s'ils contiennent « la », « que » ou « du »).
 const SPANISH = new Set<string>();
-for (const it of items) if (/^(es-|gram-es-|esx-|de-|gram-de-|dex-)/.test(it.id)) SPANISH.add(it.front);
+for (const it of items) if (/^(es-|gram-es-|esx-|de-|gram-de-|dex-|fr-|gram-fr-|frx-)/.test(it.id)) SPANISH.add(it.front);
 // Arabe : une translittération n'est pas du français (riḥla, laḥm : le ḥ isole « la » ou « ri »).
 for (const it of items) if (/^(ar-|gram-ar-|arx-)/.test(it.id)) for (const r of [it.romaji, it.reading]) if (r) SPANISH.add(r);
 for (const w of [...json('content/delea1/delea1.json').worlds, ...json('content/delea2/delea2.json').worlds, ...json('content/deleb1/deleb1.json').worlds, ...json('content/deleb2/deleb2.json').worlds, ...json('content/delec1/delec1.json').worlds, ...json('content/delec2/delec2.json').worlds, ...json('content/goethea1/goethea1.json').worlds, ...json('content/goethea2/goethea2.json').worlds, ...json('content/goetheb1/goetheb1.json').worlds, ...json('content/goetheb2/goetheb2.json').worlds, ...json('content/goethec1/goethec1.json').worlds, ...json('content/goethec2/goethec2.json').worlds])
@@ -39,7 +39,8 @@ const SYL = '(?:[bpmfdtnlgkhjqxrzcsyw]|zh|ch|sh)?[aeiouüāáǎàēéěèīíǐ�
 const PINYIN_WORD = new RegExp(`^(?:${SYL})+$`, 'i');
 const isPinyin = (s: string) =>
   /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(s) && s.replace(/[\p{Script=Han}＿?!.,，。？！:：’'"“”…✓✗-]/gu, ' ').trim().split(/\s+/).every((w) => !w || PINYIN_WORD.test(w));
-const untranslated = (s: string) => !JP_ONLY.test(s) && !isPinyin(s) && FRENCH.test(s) && en.tr(s) === s;
+// Français étudié : un texte marqué « à ne pas traduire » (français à apprendre, explications en anglais) reste tel quel.
+const untranslated = (s: string) => !isVerbatim(s) && !JP_ONLY.test(s) && !isPinyin(s) && FRENCH.test(s) && en.tr(s) === s;
 
 describe('Traduction anglaise', () => {
   it('traduit tous les textes des cours (titres, explications, sens, exemples)', () => {
@@ -101,7 +102,40 @@ describe('Traduction anglaise', () => {
     walkEs(json('content/characters/arabic.json'), SKIP_ES);
     missing.delete('la'); // syllabe لَ, « la » en translittération : ce n'est pas l'article français
     walkEs(json('content/expressions/expressions-ar.json'), SKIP_ES);
+    // Français : seuls les titres, les objectifs et les descriptions passent par le dictionnaire
+    walkEs(json('content/delfa1/delfa1.json'), SKIP_ES);
+    walkEs(json('content/exams/delfa1.json'), SKIP_ES);
+    walkEs(json('content/expressions/expressions-fr.json'), SKIP_ES);
     expect([...missing]).toEqual([]);
+  });
+
+  it('français étudié : les mots à apprendre et les explications ne sont jamais traduits par l’interface', () => {
+    const rng = createRng('fr');
+    // « le nom » ou « la rue » sont aussi des clés possibles du dictionnaire : le repère invisible les protège
+    const trap = new Translator([{ 'la rue': 'the street', main: 'hand', Vrai: 'True', Faux: 'False' }]);
+    expect(trap.tr('la rue')).toBe('the street');
+    expect(trap.tr(verbatim('la rue'))).toBe(verbatim('la rue'));
+    expect(plainText(verbatim('la rue'))).toBe('la rue');
+
+    const french = items.filter(isFrenchItem);
+    expect(french.length).toBeGreaterThan(200);
+    const problems: string[] = [];
+    // Les seuls textes traduits d'une question sont la consigne et Vrai / Faux
+    const check = (q: Question) => {
+      const shown = en.deep(q);
+      if (q.choices) for (const [i, c] of q.choices.entries()) if (!['Vrai', 'Faux'].includes(c) && shown.choices![i] !== c) problems.push(`choix traduit : ${c} → ${shown.choices![i]}`);
+      if (q.display?.jp !== shown.display?.jp) problems.push(`phrase traduite : ${q.display?.jp}`);
+      if (q.pairs && JSON.stringify(q.pairs) !== JSON.stringify(shown.pairs)) problems.push(`paires traduites : ${q.pairs.left.join(', ')}`);
+    };
+    for (const it of french) for (const type of questionTypesFor(it)) { const q = generateQuestion(it, french, type, rng); if (q) check(q); }
+    for (let i = 0; i < 40; i++) { const q = generateMatching(french.slice(i * 5, i * 5 + 5), rng); if (q) check(q); }
+    const lessons = json('content/delfa1/delfa1.json').worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons));
+    for (const l of lessons) {
+      for (const ex of l.exercises) { check(authoredToQuestion(ex, rng)); if (!isVerbatim(ex.explanation)) problems.push(`explication sans repère : ${ex.explanation}`); }
+      for (const s of [...l.explanation, ...l.items.map((i: any) => i.meaning), ...l.examples.map((x: any) => x.fr)]) if (!isVerbatim(s)) problems.push(`texte sans repère : ${s}`);
+    }
+    for (const p of json('content/exams/delfa1.json').parts) for (const q of p.questions) for (const s of [q.text, q.passage, q.explanation, ...q.choices]) if (s && !isVerbatim(s)) problems.push(`examen sans repère : ${s}`);
+    expect(problems).toEqual([]);
   });
 
   it('les sens des notions restent distincts une fois traduits', () => {

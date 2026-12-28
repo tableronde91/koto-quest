@@ -2014,6 +2014,57 @@ story['levels']['CIMAC2'] = {
       ('Le matin te surprend, et tu ne t’arrêtes pas de parler. Niveau CIMA C2 validé : tu as parcouru l’arabe littéraire de l’alphabet jusqu’au dernier niveau, et la mille et unième histoire est la tienne !', 'Morning overtakes you, and you do not stop talking. CIMA C2 level complete: you have travelled through literary Arabic from the alphabet to the very last level, and the thousand and first story is yours!')),
    },
 }
+# ───────── DELF A1 : les contes de Perrault, de Paris aux châteaux de la Loire ─────────
+story['levels']['DELFA1'] = {
+   'glyph': 'É', 'jp': 'Il était une fois…', 'color': '#2F5FA8',
+   'saga': B('Les Contes perdus de Perrault', 'Perrault’s Lost Tales'),
+   'hero': B('Secrétaire du Chat botté', 'Puss in Boots’s secretary'),
+   'short': B('Le ou la secrétaire', 'The secretary'),
+   'prologue': B(
+     'Paris, 1697. Charles Perrault porte son livre de contes chez l’imprimeur quand la reliure cède sur le Pont-Neuf : le vent emporte les pages vers les châteaux de la Loire, et les personnages avec elles ! Le Chat botté enfile ses bottes. « Il me faut quelqu’un pour écrire, car mes griffes déchirent le papier. Tu ne parles pas encore français ? Excellent : tu écouteras mieux que les autres. En route ! »',
+     'Paris, 1697. Charles Perrault is taking his book of tales to the printer when the binding gives way on the Pont-Neuf: the wind carries the pages off towards the castles of the Loire, and the characters with them! Puss in Boots pulls on his boots. “I need someone to write for me, for my claws tear the paper. You don’t speak French yet? Excellent: you will listen better than the others. Off we go!”'),
+   'epilogue': B(
+     'Sous les mille lanternes de Chambord, l’Ogre danse avec les sept frères et le Loup se tient presque bien à table. Le Chat botté range la dernière page dans sa besace et te tend une plume. « Le livre est complet, mais il reste des pages blanches à la fin. À mon avis, elles t’attendaient. »',
+     'Under the thousand lanterns of Chambord, the Ogre dances with the seven brothers and the Wolf almost behaves himself at table. Puss in Boots slips the last page into his bag and hands you a quill. “The book is complete, but there are blank pages at the end. If you ask me, they were waiting for you.”'),
+   'chapters': {
+    'delfa1-w1': CHAP(('Le Pont-Neuf sous le vent', 'The Pont-Neuf in the wind'),
+      ('Les pages tourbillonnent au-dessus de la Seine. Avant de partir, le Chat botté veut savoir à qui il confie sa besace : salue-le, dis ton nom et épelle-le sans oublier les lettres que l’on n’entend pas.',
+       'The pages swirl above the Seine. Before leaving, Puss in Boots wants to know who he is entrusting his bag to: greet him, say your name and spell it, not forgetting the letters nobody hears.'),
+      ('Le Chat soulève son chapeau. « Enchanté ! » Il te tend la besace : la première page est déjà dedans.', 'The Cat raises his hat. “Enchanté!” He hands you the bag: the first page is already inside.')),
+    'delfa1-w2': CHAP(('Les cailloux de Fontainebleau', 'The pebbles of Fontainebleau'),
+      ('Dans la forêt de Fontainebleau, le Petit Poucet a semé des cailloux blancs. L’Ogre les suit avec ses bottes de sept lieues, mais il s’embrouille en comptant les frères. Présente-les un par un, avec leur âge.',
+       'In the forest of Fontainebleau, Little Thumb has dropped white pebbles. The Ogre follows them in his seven-league boots, but he gets muddled counting the brothers. Introduce them one by one, with their ages.'),
+      ('Sept ! L’Ogre recompte sur ses doigts, soupire et retire ses bottes : il a surtout mal aux pieds.', 'Seven! The Ogre counts again on his fingers, sighs and takes off his boots: his feet hurt more than anything.')),
+    'delfa1-w3': CHAP(('Deux chemins pour Orléans', 'Two paths to Orléans'),
+      ('Au bout du bois, deux chemins : un court et un long. Le Loup jure que le plus long est le plus rapide. Lis le plan, demande aux passants et trouve la première maison du village.',
+       'At the edge of the wood, two paths: a short one and a long one. The Wolf swears the longer one is quicker. Read the map, ask passers-by and find the first house of the village.'),
+      ('Quand le Loup frappe à la porte, tu es déjà à table avec la grand-mère et sa galette. Il repart sans dessert.', 'When the Wolf knocks at the door, you are already at the table with the grandmother and her cake. He leaves without dessert.')),
+    'delfa1-w4': CHAP(('Le souhait de trop', 'One wish too many'),
+      ('À Blois, un Bûcheron affamé a gaspillé son premier souhait pour un boudin, et le deuxième pour se le coller au nez ! Il lui en reste un. Apprends-lui à commander, et à dire ce qu’il aime vraiment.',
+       'In Blois, a hungry woodcutter wasted his first wish on a sausage, and the second on sticking it to his nose! He has one left. Teach him how to order, and how to say what he really likes.'),
+      ('Le dernier souhait décolle le boudin. Le Bûcheron commande une soupe, dit merci et ne souhaite plus rien.', 'The last wish unsticks the sausage. The Woodcutter orders a soup, says thank you and wishes for nothing more.')),
+    'delfa1-w5': CHAP(('Le château endormi', 'The sleeping castle'),
+      ('À Ussé, même les marmites ronflent. La Vieille Fée a arrêté toutes les horloges d’un coup de fuseau. Remets-les à l’heure et raconte une journée entière, du lever au coucher, pour que le château se souvienne.',
+       'In Ussé, even the cooking pots are snoring. The Old Fairy stopped every clock with a tap of her spindle. Set them right and describe a whole day, from getting up to going to bed, so that the castle remembers.'),
+      ('Un coq chante, le cuisinier bâille, la Belle ouvre les yeux. « Il est quelle heure ? » demande-t-elle. Tu sais répondre.', 'A cock crows, the cook yawns, Sleeping Beauty opens her eyes. “Il est quelle heure ?” she asks. You know the answer.')),
+    'delfa1-w6': CHAP(('Couleur de soleil', 'The colour of the sun'),
+      ('À Tours, la ville de la soie, trois robes brillent dans une vitrine. L’Âne aux écus d’or les garde pour une princesse cachée sous une peau grise. Décris-les sans une faute d’accord, et demande le prix.',
+       'In Tours, the city of silk, three dresses shine in a shop window. The Donkey with the gold coins is guarding them for a princess hidden under a grey skin. Describe them without a single agreement mistake, and ask the price.'),
+      ('Peau d’Âne enfile la robe couleur de soleil et toute la rue plisse les yeux. L’Âne paie la note : il a de quoi.', 'Donkeyskin puts on the dress the colour of the sun and the whole street squints. The Donkey pays the bill: he can afford it.')),
+    'delfa1-w7': CHAP(('La citrouille attend', 'The pumpkin is waiting'),
+      ('À Chenonceau, le carrosse est prêt mais le Rat cocher refuse d’avancer : et s’il pleut ? et si l’on rentre après minuit ? Donne-lui la météo, la date et le programme de la soirée.',
+       'At Chenonceau, the carriage is ready but the Rat coachman refuses to move: what if it rains? What if they come back after midnight? Give him the weather, the date and the plan for the evening.'),
+      ('Le carrosse franchit le pont au galop. À minuit moins une, Cendrillon perd une pantoufle, et toi, tu gagnes une page.', 'The carriage gallops across the bridge. At one minute to midnight, Cinderella loses a slipper, and you win a page.')),
+    'delfa1-w8': CHAP(('La clé tachée', 'The stained key'),
+      ('À Amboise, Barbe bleue te laisse son trousseau : « Ouvre tout, sauf la petite porte. » Visite les pièces, comprends ce qui est interdit et appelle à l’aide au bon moment. Sœur Anne guette du haut de la tour.',
+       'In Amboise, Bluebeard leaves you his keys: “Open everything, except the little door.” Visit the rooms, understand what is forbidden and call for help at the right moment. Sister Anne is watching from the top of the tower.'),
+      ('« Anne, ma sœur Anne, ne vois-tu rien venir ? — Si ! » Deux cavaliers entrent dans la cour, et Barbe bleue rend toutes ses clés.', '“Anne, sister Anne, do you see anyone coming?” “Yes!” Two horsemen ride into the courtyard, and Bluebeard hands over all his keys.')),
+    'delfa1-final': CHAP(('Le bal de Chambord', 'The ball at Chambord'),
+      ('Le marquis de Carabas ouvre le grand escalier de Chambord à tous les personnages retrouvés. À l’entrée, un garde vérifie que chacun comprend, lit et écrit le français. C’est ton tour.',
+       'The Marquis of Carabas opens the great staircase of Chambord to all the characters who have been found. At the entrance, a guard checks that everyone can understand, read and write French. It is your turn.'),
+      ('Le garde s’incline et les violons commencent. Niveau DELF A1 validé : les premiers contes sont sauvés, et tu les racontes en français !', 'The guard bows and the violins strike up. DELF A1 level complete: the first tales are saved, and you can tell them in French!')),
+   },
+}
 out = os.path.join(os.path.dirname(__file__), '..', 'content/story/story.json')
 json.dump(story, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(sum(len(l['chapters']) for l in story['levels'].values()), 'chapitres')

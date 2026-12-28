@@ -78,7 +78,16 @@ const RANKS_AR: [number, string][] = [
   [3, T("Voyageur·se des îles")],
   [1, T("Apprenti·e calligraphe")],
 ];
-const rankFor = (level: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' = 'ja') => (lang === 'ko' ? RANKS_KO : lang === 'en' ? RANKS_EN : lang === 'zh' ? RANKS_ZH : lang === 'es' ? RANKS_ES : lang === 'de' ? RANKS_DE : lang === 'ar' ? RANKS_AR : RANKS).find(([min]) => level >= min)![1];
+/** En français, les rangs suivent les contes de Perrault. */
+const RANKS_FR: [number, string][] = [
+  [16, T("Maître du Koto")],
+  [12, T("Marquis·e de Carabas")],
+  [8, T("Gardien·ne des légendes")],
+  [5, T("Ami·e du Chat botté")],
+  [3, T("Voyageur·se des îles")],
+  [1, T("Apprenti·e des contes")],
+];
+const rankFor = (level: number, lang: 'ja' | 'ko' | 'en' | 'zh' | 'es' | 'de' | 'ar' | 'fr' = 'ja') => (lang === 'ko' ? RANKS_KO : lang === 'en' ? RANKS_EN : lang === 'zh' ? RANKS_ZH : lang === 'es' ? RANKS_ES : lang === 'de' ? RANKS_DE : lang === 'ar' ? RANKS_AR : lang === 'fr' ? RANKS_FR : RANKS).find(([min]) => level >= min)![1];
 
 /** Niveau d'une compétence : un palier tous les 10 éléments maîtrisés. */
 const SKILL_STEP = 10;
@@ -154,22 +163,22 @@ export function StatsPage() {
   const { data: s, isLoading, error, refetch } = useStats();
   const { data: d } = useDashboard();
   const { data: ach } = useAchievements();
-  // Gardiens de la langue étudiée : N5 et N4 en japonais, TOPIK 1 à 6 en coréen, HSK 1 à 6 en chinois, DELE A1 à C2 en espagnol, Goethe A1 à C2 en allemand, CIMA A1 à C2 en arabe.
+  // Gardiens de la langue étudiée : N5 et N4 en japonais, TOPIK 1 à 6 en coréen, HSK 1 à 6 en chinois, DELE A1 à C2 en espagnol, Goethe A1 à C2 en allemand, CIMA A1 à C2 en arabe, DELF A1 à DALF C2 en français.
   const words = useStudyLang();
   const ko = words.ko;
   const zh = words.zh;
-  const { data: n5 } = usePath(words.pick('N5', 'TOPIK1', 'A1', 'HSK1', 'DELEA1', 'GOETHEA1', 'CIMAA1'));
-  const { data: n4Raw } = usePath(ko ? 'TOPIK2' : zh ? 'HSK2' : words.es ? 'DELEA2' : words.de ? 'GOETHEA2' : words.ar ? 'CIMAA2' : 'N4');
+  const { data: n5 } = usePath(words.pick('N5', 'TOPIK1', 'A1', 'HSK1', 'DELEA1', 'GOETHEA1', 'CIMAA1', 'DELFA1'));
+  const { data: n4Raw } = usePath(ko ? 'TOPIK2' : zh ? 'HSK2' : words.es ? 'DELEA2' : words.de ? 'GOETHEA2' : words.ar ? 'CIMAA2' : words.fr ? 'DELFA2' : 'N4');
   // Anglais : un seul parcours affiché.
   const n4 = words.en ? undefined : n4Raw;
-  const { data: topik3 } = usePath(zh ? 'HSK3' : words.es ? 'DELEB1' : words.de ? 'GOETHEB1' : words.ar ? 'CIMAB1' : 'TOPIK3');
-  const { data: topik4 } = usePath(zh ? 'HSK4' : words.es ? 'DELEB2' : words.de ? 'GOETHEB2' : words.ar ? 'CIMAB2' : 'TOPIK4');
-  const third = ko || zh || words.es || words.de || words.ar ? topik3 : undefined;
-  const fourth = ko || zh || words.es || words.de || words.ar ? topik4 : undefined;
-  const { data: topik5 } = usePath(zh ? 'HSK5' : words.es ? 'DELEC1' : words.de ? 'GOETHEC1' : words.ar ? 'CIMAC1' : 'TOPIK5');
-  const { data: topik6 } = usePath(zh ? 'HSK6' : words.es ? 'DELEC2' : words.de ? 'GOETHEC2' : words.ar ? 'CIMAC2' : 'TOPIK6');
-  const fifth = ko || zh || words.es || words.de || words.ar ? topik5 : undefined;
-  const sixth = ko || zh || words.es || words.de || words.ar ? topik6 : undefined;
+  const { data: topik3 } = usePath(zh ? 'HSK3' : words.es ? 'DELEB1' : words.de ? 'GOETHEB1' : words.ar ? 'CIMAB1' : words.fr ? 'DELFB1' : 'TOPIK3');
+  const { data: topik4 } = usePath(zh ? 'HSK4' : words.es ? 'DELEB2' : words.de ? 'GOETHEB2' : words.ar ? 'CIMAB2' : words.fr ? 'DELFB2' : 'TOPIK4');
+  const third = ko || zh || words.es || words.de || words.ar || words.fr ? topik3 : undefined;
+  const fourth = ko || zh || words.es || words.de || words.ar || words.fr ? topik4 : undefined;
+  const { data: topik5 } = usePath(zh ? 'HSK5' : words.es ? 'DELEC1' : words.de ? 'GOETHEC1' : words.ar ? 'CIMAC1' : words.fr ? 'DALFC1' : 'TOPIK5');
+  const { data: topik6 } = usePath(zh ? 'HSK6' : words.es ? 'DELEC2' : words.de ? 'GOETHEC2' : words.ar ? 'CIMAC2' : words.fr ? 'DALFC2' : 'TOPIK6');
+  const fifth = ko || zh || words.es || words.de || words.ar || words.fr ? topik5 : undefined;
+  const sixth = ko || zh || words.es || words.de || words.ar || words.fr ? topik6 : undefined;
   if (isLoading) return <Spinner />;
   if (error || !s) return <ErrorBox error={error} onRetry={refetch} />;
 

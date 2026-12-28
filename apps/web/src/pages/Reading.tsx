@@ -68,7 +68,7 @@ export function ReadingPage() {
 
   return (
     <div className="flex flex-col gap-6">
-      <PageTitle sub={words.zh ? T('Des contes et légendes chinois à lire à ton rythme, avec le pinyin : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.es ? T('Des contes et légendes en espagnol à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.de ? T('Des contes des frères Grimm et des légendes en allemand à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.ar ? T('Des contes des Mille et Une Nuits et d’ailleurs, en arabe simple, à lire à ton rythme : tous les chapitres sont ouverts. Garde les voyelles brèves et la translittération au début, puis masque-les.') : words.en ? T('Des contes et légendes en anglais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.ko ? T('Des contes coréens à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : T('Des contes japonais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.')}>{T('Lecture')}</PageTitle>
+      <PageTitle sub={words.zh ? T('Des contes et légendes chinois à lire à ton rythme, avec le pinyin : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.es ? T('Des contes et légendes en espagnol à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.de ? T('Des contes des frères Grimm et des légendes en allemand à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.ar ? T('Des contes des Mille et Une Nuits et d’ailleurs, en arabe simple, à lire à ton rythme : tous les chapitres sont ouverts. Garde les voyelles brèves et la translittération au début, puis masque-les.') : words.fr ? T('Des contes de Perrault et des légendes en français à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.en ? T('Des contes et légendes en anglais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : words.ko ? T('Des contes coréens à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.') : T('Des contes japonais à lire à ton rythme : tous les chapitres sont ouverts, du plus simple au plus long. Lire un peu tous les jours est l’un des meilleurs moyens de progresser.')}>{T('Lecture')}</PageTitle>
 
       {/* Chapitre du jour */}
       <section aria-label={T('Chapitre du jour')} className="relative overflow-hidden rounded-3xl bg-ink p-5 text-paper sm:p-7">
@@ -82,7 +82,7 @@ export function ReadingPage() {
               </p>
               <h2 className="mt-1 text-2xl sm:text-3xl">
                 <Ruby text={today.chapter.title.jp} furigana className="mr-2" />
-                <span className="font-normal opacity-85">· {bi(today.chapter.title)}</span>
+                {bi(today.chapter.title) !== today.chapter.title.jp && <span className="font-normal opacity-85">· {bi(today.chapter.title)}</span>}
               </h2>
               <p className="mt-1 opacity-85">{bi(today.story.title)}</p>
               <p className="mt-1 text-sm opacity-75"><ChapterMeta c={today.chapter} /></p>
@@ -139,7 +139,7 @@ export function ReadingPage() {
                   <span className="rounded-full bg-surface-2 px-2.5 py-0.5 text-xs font-bold">{levelLabel(s.level)}</span>
                   {s.read === s.chapters.length && <span className="rounded-full bg-ok-bg px-2.5 py-0.5 text-xs font-bold">{T('Terminé')}</span>}
                 </div>
-                <p className="font-bold">{bi(s.title)}</p>
+                {bi(s.title) !== s.title.jp && <p className="font-bold">{bi(s.title)}</p>}
                 <p className="text-ink-soft">{bi(s.summary)}</p>
               </div>
             </div>
@@ -250,7 +250,7 @@ export function ReadingChapterPage({ me }: { me: MeDto }) {
         <div>
           <p className="text-sm text-ink-soft">{bi(story.title)} · {T('chapitre {0} sur {1}', [chapter.index, chapter.count])}</p>
           <h1 className="text-3xl sm:text-4xl"><Ruby text={chapter.title.jp} furigana={furigana} /></h1>
-          <p className="text-lg text-ink-soft">{bi(chapter.title)}</p>
+          {bi(chapter.title) !== chapter.title.jp && <p className="text-lg text-ink-soft">{bi(chapter.title)}</p>}
         </div>
       </header>
 
