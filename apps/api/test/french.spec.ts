@@ -27,7 +27,7 @@ describe('Français : préparer le DELF', () => {
     expect(me.preferences).toMatchObject({ studyLanguage: 'fr', targetLevel: 'DELFA1' });
     const path = (await agent.get('/api/path/DELFA1').expect(200)).body;
     expect(path.level).toMatchObject({ code: 'DELFA1', region: 'Val de Loire' });
-    expect(path.levels.map((l: any) => l.code)).toEqual(['DELFA1']);
+    expect(path.levels.map((l: any) => l.code)).toEqual(['DELFA1', 'DELFA2']);
     expect(path.worlds).toHaveLength(9);
     expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['À', 'Ê', 'È', 'Œ', 'Â', 'Ô', 'Î', 'Û']);
     expect(path.worlds.at(-1)).toMatchObject({ slug: 'delfa1-final', exam: { slug: 'delfa1-official' } });
@@ -50,7 +50,7 @@ describe('Français : préparer le DELF', () => {
     expect(s.questions.length).toBeGreaterThan(5);
 
     const reading = (await agent.get('/api/reading').expect(200)).body;
-    expect(reading.stories.map((x: any) => x.slug)).toEqual(['petit-chaperon-rouge', 'le-chat-botte', 'les-fees']);
+    expect(reading.stories.map((x: any) => x.slug)).toEqual(['petit-chaperon-rouge', 'le-chat-botte', 'les-fees', 'cendrillon', 'petit-poucet', 'barbe-bleue', 'riquet-a-la-houppe']);
     await agent.get('/api/reading/chapters/suesser-brei-1').expect(404);
     const ch = content('reading/stories.json').stories.find((x: any) => x.slug === 'les-fees').chapters[0];
     const r = (await agent.post('/api/reading/chapters/les-fees-1/complete').send({ answers: ch.questions.map((q: any) => q.answer) }).expect(201)).body;
@@ -104,15 +104,32 @@ describe('Français : préparer le DELF', () => {
     expect(fail).toMatchObject({ passed: false, percent: 56 });
   });
 
+  it('DELF A2 : 24 leçons, huit gardiens et un examen blanc de 45 questions en 100 minutes', async () => {
+    const { agent } = await signUpFrench(ctx);
+    const path = (await agent.get('/api/path/DELFA2').expect(200)).body;
+    expect(path.level).toMatchObject({ code: 'DELFA2', region: 'Versailles' });
+    expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['à', 'è', 'ê', 'œ', 'â', 'ô', 'î', 'û']);
+    expect(path.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons))).toHaveLength(24);
+    expect(path.worlds.at(-1)).toMatchObject({ slug: 'delfa2-final', exam: { slug: 'delfa2-official' } });
+    const exam = (await agent.post('/api/exams/delfa2-official/start').expect(201)).body;
+    expect(content('exams/delfa2.json').parts.flatMap((p: any) => p.questions).length).toBeGreaterThanOrEqual(70);
+    expect(exam.questions).toHaveLength(45);
+    expect(exam.exam.durationMin).toBe(100);
+  });
+
   it('contenu : aucun sens en double, dessins de gardiens et saga présents', () => {
-    const level = content('delfa1/delfa1.json');
-    const items = level.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons.flatMap((l: any) => l.items)));
-    expect(items.length).toBeGreaterThan(200);
-    expect(new Set(items.map((i: any) => i.meaning)).size).toBe(items.length);
-    const saga = content('story/story.json').levels.DELFA1;
-    expect(saga).toMatchObject({ glyph: 'É', jp: 'Il était une fois…' });
-    expect(Object.keys(saga.chapters)).toEqual(level.worlds.map((w: any) => w.slug));
+    const meanings: string[] = [];
     const boss = readFileSync(resolve(__dirname, '../../web/src/components/BossCreature.tsx'), 'utf8');
-    for (const w of level.worlds) if (w.boss) expect(boss).toMatch(new RegExp(`^  ${w.boss.glyph}: \\{`, 'm'));
+    for (const [code, glyph] of [['DELFA1', 'É'], ['DELFA2', 'Ç']] as const) {
+      const level = content(`${code.toLowerCase()}/${code.toLowerCase()}.json`);
+      const items = level.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons.flatMap((l: any) => l.items)));
+      expect(items.length).toBeGreaterThan(200);
+      meanings.push(...items.map((i: any) => i.meaning));
+      const saga = content('story/story.json').levels[code];
+      expect(saga).toMatchObject({ glyph });
+      expect(Object.keys(saga.chapters)).toEqual(level.worlds.map((w: any) => w.slug));
+      for (const w of level.worlds) if (w.boss) expect(boss).toMatch(new RegExp(`^  ${w.boss.glyph}: \\{`, 'm'));
+    }
+    expect(new Set(meanings).size).toBe(meanings.length);
   });
 });

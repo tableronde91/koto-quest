@@ -6273,6 +6273,159 @@
      }
     }
    }
+  },
+  "DELFA2": {
+   "glyph": "Ç",
+   "jp": "Suivez le fil…",
+   "color": "#3F7A4E",
+   "saga": {
+    "fr": "Le Labyrinthe de Versailles",
+    "en": "The Labyrinth of Versailles"
+   },
+   "hero": {
+    "fr": "Gardien·ne du fil",
+    "en": "Keeper of the thread"
+   },
+   "short": {
+    "fr": "Le fil du Labyrinthe",
+    "en": "The thread of the Labyrinth"
+   },
+   "prologue": {
+    "fr": "À Versailles, Monsieur Perrault a peuplé un labyrinthe de fontaines : Hibou, Paon, Dragon, Singe… chacune raconte une fable par le jet d’eau qui sort de sa bouche. Or, ce matin, plus une goutte et plus un mot ! À l’entrée, la statue de l’Amour a lâché sa pelote. Le Chat botté te la tend. « Ces bêtes ont perdu la mémoire. Raconte-leur hier, promets-leur demain, et l’eau suivra le fil. »",
+    "en": "At Versailles, Monsieur Perrault filled a labyrinth with fountains: Owl, Peacock, Dragon, Monkey… each tells a fable through the jet of water that springs from its mouth. But this morning, not a drop and not a word! At the entrance, the statue of Cupid has let go of its ball of thread. Puss in Boots hands it to you. “These beasts have lost their memory. Tell them about yesterday, promise them tomorrow, and the water will follow the thread.”"
+   },
+   "epilogue": {
+    "fr": "La nuit tombe, et toutes les fontaines parlent à la fois. Le Lièvre félicite la Tortue, le Paon trouve le Geai très élégant, et le Singe acquitte tout le monde. Tu enroules le fil et tu le rends à la statue. Elle te glisse à l’oreille : « Garde un petit bout. Il y a d’autres labyrinthes. »",
+    "en": "Night falls, and all the fountains speak at once. The Hare congratulates the Tortoise, the Peacock finds the Jay very elegant, and the Monkey acquits everyone. You wind up the thread and give it back to the statue. It whispers in your ear: “Keep a little piece. There are other labyrinths.”"
+   },
+   "chapters": {
+    "delfa2-w1": {
+     "title": {
+      "fr": "L’eau d’hier",
+      "en": "Yesterday’s water"
+     },
+     "intro": {
+      "fr": "Le Grand Hibou cligne des yeux au-dessus d’un bassin vide. Qui est venu ? Qu’est-ce qui s’est passé ? Il ne le sait plus. Raconte-lui ce que tu as fait, où tu es allé·e, ce que tu as vu : c’est par le passé que revient la mémoire.",
+      "en": "The Great Owl blinks above an empty pool. Who came? What happened? He no longer knows. Tell him what you did, where you went, what you saw: memory comes back through the past."
+     },
+     "outro": {
+      "fr": "Une goutte, puis deux, puis un filet d’argent. « Hou ! Je me souviens ! » Le Hibou bat des ailes et le premier nœud du fil se défait.",
+      "en": "One drop, then two, then a trickle of silver. “Hoo! I remember!” The Owl flaps his wings and the first knot in the thread comes undone."
+     }
+    },
+    "delfa2-w2": {
+     "title": {
+      "fr": "Le plus beau du bosquet",
+      "en": "The finest in the grove"
+     },
+     "intro": {
+      "fr": "Le Paon exige un compliment avant de bouger une plume. Mais un petit Geai te regarde, paré de plumes ramassées par terre. Compare sans flatter ni blesser : le mot juste vaut mieux que le plus beau miroir.",
+      "en": "The Peacock demands a compliment before he will move a feather. But a little Jay is looking at you, dressed in feathers picked up off the ground. Compare without flattering or hurting: the right word is better than the finest mirror."
+     },
+     "outro": {
+      "fr": "« Aussi beau que moi ? Vraiment ? » Le Paon réfléchit, puis offre au Geai une plume, une vraie. L’eau jaillit en éventail.",
+      "en": "“As beautiful as me? Really?” The Peacock thinks, then gives the Jay a feather, a real one. The water shoots up in a fan."
+     }
+    },
+    "delfa2-w3": {
+     "title": {
+      "fr": "La ligne d’arrivée",
+      "en": "The finishing line"
+     },
+     "intro": {
+      "fr": "Le Lièvre a couru si vite qu’il ne sait plus où il allait. La Tortue, elle, a son billet, son passeport et un plan. Dis où tu iras, comment et pour combien de temps, sans presser le pas.",
+      "en": "The Hare ran so fast that he no longer knows where he was going. The Tortoise has her ticket, her passport and a map. Say where you will go, how and for how long, without hurrying."
+     },
+     "outro": {
+      "fr": "La Tortue franchit la ligne en bâillant. « J’y suis ! » Le Lièvre arrive trempé : la fontaine s’est remise à couler sur lui.",
+      "en": "The Tortoise crosses the line with a yawn. “Here I am!” The Hare arrives soaked: the fountain has started flowing again, right on top of him."
+     }
+    },
+    "delfa2-w4": {
+     "title": {
+      "fr": "Deux dîners ratés",
+      "en": "Two failed dinners"
+     },
+     "intro": {
+      "fr": "Le Renard a servi de la soupe sur une assiette plate, et la Grue s’est vengée avec un vase au long col : personne n’a dîné ! Fais les courses, compte les parts et trouve un plat que chacun pourra manger.",
+      "en": "The Fox served soup on a flat plate, and the Crane took revenge with a long-necked vase: nobody had any dinner! Do the shopping, count the portions and find a dish that everyone can eat."
+     },
+     "outro": {
+      "fr": "Une assiette creuse pour lui, un vase pour elle, et la même soupe pour deux. « Il y en a encore ? » demandent-ils ensemble.",
+      "en": "A bowl for him, a vase for her, and the same soup for two. “Is there any more?” they ask together."
+     }
+    },
+    "delfa2-w5": {
+     "title": {
+      "fr": "Le temps des écailles",
+      "en": "The time of scales"
+     },
+     "intro": {
+      "fr": "Au fond du bosquet, un vieux Dragon s’est cassé une dent sur une lime et boude depuis des siècles. Autrefois, il crachait le feu ; à présent, même l’eau ne sort plus. Écoute ses souvenirs et remets son histoire dans l’ordre.",
+      "en": "At the back of the grove, an old Dragon broke a tooth on a file and has been sulking for centuries. Once he breathed fire; now even water won’t come out. Listen to his memories and put his story back in order."
+     },
+     "outro": {
+      "fr": "« Il faisait nuit, je dormais, et soudain quelqu’un m’a écouté. » Le Dragon rit, et son jet d’eau monte plus haut que les arbres.",
+      "en": "“It was dark, I was asleep, and suddenly someone listened to me.” The Dragon laughs, and his jet of water rises higher than the trees."
+     }
+    },
+    "delfa2-w6": {
+     "title": {
+      "fr": "Le message interminable",
+      "en": "The endless message"
+     },
+     "intro": {
+      "fr": "Le Perroquet doit porter un message au Singe, mais il répète chaque nom vingt fois et l’autre raccroche. Enseigne-lui « le », « la », « lui », « leur », et la manière de demander sans ordonner.",
+      "en": "The Parrot has to take a message to the Monkey, but he repeats every name twenty times and the other hangs up. Teach him “le”, “la”, “lui”, “leur”, and how to ask without giving orders."
+     },
+     "outro": {
+      "fr": "« Je le lui ai dit ! » Cinq syllabes, et le message est passé. Le Perroquet, stupéfait, se tait pendant une minute entière.",
+      "en": "“Je le lui ai dit!” Five syllables, and the message is delivered. The Parrot, amazed, stays silent for a whole minute."
+     }
+    },
+    "delfa2-w7": {
+     "title": {
+      "fr": "Le roi du bassin",
+      "en": "The king of the pool"
+     },
+     "intro": {
+      "fr": "Les Grenouilles voulaient un roi : on leur a envoyé une bûche, puis une grue qui les croque. Maintenant, elles veulent déménager. Cherche avec elles un bassin qui soit calme, que chacune aime et où l’on dorme bien.",
+      "en": "The Frogs wanted a king: they were sent a log, then a crane that gobbles them up. Now they want to move house. Help them find a pool that is quiet, that everyone likes and where they can sleep well."
+     },
+     "outro": {
+      "fr": "Un bassin clair, au rez-de-chaussée, sans roi ni loyer. Les Grenouilles signent, et leur chœur fait remonter l’eau.",
+      "en": "A bright pool, on the ground floor, with no king and no rent. The Frogs sign, and their chorus brings the water back up."
+     }
+    },
+    "delfa2-w8": {
+     "title": {
+      "fr": "La sentence du Singe",
+      "en": "The Monkey’s sentence"
+     },
+     "intro": {
+      "fr": "Le Singe juge a coupé l’eau du Labyrinthe : on n’avait pas su lui dire pourquoi elle devait couler. Présente-toi, donne ton avis et tes raisons. Il pèse chaque « parce que » sur sa balance.",
+      "en": "The Monkey judge cut off the Labyrinth’s water: nobody had been able to tell him why it should flow. Introduce yourself, give your opinion and your reasons. He weighs every “because” on his scales."
+     },
+     "outro": {
+      "fr": "Le Singe frappe trois coups. « L’eau est libre, parce que les histoires ont soif. » La dernière vanne s’ouvre.",
+      "en": "The Monkey bangs his gavel three times. “The water is free, because stories get thirsty.” The last valve opens."
+     }
+    },
+    "delfa2-final": {
+     "title": {
+      "fr": "Les Grandes Eaux",
+      "en": "The Great Fountains"
+     },
+     "intro": {
+      "fr": "Le Roi-Soleil descend l’allée avec toute sa cour. Il veut entendre les fontaines, et surtout la personne qui les a réveillées. Écoute, lis, écris : ce soir, tu es le guide du Labyrinthe.",
+      "en": "The Sun King comes down the avenue with his whole court. He wants to hear the fountains, and above all the person who woke them. Listen, read, write: tonight, you are the guide of the Labyrinth."
+     },
+     "outro": {
+      "fr": "Trente-neuf jets d’eau s’élèvent d’un seul coup et le roi ôte son chapeau. Niveau DELF A2 validé : tu sais raconter hier, et choisir ton chemin pour demain !",
+      "en": "Thirty-nine jets of water rise all at once and the king takes off his hat. DELF A2 level complete: you can tell the story of yesterday, and choose your path for tomorrow!"
+     }
+    }
+   }
   }
  }
 }

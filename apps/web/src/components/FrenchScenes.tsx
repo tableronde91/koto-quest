@@ -5,6 +5,8 @@ import type { ReactNode } from 'react';
  * DELF A1, les contes de Perrault, de Paris à Chambord : Pont-Neuf et pages envolées, chaumière du Petit Poucet et cailloux,
  * maison de la grand-mère, table du Bûcheron, château endormi d'Ussé, trois robes de Peau d'Âne, Chenonceau et la citrouille,
  * tour de sœur Anne, lanternes de Chambord.
+ * DELF A2, le Labyrinthe de Versailles : charmilles et fontaines muettes qui jaillissent quand le gardien est apaisé, pelote du
+ * fil d'Ariane, Tortue, vase de la Grue, rocher du Dragon, volière, nénuphars, balance du Singe, façade du château.
  * Dessins originaux, centrés sur (0, 0).
  */
 const TUFFEAU = '#F1E8D6';
@@ -223,6 +225,141 @@ function Chambord({ ...p }: P) {
   );
 }
 
+/** Fontaine d'un bosquet : bassin de pierre ; l'eau jaillit de nouveau quand le gardien est apaisé. */
+function Basin({ calm = false, h = 18, ...p }: P & { calm?: boolean; h?: number }) {
+  return (
+    <g transform={at(p)}>
+      {calm && <path d={`M0 -6 V${-6 - h} M0 ${-5 - h} Q-8 ${-10 - h} -11 -5 M0 ${-5 - h} Q8 ${-10 - h} 11 -5`} stroke="#BFE4F2" strokeWidth="1.8" fill="none" strokeLinecap="round" />}
+      <ellipse cx="0" cy="-3" rx="16" ry="4" fill={TUFFEAU} stroke={SHADE} strokeWidth="1" />
+      <ellipse cx="0" cy="-3.6" rx="13" ry="2.6" fill={calm ? WATER : SHADE} />
+      <path d="M-16 -3 Q-14 4 0 4 Q14 4 16 -3 Q12 1 0 1 Q-12 1 -16 -3Z" fill={SHADE} />
+    </g>
+  );
+}
+
+/** Charmille : mur de buis taillé, avec une arche. */
+function Hedge({ w = 24, arch = false, ...p }: P & { w?: number; arch?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d={arch ? `M${-w / 2} 0 V-18 Q0 -24 ${w / 2} -18 V0 H5 V-7 Q0 -14 -5 -7 V0Z` : `M${-w / 2} 0 V-14 H${w / 2} V0Z`} fill={LEAF_DARK} />
+      <path d={arch ? `M${-w / 2} -18 Q0 -24 ${w / 2} -18 V-15 Q0 -21 ${-w / 2} -15Z` : `M${-w / 2} -14 H${w / 2} V-11 H${-w / 2}Z`} fill={LEAF} />
+    </g>
+  );
+}
+
+/** Socle de pierre pour les statues du Labyrinthe. */
+function Plinth({ children, ...p }: P & { children?: ReactNode }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-6 0 H6 V-2.5 H5 V-10 H6.5 V-12.5 H-6.5 V-10 H-5 V-2.5 H-6Z" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.7" />
+      {children}
+    </g>
+  );
+}
+
+/** Pelote du fil d'Ariane, et le fil qui court dans l'allée. */
+function ThreadBall({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <path d="M4 0 Q12 4 18 0 Q26 -4 32 1" fill="none" stroke={RED} strokeWidth="1.3" strokeLinecap="round" />
+      <circle cx="0" cy="-3.5" r="4.5" fill={RED} />
+      <path d="M-3.5 -5.5 Q0 -2 4 -4.5 M-4 -2 Q0 1 3.5 -1.5" stroke="#E88A92" strokeWidth="0.8" fill="none" />
+    </g>
+  );
+}
+
+/** La Tortue, tranquille, et son drapeau d'arrivée. */
+function Tortoise({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <circle cx="9.5" cy="-4.5" r="2.6" fill="#9AB46A" />
+      <path d="M-7 -1 V1 M5 -1 V1" stroke="#9AB46A" strokeWidth="3" strokeLinecap="round" />
+      <path d="M-9 -1.5 Q-8 -10.5 0 -10.5 Q8 -10.5 9 -1.500Z" fill="#7A5A32" />
+      <path d="M-4 -2 L-2 -7 H2 L4 -2 M-2 -7 L-3 -10 M2 -7 L3 -10" stroke="#C9A050" strokeWidth="0.8" fill="none" />
+    </g>
+  );
+}
+
+function Flag({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <path d="M0 0 V-22" stroke={WOOD} strokeWidth="1.4" />
+      <path d="M0 -22 H12 V-14 H0Z" fill={PAPER} stroke={DARK} strokeWidth="0.5" />
+      <path d="M0 -22 H4 V-18 H0Z M8 -22 H12 V-18 H8Z M4 -18 H8 V-14 H4Z" fill={DARK} />
+    </g>
+  );
+}
+
+/** Vase au long col de la Grue et assiette plate du Renard. */
+function VaseAndPlate({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-15" y="-8" width="30" height="2.6" fill={WOOD} /><path d="M-12 -6 V0 M12 -6 V0" stroke={WOOD} strokeWidth="1.8" />
+      <path d="M5 -8 Q1 -13 5 -16 V-25 H9 V-16 Q13 -13 9 -8Z" fill="#3A7A9A" /><path d="M4 -25.5 H10" stroke={GOLD} strokeWidth="1.4" />
+      <ellipse cx="-6" cy="-9.3" rx="6.5" ry="1.5" fill={PAPER} stroke={SHADE} strokeWidth="0.6" /><ellipse cx="-6" cy="-9.7" rx="3.6" ry="0.8" fill={PUMPKIN} />
+    </g>
+  );
+}
+
+/** Rocher du vieux Dragon : la grotte fume, puis s'illumine. */
+function DragonRock({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-18 0 L-14 -13 L-5 -21 L4 -16 L12 -18 L18 0Z" fill="#8A8F98" /><path d="M-5 -21 L4 -16 L1 -6 L-7 -9Z" fill="#A4A9B2" />
+      <path d="M-7 0 V-5 Q0 -13 7 -5 V0Z" fill={DARK} />
+      <circle cx="-2" cy="-4.5" r="1.1" fill={calm ? GOLD : RED} /><circle cx="2.5" cy="-4.5" r="1.1" fill={calm ? GOLD : RED} />
+      {!calm && <path d="M9 -19 q-4 -4 0 -8 q4 -4 0 -8" stroke="#C4C8CE" strokeWidth="2.4" fill="none" strokeLinecap="round" />}
+    </g>
+  );
+}
+
+/** Volière dorée : la porte s'ouvre quand le Perroquet a compris. */
+function Aviary({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-11 0 V-15 Q-11 -27 0 -27 Q11 -27 11 -15 V0Z" fill="#FFFFFF" opacity="0.35" />
+      <path d="M-11 0 V-15 Q-11 -27 0 -27 Q11 -27 11 -15 V0 M-5.5 0 V-24 M0 0 V-27 M5.5 0 V-24 M-11 -13 H11" fill="none" stroke={GOLD} strokeWidth="1.3" />
+      <rect x="-13" y="-1.5" width="26" height="3" fill={WOOD} /><circle cx="0" cy="-29" r="1.8" fill={GOLD} />
+      {calm ? <path d="M15 -27 q4 -5 8 0 q-1 5 -8 5Z M15 -23 l-4 5 l6 -3Z" fill={RED} /> : <path d="M-2.5 -8 q0 -5 4 -4 q2 4 -1 8Z" fill={RED} />}
+    </g>
+  );
+}
+
+/** Bassin aux nénuphars. */
+function LilyPond({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <ellipse cx="0" cy="0" rx="25" ry="7" fill={WATER} stroke={SHADE} strokeWidth="1.6" />
+      {[[-13, 1], [1, -2.5], [13, 2]].map(([x, y]) => <g key={x}><ellipse cx={x} cy={y} rx="5.5" ry="2" fill={LEAF} />{calm && <path d={`M${x! - 2.6} ${y! - 1} q2.6 -5 5.2 0Z`} fill="#F4B8CC" />}</g>)}
+      <circle cx="1" cy="-5.5" r="2.6" fill="#6EAA4A" /><circle cx="-0.6" cy="-7.9" r="1" fill="#6EAA4A" /><circle cx="2.6" cy="-7.9" r="1" fill="#6EAA4A" />
+      <path d="M21 -2 V-17 M24 -1 V-13" stroke={LEAF_DARK} strokeWidth="1.1" /><path d="M21 -17 V-12 M24 -13 V-9" stroke={WOOD} strokeWidth="2.4" strokeLinecap="round" />
+    </g>
+  );
+}
+
+/** Balance du Singe juge : penchée, puis à l'équilibre. */
+function Scales({ calm = false, ...p }: P & { calm?: boolean }) {
+  const d = calm ? 0 : 3.5;
+  return (
+    <g transform={at(p)} stroke={GOLD} strokeWidth="1.4" strokeLinecap="round" fill="none">
+      <path d={`M0 0 V-14 M-9 ${-13 + d} L9 ${-13 - d} M-9 ${-13 + d} l-3 6 M-9 ${-13 + d} l3 6 M9 ${-13 - d} l-3 6 M9 ${-13 - d} l3 6`} />
+      <path d={`M-12.5 ${-7 + d} h7 q-3.5 3.5 -7 0Z M5.5 ${-7 - d} h7 q-3.5 3.5 -7 0Z`} fill={GOLD} />
+    </g>
+  );
+}
+
+/** Versailles : la façade, les grandes fenêtres et le soleil du roi. */
+function Versailles({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-30" y="-17" width="60" height="17" fill={TUFFEAU} /><rect x="-11" y="-21" width="22" height="21" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.6" />
+      <path d="M-30 -17 H-11 V-19 H-30Z M11 -17 H30 V-19 H11Z M-12 -21 H12 V-23 H-12Z" fill={SHADE} />
+      {[-27, -21, -15, -7, 0, 7, 15, 21, 27].map((x) => <path key={x} d={`M${x - 1.6} -4 V-12 Q${x} -14.5 ${x + 1.6} -12 V-4Z`} fill={GOLD} />)}
+      <circle cx="0" cy="-29" r="3.4" fill={GOLD} /><path d="M0 -35 V-33.5 M-6 -29 H-4.5 M6 -29 H4.5 M-4.2 -33.2 L-3.2 -32.2 M4.2 -33.2 L3.2 -32.2" stroke={GOLD} strokeWidth="1.2" strokeLinecap="round" />
+    </g>
+  );
+}
+
 export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Paris : le Pont-Neuf et les pages du livre emportées par le vent
   'delfa1-w1': (calm) => (<><PontNeuf x={-2} y={14} /><Pages x={2} y={calm ? -1 : -8} calm={calm} /><Tree x={32} y={13} s={0.8} /></>),
@@ -242,4 +379,22 @@ export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'delfa1-w8': (calm) => (<><AnneTower x={-10} y={14} calm={calm} /><Key x={12} y={14} calm={calm} /><Tree x={29} y={13} s={0.75} /></>),
   // Chambord : le grand bal
   'delfa1-final': () => (<><Chambord x={0} y={13} /></>),
+  // Labyrinthe de Versailles : l'entrée, la pelote de fil et la première fontaine
+  'delfa2-w1': (calm) => (<><Hedge x={-16} y={11} w={26} arch /><Basin x={14} y={13} calm={calm} /><ThreadBall x={-24} y={18} /></>),
+  // Le bosquet du Paon : une plume bleue sur le socle
+  'delfa2-w2': (calm) => (<><Hedge x={-24} y={10} w={20} /><Plinth x={-7} y={14}><path d="M0 -12.5 Q-7 -24 0 -33 Q7 -24 0 -12.5Z" fill="#3E8A5A" /><circle cx="0" cy="-26" r="3" fill={GOLD} /><circle cx="0" cy="-26" r="1.7" fill="#1F2F6A" /></Plinth><Basin x={19} y={14} calm={calm} h={20} /></>),
+  // La course : la Tortue devant la ligne d'arrivée
+  'delfa2-w3': (calm) => (<><Hedge x={-23} y={9} w={22} /><Tortoise x={calm ? 9 : -12} y={16} s={1.2} /><Flag x={7} y={13} s={1.1} />{calm && <Basin x={27} y={11} calm s={0.65} />}</>),
+  // Le dîner du Renard et de la Grue
+  'delfa2-w4': (calm) => (<><Hedge x={24} y={9} w={20} arch /><VaseAndPlate x={-12} y={15} s={1.2} /><Basin x={19} y={17} calm={calm} s={0.7} /></>),
+  // La grotte du vieux Dragon
+  'delfa2-w5': (calm) => (<><DragonRock x={-10} y={13} s={1.15} calm={calm} /><Basin x={21} y={16} calm={calm} s={0.8} h={24} /></>),
+  // La volière du Perroquet
+  'delfa2-w6': (calm) => (<><Hedge x={22} y={10} w={24} /><Aviary x={-8} y={14} s={1.1} calm={calm} /><Basin x={22} y={17} calm={calm} s={0.7} /></>),
+  // Le bassin des Grenouilles
+  'delfa2-w7': (calm) => (<><Hedge x={-18} y={5} w={26} /><LilyPond x={2} y={13} calm={calm} /></>),
+  // Le tribunal du Singe
+  'delfa2-w8': (calm) => (<><Hedge x={-19} y={10} w={24} arch /><Plinth x={5} y={15}><g transform="translate(0 -12.5)"><Scales x={0} y={0} calm={calm} /></g></Plinth><Basin x={26} y={16} calm={calm} s={0.65} /></>),
+  // Les Grandes Eaux devant le château
+  'delfa2-final': (calm) => (<><Versailles x={0} y={9} /><Basin x={-18} y={17} calm s={0.6} /><Basin x={18} y={17} calm s={0.6} />{calm && <Basin x={0} y={19} calm s={0.7} h={26} />}</>),
 };

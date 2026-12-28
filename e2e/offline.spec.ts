@@ -1354,7 +1354,8 @@ test('hors ligne : apprendre le français pour le DELF (explications en anglais,
   await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
   await page.getByRole('button', { name: 'Suivant' }).click();
   await expect(page.getByRole('radio', { name: /DELF A1 — découverte/ })).toHaveAttribute('aria-checked', 'true');
-  await expect(page.getByRole('radio', { name: /DELF A2 — survie/ })).toBeDisabled();
+  await expect(page.getByRole('radio', { name: /DELF A2 — survie/ })).toBeEnabled();
+  await expect(page.getByRole('radio', { name: /DELF B1 — seuil/ })).toBeDisabled();
   for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
   await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
 
@@ -1391,6 +1392,38 @@ test('hors ligne : apprendre le français pour le DELF (explications en anglais,
   await page.getByRole('button', { name: 'Start the exam' }).click();
   await expect(page.getByText(/Compréhension de l’oral/).first()).toBeVisible();
   await expect(page.getByText(/Écoutez et choisissez la bonne réponse/).first()).toBeVisible();
+});
+
+test('hors ligne : français DELF A2, le Labyrinthe de Versailles (parcours, conte, examen)', async ({ page }) => {
+  await page.goto(FILE);
+  await page.getByRole('radio', { name: /Français/ }).click();
+  await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
+  await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('radio', { name: /DELF A2 — survie/ }).click();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+  await expect(page.getByRole('link', { name: 'Commencer la leçon' })).toBeVisible();
+
+  await page.goto(FILE + '#/path?niveau=DELFA2');
+  await expect(page.getByRole('heading', { name: 'DELF A2 : Le Labyrinthe de Versailles' })).toBeVisible();
+  await expect(page.getByText('Le Grand Hibou').first()).toBeVisible();
+  if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/path.png`, fullPage: true });
+
+  await page.goto(FILE + '#/lecture/cendrillon-1');
+  await expect(page.getByText('Il était une fois une jeune fille très douce.').first()).toBeVisible();
+  if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/tale.png` });
+
+  await page.evaluate(() => localStorage.setItem('koto-locale', 'en'));
+  await page.goto(FILE + '#/exam/delfa2-official');
+  await page.reload();
+  await expect(page.getByRole('heading', { name: /DELF A2 mock exam/ })).toBeVisible();
+  await expect(page.getByText(/45 questions in 100 minutes/)).toBeVisible();
+  await page.getByRole('button', { name: 'Start the exam' }).click();
+  await expect(page.getByText(/Compréhension de l’oral/).first()).toBeVisible();
+  if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/exam.png` });
+  await page.goto(FILE + '#/path?niveau=DELFA2');
+  await expect(page.getByRole('heading', { name: 'DELF A2: The Labyrinth of Versailles' })).toBeVisible();
+  await expect(page.getByText('The Great Owl').first()).toBeVisible();
 });
 
 test('hors ligne : caractères arabes, les sons de l’alphabet s’entendent sans voix arabe sur l’ordinateur', async ({ page }) => {

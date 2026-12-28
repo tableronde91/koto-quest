@@ -103,6 +103,77 @@ const SPECIES: Record<string, Species> = {
     face: <><path d="M72 66 Q80 60 90 67 M110 67 Q120 60 128 66" stroke="#2F5FA8" strokeWidth="5" fill="none" strokeLinecap="round" /><path d="M100 103 Q88 98 76 108 M100 103 Q112 98 124 108" stroke="#1F4076" strokeWidth="5" fill="none" strokeLinecap="round" /></>,
     front: <g transform="translate(160 138)" stroke="#E8BE4A" fill="none" strokeWidth="4" strokeLinecap="round"><circle r="13" /><path d="M-6 12 L-14 40 M-14 40 l-6 -2 M-11 31 l-6 -2 M2 13 V46 M2 46 h7 M2 37 h6 M9 10 L20 34 M20 34 l6 -3" /></g>,
   },
+  // ───── Gardiens français (DELF A2 — les fontaines du Labyrinthe de Versailles) ─────
+  // Le Grand Hibou : aigrettes, grands disques autour des yeux, bec, plume d'eau
+  à: {
+    body: '#8A6A48', belly: '#E8D6B4', head: '#9C7A54', eye: '#2A1A10',
+    back: <g fill="#6E5236"><path d="M58 112 Q14 130 26 184 Q48 180 64 160Z" /><path d="M142 112 Q186 130 174 184 Q152 180 136 160Z" /></g>,
+    top: <><path d="M62 62 Q44 34 46 16 Q72 26 86 48Z" fill="#6E5236" /><path d="M138 62 Q156 34 154 16 Q128 26 114 48Z" fill="#6E5236" /></>,
+    under: <><circle cx="80" cy="88" r="21" fill="#F4E8CC" stroke="#C9A050" strokeWidth="3" /><circle cx="120" cy="88" r="21" fill="#F4E8CC" stroke="#C9A050" strokeWidth="3" /></>,
+    face: <path d="M92 98 H108 L100 116Z" fill="#E8A83A" stroke="#B8782A" strokeWidth="1.5" />,
+    front: <><path d="M80 142 q7 8 14 0 q7 8 14 0 q7 8 14 0 M86 156 q7 8 14 0 q7 8 14 0" stroke="#B8946A" strokeWidth="2.5" fill="none" strokeLinecap="round" /><path d="M68 186 v8 M78 187 v8 M88 186 v8 M112 186 v8 M122 187 v8 M132 186 v8" stroke="#E8A83A" strokeWidth="4" strokeLinecap="round" /></>,
+  },
+  // Le Paon vaniteux : roue d'ocelles, aigrette et miroir
+  è: {
+    body: '#1F6A9A', belly: '#3A9AB8', head: '#2A7EB0', eye: '#0E2436',
+    back: <g>{[-72, -48, -24, 0, 24, 48, 72].map((a) => <g key={a} transform={`rotate(${a} 100 140)`}><path d="M92 120 Q82 20 100 2 Q118 20 108 120Z" fill="#3E8A5A" stroke="#2A6A44" strokeWidth="1.5" /><circle cx="100" cy="24" r="11" fill="#E8BE4A" /><circle cx="100" cy="24" r="7.5" fill="#2F9AA8" /><circle cx="100" cy="25" r="4" fill="#1F2F6A" /></g>)}</g>,
+    top: <g stroke="#1F6A9A" strokeWidth="2.5" fill="#E8BE4A"><path d="M100 46 V20 M96 46 L84 24 M104 46 L116 24" /><circle cx="100" cy="17" r="5" /><circle cx="83" cy="21" r="5" /><circle cx="117" cy="21" r="5" /></g>,
+    under: <><ellipse cx="80" cy="88" rx="15" ry="13" fill="#F4F8F4" /><ellipse cx="120" cy="88" rx="15" ry="13" fill="#F4F8F4" /></>,
+    face: <path d="M90 100 Q100 95 110 100 L100 117Z" fill="#E8BE4A" stroke="#B8862A" strokeWidth="1.5" />,
+    front: <g><path d="M160 152 V182" stroke="#B8862A" strokeWidth="6" strokeLinecap="round" /><ellipse cx="160" cy="136" rx="15" ry="19" fill="#D8ECF4" stroke="#E8BE4A" strokeWidth="4" /><path d="M152 142 L164 126" stroke="#FFFFFF" strokeWidth="3" strokeLinecap="round" /></g>,
+  },
+  // Le Lièvre pressé : oreilles en arrière, dents, foulard et besace
+  ê: {
+    body: '#B08A5E', belly: '#F2E4CC', head: '#C09A6C', eye: '#2A1A10',
+    top: <><path d="M72 56 Q40 22 52 -22 Q82 -6 90 48Z" fill="#B08A5E" /><path d="M74 48 Q54 18 58 -8 Q76 8 83 44Z" fill="#F0C0B0" /><path d="M128 56 Q172 40 186 4 Q146 -4 110 46Z" fill="#B08A5E" /><path d="M128 48 Q158 34 170 12 Q144 12 118 44Z" fill="#F0C0B0" /></>,
+    under: <><ellipse cx="88" cy="110" rx="14" ry="11" fill="#F2E4CC" /><ellipse cx="112" cy="110" rx="14" ry="11" fill="#F2E4CC" /></>,
+    face: <><path d="M94 100 H106 L100 107Z" fill="#C86A6A" /><path d="M95 124 h10 v11 h-10Z M100 124 v11" fill="#FFFFFF" stroke="#C9BCA0" strokeWidth="1.5" /><path d="M76 108 L52 102 M76 114 L52 118 M124 108 L148 102 M124 114 L148 118" stroke="#7A5A3A" strokeWidth="2" strokeLinecap="round" /></>,
+    front: <g><path d="M64 128 Q100 150 136 128 L132 142 Q100 160 68 142Z" fill="#C8323F" /><path d="M66 134 Q32 128 14 142 Q30 146 24 158 Q46 154 68 144Z" fill="#C8323F" /><circle cx="152" cy="166" r="15" fill="#FFFDF6" stroke="#E8BE4A" strokeWidth="4" /><path d="M152 166 V156 M152 166 L159 169" stroke="#2E3648" strokeWidth="2.5" strokeLinecap="round" /></g>,
+  },
+  // Le Renard hospitalier : museau blanc, tablier, soupe sur assiette plate
+  œ: {
+    body: '#D2662A', belly: '#F6E6D0', head: '#DE7432', eye: '#2A1A10',
+    back: <><path d="M140 174 Q200 176 192 122 Q188 104 172 116 Q166 148 136 154Z" fill="#D2662A" /><path d="M192 122 Q188 104 172 116 Q170 128 174 134 Q186 136 192 122Z" fill="#FFF6E8" /></>,
+    top: <>{ear(52, false, '#D2662A', '#4A2A1A')}{ear(148, true, '#D2662A', '#4A2A1A')}</>,
+    under: <path d="M55 96 Q74 100 100 98 Q126 100 145 96 Q138 134 100 134 Q62 134 55 96Z" fill="#FFF6E8" />,
+    face: <ellipse cx="100" cy="103" rx="8" ry="6" fill="#2A1A14" />,
+    front: <g><path d="M74 142 Q100 150 126 142 L132 184 Q100 196 68 184Z" fill="#FFFFFF" stroke="#D8D2C4" strokeWidth="2" /><ellipse cx="40" cy="152" rx="29" ry="8" fill="#F4F6FA" stroke="#8EA4C4" strokeWidth="2.5" /><ellipse cx="40" cy="150" rx="18" ry="4" fill="#E2A03A" /><path d="M32 142 q-4 -6 0 -11 M46 142 q-4 -6 0 -11" stroke="#FFFFFF" strokeWidth="3" fill="none" strokeLinecap="round" /></g>,
+  },
+  // Le vieux Dragon : crête, barbiche, bésicles et lime mordue
+  â: {
+    body: '#4E7A5A', belly: '#D8D29A', head: '#5E8C68', eye: '#5A2A1A',
+    back: <g fill="#3A5E46"><path d="M58 122 Q20 78 2 96 Q14 104 10 124 Q24 122 28 140 Q42 134 58 150Z" /><path d="M142 122 Q180 78 198 96 Q186 104 190 124 Q176 122 172 140 Q158 134 142 150Z" /></g>,
+    top: <><path d="M66 56 Q50 34 58 12 Q72 26 84 48Z M134 56 Q150 34 142 12 Q128 26 116 48Z" fill="#E8DCB4" stroke="#B8A878" strokeWidth="2" /><path d="M84 48 L92 22 L100 44 L108 22 L116 48Z" fill="#C8783A" /></>,
+    under: <ellipse cx="100" cy="110" rx="26" ry="15" fill="#7AA480" />,
+    face: <><ellipse cx="91" cy="104" rx="3" ry="2.4" fill="#2A4632" /><ellipse cx="109" cy="104" rx="3" ry="2.4" fill="#2A4632" /><g fill="none" stroke="#E8BE4A" strokeWidth="3"><circle cx="81" cy="88" r="14" /><circle cx="119" cy="88" r="14" /><path d="M95 88 Q100 84 105 88" /></g><path d="M88 125 Q92 150 100 158 Q108 150 112 125 Q100 132 88 125Z" fill="#F0EDE2" /></>,
+    front: <g transform="rotate(24 160 160)"><rect x="154" y="122" width="11" height="48" rx="2" fill="#A8B0BC" stroke="#6E7684" strokeWidth="2" /><path d="M155 130 l9 5 M155 138 l9 5 M155 146 l9 5 M155 154 l9 5" stroke="#6E7684" strokeWidth="1.6" /><rect x="155.5" y="169" width="8" height="20" rx="4" fill="#7A4A2A" /></g>,
+  },
+  // Le Perroquet bavard : plumage rouge et vert, gros bec, enveloppe
+  ô: {
+    body: '#C8323F', belly: '#F2C24A', head: '#D8404A', eye: '#1F1A18',
+    back: <><path d="M62 118 Q18 140 34 190 Q58 178 68 156Z" fill="#2F7AB8" /><path d="M138 118 Q182 140 166 190 Q142 178 132 156Z" fill="#2F7AB8" /><path d="M46 138 Q38 158 42 176 M154 138 Q162 158 158 176" stroke="#F2C24A" strokeWidth="6" strokeLinecap="round" /></>,
+    top: <path d="M84 48 Q70 20 86 6 Q92 22 98 30 Q100 8 118 4 Q116 24 112 32 Q126 20 138 26 Q130 40 118 50Z" fill="#3E9A5A" />,
+    under: <><ellipse cx="78" cy="90" rx="19" ry="17" fill="#FFF6EC" /><ellipse cx="122" cy="90" rx="19" ry="17" fill="#FFF6EC" /></>,
+    face: <><path d="M84 98 Q100 84 116 98 Q118 120 100 132 Q104 118 96 114 Q86 112 84 98Z" fill="#3A3A44" /><path d="M90 98 Q100 90 108 97" stroke="#8A8A98" strokeWidth="2.5" fill="none" strokeLinecap="round" /></>,
+    front: <g transform="rotate(-10 154 160)"><rect x="132" y="146" width="44" height="29" rx="2" fill="#FFFDF6" stroke="#C9B890" strokeWidth="2" /><path d="M133 147 L154 163 L175 147" fill="none" stroke="#C9B890" strokeWidth="2" /><circle cx="154" cy="164" r="5" fill="#C8323F" /></g>,
+  },
+  // La Grenouille du bassin : yeux hauts, couronne de travers, nénuphar
+  î: {
+    body: '#5E9A3E', belly: '#E2EDB4', head: '#6EAA4A', eye: '#1F2A14',
+    back: <><ellipse cx="100" cy="188" rx="82" ry="11" fill="#3E8A5A" /><path d="M150 180 Q158 162 166 180 Q176 166 178 184Z" fill="#F4B8CC" /></>,
+    top: <><circle cx="68" cy="54" r="19" fill="#6EAA4A" /><circle cx="132" cy="54" r="19" fill="#6EAA4A" /><path d="M80 44 L82 20 L92 32 L102 14 L110 32 L121 22 L120 46Z" fill="#E8BE4A" stroke="#B8862A" strokeWidth="2" strokeLinejoin="round" /></>,
+    under: <><circle cx="77" cy="80" r="19" fill="#7CBA56" /><circle cx="123" cy="80" r="19" fill="#7CBA56" /><circle cx="79" cy="85" r="14" fill="#F4F2C8" /><circle cx="121" cy="85" r="14" fill="#F4F2C8" /></>,
+    face: <><circle cx="95" cy="101" r="2" fill="#3A6A2A" /><circle cx="105" cy="101" r="2" fill="#3A6A2A" /><path d="M64 110 Q100 142 136 110" stroke="#3A6A2A" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
+    front: <g fill="#4E8A32"><circle cx="60" cy="126" r="4" /><circle cx="142" cy="132" r="5" /><circle cx="134" cy="122" r="3" /></g>,
+  },
+  // Le Singe juge : perruque blanche à rouleaux, robe noire, balance
+  û: {
+    body: '#2E3040', belly: '#4A4C60', head: '#8A5E3C', eye: '#1F120A',
+    top: <><circle cx="50" cy="90" r="15" fill="#8A5E3C" /><circle cx="150" cy="90" r="15" fill="#8A5E3C" /><path d="M48 104 Q40 30 100 28 Q160 30 152 104 Q160 132 144 136 Q134 118 138 80 Q100 48 62 80 Q66 118 56 136 Q40 132 48 104Z" fill="#F0EEE6" stroke="#C9C6BA" strokeWidth="2" /></>,
+    under: <path d="M66 86 Q72 66 100 78 Q128 66 134 86 Q138 124 100 128 Q62 124 66 86Z" fill="#EAC9A0" />,
+    face: <><path d="M96 102 h1 M103 102 h1" stroke="#5A3A22" strokeWidth="4" strokeLinecap="round" /><path d="M62 62 Q100 34 138 62 M72 52 Q100 34 128 52" stroke="#C9C6BA" strokeWidth="2.5" fill="none" /></>,
+    front: <><path d="M88 132 H112 L108 166 L100 158 L92 166Z" fill="#FFFFFF" stroke="#D8D2C4" strokeWidth="1.5" /><g stroke="#E8BE4A" strokeWidth="3.5" fill="none" strokeLinecap="round"><path d="M160 184 V120 M138 126 L182 118 M138 126 L131 148 M138 126 L145 148 M182 118 L175 140 M182 118 L189 140" /><path d="M128 148 H148 Q138 160 128 148Z M172 140 H192 Q182 152 172 140Z" fill="#E8BE4A" /></g></>,
+  },
   // ───── Gardiens chinois (HSK 1 — Royaumes combattants, bêtes du Classique des monts et des mers) ─────
   // Nian : bête du Nouvel An, rouge, corne unique, crinière dorée, pétards
   年: {
@@ -2428,7 +2499,7 @@ export function BossCreature({ glyph, mood = 'idle', size = 180, title }: { glyp
       {sp.under}
       <Eyes mood={mood} color={sp.eye ?? INK} />
       {sp.face}
-      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È'].includes(glyph) && <Mouth mood={mood} />}
+      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È', 'à', 'è', 'ô', 'î'].includes(glyph) && <Mouth mood={mood} />}
       {sp.front}
     </svg>
   );

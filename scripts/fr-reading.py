@@ -124,7 +124,162 @@ FEES = STORY('les-fees', 'Œ', 'DELFA1', '#3A7A9A', ('Les Fées', 'The Fairies')
   ]),
 ])
 
-FR_STORIES = [CHAPERON, CHAT, FEES]
+# ═════════════════════════ DELF A2 : contes au passé (passé composé, imparfait, futur) ═════════════════════════
+CENDRILLON = STORY('cendrillon', 'Î', 'DELFA2', '#4A7AB8', ('Cendrillon', 'Cinderella'),
+  ('Une marraine, une citrouille et une pantoufle de verre : la soirée la plus courte et la plus célèbre du monde.', 'A godmother, a pumpkin and a glass slipper: the shortest and most famous evening in the world.'), [
+  CH_('cendrillon-1', ('La citrouille', 'The pumpkin'), [
+    [S('Il était une fois une jeune fille très douce. Sa mère était morte, et son père s’est marié avec une femme orgueilleuse.', 'Once upon a time there was a very gentle girl. Her mother was dead, and her father married a proud woman.'),
+     S('Cette femme avait deux filles qui lui ressemblaient. Elles portaient de belles robes, et la jeune fille faisait tout le travail de la maison.', 'This woman had two daughters who were just like her. They wore fine dresses, and the girl did all the housework.'),
+     S('Le soir, elle s’asseyait près du feu, dans les cendres. C’est pourquoi on l’appelait Cendrillon.', 'In the evening she sat by the fire, in the ashes. That is why they called her Cinderella.')],
+    [S('Un jour, le fils du roi a donné un bal. Les deux sœurs sont parties, et Cendrillon s’est mise à pleurer.', 'One day the king’s son gave a ball. The two sisters left, and Cinderella began to cry.'),
+     S('Sa marraine, qui était une fée, est arrivée. « Tu voudrais aller au bal, n’est-ce pas ? Va dans le jardin et apporte-moi une citrouille. »', 'Her godmother, who was a fairy, arrived. “You would like to go to the ball, wouldn’t you? Go into the garden and bring me a pumpkin.”'),
+     S('Elle l’a touchée avec sa baguette, et la citrouille est devenue un beau carrosse doré.', 'She touched it with her wand, and the pumpkin became a beautiful golden carriage.')],
+    [S('Puis elle a changé six souris en chevaux et un gros rat en cocher.', 'Then she changed six mice into horses and a big rat into a coachman.'),
+     S('« Amuse-toi bien, a dit la fée, mais rentre avant minuit. Après, ton carrosse redeviendra une citrouille. »', '“Have a good time,” said the fairy, “but come home before midnight. After that, your carriage will turn back into a pumpkin.”')],
+  ], [
+    W('doux, douce', 'du, dus', 'gentle, soft'), W('orgueilleux', 'ɔʁ.ɡœ.jø', 'proud, haughty'), W('les cendres', 'le sɑ̃dʁ', 'the ashes'), W('la marraine', 'la ma.ʁɛn', 'the godmother'),
+    W('la citrouille', 'la si.tʁuj', 'the pumpkin'), W('la baguette', 'la ba.ɡɛt', 'the wand (also: the French loaf)'), W('le carrosse', 'lə ka.ʁɔs', 'the carriage'), W('le cocher', 'lə kɔ.ʃe', 'the coachman'),
+  ], [
+    Q('Why is the girl called Cinderella?', ['She used to sit in the ashes', 'She loved pumpkins', 'She wore grey dresses']),
+    Q('What must Cinderella do?', ['Come home before midnight', 'Bring back a slipper', 'Dance with the king']),
+  ]),
+  CH_('cendrillon-2', ('La pantoufle de verre', 'The glass slipper'), [
+    [S('Quand Cendrillon est entrée dans la salle, tout le monde s’est tu. On n’entendait plus que : « Qu’elle est belle ! »', 'When Cinderella entered the hall, everyone fell silent. All you could hear was: “How beautiful she is!”'),
+     S('Le prince a dansé avec elle toute la soirée. Elle était si heureuse qu’elle a oublié l’heure.', 'The prince danced with her all evening. She was so happy that she forgot the time.'),
+     S('Soudain, minuit a sonné. Elle s’est levée et elle est partie en courant.', 'Suddenly the clock struck midnight. She got up and ran away.')],
+    [S('Le prince l’a suivie, mais il ne l’a pas rattrapée. Sur l’escalier, il a trouvé une petite pantoufle de verre.', 'The prince followed her, but did not catch up with her. On the stairs he found a little glass slipper.'),
+     S('Quelques jours plus tard, il a fait annoncer : « J’épouserai celle qui pourra mettre cette pantoufle. »', 'A few days later he had it announced: “I will marry the one who can put on this slipper.”')],
+    [S('On l’a essayée à toutes les dames. Les deux sœurs ont poussé, tiré, mais leur pied était trop grand.', 'It was tried on every lady. The two sisters pushed and pulled, but their feet were too big.'),
+     S('Cendrillon a demandé en riant : « Et moi, je peux l’essayer ? » La pantoufle lui allait parfaitement !', 'Cinderella asked, laughing: “What about me, may I try it?” The slipper fitted her perfectly!'),
+     S('Ses sœurs lui ont demandé pardon. Elle les a embrassées, et quelques jours après, elle s’est mariée avec le prince.', 'Her sisters asked her to forgive them. She hugged them, and a few days later she married the prince.')],
+  ], [
+    W('se taire', 'sə tɛʁ', 'to fall silent'), W('sonner', 'sɔ.ne', 'to ring, to strike'), W('rattraper', 'ʁa.tʁa.pe', 'to catch up with'), W('l’escalier', 'lɛs.ka.lje', 'the stairs'),
+    W('la pantoufle', 'la pɑ̃.tufl', 'the slipper'), W('le verre', 'lə vɛʁ', 'the glass'), W('essayer', 'e.sɛ.je', 'to try, to try on'), W('le pied', 'lə pje', 'the foot'),
+  ], [
+    Q('What did the prince find on the stairs?', ['A glass slipper', 'A golden ring', 'A pumpkin']),
+    Q('How did Cinderella treat her sisters in the end?', ['She forgave them', 'She sent them away', 'She made them work']),
+  ]),
+])
+
+POUCET = STORY('petit-poucet', 'Ê', 'DELFA2', '#5E7A3A', ('Le Petit Poucet', 'Little Thumb'),
+  ('Sept frères perdus dans la forêt, un ogre affamé et des bottes magiques : le plus petit sera le plus malin.', 'Seven brothers lost in the forest, a hungry ogre and magic boots: the smallest will be the cleverest.'), [
+  CH_('petit-poucet-1', ('Les cailloux blancs', 'The white pebbles'), [
+    [S('Un bûcheron et sa femme avaient sept garçons. Le plus jeune était si petit qu’on l’appelait le Petit Poucet.', 'A woodcutter and his wife had seven boys. The youngest was so small that they called him Little Thumb.'),
+     S('Il parlait peu, mais il écoutait beaucoup.', 'He said little, but he listened a lot.'),
+     S('Une année, il n’y avait plus rien à manger. Un soir, le père a dit : « Demain, nous perdrons les enfants dans la forêt. »', 'One year there was nothing left to eat. One evening the father said: “Tomorrow we will lose the children in the forest.”')],
+    [S('Le Petit Poucet, qui était caché sous une chaise, a tout entendu.', 'Little Thumb, who was hidden under a chair, heard everything.'),
+     S('Il s’est levé très tôt, il est allé au bord de la rivière et il a rempli ses poches de petits cailloux blancs.', 'He got up very early, went to the river bank and filled his pockets with little white pebbles.'),
+     S('Sur le chemin de la forêt, il les a laissés tomber un par un.', 'On the way to the forest, he dropped them one by one.')],
+    [S('Quand les parents sont partis, ses frères ont crié et pleuré. « N’ayez pas peur, a-t-il dit, je vous ramènerai à la maison. »', 'When the parents left, his brothers shouted and cried. “Don’t be afraid,” he said, “I will take you back home.”'),
+     S('Ils ont suivi les cailloux, et le soir, ils étaient devant leur porte.', 'They followed the pebbles, and by evening they were at their own door.')],
+  ], [
+    W('le bûcheron', 'lə by.ʃʁɔ̃', 'the woodcutter'), W('le caillou', 'lə ka.ju', 'the pebble'), W('la poche', 'la pɔʃ', 'the pocket'), W('caché', 'ka.ʃe', 'hidden'),
+    W('remplir', 'ʁɑ̃.pliʁ', 'to fill'), W('suivre', 'sɥivʁ', 'to follow'), W('ramener', 'ʁam.ne', 'to bring back'),
+  ], [
+    Q('How did Little Thumb learn about his parents’ plan?', ['He was hiding under a chair', 'His mother told him', 'He read a letter']),
+    Q('What did he drop on the path?', ['White pebbles', 'Flowers', 'Coins']),
+  ]),
+  CH_('petit-poucet-2', ('La maison de l’Ogre', 'The Ogre’s house'), [
+    [S('La deuxième fois, le Petit Poucet n’avait que du pain. Il a semé des miettes, mais les oiseaux les ont mangées.', 'The second time, Little Thumb only had bread. He scattered crumbs, but the birds ate them.'),
+     S('La nuit est tombée. Il est monté dans un arbre et il a vu une petite lumière, très loin.', 'Night fell. He climbed a tree and saw a little light, very far away.')],
+    [S('Une femme leur a ouvert la porte. « Mes pauvres enfants ! C’est la maison d’un ogre qui mange les petits garçons ! »', 'A woman opened the door to them. “My poor children! This is the house of an ogre who eats little boys!”'),
+     S('Elle les a cachés sous le lit. Mais l’Ogre est rentré et il a dit : « Ça sent la chair fraîche ! »', 'She hid them under the bed. But the Ogre came home and said: “I smell fresh meat!”'),
+     S('Il les a trouvés. « Je les mangerai demain », a-t-il décidé, et il est allé dormir.', 'He found them. “I will eat them tomorrow,” he decided, and he went to sleep.')],
+    [S('Pendant que l’Ogre ronflait, les sept frères sont sortis sans faire de bruit et ils ont couru toute la nuit.', 'While the Ogre was snoring, the seven brothers went out without a sound and ran all night.')],
+  ], [
+    W('semer', 'sə.me', 'to sow, to scatter'), W('la miette', 'la mjɛt', 'the crumb'), W('l’oiseau', 'lwa.zo', 'the bird'), W('la lumière', 'la ly.mjɛʁ', 'the light'),
+    W('la chair', 'la ʃɛʁ', 'the flesh'), W('ronfler', 'ʁɔ̃.fle', 'to snore'), W('sentir', 'sɑ̃.tiʁ', 'to smell, to feel'),
+  ], [
+    Q('Why couldn’t they find their way the second time?', ['Birds ate the crumbs', 'It was snowing', 'They had lost the map']),
+    Q('What did the Ogre decide?', ['To eat the boys the next day', 'To let the boys go', 'To send the boys to the king']),
+  ]),
+  CH_('petit-poucet-3', ('Les bottes de sept lieues', 'The seven-league boots'), [
+    [S('Le matin, l’Ogre était furieux. Il a mis ses bottes de sept lieues, qui passaient les montagnes en un seul pas.', 'In the morning the Ogre was furious. He put on his seven-league boots, which crossed mountains in a single step.'),
+     S('Mais ces bottes fatiguent beaucoup. Il s’est assis sur un rocher et il s’est endormi.', 'But those boots are very tiring. He sat down on a rock and fell asleep.')],
+    [S('Le Petit Poucet était caché juste au-dessous ! Il a dit à ses frères de rentrer, puis il s’est approché de l’Ogre.', 'Little Thumb was hidden just below! He told his brothers to go home, then crept up to the Ogre.'),
+     S('Il lui a pris ses bottes et il les a mises. Comme elles étaient magiques, elles sont devenues petites pour son pied.', 'He took his boots and put them on. As they were magic, they became small enough for his feet.')],
+    [S('Grâce à elles, il est devenu le messager du roi : il portait les lettres plus vite que le vent.', 'Thanks to them, he became the king’s messenger: he carried letters faster than the wind.'),
+     S('Il a gagné beaucoup d’argent, et sa famille n’a plus jamais eu faim.', 'He earned a lot of money, and his family was never hungry again.')],
+  ], [
+    W('la lieue', 'la ljø', 'the league (about 4 km)'), W('la montagne', 'la mɔ̃.taɲ', 'the mountain'), W('le pas', 'lə pɑ', 'the step'), W('le rocher', 'lə ʁɔ.ʃe', 'the rock'),
+    W('s’endormir', 'sɑ̃.dɔʁ.miʁ', 'to fall asleep'), W('le messager', 'lə mɛ.sa.ʒe', 'the messenger'), W('le vent', 'lə vɑ̃', 'the wind'), W('l’argent', 'laʁ.ʒɑ̃', 'the money'),
+  ], [
+    Q('What is special about the boots?', ['They fit any foot and go very fast', 'They make you invisible', 'They never get dirty']),
+    Q('What job did Little Thumb get?', ['The king’s messenger', 'The king’s cook', 'Woodcutter']),
+  ]),
+])
+
+BARBE = STORY('barbe-bleue', 'Û', 'DELFA2', '#2F5FA8', ('La Barbe bleue', 'Bluebeard'),
+  ('Toutes les portes sont permises, sauf une. Mais pourquoi donner la clé d’une porte interdite ?', 'Every door is allowed, except one. But why hand over the key to a forbidden door?'), [
+  CH_('barbe-bleue-1', ('La petite clé', 'The little key'), [
+    [S('Un homme très riche avait une barbe bleue. Les femmes avaient peur de lui, d’autant plus qu’il s’était déjà marié plusieurs fois.', 'A very rich man had a blue beard. Women were afraid of him, all the more so because he had already been married several times.'),
+     S('Personne ne savait où étaient ses anciennes épouses. Pourtant, une jeune voisine a accepté de l’épouser.', 'Nobody knew where his former wives were. Yet a young neighbour agreed to marry him.')],
+    [S('Un mois plus tard, il est parti en voyage. « Voici toutes mes clés. Ouvrez tout, invitez vos amies. »', 'A month later he went away on a journey. “Here are all my keys. Open everything, invite your friends.”'),
+     S('« Mais cette petite clé, c’est celle du cabinet, au bout du couloir. Il est interdit d’y entrer. »', '“But this little key is the one to the small room at the end of the corridor. You are forbidden to go in there.”')],
+    [S('La jeune femme était trop curieuse. Elle a ouvert la porte et, dans le noir, elle a vu les femmes mortes de la Barbe bleue !', 'The young woman was too curious. She opened the door and, in the dark, she saw Bluebeard’s dead wives!'),
+     S('Elle a eu si peur que la clé est tombée. Il y avait une tache de sang dessus. Elle l’a lavée, mais la tache revenait toujours : la clé était magique.', 'She was so frightened that the key fell. There was a bloodstain on it. She washed it, but the stain kept coming back: the key was magic.')],
+  ], [
+    W('la barbe', 'la baʁb', 'the beard'), W('l’épouse', 'le.puz', 'the wife'), W('le cabinet', 'lə ka.bi.nɛ', 'the small private room (old use)'), W('le couloir', 'lə ku.lwaʁ', 'the corridor'),
+    W('curieux', 'ky.ʁjø', 'curious'), W('la tache', 'la taʃ', 'the stain'), W('le sang', 'lə sɑ̃', 'the blood'), W('laver', 'la.ve', 'to wash'),
+  ], [
+    Q('What was the young woman not allowed to do?', ['Enter the room at the end of the corridor', 'Invite her friends', 'Use the kitchen']),
+    Q('Why couldn’t she clean the key?', ['It was magic', 'She had no water', 'It was too small']),
+  ]),
+  CH_('barbe-bleue-2', ('Ma sœur Anne', 'My sister Anne'), [
+    [S('La Barbe bleue est rentré le soir même. « Où est la petite clé ? » Elle la lui a donnée en tremblant.', 'Bluebeard came home that very evening. “Where is the little key?” She gave it to him, trembling.'),
+     S('« Vous avez ouvert la porte ! Eh bien, madame, vous y entrerez aussi. »', '“You opened the door! Well, madam, you will go in there too.”'),
+     S('« Laissez-moi un peu de temps, s’il vous plaît. — Un quart d’heure, et pas plus. »', '“Please give me a little time.” “A quarter of an hour, and no more.”')],
+    [S('Sa sœur Anne est montée en haut de la tour. Leurs frères devaient venir ce jour-là.', 'Her sister Anne climbed to the top of the tower. Their brothers were supposed to come that day.'),
+     S('« Anne, ma sœur Anne, ne vois-tu rien venir ? — Je ne vois que le soleil et l’herbe verte. »', '“Anne, sister Anne, do you see anyone coming?” “I see only the sun and the green grass.”'),
+     S('« Descends vite, ou je monterai ! » criait la Barbe bleue.', '“Come down quickly, or I will come up!” Bluebeard was shouting.')],
+    [S('« Anne, ma sœur Anne ? — Je vois deux cavaliers, mais ils sont encore loin ! »', '“Anne, sister Anne?” “I can see two horsemen, but they are still far away!”'),
+     S('Au dernier moment, les deux frères sont entrés avec leurs épées, et la Barbe bleue est mort.', 'At the last moment the two brothers came in with their swords, and Bluebeard died.'),
+     S('La jeune femme a gardé la maison, mais elle a jeté la petite clé dans la rivière.', 'The young woman kept the house, but she threw the little key into the river.')],
+  ], [
+    W('trembler', 'tʁɑ̃.ble', 'to tremble'), W('la tour', 'la tuʁ', 'the tower'), W('l’herbe', 'lɛʁb', 'the grass'), W('le cavalier', 'lə ka.va.lje', 'the horseman'),
+    W('l’épée', 'le.pe', 'the sword'), W('en haut de', 'ɑ̃ o də', 'at the top of'), W('ce jour-là', 'sə ʒuʁ la', 'that day'),
+  ], [
+    Q('What was Anne watching for?', ['Her brothers', 'The king', 'Bluebeard’s friends']),
+    Q('How much time did Bluebeard give his wife?', ['Fifteen minutes', 'One hour', 'One day']),
+  ]),
+])
+
+RIQUET = STORY('riquet-a-la-houppe', 'Ô', 'DELFA2', '#9A5A8A', ('Riquet à la houppe', 'Ricky of the Tuft'),
+  ('Un prince laid et plein d’esprit, une princesse belle et sans idées : et si chacun donnait à l’autre ce qui lui manque ?', 'An ugly prince full of wit, a beautiful princess with no ideas: what if each gave the other what they lack?'), [
+  CH_('riquet-1', ('La promesse', 'The promise'), [
+    [S('Le prince Riquet était très laid, avec une petite houppe de cheveux sur la tête. Mais il était plus intelligent que tout le monde.', 'Prince Ricky was very ugly, with a little tuft of hair on his head. But he was cleverer than anyone.'),
+     S('Une fée lui avait donné un pouvoir : il pouvait rendre intelligente la personne qu’il aimerait le plus.', 'A fairy had given him a power: he could make the person he loved most clever.')],
+    [S('Dans le pays voisin vivait la plus belle princesse du monde. Mais elle ne savait rien dire, et les gens s’ennuyaient avec elle.', 'In the neighbouring country lived the most beautiful princess in the world. But she never knew what to say, and people got bored with her.'),
+     S('Un jour, elle pleurait dans un bois quand Riquet l’a rencontrée.', 'One day she was crying in a wood when Ricky met her.')],
+    [S('« Pourquoi êtes-vous triste ? — Parce que je suis bête, a-t-elle répondu. J’aimerais mieux être laide et intelligente ! »', '“Why are you sad?” “Because I’m stupid,” she answered. “I would rather be ugly and clever!”'),
+     S('« Je peux vous aider, a dit Riquet. Vous aurez autant d’esprit que moi si vous promettez de m’épouser dans un an. »', '“I can help you,” said Ricky. “You will have as much wit as I do if you promise to marry me in a year.”'),
+     S('Elle a dit oui. Aussitôt, elle a trouvé des mots clairs, drôles et justes.', 'She said yes. At once, she found words that were clear, funny and right.')],
+  ], [
+    W('laid', 'lɛ', 'ugly'), W('la houppe', 'la up', 'the tuft of hair'), W('l’esprit', 'lɛs.pʁi', 'wit, mind'), W('le pouvoir', 'lə pu.vwaʁ', 'the power'),
+    W('s’ennuyer', 'sɑ̃.nɥi.je', 'to be bored'), W('bête', 'bɛt', 'stupid, silly'), W('promettre', 'pʁɔ.mɛtʁ', 'to promise'),
+  ], [
+    Q('What was the princess’s problem?', ['She never knew what to say', 'She was very ugly', 'She was poor']),
+    Q('What did Ricky ask for in return?', ['To marry her in a year', 'Half of the kingdom', 'A new hat']),
+  ]),
+  CH_('riquet-2', ('Un an après', 'One year later'), [
+    [S('Au château, tout le monde a admiré la princesse. Le roi lui demandait même des conseils. Elle avait complètement oublié sa promesse.', 'At the castle, everyone admired the princess. The king even asked her for advice. She had completely forgotten her promise.'),
+     S('Un an plus tard, elle se promenait dans le même bois. Sous ses pieds, elle a entendu du bruit : des cuisiniers préparaient un grand repas.', 'A year later she was walking in the same wood. Under her feet she heard noise: cooks were preparing a great meal.'),
+     S('« C’est pour le mariage du prince Riquet, demain ! » ont-ils dit.', '“It’s for Prince Ricky’s wedding, tomorrow!” they said.')],
+    [S('Riquet est arrivé. « Je ne sais pas si je peux vous épouser, a-t-elle dit. Quand j’ai promis, j’étais bête. »', 'Ricky arrived. “I don’t know whether I can marry you,” she said. “When I promised, I was stupid.”'),
+     S('« À part mon visage, est-ce que quelque chose vous déplaît chez moi ? — Non, a-t-elle avoué. J’aime tout le reste. »', '“Apart from my face, is there anything you dislike about me?” “No,” she admitted. “I love everything else.”')],
+    [S('« Alors, vous pouvez me rendre beau. La même fée vous a donné ce pouvoir. »', '“Then you can make me handsome. The same fairy gave you that power.”'),
+     S('Elle l’a souhaité de tout son cœur, et Riquet lui a paru l’homme le plus beau du monde.', 'She wished it with all her heart, and Ricky seemed to her the handsomest man in the world.'),
+     S('Certains disent que la fée n’a rien fait : l’amour seul a changé le regard de la princesse.', 'Some say the fairy did nothing: love alone changed the way the princess saw him.')],
+  ], [
+    W('le conseil', 'lə kɔ̃.sɛj', 'the piece of advice'), W('le cuisinier', 'lə kɥi.zi.nje', 'the cook'), W('le mariage', 'lə ma.ʁjaʒ', 'the wedding, the marriage'), W('le visage', 'lə vi.zaʒ', 'the face'),
+    W('déplaire', 'de.plɛʁ', 'to displease'), W('avouer', 'a.vwe', 'to admit'), W('souhaiter', 'swɛ.te', 'to wish'), W('le cœur', 'lə kœʁ', 'the heart'),
+  ], [
+    Q('What had the princess forgotten?', ['Her promise', 'Her name', 'Her crown']),
+    Q('According to some people, what really changed Ricky?', ['The princess’s love', 'A new face', 'A magic drink']),
+  ]),
+])
+
+FR_STORIES = [CHAPERON, CHAT, FEES, CENDRILLON, POUCET, BARBE, RIQUET]
 mix(FR_STORIES)
 is_fr = lambda s: s['level'].startswith(('DELF', 'DALF'))
 data = json.load(open(P, encoding='utf-8'))

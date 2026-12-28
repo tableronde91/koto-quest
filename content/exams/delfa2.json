@@ -1,0 +1,876 @@
+{
+ "slug": "delfa2",
+ "level": "DELFA2",
+ "contentVersion": "2026.12.28",
+ "notice": "Questions rédigées par Koto Quest au format du DELF A2 (France Éducation international : consignes et documents en français, réussite à 50 sur 100 avec au moins 5 sur 25 par épreuve). La production écrite se fait ici en format à choix, et la production orale n’est pas évaluée. Ce n’est pas un sujet officiel.",
+ "parts": [
+  {
+   "id": "o-annonces",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 1⁠",
+   "title": "Annonces et répondeurs",
+   "prompt": "⁠Vous entendez une annonce ou un message enregistré. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 6,
+   "questions": [
+    {
+     "choices": [
+      "⁠Le train est en retard⁠",
+      "⁠Le train est annulé⁠",
+      "⁠Le train change de quai⁠"
+     ],
+     "answer": "⁠Le train est en retard⁠",
+     "explanation": "⁠Transcript: Narrator: Votre attention, s’il vous plaît. Le TGV à destination de Rennes partira avec vingt-cinq minutes de retard. Nous vous prions de nous excuser.⁠",
+     "text": "⁠★ Que se passe-t-il ?⁠",
+     "audio": "N|Votre attention, s’il vous plaît. Le TGV à destination de Rennes partira avec vingt-cinq minutes de retard. Nous vous prions de nous excuser."
+    },
+    {
+     "choices": [
+      "⁠Je tape 2⁠",
+      "⁠Je tape 1⁠",
+      "⁠Je rappelle demain⁠"
+     ],
+     "answer": "⁠Je tape 2⁠",
+     "explanation": "⁠Transcript: Narrator: Bonjour et bienvenue au cinéma Le Labyrinthe. Pour réserver vos places, tapez un. Pour connaître les horaires, tapez deux.⁠",
+     "text": "⁠★ Vous voulez savoir à quelle heure commence le film. Que faites-vous ?⁠",
+     "audio": "N|Bonjour et bienvenue au cinéma Le Labyrinthe. Pour réserver vos places, tapez un. Pour connaître les horaires, tapez deux."
+    },
+    {
+     "choices": [
+      "⁠Dans la galerie⁠",
+      "⁠Dans les jardins⁠",
+      "⁠Devant la grille⁠"
+     ],
+     "answer": "⁠Dans la galerie⁠",
+     "explanation": "⁠Transcript: Narrator: Chers visiteurs, à cause de la pluie, le spectacle dans les jardins aura lieu à l’intérieur du château, dans la galerie.⁠",
+     "text": "⁠★ Où aura lieu le spectacle ?⁠",
+     "audio": "N|Chers visiteurs, à cause de la pluie, le spectacle dans les jardins aura lieu à l’intérieur du château, dans la galerie."
+    },
+    {
+     "choices": [
+      "⁠en acheter deux⁠",
+      "⁠en acheter trois⁠",
+      "⁠venir la semaine prochaine⁠"
+     ],
+     "answer": "⁠en acheter deux⁠",
+     "explanation": "⁠Transcript: Narrator: Dans notre magasin, cette semaine seulement, pour deux pantalons achetés, le troisième est gratuit !⁠",
+     "text": "⁠★ Pour avoir un pantalon gratuit, il faut…⁠",
+     "audio": "N|Dans notre magasin, cette semaine seulement, pour deux pantalons achetés, le troisième est gratuit !"
+    },
+    {
+     "choices": [
+      "⁠Lundi⁠",
+      "⁠Aujourd’hui⁠",
+      "⁠Le quinze⁠"
+     ],
+     "answer": "⁠Lundi⁠",
+     "explanation": "⁠Transcript: Narrator: Vous êtes bien au cabinet du docteur Lambert. Nous sommes fermés jusqu’à lundi. En cas d’urgence, appelez le quinze.⁠",
+     "text": "⁠★ Quand le cabinet ouvrira-t-il ?⁠",
+     "audio": "N|Vous êtes bien au cabinet du docteur Lambert. Nous sommes fermés jusqu’à lundi. En cas d’urgence, appelez le quinze."
+    },
+    {
+     "choices": [
+      "⁠Rapporter les livres à l’accueil⁠",
+      "⁠Attendre dix minutes dehors⁠",
+      "⁠Choisir un autre livre⁠"
+     ],
+     "answer": "⁠Rapporter les livres à l’accueil⁠",
+     "explanation": "⁠Transcript: Narrator: Mesdames et messieurs, la bibliothèque fermera ses portes dans dix minutes. Merci de rapporter vos livres à l’accueil.⁠",
+     "text": "⁠★ Que faut-il faire ?⁠",
+     "audio": "N|Mesdames et messieurs, la bibliothèque fermera ses portes dans dix minutes. Merci de rapporter vos livres à l’accueil."
+    },
+    {
+     "choices": [
+      "⁠Il y aura des nuages⁠",
+      "⁠Il pleuvra⁠",
+      "⁠Il fera très beau⁠"
+     ],
+     "answer": "⁠Il y aura des nuages⁠",
+     "explanation": "⁠Transcript: Narrator: Demain, il fera beau sur toute la moitié sud. Dans le nord, il y aura des nuages et un peu de vent, mais il ne pleuvra pas.⁠",
+     "text": "⁠★ Quel temps fera-t-il demain dans le nord ?⁠",
+     "audio": "N|Demain, il fera beau sur toute la moitié sud. Dans le nord, il y aura des nuages et un peu de vent, mais il ne pleuvra pas."
+    },
+    {
+     "choices": [
+      "⁠un bus⁠",
+      "⁠le métro⁠",
+      "⁠un taxi gratuit⁠"
+     ],
+     "answer": "⁠un bus⁠",
+     "explanation": "⁠Transcript: Narrator: Suite à un problème technique, la ligne trois du métro ne fonctionne plus entre Opéra et République. Des bus gratuits remplacent les métros.⁠",
+     "text": "⁠★ Entre Opéra et République, on peut prendre…⁠",
+     "audio": "N|Suite à un problème technique, la ligne trois du métro ne fonctionne plus entre Opéra et République. Des bus gratuits remplacent les métros."
+    },
+    {
+     "choices": [
+      "⁠prendre des photos sans flash⁠",
+      "⁠garder son sac⁠",
+      "⁠prendre des photos avec flash⁠"
+     ],
+     "answer": "⁠prendre des photos sans flash⁠",
+     "explanation": "⁠Transcript: Narrator: Bienvenue au musée. Les photos sont autorisées, mais sans flash. Les sacs doivent rester au vestiaire.⁠",
+     "text": "⁠★ Dans ce musée, on peut…⁠",
+     "audio": "N|Bienvenue au musée. Les photos sont autorisées, mais sans flash. Les sacs doivent rester au vestiaire."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-radio",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 2⁠",
+   "title": "À la radio",
+   "prompt": "⁠Vous entendez une information à la radio. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 4,
+   "questions": [
+    {
+     "choices": [
+      "⁠Pour les moins de 18 ans⁠",
+      "⁠Pour tout le monde⁠",
+      "⁠Pour les musiciens⁠"
+     ],
+     "answer": "⁠Pour les moins de 18 ans⁠",
+     "explanation": "⁠Transcript: Woman: Ce week-end à Versailles, c’est la fête de la musique ancienne ! Plus de trente concerts sont prévus, et tous sont gratuits pour les moins de dix-huit ans.⁠",
+     "text": "⁠★ Pour qui les concerts sont-ils gratuits ?⁠",
+     "audio": "F|Ce week-end à Versailles, c’est la fête de la musique ancienne ! Plus de trente concerts sont prévus, et tous sont gratuits pour les moins de dix-huit ans."
+    },
+    {
+     "choices": [
+      "⁠plus grande que l’ancienne⁠",
+      "⁠aussi grande que l’ancienne⁠",
+      "⁠fermée depuis hier⁠"
+     ],
+     "answer": "⁠plus grande que l’ancienne⁠",
+     "explanation": "⁠Transcript: Man: Une nouvelle piscine a ouvert hier à Nantes. Elle est plus grande que l’ancienne et l’eau y est chauffée par le soleil.⁠",
+     "text": "⁠★ La nouvelle piscine est…⁠",
+     "audio": "M|Une nouvelle piscine a ouvert hier à Nantes. Elle est plus grande que l’ancienne et l’eau y est chauffée par le soleil."
+    },
+    {
+     "choices": [
+      "⁠lisent le journal sur leur téléphone⁠",
+      "⁠ne lisent plus le journal⁠",
+      "⁠achètent plus de journaux en papier⁠"
+     ],
+     "answer": "⁠lisent le journal sur leur téléphone⁠",
+     "explanation": "⁠Transcript: Woman: Les Français lisent moins de journaux en papier qu’il y a dix ans, mais ils les lisent plus souvent sur leur téléphone.⁠",
+     "text": "⁠★ Selon la journaliste, les Français…⁠",
+     "audio": "F|Les Français lisent moins de journaux en papier qu’il y a dix ans, mais ils les lisent plus souvent sur leur téléphone."
+    },
+    {
+     "choices": [
+      "⁠rapide⁠",
+      "⁠difficile⁠",
+      "⁠chère⁠"
+     ],
+     "answer": "⁠rapide⁠",
+     "explanation": "⁠Transcript: Man: Notre recette du jour est très simple : il faut trois pommes, un peu de sucre et du beurre. On la prépare en dix minutes !⁠",
+     "text": "⁠★ La recette est…⁠",
+     "audio": "M|Notre recette du jour est très simple : il faut trois pommes, un peu de sucre et du beurre. On la prépare en dix minutes !"
+    },
+    {
+     "choices": [
+      "⁠Il n’y a plus de boulanger⁠",
+      "⁠La boulangerie est trop chère⁠",
+      "⁠Le pain du village est mauvais⁠"
+     ],
+     "answer": "⁠Il n’y a plus de boulanger⁠",
+     "explanation": "⁠Transcript: Woman: Le petit village de Montbel cherche un boulanger. L’ancien est parti à la retraite en mars, et les habitants doivent faire quinze kilomètres pour acheter leur pain.⁠",
+     "text": "⁠★ Pourquoi les habitants vont-ils loin pour acheter du pain ?⁠",
+     "audio": "F|Le petit village de Montbel cherche un boulanger. L’ancien est parti à la retraite en mars, et les habitants doivent faire quinze kilomètres pour acheter leur pain."
+    },
+    {
+     "choices": [
+      "⁠n’avait pas de piano⁠",
+      "⁠détestait la musique⁠",
+      "⁠vendait des tables⁠"
+     ],
+     "answer": "⁠n’avait pas de piano⁠",
+     "explanation": "⁠Transcript: Man: Le musicien Karim Benali a raconté son enfance ce matin : il n’avait pas de piano, alors il jouait sur une table !⁠",
+     "text": "⁠★ Quand il était enfant, Karim Benali…⁠",
+     "audio": "M|Le musicien Karim Benali a raconté son enfance ce matin : il n’avait pas de piano, alors il jouait sur une table !"
+    },
+    {
+     "choices": [
+      "⁠Le week-end⁠",
+      "⁠Tous les jours⁠",
+      "⁠Seulement le 1er septembre⁠"
+     ],
+     "answer": "⁠Le week-end⁠",
+     "explanation": "⁠Transcript: Woman: À partir du premier septembre, les bus de la ville seront gratuits le samedi et le dimanche.⁠",
+     "text": "⁠★ Quand les bus seront-ils gratuits ?⁠",
+     "audio": "F|À partir du premier septembre, les bus de la ville seront gratuits le samedi et le dimanche."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-messages",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 3⁠",
+   "title": "Messages de proches et de collègues",
+   "prompt": "⁠Vous entendez un message sur votre répondeur. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠De lui apporter son livre⁠",
+      "⁠De lui prêter un livre⁠",
+      "⁠De venir chez elle ce soir⁠"
+     ],
+     "answer": "⁠De lui apporter son livre⁠",
+     "explanation": "⁠Transcript: Woman: Salut, c’est Nina. J’ai oublié mon livre d’anglais chez toi hier soir. J’en ai besoin demain. Tu peux me l’apporter au lycée ? Merci !⁠",
+     "text": "⁠★ Que demande Nina ?⁠",
+     "audio": "F|Salut, c’est Nina. J’ai oublié mon livre d’anglais chez toi hier soir. J’en ai besoin demain. Tu peux me l’apporter au lycée ? Merci !"
+    },
+    {
+     "choices": [
+      "⁠L’heure de la réunion⁠",
+      "⁠La salle de la réunion⁠",
+      "⁠Le jour de la réunion⁠"
+     ],
+     "answer": "⁠L’heure de la réunion⁠",
+     "explanation": "⁠Transcript: Man: Bonjour, c’est Marc, du bureau. La réunion n’est plus à dix heures mais à quatorze heures, dans la même salle. À tout à l’heure !⁠",
+     "text": "⁠★ Qu’est-ce qui a changé ?⁠",
+     "audio": "M|Bonjour, c’est Marc, du bureau. La réunion n’est plus à dix heures mais à quatorze heures, dans la même salle. À tout à l’heure !"
+    },
+    {
+     "choices": [
+      "⁠Elle a raté un train⁠",
+      "⁠Elle a perdu sa valise⁠",
+      "⁠Elle a été malade⁠"
+     ],
+     "answer": "⁠Elle a raté un train⁠",
+     "explanation": "⁠Transcript: Woman: Coucou, c’est mamie ! Je suis bien arrivée. Le voyage a été long parce que j’ai raté ma correspondance, mais tout va bien. Je t’embrasse.⁠",
+     "text": "⁠★ Pourquoi le voyage a-t-il été long ?⁠",
+     "audio": "F|Coucou, c’est mamie ! Je suis bien arrivée. Le voyage a été long parce que j’ai raté ma correspondance, mais tout va bien. Je t’embrasse."
+    },
+    {
+     "choices": [
+      "⁠Aller chercher la voiture⁠",
+      "⁠Apporter la voiture au garage⁠",
+      "⁠Appeler avant 19 heures⁠"
+     ],
+     "answer": "⁠Aller chercher la voiture⁠",
+     "explanation": "⁠Transcript: Man: Bonjour, ici le garage Dupuis. Votre voiture est réparée. Vous pouvez venir la chercher avant dix-neuf heures. Ça fait cent quatre-vingts euros.⁠",
+     "text": "⁠★ Que doit-on faire ?⁠",
+     "audio": "M|Bonjour, ici le garage Dupuis. Votre voiture est réparée. Vous pouvez venir la chercher avant dix-neuf heures. Ça fait cent quatre-vingts euros."
+    },
+    {
+     "choices": [
+      "⁠Le dessert⁠",
+      "⁠Les boissons⁠",
+      "⁠Le repas⁠"
+     ],
+     "answer": "⁠Le dessert⁠",
+     "explanation": "⁠Transcript: Woman: Salut Hugo, c’est Inès. Finalement, on ne va pas au restaurant, il est complet. On mange chez moi, et toi, tu apportes le dessert, d’accord ?⁠",
+     "text": "⁠★ Que doit apporter Hugo ?⁠",
+     "audio": "F|Salut Hugo, c’est Inès. Finalement, on ne va pas au restaurant, il est complet. On mange chez moi, et toi, tu apportes le dessert, d’accord ?"
+    },
+    {
+     "choices": [
+      "⁠Pour proposer un entretien⁠",
+      "⁠Pour vendre un appartement⁠",
+      "⁠Pour annuler un rendez-vous⁠"
+     ],
+     "answer": "⁠Pour proposer un entretien⁠",
+     "explanation": "⁠Transcript: Man: Bonjour madame, vous avez répondu à notre annonce. Nous aimerions vous rencontrer jeudi à onze heures pour un entretien. Pourriez-vous nous rappeler ?⁠",
+     "text": "⁠★ Pourquoi cet homme appelle-t-il ?⁠",
+     "audio": "M|Bonjour madame, vous avez répondu à notre annonce. Nous aimerions vous rencontrer jeudi à onze heures pour un entretien. Pourriez-vous nous rappeler ?"
+    },
+    {
+     "choices": [
+      "⁠S’il y a encore du lait⁠",
+      "⁠S’il faut faire du thé⁠",
+      "⁠Où est le supermarché⁠"
+     ],
+     "answer": "⁠S’il y a encore du lait⁠",
+     "explanation": "⁠Transcript: Woman: C’est Sophie. Je suis en train de faire les courses. Est-ce qu’il reste du lait à la maison ? Rappelle-moi vite !⁠",
+     "text": "⁠★ Que veut savoir Sophie ?⁠",
+     "audio": "F|C’est Sophie. Je suis en train de faire les courses. Est-ce qu’il reste du lait à la maison ? Rappelle-moi vite !"
+    },
+    {
+     "choices": [
+      "⁠Plus clair que l’ancien⁠",
+      "⁠Plus grand que l’ancien⁠",
+      "⁠Aussi grand que l’ancien⁠"
+     ],
+     "answer": "⁠Plus clair que l’ancien⁠",
+     "explanation": "⁠Transcript: Man: Salut ! Je viens de trouver un appartement ! Il est moins grand que l’ancien, mais il est beaucoup plus clair. Tu m’aides à déménager samedi ?⁠",
+     "text": "⁠★ Comment est le nouvel appartement ?⁠",
+     "audio": "M|Salut ! Je viens de trouver un appartement ! Il est moins grand que l’ancien, mais il est beaucoup plus clair. Tu m’aides à déménager samedi ?"
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-dialogues",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 4⁠",
+   "title": "Conversations",
+   "prompt": "⁠Vous entendez une conversation. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠Il est content⁠",
+      "⁠Il est déçu⁠",
+      "⁠Il est malade⁠"
+     ],
+     "answer": "⁠Il est content⁠",
+     "explanation": "⁠Transcript: Woman: Alors, tes vacances en Bretagne ? / Man: Il a plu tous les jours, mais on a visité plein de musées. Finalement, c’était super !⁠",
+     "text": "⁠★ Qu’est-ce que l’homme pense de ses vacances ?⁠",
+     "audio": "F|Alors, tes vacances en Bretagne ?\nM|Il a plu tous les jours, mais on a visité plein de musées. Finalement, c’était super !"
+    },
+    {
+     "choices": [
+      "⁠trop long⁠",
+      "⁠trop court⁠",
+      "⁠sans intérêt⁠"
+     ],
+     "answer": "⁠trop long⁠",
+     "explanation": "⁠Transcript: Man: Tu as déjà vu ce film ? / Woman: Oui, la semaine dernière. L’histoire est intéressante, mais il est beaucoup trop long.⁠",
+     "text": "⁠★ Selon la femme, le film est…⁠",
+     "audio": "M|Tu as déjà vu ce film ?\nF|Oui, la semaine dernière. L’histoire est intéressante, mais il est beaucoup trop long."
+    },
+    {
+     "choices": [
+      "⁠Rentrer chez elle⁠",
+      "⁠Rester au travail⁠",
+      "⁠Aller à une réunion⁠"
+     ],
+     "answer": "⁠Rentrer chez elle⁠",
+     "explanation": "⁠Transcript: Woman: Je me sens mal depuis ce matin. / Man: Tu as de la fièvre ? Tu devrais rentrer chez toi. / Woman: Tu as raison, je vais partir.⁠",
+     "text": "⁠★ Que va faire la femme ?⁠",
+     "audio": "F|Je me sens mal depuis ce matin.\nM|Tu as de la fièvre ? Tu devrais rentrer chez toi.\nF|Tu as raison, je vais partir."
+    },
+    {
+     "choices": [
+      "⁠Pour changer une chemise⁠",
+      "⁠Pour acheter un ticket⁠",
+      "⁠Pour vendre une chemise⁠"
+     ],
+     "answer": "⁠Pour changer une chemise⁠",
+     "explanation": "⁠Transcript: Man: Bonjour, je voudrais échanger cette chemise : elle est trop petite. / Woman: Bien sûr. Vous avez le ticket ? / Man: Oui, le voici.⁠",
+     "text": "⁠★ Pourquoi l’homme est-il au magasin ?⁠",
+     "audio": "M|Bonjour, je voudrais échanger cette chemise : elle est trop petite.\nF|Bien sûr. Vous avez le ticket ?\nM|Oui, le voici."
+    },
+    {
+     "choices": [
+      "⁠Il a un examen⁠",
+      "⁠Il n’aime pas la musique⁠",
+      "⁠Il travaille vendredi⁠"
+     ],
+     "answer": "⁠Il a un examen⁠",
+     "explanation": "⁠Transcript: Woman: Tu viens au concert avec nous vendredi ? / Man: J’aimerais bien, mais j’ai un examen samedi matin. / Woman: Dommage ! Bon courage !⁠",
+     "text": "⁠★ Pourquoi l’homme refuse-t-il ?⁠",
+     "audio": "F|Tu viens au concert avec nous vendredi ?\nM|J’aimerais bien, mais j’ai un examen samedi matin.\nF|Dommage ! Bon courage !"
+    },
+    {
+     "choices": [
+      "⁠À l’hôtel⁠",
+      "⁠À l’hôpital⁠",
+      "⁠Au restaurant⁠"
+     ],
+     "answer": "⁠À l’hôtel⁠",
+     "explanation": "⁠Transcript: Man: Excusez-moi, il y a un problème dans ma chambre : la douche ne marche pas. / Woman: Je suis désolée, monsieur. Je vous donne une autre chambre.⁠",
+     "text": "⁠★ Où se passe cette conversation ?⁠",
+     "audio": "M|Excusez-moi, il y a un problème dans ma chambre : la douche ne marche pas.\nF|Je suis désolée, monsieur. Je vous donne une autre chambre."
+    },
+    {
+     "choices": [
+      "⁠Pour son travail⁠",
+      "⁠Pour ses études⁠",
+      "⁠Pour sa famille⁠"
+     ],
+     "answer": "⁠Pour son travail⁠",
+     "explanation": "⁠Transcript: Woman: Avant, tu habitais où ? / Man: À Lyon. J’y suis resté cinq ans, et puis j’ai trouvé un travail ici.⁠",
+     "text": "⁠★ Pourquoi l’homme a-t-il quitté Lyon ?⁠",
+     "audio": "F|Avant, tu habitais où ?\nM|À Lyon. J’y suis resté cinq ans, et puis j’ai trouvé un travail ici."
+    },
+    {
+     "choices": [
+      "⁠En train⁠",
+      "⁠En voiture⁠",
+      "⁠En avion⁠"
+     ],
+     "answer": "⁠En train⁠",
+     "explanation": "⁠Transcript: Man: On prend la voiture ou le train ? / Woman: Le train est plus cher, mais on arrivera plus vite. / Man: D’accord, alors je réserve les billets.⁠",
+     "text": "⁠★ Comment vont-ils voyager ?⁠",
+     "audio": "M|On prend la voiture ou le train ?\nF|Le train est plus cher, mais on arrivera plus vite.\nM|D’accord, alors je réserve les billets."
+    },
+    {
+     "choices": [
+      "⁠porte un chapeau⁠",
+      "⁠est à côté de sa sœur⁠",
+      "⁠n’est pas là⁠"
+     ],
+     "answer": "⁠porte un chapeau⁠",
+     "explanation": "⁠Transcript: Woman: C’est toi, le petit garçon sur la photo ? / Man: Non, c’est mon frère. Moi, je suis celui qui porte un chapeau.⁠",
+     "text": "⁠★ Sur la photo, l’homme…⁠",
+     "audio": "F|C’est toi, le petit garçon sur la photo ?\nM|Non, c’est mon frère. Moi, je suis celui qui porte un chapeau."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "e-choisir",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 1⁠",
+   "title": "Choisir une activité",
+   "prompt": "⁠Quelle activité convient à chaque personne ? Lisez les annonces et choisissez.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠Annonce A⁠",
+      "⁠Annonce B⁠",
+      "⁠Annonce D⁠",
+      "⁠Annonce F⁠"
+     ],
+     "answer": "⁠Annonce A⁠",
+     "explanation": "⁠Un dessert, atelier cuisine: ad A.⁠",
+     "text": "⁠★ Paul adore préparer des gâteaux.⁠",
+     "passage": "⁠ACTIVITÉS DU SAMEDI À VERSAILLES\n\nA. ATELIER CUISINE — Apprenez à faire un vrai dessert français. 25 €, tout est fourni.\nB. VISITE DU POTAGER DU ROI — Découvrez les fruits et légumes anciens avec un jardinier.\nC. TOUR EN BATEAU — Une heure sur le Grand Canal. À partir de 6 ans.\nD. COURS DE DANSE ANCIENNE — Dansez comme à la cour de Louis XIV. Débutants bienvenus.\nE. CONTES EN PLEIN AIR — Pour les enfants de 3 à 5 ans, avec leurs parents. Gratuit.\nF. VISITE DE NUIT — Le château à la lumière des bougies, de 21 h à 23 h.⁠"
+    },
+    {
+     "choices": [
+      "⁠Annonce B⁠",
+      "⁠Annonce A⁠",
+      "⁠Annonce C⁠",
+      "⁠Annonce E⁠"
+     ],
+     "answer": "⁠Annonce B⁠",
+     "explanation": "⁠Fruits, légumes and a jardinier: ad B.⁠",
+     "text": "⁠★ Léa s’intéresse aux plantes.⁠",
+     "passage": "⁠ACTIVITÉS DU SAMEDI À VERSAILLES\n\nA. ATELIER CUISINE — Apprenez à faire un vrai dessert français. 25 €, tout est fourni.\nB. VISITE DU POTAGER DU ROI — Découvrez les fruits et légumes anciens avec un jardinier.\nC. TOUR EN BATEAU — Une heure sur le Grand Canal. À partir de 6 ans.\nD. COURS DE DANSE ANCIENNE — Dansez comme à la cour de Louis XIV. Débutants bienvenus.\nE. CONTES EN PLEIN AIR — Pour les enfants de 3 à 5 ans, avec leurs parents. Gratuit.\nF. VISITE DE NUIT — Le château à la lumière des bougies, de 21 h à 23 h.⁠"
+    },
+    {
+     "choices": [
+      "⁠Annonce C⁠",
+      "⁠Annonce E⁠",
+      "⁠Annonce B⁠",
+      "⁠Annonce D⁠"
+     ],
+     "answer": "⁠Annonce C⁠",
+     "explanation": "⁠A boat trip, from age 6: ad C.⁠",
+     "text": "⁠★ Karim veut faire une promenade sur l’eau avec son fils de huit ans.⁠",
+     "passage": "⁠ACTIVITÉS DU SAMEDI À VERSAILLES\n\nA. ATELIER CUISINE — Apprenez à faire un vrai dessert français. 25 €, tout est fourni.\nB. VISITE DU POTAGER DU ROI — Découvrez les fruits et légumes anciens avec un jardinier.\nC. TOUR EN BATEAU — Une heure sur le Grand Canal. À partir de 6 ans.\nD. COURS DE DANSE ANCIENNE — Dansez comme à la cour de Louis XIV. Débutants bienvenus.\nE. CONTES EN PLEIN AIR — Pour les enfants de 3 à 5 ans, avec leurs parents. Gratuit.\nF. VISITE DE NUIT — Le château à la lumière des bougies, de 21 h à 23 h.⁠"
+    },
+    {
+     "choices": [
+      "⁠Annonce D⁠",
+      "⁠Annonce F⁠",
+      "⁠Annonce A⁠",
+      "⁠Annonce E⁠"
+     ],
+     "answer": "⁠Annonce D⁠",
+     "explanation": "⁠Débutants bienvenus = beginners welcome: ad D.⁠",
+     "text": "⁠★ Julie aime bouger en musique, mais elle n’a jamais pris de cours.⁠",
+     "passage": "⁠ACTIVITÉS DU SAMEDI À VERSAILLES\n\nA. ATELIER CUISINE — Apprenez à faire un vrai dessert français. 25 €, tout est fourni.\nB. VISITE DU POTAGER DU ROI — Découvrez les fruits et légumes anciens avec un jardinier.\nC. TOUR EN BATEAU — Une heure sur le Grand Canal. À partir de 6 ans.\nD. COURS DE DANSE ANCIENNE — Dansez comme à la cour de Louis XIV. Débutants bienvenus.\nE. CONTES EN PLEIN AIR — Pour les enfants de 3 à 5 ans, avec leurs parents. Gratuit.\nF. VISITE DE NUIT — Le château à la lumière des bougies, de 21 h à 23 h.⁠"
+    },
+    {
+     "choices": [
+      "⁠Annonce E⁠",
+      "⁠Annonce C⁠",
+      "⁠Annonce A⁠",
+      "⁠Annonce B⁠"
+     ],
+     "answer": "⁠Annonce E⁠",
+     "explanation": "⁠Ages 3 to 5, free: ad E.⁠",
+     "text": "⁠★ Madame Roy cherche une activité gratuite pour sa petite-fille de quatre ans.⁠",
+     "passage": "⁠ACTIVITÉS DU SAMEDI À VERSAILLES\n\nA. ATELIER CUISINE — Apprenez à faire un vrai dessert français. 25 €, tout est fourni.\nB. VISITE DU POTAGER DU ROI — Découvrez les fruits et légumes anciens avec un jardinier.\nC. TOUR EN BATEAU — Une heure sur le Grand Canal. À partir de 6 ans.\nD. COURS DE DANSE ANCIENNE — Dansez comme à la cour de Louis XIV. Débutants bienvenus.\nE. CONTES EN PLEIN AIR — Pour les enfants de 3 à 5 ans, avec leurs parents. Gratuit.\nF. VISITE DE NUIT — Le château à la lumière des bougies, de 21 h à 23 h.⁠"
+    },
+    {
+     "choices": [
+      "⁠Annonce F⁠",
+      "⁠Annonce D⁠",
+      "⁠Annonce C⁠",
+      "⁠Annonce B⁠"
+     ],
+     "answer": "⁠Annonce F⁠",
+     "explanation": "⁠The night visit starts at 9 pm: ad F.⁠",
+     "text": "⁠★ Tom travaille toute la journée ; il est libre après 20 heures.⁠",
+     "passage": "⁠ACTIVITÉS DU SAMEDI À VERSAILLES\n\nA. ATELIER CUISINE — Apprenez à faire un vrai dessert français. 25 €, tout est fourni.\nB. VISITE DU POTAGER DU ROI — Découvrez les fruits et légumes anciens avec un jardinier.\nC. TOUR EN BATEAU — Une heure sur le Grand Canal. À partir de 6 ans.\nD. COURS DE DANSE ANCIENNE — Dansez comme à la cour de Louis XIV. Débutants bienvenus.\nE. CONTES EN PLEIN AIR — Pour les enfants de 3 à 5 ans, avec leurs parents. Gratuit.\nF. VISITE DE NUIT — Le château à la lumière des bougies, de 21 h à 23 h.⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-courriel",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 2⁠",
+   "title": "Le courriel d’une amie",
+   "prompt": "⁠Vous recevez ce courriel. Lisez et choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠Pour donner des nouvelles⁠",
+      "⁠Pour vendre son appartement⁠",
+      "⁠Pour s’excuser⁠"
+     ],
+     "answer": "⁠Pour donner des nouvelles⁠",
+     "explanation": "⁠Answer: Pour donner des nouvelles⁠",
+     "text": "⁠★ Pourquoi Camille écrit-elle à Sam ?⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    },
+    {
+     "choices": [
+      "⁠Il a une vue sur le parc⁠",
+      "⁠Il a un ascenseur⁠",
+      "⁠Il est très calme⁠"
+     ],
+     "answer": "⁠Il a une vue sur le parc⁠",
+     "explanation": "⁠Answer: Il a une vue sur le parc⁠",
+     "text": "⁠★ Quel est l’avantage de l’appartement ?⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    },
+    {
+     "choices": [
+      "⁠Elle a offert un gâteau⁠",
+      "⁠Elle a fait du bruit⁠",
+      "⁠Elle a prêté une clé⁠"
+     ],
+     "answer": "⁠Elle a offert un gâteau⁠",
+     "explanation": "⁠Answer: Elle a offert un gâteau⁠",
+     "text": "⁠★ Qu’a fait la voisine du troisième étage ?⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    },
+    {
+     "choices": [
+      "⁠Du bruit⁠",
+      "⁠Du loyer⁠",
+      "⁠De ses voisins⁠"
+     ],
+     "answer": "⁠Du bruit⁠",
+     "explanation": "⁠Le seul problème, c’est le bruit: there is a school next door.⁠",
+     "text": "⁠★ De quoi Camille se plaint-elle ?⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    },
+    {
+     "choices": [
+      "⁠Elle travaillait dans un bureau⁠",
+      "⁠Elle était guide⁠",
+      "⁠Elle était professeure⁠"
+     ],
+     "answer": "⁠Elle travaillait dans un bureau⁠",
+     "explanation": "⁠Answer: Elle travaillait dans un bureau⁠",
+     "text": "⁠★ Que faisait Camille avant ?⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    },
+    {
+     "choices": [
+      "⁠Il est plus intéressant que l’ancien⁠",
+      "⁠Il est moins intéressant que l’ancien⁠",
+      "⁠Il est ennuyeux⁠"
+     ],
+     "answer": "⁠Il est plus intéressant que l’ancien⁠",
+     "explanation": "⁠She used to be bored; now she meets people from all over the world.⁠",
+     "text": "⁠★ Que pense Camille de son nouveau travail ?⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    },
+    {
+     "choices": [
+      "⁠Dans le salon⁠",
+      "⁠À l’hôtel⁠",
+      "⁠Chez la voisine⁠"
+     ],
+     "answer": "⁠Dans le salon⁠",
+     "explanation": "⁠Answer: Dans le salon⁠",
+     "text": "⁠★ Où Sam dormira-t-il ?⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    },
+    {
+     "choices": [
+      "⁠avant le 15 mai⁠",
+      "⁠après le 15 mai⁠",
+      "⁠en juin⁠"
+     ],
+     "answer": "⁠avant le 15 mai⁠",
+     "explanation": "⁠Answer: avant le 15 mai⁠",
+     "text": "⁠★ La visite des jardins sera gratuite si Sam vient…⁠",
+     "passage": "⁠De : Camille\nÀ : Sam\nObjet : Des nouvelles !\n\nSalut Sam,\nÇa y est, j’ai déménagé ! J’habite maintenant à Versailles, dans un petit appartement au quatrième étage. Il n’y a pas d’ascenseur, mais je vois le parc de ma fenêtre. Mes voisins sont sympas : la dame du troisième m’a apporté un gâteau le premier jour ! Le seul problème, c’est le bruit : il y a une école juste à côté.\nJ’ai commencé mon nouveau travail lundi dernier. Je suis guide au château. Avant, je travaillais dans un bureau et je m’ennuyais ; maintenant, je rencontre des gens du monde entier.\nTu viens me voir en mai ? Tu pourras dormir dans le salon. Si tu viens avant le 15, je te ferai visiter les jardins gratuitement.\nBises,\nCamille⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-regles",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 3⁠",
+   "title": "Un règlement : vrai ou faux",
+   "prompt": "⁠Lisez le règlement. La phrase est-elle vraie ou fausse ?⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠Rule 1: no noise after 10 pm.⁠",
+     "text": "⁠★ On peut écouter de la musique forte à 23 heures.⁠",
+     "passage": "⁠RÉSIDENCE DU GRAND CANAL — RÈGLES DE L’IMMEUBLE\n\n1. Il est interdit de faire du bruit après 22 heures.\n2. Les vélos doivent être rangés dans le garage, pas dans l’entrée.\n3. Les animaux sont acceptés, mais ils ne peuvent pas aller seuls dans le jardin.\n4. Les poubelles sortent le mardi et le vendredi soir.\n5. Si l’ascenseur est en panne, appelez le gardien au 01 39 00 00 00.\n6. Pour une fête, prévenez vos voisins trois jours avant.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vrai⁠",
+      "⁠Faux⁠"
+     ],
+     "answer": "⁠Vrai⁠",
+     "explanation": "⁠Rule 2: bikes go in the garage.⁠",
+     "text": "⁠★ Il ne faut pas laisser son vélo dans l’entrée.⁠",
+     "passage": "⁠RÉSIDENCE DU GRAND CANAL — RÈGLES DE L’IMMEUBLE\n\n1. Il est interdit de faire du bruit après 22 heures.\n2. Les vélos doivent être rangés dans le garage, pas dans l’entrée.\n3. Les animaux sont acceptés, mais ils ne peuvent pas aller seuls dans le jardin.\n4. Les poubelles sortent le mardi et le vendredi soir.\n5. Si l’ascenseur est en panne, appelez le gardien au 01 39 00 00 00.\n6. Pour une fête, prévenez vos voisins trois jours avant.⁠"
+    },
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠Rule 3: pets are accepted.⁠",
+     "text": "⁠★ On n’a pas le droit d’avoir un chien.⁠",
+     "passage": "⁠RÉSIDENCE DU GRAND CANAL — RÈGLES DE L’IMMEUBLE\n\n1. Il est interdit de faire du bruit après 22 heures.\n2. Les vélos doivent être rangés dans le garage, pas dans l’entrée.\n3. Les animaux sont acceptés, mais ils ne peuvent pas aller seuls dans le jardin.\n4. Les poubelles sortent le mardi et le vendredi soir.\n5. Si l’ascenseur est en panne, appelez le gardien au 01 39 00 00 00.\n6. Pour une fête, prévenez vos voisins trois jours avant.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vrai⁠",
+      "⁠Faux⁠"
+     ],
+     "answer": "⁠Vrai⁠",
+     "explanation": "⁠Rule 3: animals may not go into the garden on their own.⁠",
+     "text": "⁠★ Un chat ne peut pas se promener seul dans le jardin.⁠",
+     "passage": "⁠RÉSIDENCE DU GRAND CANAL — RÈGLES DE L’IMMEUBLE\n\n1. Il est interdit de faire du bruit après 22 heures.\n2. Les vélos doivent être rangés dans le garage, pas dans l’entrée.\n3. Les animaux sont acceptés, mais ils ne peuvent pas aller seuls dans le jardin.\n4. Les poubelles sortent le mardi et le vendredi soir.\n5. Si l’ascenseur est en panne, appelez le gardien au 01 39 00 00 00.\n6. Pour une fête, prévenez vos voisins trois jours avant.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vrai⁠",
+      "⁠Faux⁠"
+     ],
+     "answer": "⁠Vrai⁠",
+     "explanation": "⁠Rule 4: Tuesday and Friday evenings.⁠",
+     "text": "⁠★ On sort les poubelles deux fois par semaine.⁠",
+     "passage": "⁠RÉSIDENCE DU GRAND CANAL — RÈGLES DE L’IMMEUBLE\n\n1. Il est interdit de faire du bruit après 22 heures.\n2. Les vélos doivent être rangés dans le garage, pas dans l’entrée.\n3. Les animaux sont acceptés, mais ils ne peuvent pas aller seuls dans le jardin.\n4. Les poubelles sortent le mardi et le vendredi soir.\n5. Si l’ascenseur est en panne, appelez le gardien au 01 39 00 00 00.\n6. Pour une fête, prévenez vos voisins trois jours avant.⁠"
+    },
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠Rule 5: call the caretaker.⁠",
+     "text": "⁠★ Quand l’ascenseur ne marche pas, il faut le réparer soi-même.⁠",
+     "passage": "⁠RÉSIDENCE DU GRAND CANAL — RÈGLES DE L’IMMEUBLE\n\n1. Il est interdit de faire du bruit après 22 heures.\n2. Les vélos doivent être rangés dans le garage, pas dans l’entrée.\n3. Les animaux sont acceptés, mais ils ne peuvent pas aller seuls dans le jardin.\n4. Les poubelles sortent le mardi et le vendredi soir.\n5. Si l’ascenseur est en panne, appelez le gardien au 01 39 00 00 00.\n6. Pour une fête, prévenez vos voisins trois jours avant.⁠"
+    },
+    {
+     "choices": [
+      "⁠Faux⁠",
+      "⁠Vrai⁠"
+     ],
+     "answer": "⁠Faux⁠",
+     "explanation": "⁠Rule 6: they are allowed if you tell the neighbours three days before.⁠",
+     "text": "⁠★ Les fêtes sont interdites dans l’immeuble.⁠",
+     "passage": "⁠RÉSIDENCE DU GRAND CANAL — RÈGLES DE L’IMMEUBLE\n\n1. Il est interdit de faire du bruit après 22 heures.\n2. Les vélos doivent être rangés dans le garage, pas dans l’entrée.\n3. Les animaux sont acceptés, mais ils ne peuvent pas aller seuls dans le jardin.\n4. Les poubelles sortent le mardi et le vendredi soir.\n5. Si l’ascenseur est en panne, appelez le gardien au 01 39 00 00 00.\n6. Pour une fête, prévenez vos voisins trois jours avant.⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-article",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 4⁠",
+   "title": "Un article",
+   "prompt": "⁠Lisez l’article et choisissez la bonne réponse.⁠",
+   "count": 5,
+   "questions": [
+    {
+     "choices": [
+      "⁠d’un jardin qui n’existe plus⁠",
+      "⁠d’un nouveau musée⁠",
+      "⁠d’un film sur Louis XIV⁠"
+     ],
+     "answer": "⁠d’un jardin qui n’existe plus⁠",
+     "explanation": "⁠Answer: d’un jardin qui n’existe plus⁠",
+     "text": "⁠★ Cet article parle…⁠",
+     "passage": "⁠UN LABYRINTHE DISPARU\n\nAu XVIIe siècle, il y avait dans les jardins de Versailles un labyrinthe extraordinaire. On y trouvait trente-neuf fontaines avec des animaux qui racontaient les fables d’Ésope. L’eau sortait de leur bouche : ils avaient l’air de parler !\nC’est Charles Perrault, l’auteur du Petit Chaperon rouge, qui a eu l’idée de ce jardin et qui en a écrit le guide. Le fils du roi Louis XIV y a appris à lire, dit-on, grâce aux petits textes placés devant chaque fontaine.\nMais les fontaines coûtaient très cher. En 1778, le roi Louis XVI a décidé de détruire le labyrinthe et de le remplacer par un jardin plus simple. Aujourd’hui, on ne peut plus s’y perdre, mais on peut encore voir quelques animaux au musée.⁠"
+    },
+    {
+     "choices": [
+      "⁠Des animaux⁠",
+      "⁠Des rois⁠",
+      "⁠Des enfants⁠"
+     ],
+     "answer": "⁠Des animaux⁠",
+     "explanation": "⁠Answer: Des animaux⁠",
+     "text": "⁠★ Que représentaient les fontaines ?⁠",
+     "passage": "⁠UN LABYRINTHE DISPARU\n\nAu XVIIe siècle, il y avait dans les jardins de Versailles un labyrinthe extraordinaire. On y trouvait trente-neuf fontaines avec des animaux qui racontaient les fables d’Ésope. L’eau sortait de leur bouche : ils avaient l’air de parler !\nC’est Charles Perrault, l’auteur du Petit Chaperon rouge, qui a eu l’idée de ce jardin et qui en a écrit le guide. Le fils du roi Louis XIV y a appris à lire, dit-on, grâce aux petits textes placés devant chaque fontaine.\nMais les fontaines coûtaient très cher. En 1778, le roi Louis XVI a décidé de détruire le labyrinthe et de le remplacer par un jardin plus simple. Aujourd’hui, on ne peut plus s’y perdre, mais on peut encore voir quelques animaux au musée.⁠"
+    },
+    {
+     "choices": [
+      "⁠L’eau sortait de leur bouche⁠",
+      "⁠Des acteurs étaient cachés⁠",
+      "⁠On entendait de la musique⁠"
+     ],
+     "answer": "⁠L’eau sortait de leur bouche⁠",
+     "explanation": "⁠Answer: L’eau sortait de leur bouche⁠",
+     "text": "⁠★ Pourquoi les animaux avaient-ils l’air de parler ?⁠",
+     "passage": "⁠UN LABYRINTHE DISPARU\n\nAu XVIIe siècle, il y avait dans les jardins de Versailles un labyrinthe extraordinaire. On y trouvait trente-neuf fontaines avec des animaux qui racontaient les fables d’Ésope. L’eau sortait de leur bouche : ils avaient l’air de parler !\nC’est Charles Perrault, l’auteur du Petit Chaperon rouge, qui a eu l’idée de ce jardin et qui en a écrit le guide. Le fils du roi Louis XIV y a appris à lire, dit-on, grâce aux petits textes placés devant chaque fontaine.\nMais les fontaines coûtaient très cher. En 1778, le roi Louis XVI a décidé de détruire le labyrinthe et de le remplacer par un jardin plus simple. Aujourd’hui, on ne peut plus s’y perdre, mais on peut encore voir quelques animaux au musée.⁠"
+    },
+    {
+     "choices": [
+      "⁠Il a eu l’idée du labyrinthe⁠",
+      "⁠Il a détruit le labyrinthe⁠",
+      "⁠Il a payé les fontaines⁠"
+     ],
+     "answer": "⁠Il a eu l’idée du labyrinthe⁠",
+     "explanation": "⁠Answer: Il a eu l’idée du labyrinthe⁠",
+     "text": "⁠★ Quel a été le rôle de Charles Perrault ?⁠",
+     "passage": "⁠UN LABYRINTHE DISPARU\n\nAu XVIIe siècle, il y avait dans les jardins de Versailles un labyrinthe extraordinaire. On y trouvait trente-neuf fontaines avec des animaux qui racontaient les fables d’Ésope. L’eau sortait de leur bouche : ils avaient l’air de parler !\nC’est Charles Perrault, l’auteur du Petit Chaperon rouge, qui a eu l’idée de ce jardin et qui en a écrit le guide. Le fils du roi Louis XIV y a appris à lire, dit-on, grâce aux petits textes placés devant chaque fontaine.\nMais les fontaines coûtaient très cher. En 1778, le roi Louis XVI a décidé de détruire le labyrinthe et de le remplacer par un jardin plus simple. Aujourd’hui, on ne peut plus s’y perdre, mais on peut encore voir quelques animaux au musée.⁠"
+    },
+    {
+     "choices": [
+      "⁠De petits textes⁠",
+      "⁠Le prix de l’entrée⁠",
+      "⁠Le nom des visiteurs⁠"
+     ],
+     "answer": "⁠De petits textes⁠",
+     "explanation": "⁠Answer: De petits textes⁠",
+     "text": "⁠★ Qu’est-ce qui était écrit devant les fontaines ?⁠",
+     "passage": "⁠UN LABYRINTHE DISPARU\n\nAu XVIIe siècle, il y avait dans les jardins de Versailles un labyrinthe extraordinaire. On y trouvait trente-neuf fontaines avec des animaux qui racontaient les fables d’Ésope. L’eau sortait de leur bouche : ils avaient l’air de parler !\nC’est Charles Perrault, l’auteur du Petit Chaperon rouge, qui a eu l’idée de ce jardin et qui en a écrit le guide. Le fils du roi Louis XIV y a appris à lire, dit-on, grâce aux petits textes placés devant chaque fontaine.\nMais les fontaines coûtaient très cher. En 1778, le roi Louis XVI a décidé de détruire le labyrinthe et de le remplacer par un jardin plus simple. Aujourd’hui, on ne peut plus s’y perdre, mais on peut encore voir quelques animaux au musée.⁠"
+    },
+    {
+     "choices": [
+      "⁠Il coûtait trop cher⁠",
+      "⁠Il était trop petit⁠",
+      "⁠Un enfant s’y est perdu⁠"
+     ],
+     "answer": "⁠Il coûtait trop cher⁠",
+     "explanation": "⁠Answer: Il coûtait trop cher⁠",
+     "text": "⁠★ Pourquoi le labyrinthe a-t-il été détruit ?⁠",
+     "passage": "⁠UN LABYRINTHE DISPARU\n\nAu XVIIe siècle, il y avait dans les jardins de Versailles un labyrinthe extraordinaire. On y trouvait trente-neuf fontaines avec des animaux qui racontaient les fables d’Ésope. L’eau sortait de leur bouche : ils avaient l’air de parler !\nC’est Charles Perrault, l’auteur du Petit Chaperon rouge, qui a eu l’idée de ce jardin et qui en a écrit le guide. Le fils du roi Louis XIV y a appris à lire, dit-on, grâce aux petits textes placés devant chaque fontaine.\nMais les fontaines coûtaient très cher. En 1778, le roi Louis XVI a décidé de détruire le labyrinthe et de le remplacer par un jardin plus simple. Aujourd’hui, on ne peut plus s’y perdre, mais on peut encore voir quelques animaux au musée.⁠"
+    },
+    {
+     "choices": [
+      "⁠Au musée⁠",
+      "⁠Dans le labyrinthe⁠",
+      "⁠Nulle part⁠"
+     ],
+     "answer": "⁠Au musée⁠",
+     "explanation": "⁠On peut encore voir quelques animaux au musée.⁠",
+     "text": "⁠★ Aujourd’hui, où peut-on voir des animaux du labyrinthe ?⁠",
+     "passage": "⁠UN LABYRINTHE DISPARU\n\nAu XVIIe siècle, il y avait dans les jardins de Versailles un labyrinthe extraordinaire. On y trouvait trente-neuf fontaines avec des animaux qui racontaient les fables d’Ésope. L’eau sortait de leur bouche : ils avaient l’air de parler !\nC’est Charles Perrault, l’auteur du Petit Chaperon rouge, qui a eu l’idée de ce jardin et qui en a écrit le guide. Le fils du roi Louis XIV y a appris à lire, dit-on, grâce aux petits textes placés devant chaque fontaine.\nMais les fontaines coûtaient très cher. En 1778, le roi Louis XVI a décidé de détruire le labyrinthe et de le remplacer par un jardin plus simple. Aujourd’hui, on ne peut plus s’y perdre, mais on peut encore voir quelques animaux au musée.⁠"
+    }
+   ]
+  },
+  {
+   "id": "p-raconter",
+   "section": "writing",
+   "jpTitle": "⁠Production écrite — Exercice 1⁠",
+   "title": "Raconter une expérience",
+   "prompt": "⁠Lisez la situation et choisissez le texte le mieux écrit.⁠",
+   "count": 3,
+   "questions": [
+    {
+     "choices": [
+      "⁠Samedi dernier, je suis allée à Versailles avec ma sœur. Il faisait beau. Nous avons visité le château, puis nous avons mangé dans le parc. C’était magnifique !⁠",
+      "⁠Samedi dernier, j’ai allé à Versailles avec ma sœur. Il a fait beau. Nous avons visiter le château, puis nous mangeons dans le parc. C’est magnifique !⁠",
+      "⁠Samedi prochain, j’irai à Versailles avec ma sœur. Il fera beau. Nous visiterons le château. Ce sera magnifique !⁠"
+     ],
+     "answer": "⁠Samedi dernier, je suis allée à Versailles avec ma sœur. Il faisait beau. Nous avons visité le château, puis nous avons mangé dans le parc. C’était magnifique !⁠",
+     "explanation": "⁠The right text uses the passé composé for actions (je suis allée, nous avons visité) and the imparfait for the setting and feelings (il faisait beau, c’était). The third one is about the future.⁠",
+     "text": "⁠★ Vous racontez votre dernier week-end : où, avec qui, ce que vous avez fait et vos impressions.⁠"
+    },
+    {
+     "choices": [
+      "⁠Mon premier jour de travail s’est bien passé. Mes collègues étaient gentils et ils m’ont montré le bureau. À midi, on a déjeuné ensemble. J’étais un peu fatigué le soir, mais content.⁠",
+      "⁠Mon premier jour de travail s’est bien passé. Mes collègues étaient gentil et ils m’a montré le bureau. À midi, on a déjeuner ensemble. J’étais un peu fatigué le soir, mais contente.⁠",
+      "⁠Mon travail est un bureau. J’ai des collègues. Je mange à midi. Je suis fatigué.⁠"
+     ],
+     "answer": "⁠Mon premier jour de travail s’est bien passé. Mes collègues étaient gentils et ils m’ont montré le bureau. À midi, on a déjeuné ensemble. J’étais un peu fatigué le soir, mais content.⁠",
+     "explanation": "⁠Agreements are right (gentils, ils m’ont) and the text tells what happened, in the past, with an impression at the end.⁠",
+     "text": "⁠★ Vous racontez votre premier jour dans une entreprise et vos impressions.⁠"
+    },
+    {
+     "choices": [
+      "⁠Quand j’étais enfant, je passais mes vacances chez mes grands-parents. Ils avaient une ferme et je donnais à manger aux poules. J’adorais ça, parce que j’étais libre toute la journée.⁠",
+      "⁠Quand j’ai été enfant, je suis passé mes vacances chez mes grands-parents. Ils ont eu une ferme et je donne à manger aux poules. J’ai adoré ça, parce que j’ai été libre toute la journée.⁠",
+      "⁠Quand j’étais enfant, je passerai mes vacances chez mes grands-parents. Ils auront une ferme.⁠"
+     ],
+     "answer": "⁠Quand j’étais enfant, je passais mes vacances chez mes grands-parents. Ils avaient une ferme et je donnais à manger aux poules. J’adorais ça, parce que j’étais libre toute la journée.⁠",
+     "explanation": "⁠Habits and descriptions in the past need the imparfait: je passais, ils avaient, j’adorais.⁠",
+     "text": "⁠★ Vous racontez un souvenir d’enfance : où, avec qui, ce que vous faisiez.⁠"
+    },
+    {
+     "choices": [
+      "⁠Hier, j’ai perdu mon téléphone dans le bus. J’étais très inquiète. Heureusement, le chauffeur l’a trouvé et il m’a appelée le soir. Je lui ai offert des chocolats !⁠",
+      "⁠Hier, j’ai perdu mon téléphone dans le bus. J’étais très inquiète. Heureusement, le chauffeur lui a trouvé et il a m’appelé le soir. Je l’ai offert des chocolats !⁠",
+      "⁠Hier, téléphone perdu, bus. Chauffeur gentil. Chocolats.⁠"
+     ],
+     "answer": "⁠Hier, j’ai perdu mon téléphone dans le bus. J’étais très inquiète. Heureusement, le chauffeur l’a trouvé et il m’a appelée le soir. Je lui ai offert des chocolats !⁠",
+     "explanation": "⁠Pronouns make the difference: il l’a trouvé (direct object), il m’a appelée, je lui ai offert (offrir à).⁠",
+     "text": "⁠★ Vous racontez une mésaventure qui s’est bien terminée.⁠"
+    },
+    {
+     "choices": [
+      "⁠L’année dernière, j’ai commencé à apprendre le français. Au début, c’était difficile, surtout la prononciation. Maintenant, je comprends mieux et je peux parler avec mes voisins.⁠",
+      "⁠L’année dernière, j’ai commencé apprendre le français. Au début, c’était difficile, surtout le prononciation. Maintenant, je comprends meilleur et je peux parle avec mes voisins.⁠",
+      "⁠L’année prochaine, le français est difficile. Mes voisins parlent.⁠"
+     ],
+     "answer": "⁠L’année dernière, j’ai commencé à apprendre le français. Au début, c’était difficile, surtout la prononciation. Maintenant, je comprends mieux et je peux parler avec mes voisins.⁠",
+     "explanation": "⁠Commencer à + infinitive, la prononciation, je comprends mieux (adverb), je peux parler.⁠",
+     "text": "⁠★ Vous racontez comment vous apprenez le français : les débuts, les difficultés, les progrès.⁠"
+    }
+   ]
+  },
+  {
+   "id": "p-repondre",
+   "section": "writing",
+   "jpTitle": "⁠Production écrite — Exercice 2⁠",
+   "title": "Répondre à un message",
+   "prompt": "⁠Lisez le message reçu et choisissez la meilleure réponse.⁠",
+   "count": 2,
+   "questions": [
+    {
+     "choices": [
+      "⁠Chère Lucie, merci pour ton invitation et félicitations ! Je viendrai avec plaisir. Est-ce que je peux venir avec mon ami ? À bientôt, Sam⁠",
+      "⁠Chère Lucie, merci pour ton invitation, mais je ne pourrai pas venir. À bientôt, Sam⁠",
+      "⁠Chère Lucie, je me marie le 12 juin. Tu viendras avec plaisir ? Sam⁠"
+     ],
+     "answer": "⁠Chère Lucie, merci pour ton invitation et félicitations ! Je viendrai avec plaisir. Est-ce que je peux venir avec mon ami ? À bientôt, Sam⁠",
+     "explanation": "⁠You must thank, accept and ask a question. Only the first answer does all three.⁠",
+     "text": "⁠★ Vous remerciez Lucie, vous acceptez et vous posez une question.⁠",
+     "passage": "⁠Bonjour,\nJe me marie le 12 juin ! Je t’invite à la fête, à la campagne. Tu viens ? Tu peux dormir chez mes parents.\nLucie⁠"
+    },
+    {
+     "choices": [
+      "⁠Salut Alex, merci, mais je ne peux pas samedi : je vais chez ma sœur. On pourrait y aller dimanche après-midi ? Bises, Inès⁠",
+      "⁠Salut Alex, d’accord pour samedi soir ! On se retrouve devant le cinéma ? Bises, Inès⁠",
+      "⁠Salut Alex, je n’aime pas samedi. Au revoir. Inès⁠"
+     ],
+     "answer": "⁠Salut Alex, merci, mais je ne peux pas samedi : je vais chez ma sœur. On pourrait y aller dimanche après-midi ? Bises, Inès⁠",
+     "explanation": "⁠You must refuse, give a reason and suggest something else: on pourrait y aller dimanche.⁠",
+     "text": "⁠★ Vous refusez, vous expliquez pourquoi et vous proposez autre chose.⁠",
+     "passage": "⁠Salut !\nJe voudrais aller au cinéma samedi soir. Ça te dit ? Il y a un nouveau film policier à 20 h.\nAlex⁠"
+    },
+    {
+     "choices": [
+      "⁠Madame la Directrice, Léo était malade hier : il avait de la fièvre. Je suis désolé de ne pas vous avoir prévenue. Il reviendra demain. Cordialement, M. Petit⁠",
+      "⁠Salut ! Léo était malade, c’est tout. Bisous, M. Petit⁠",
+      "⁠Madame la Directrice, Léo sera malade hier. Il a venu demain. Cordialement, M. Petit⁠"
+     ],
+     "answer": "⁠Madame la Directrice, Léo était malade hier : il avait de la fièvre. Je suis désolé de ne pas vous avoir prévenue. Il reviendra demain. Cordialement, M. Petit⁠",
+     "explanation": "⁠A formal message: Madame la Directrice… Cordialement, with a reason, an apology and correct tenses.⁠",
+     "text": "⁠★ Vous répondez à la directrice et vous vous excusez.⁠",
+     "passage": "⁠Bonjour,\nVotre fils Léo n’était pas à l’école hier. Pourriez-vous nous expliquer son absence ?\nLa directrice⁠"
+    },
+    {
+     "choices": [
+      "⁠Coucou Emma, super ! Tu devrais visiter le château, c’est le plus beau monument de la ville. S’il fait beau, on fera un tour en bateau ensemble. À bientôt !⁠",
+      "⁠Coucou Emma, super ! Tu devrais visites le château, c’est le plus belle monument. S’il fera beau, on fait un tour en bateau. À bientôt !⁠",
+      "⁠Coucou Emma, j’ai visité ta ville la semaine dernière. Merci pour tes conseils !⁠"
+     ],
+     "answer": "⁠Coucou Emma, super ! Tu devrais visiter le château, c’est le plus beau monument de la ville. S’il fait beau, on fera un tour en bateau ensemble. À bientôt !⁠",
+     "explanation": "⁠Tu devrais + infinitive, le plus beau monument, si + present then the future.⁠",
+     "text": "⁠★ Vous donnez des conseils à Emma.⁠",
+     "passage": "⁠Coucou,\nJe viens passer trois jours dans ta ville la semaine prochaine. Qu’est-ce que tu me conseilles de visiter ?\nEmma⁠"
+    }
+   ]
+  }
+ ]
+}
