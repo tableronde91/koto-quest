@@ -277,8 +277,8 @@ const LANGS = [
   },
   {
     id: 'fr', glyph: 'É', exam: 'DELF', name: () => T("Français"),
-    pitch: () => T("Le A1 avec le Chat botté, le A2 au Labyrinthe de Versailles ; les niveaux suivants arrivent."),
-    about: () => T("Le DELF et le DALF sont les diplômes officiels de français langue étrangère du ministère français de l’Éducation nationale, délivrés par France Éducation international et valables à vie. Le DELF va de A1 à B2, le DALF couvre C1 et C2 : un diplôme par niveau du CECRL, avec quatre épreuves (compréhension de l’oral, compréhension des écrits, production écrite et production orale). Koto Quest t’y prépare dans l’univers des contes de Perrault, de Paris aux châteaux de la Loire, avec des leçons expliquées en anglais. Les niveaux A1 et A2 sont prêts, les suivants arrivent. L’examen blanc se réussit à 50 %, avec au moins 20 % à chaque épreuve ; l’oral n’est pas évalué."),
+    pitch: () => T("Des contes de Perrault aux légendes des provinces, du A1 au B1 ; les niveaux suivants arrivent."),
+    about: () => T("Le DELF et le DALF sont les diplômes officiels de français langue étrangère du ministère français de l’Éducation nationale, délivrés par France Éducation international et valables à vie. Le DELF va de A1 à B2, le DALF couvre C1 et C2 : un diplôme par niveau du CECRL, avec quatre épreuves (compréhension de l’oral, compréhension des écrits, production écrite et production orale). Koto Quest t’y prépare dans l’univers des contes de Perrault, de Paris aux châteaux de la Loire, avec des leçons expliquées en anglais. Les niveaux A1, A2 et B1 sont prêts, les suivants arrivent. L’examen blanc se réussit à 50 %, avec au moins 20 % à chaque épreuve ; l’oral n’est pas évalué."),
     levels: [
       { id: 'DELF A1', name: () => T("Découverte") },
       { id: 'DELF A2', name: () => T("Survie") },

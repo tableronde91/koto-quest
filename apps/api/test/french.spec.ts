@@ -27,7 +27,7 @@ describe('Français : préparer le DELF', () => {
     expect(me.preferences).toMatchObject({ studyLanguage: 'fr', targetLevel: 'DELFA1' });
     const path = (await agent.get('/api/path/DELFA1').expect(200)).body;
     expect(path.level).toMatchObject({ code: 'DELFA1', region: 'Val de Loire' });
-    expect(path.levels.map((l: any) => l.code)).toEqual(['DELFA1', 'DELFA2']);
+    expect(path.levels.map((l: any) => l.code)).toEqual(['DELFA1', 'DELFA2', 'DELFB1']);
     expect(path.worlds).toHaveLength(9);
     expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['À', 'Ê', 'È', 'Œ', 'Â', 'Ô', 'Î', 'Û']);
     expect(path.worlds.at(-1)).toMatchObject({ slug: 'delfa1-final', exam: { slug: 'delfa1-official' } });
@@ -50,7 +50,7 @@ describe('Français : préparer le DELF', () => {
     expect(s.questions.length).toBeGreaterThan(5);
 
     const reading = (await agent.get('/api/reading').expect(200)).body;
-    expect(reading.stories.map((x: any) => x.slug)).toEqual(['petit-chaperon-rouge', 'le-chat-botte', 'les-fees', 'cendrillon', 'petit-poucet', 'barbe-bleue', 'riquet-a-la-houppe']);
+    expect(reading.stories.map((x: any) => x.slug)).toEqual(['petit-chaperon-rouge', 'le-chat-botte', 'les-fees', 'cendrillon', 'petit-poucet', 'barbe-bleue', 'riquet-a-la-houppe', 'belle-au-bois-dormant', 'peau-d-ane', 'souhaits-ridicules', 'la-belle-et-la-bete']);
     await agent.get('/api/reading/chapters/suesser-brei-1').expect(404);
     const ch = content('reading/stories.json').stories.find((x: any) => x.slug === 'les-fees').chapters[0];
     const r = (await agent.post('/api/reading/chapters/les-fees-1/complete').send({ answers: ch.questions.map((q: any) => q.answer) }).expect(201)).body;
@@ -117,10 +117,23 @@ describe('Français : préparer le DELF', () => {
     expect(exam.exam.durationMin).toBe(100);
   });
 
+  it('DELF B1 : 24 leçons, huit gardiens et un examen blanc de 45 questions en 115 minutes', async () => {
+    const { agent } = await signUpFrench(ctx);
+    const path = (await agent.get('/api/path/DELFB1').expect(200)).body;
+    expect(path.level).toMatchObject({ code: 'DELFB1', region: 'Provinces de France' });
+    expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['ë', 'ï', 'ù', 'ÿ', 'æ', 'Ë', 'Ù', 'Ï']);
+    expect(path.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons))).toHaveLength(24);
+    expect(path.worlds.at(-1)).toMatchObject({ slug: 'delfb1-final', exam: { slug: 'delfb1-official' } });
+    const exam = (await agent.post('/api/exams/delfb1-official/start').expect(201)).body;
+    expect(content('exams/delfb1.json').parts.flatMap((p: any) => p.questions).length).toBeGreaterThanOrEqual(60);
+    expect(exam.questions).toHaveLength(45);
+    expect(exam.exam.durationMin).toBe(115);
+  });
+
   it('contenu : aucun sens en double, dessins de gardiens et saga présents', () => {
     const meanings: string[] = [];
     const boss = readFileSync(resolve(__dirname, '../../web/src/components/BossCreature.tsx'), 'utf8');
-    for (const [code, glyph] of [['DELFA1', 'É'], ['DELFA2', 'Ç']] as const) {
+    for (const [code, glyph] of [['DELFA1', 'É'], ['DELFA2', 'Ç'], ['DELFB1', 'Æ']] as const) {
       const level = content(`${code.toLowerCase()}/${code.toLowerCase()}.json`);
       const items = level.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons.flatMap((l: any) => l.items)));
       expect(items.length).toBeGreaterThan(200);

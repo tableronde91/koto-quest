@@ -645,6 +645,8 @@ export const EXAM_DELFA1 = DELF_OFFICIAL('DELFA1', 80, 20, 20, 5);
 export const EXAM_DELFA1_MOCK = DELF_MOCK('DELFA1');
 export const EXAM_DELFA2 = DELF_OFFICIAL('DELFA2', 100, 20, 20, 5);
 export const EXAM_DELFA2_MOCK = DELF_MOCK('DELFA2');
+export const EXAM_DELFB1 = DELF_OFFICIAL('DELFB1', 115, 20, 20, 5);
+export const EXAM_DELFB1_MOCK = DELF_MOCK('DELFB1');
 export const EXAM_GOETHEA1 = GOETHE_OFFICIAL('GOETHEA1', 65, 15, 15, 5);
 export const EXAM_GOETHEA1_MOCK = GOETHE_MOCK('GOETHEA1');
 export const EXAM_GOETHEA2 = GOETHE_OFFICIAL('GOETHEA2', 90, 20, 20, 5);
@@ -700,6 +702,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_DELFA1.slug]: EXAM_DELFA1,
   [EXAM_DELFA2_MOCK.slug]: EXAM_DELFA2_MOCK,
   [EXAM_DELFA2.slug]: EXAM_DELFA2,
+  [EXAM_DELFB1_MOCK.slug]: EXAM_DELFB1_MOCK,
+  [EXAM_DELFB1.slug]: EXAM_DELFB1,
   [EXAM_GOETHEA1_MOCK.slug]: EXAM_GOETHEA1_MOCK,
   [EXAM_GOETHEA1.slug]: EXAM_GOETHEA1,
   [EXAM_GOETHEA2_MOCK.slug]: EXAM_GOETHEA2_MOCK,
@@ -1077,6 +1081,14 @@ const TIPS_DELF_A2: Partial<Record<ExamSectionId, string>> = {
   writing: 'Production écrite : raconte ton week-end au passé composé, ajoute une impression à l’imparfait (c’était…), puis entraîne-toi à remercier, t’excuser et proposer dans un court message.',
 };
 
+/** Conseils propres au DELF B1 : subjonctif et conditionnel, émissions de radio, articles, essai argumenté. */
+const TIPS_DELF_B1: Partial<Record<ExamSectionId, string>> = {
+  grammar: 'Grammaire : reprends les leçons sur le subjonctif, le conditionnel, le discours rapporté et les pronoms relatifs (dont, ce qui, ce que), puis entraîne-toi dans l’atelier DELF.',
+  listening: 'Écoute : au B1, on entend des conversations et des émissions de radio. Repère d’abord le sujet et l’opinion de chacun, puis les mots qui changent le sens (pourtant, en revanche, au contraire).',
+  reading: 'Lecture : entraîne-toi à distinguer les faits et l’opinion de l’auteur dans un article, et à comprendre un mot inconnu grâce à la phrase qui l’entoure.',
+  writing: 'Production écrite : écris un texte de 160 mots avec une introduction, deux arguments illustrés d’exemples et une conclusion, reliés par d’une part, de plus, cependant, c’est pourquoi.',
+};
+
 /** Conseils CIMA : lettres et vocalisation, écoute unique, textes sans voyelles. */
 const TIPS_CIMA: Partial<Record<ExamSectionId, string>> = {
   vocab: 'Vocabulaire : lance une séance de révision, puis relis les mots en masquant les voyelles brèves pour les reconnaître à leur silhouette.',
@@ -1168,7 +1180,7 @@ export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
   if (/^(DELF|DALF)/.test(level)) {
     const weakFr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakFr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
-    const tipsFr = { ...TIPS_DELF, ...(level === 'DELFA2' ? TIPS_DELF_A2 : {}) };
+    const tipsFr = { ...TIPS_DELF, ...(level === 'DELFA2' ? TIPS_DELF_A2 : level === 'DELFB1' ? TIPS_DELF_B1 : {}) };
     return weakFr.map((s) => tipsFr[s.id] ?? tipsFr.grammar!).filter(Boolean);
   }
   if (/^CIMA[ABC][12]$/.test(level)) {

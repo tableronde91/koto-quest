@@ -14,8 +14,8 @@ const FRENCH = /[àâçéèêëîïôûùœ«»]|\b(le|la|les|des|du|une|est|et|
 const JP_ONLY = /^[\s　-ヿ一-鿿＀-￯0-9０-９.,!?()「」『』…〜・ー/★＿:：;]+$/;
 
 /** Niveaux de français écrits. */
-const FRENCH_LEVELS = ['delfa1', 'delfa2'];
-const levels = ['content/n5/n5.json', 'content/n4/n4.json', 'content/n3/n3.json', 'content/n2/n2.json', 'content/n1/n1.json', 'content/topik1/topik1.json', 'content/topik2/topik2.json', 'content/topik3/topik3.json', 'content/topik4/topik4.json', 'content/topik5/topik5.json', 'content/topik6/topik6.json', 'content/a1/a1.json', 'content/a2/a2.json', 'content/b1/b1.json', 'content/b2/b2.json', 'content/c1/c1.json', 'content/hsk1/hsk1.json', 'content/hsk2/hsk2.json', 'content/hsk3/hsk3.json', 'content/hsk4/hsk4.json', 'content/hsk5/hsk5.json', 'content/hsk6/hsk6.json', 'content/delea1/delea1.json', 'content/delea2/delea2.json', 'content/deleb1/deleb1.json', 'content/deleb2/deleb2.json', 'content/delec1/delec1.json', 'content/delec2/delec2.json', 'content/goethea1/goethea1.json', 'content/goethea2/goethea2.json', 'content/goetheb1/goetheb1.json', 'content/goetheb2/goetheb2.json', 'content/goethec1/goethec1.json', 'content/goethec2/goethec2.json', 'content/cimaa1/cimaa1.json', 'content/cimaa2/cimaa2.json', 'content/cimab1/cimab1.json', 'content/cimab2/cimab2.json', 'content/cimac1/cimac1.json', 'content/cimac2/cimac2.json', 'content/delfa1/delfa1.json', 'content/delfa2/delfa2.json'].map(json);
+const FRENCH_LEVELS = ['delfa1', 'delfa2', 'delfb1'];
+const levels = ['content/n5/n5.json', 'content/n4/n4.json', 'content/n3/n3.json', 'content/n2/n2.json', 'content/n1/n1.json', 'content/topik1/topik1.json', 'content/topik2/topik2.json', 'content/topik3/topik3.json', 'content/topik4/topik4.json', 'content/topik5/topik5.json', 'content/topik6/topik6.json', 'content/a1/a1.json', 'content/a2/a2.json', 'content/b1/b1.json', 'content/b2/b2.json', 'content/c1/c1.json', 'content/hsk1/hsk1.json', 'content/hsk2/hsk2.json', 'content/hsk3/hsk3.json', 'content/hsk4/hsk4.json', 'content/hsk5/hsk5.json', 'content/hsk6/hsk6.json', 'content/delea1/delea1.json', 'content/delea2/delea2.json', 'content/deleb1/deleb1.json', 'content/deleb2/deleb2.json', 'content/delec1/delec1.json', 'content/delec2/delec2.json', 'content/goethea1/goethea1.json', 'content/goethea2/goethea2.json', 'content/goetheb1/goetheb1.json', 'content/goetheb2/goetheb2.json', 'content/goethec1/goethec1.json', 'content/goethec2/goethec2.json', 'content/cimaa1/cimaa1.json', 'content/cimaa2/cimaa2.json', 'content/cimab1/cimab1.json', 'content/cimab2/cimab2.json', 'content/cimac1/cimac1.json', 'content/cimac2/cimac2.json', 'content/delfa1/delfa1.json', 'content/delfa2/delfa2.json', 'content/delfb1/delfb1.json'].map(json);
 const items: EngineItem[] = [];
 const authored: AuthoredExercise[] = [];
 for (const lvl of levels)
@@ -172,8 +172,11 @@ describe('Traduction anglaise', () => {
         if (JSON.stringify(back) !== JSON.stringify(q.answer)) problems.push(`association non retrouvée : ${q.answer}`);
       }
     };
+    // Les choix viennent toujours de la langue étudiée : le français (sens déjà en anglais) ne se mélange pas aux autres langues.
+    const isFr = (it: EngineItem) => /^(fr-|gram-fr-|frx-)/.test(it.id);
+    const pools = [items.filter((it) => !isFr(it)), items.filter(isFr)];
     for (const it of items) for (const type of questionTypesFor(it)) {
-      const q = generateQuestion(it, items, type, rng);
+      const q = generateQuestion(it, pools[isFr(it) ? 1 : 0]!, type, rng);
       if (q) check(q);
     }
     for (const ex of authored) check(authoredToQuestion(ex, rng));

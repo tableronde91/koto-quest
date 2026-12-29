@@ -174,6 +174,76 @@ const SPECIES: Record<string, Species> = {
     face: <><path d="M96 102 h1 M103 102 h1" stroke="#5A3A22" strokeWidth="4" strokeLinecap="round" /><path d="M62 62 Q100 34 138 62 M72 52 Q100 34 128 52" stroke="#C9C6BA" strokeWidth="2.5" fill="none" /></>,
     front: <><path d="M88 132 H112 L108 166 L100 158 L92 166Z" fill="#FFFFFF" stroke="#D8D2C4" strokeWidth="1.5" /><g stroke="#E8BE4A" strokeWidth="3.5" fill="none" strokeLinecap="round"><path d="M160 184 V120 M138 126 L182 118 M138 126 L131 148 M138 126 L145 148 M182 118 L175 140 M182 118 L189 140" /><path d="M128 148 H148 Q138 160 128 148Z M172 140 H192 Q182 152 172 140Z" fill="#E8BE4A" /></g></>,
   },
+  // ───── Gardiens français (DELF B1 — les légendes des provinces) ─────
+  // Le Vieux Korrigan : chapeau breton à ruban, oreilles pointues, barbe, petite bombarde
+  ë: {
+    body: '#6E5A3E', belly: '#B8A478', head: '#C89A6A', eye: '#2F4A2A',
+    top: <><path d="M58 84 L18 66 Q24 98 58 104Z M142 84 L182 66 Q176 98 142 104Z" fill="#C89A6A" /><path d="M52 86 L30 76 Q34 94 54 98Z M148 86 L170 76 Q166 94 146 98Z" fill="#E2B48A" /></>,
+    under: <path d="M58 100 Q60 158 100 166 Q140 158 142 100 Q126 122 100 118 Q74 122 58 100Z" fill="#EDEAE0" />,
+    face: <><ellipse cx="100" cy="102" rx="10" ry="8" fill="#D8846A" /><path d="M66 70 Q78 62 90 70 M110 70 Q122 62 134 70" stroke="#EDEAE0" strokeWidth="6" fill="none" strokeLinecap="round" /></>,
+    front: <><ellipse cx="100" cy="54" rx="62" ry="10" fill="#2A2E3A" /><path d="M66 54 Q66 24 100 24 Q134 24 134 54Z" fill="#2A2E3A" /><path d="M66 46 Q100 54 134 46 V54 Q100 60 66 54Z" fill="#3A6AA8" /><path d="M132 48 L158 60 L152 74 L136 56Z" fill="#3A6AA8" /><g transform="rotate(28 156 162)"><path d="M152 128 H160 L163 184 Q156 190 149 184Z" fill="#5A3420" /><path d="M150 176 H162 M152 140 h2 M155 150 h2 M155 160 h2" stroke="#E8BE4A" strokeWidth="3" strokeLinecap="round" /></g></>,
+  },
+  // La Fée Mélusine : longue chevelure, ailes et queue de serpent, peigne d'or
+  ï: {
+    body: '#3E7A7A', belly: '#9AD0C0', head: '#F2D2B8', eye: '#2A6A5A',
+    back: <><path d="M60 118 Q18 74 6 104 Q18 108 14 128 Q28 124 32 142 Q46 134 62 148Z M140 118 Q182 74 194 104 Q182 108 186 128 Q172 124 168 142 Q154 134 138 148Z" fill="#5E9A9A" stroke="#2F6464" strokeWidth="1.5" /><path d="M126 182 Q184 198 188 164 Q188 148 174 152 Q178 172 134 162Z" fill="#3E7A7A" /><path d="M174 152 L166 140 L180 144 L190 136 L188 156Z" fill="#9AD0C0" /><path d="M52 74 Q34 130 48 172 Q66 176 70 150 V80Z M148 74 Q166 130 152 172 Q134 176 130 150 V80Z" fill="#C8602A" /></>,
+    top: <><path d="M52 92 Q46 34 100 32 Q154 34 148 92 Q138 62 106 56 Q84 74 52 92Z" fill="#C8602A" /><path d="M76 40 L80 20 L91 32 L100 14 L109 32 L120 20 L124 40 Q100 30 76 40Z" fill="#E8BE4A" stroke="#B8862A" strokeWidth="1.5" strokeLinejoin="round" /><circle cx="100" cy="30" r="3.5" fill="#3E9A9A" /></>,
+    face: <><ellipse cx="72" cy="104" rx="8" ry="5" fill="#E89A8A" opacity="0.6" /><ellipse cx="128" cy="104" rx="8" ry="5" fill="#E89A8A" opacity="0.6" /><path d="M98 100 q2 4 5 1" stroke="#C99274" strokeWidth="2" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M86 150 q7 7 14 0 q7 7 14 0 M80 162 q7 7 14 0 q7 7 14 0 q6 6 12 0 M88 174 q6 6 12 0 q6 6 12 0" stroke="#3E7A7A" strokeWidth="2.5" fill="none" strokeLinecap="round" /><g transform="rotate(-18 44 158)"><path d="M28 146 Q44 136 60 146 V154 H28Z" fill="#E8BE4A" /><path d="M31 154 V168 M37 154 V170 M43 154 V171 M49 154 V170 M56 154 V168" stroke="#E8BE4A" strokeWidth="3" strokeLinecap="round" /></g></>,
+  },
+  // Gayant, le géant de Douai : casque à panache, moustache, jupe d'osier, lance et bouclier
+  ù: {
+    body: '#A87A3E', belly: '#E2C48A', head: '#F0C8A4', eye: '#2A2E3A',
+    back: <path d="M46 112 Q28 160 40 190 H160 Q172 160 154 112Z" fill="#B8323F" />,
+    top: <><path d="M104 32 Q92 4 130 2 Q166 2 168 32 Q158 17 142 20 Q128 17 116 34Z" fill="#B8323F" /><path d="M50 82 Q48 28 100 26 Q152 28 150 82 L138 78 Q100 62 62 78Z" fill="#C4CAD4" stroke="#8A929E" strokeWidth="2" /><path d="M56 62 Q100 44 144 62" stroke="#E8BE4A" strokeWidth="5" fill="none" /></>,
+    face: <><path d="M100 104 Q84 96 66 110 Q82 118 100 108 Q118 118 134 110 Q116 96 100 104Z" fill="#5A3420" /><path d="M92 128 Q100 146 108 128Z" fill="#5A3420" /></>,
+    front: <><g stroke="#8A5E2A" strokeWidth="2" fill="none"><path d="M66 150 Q100 160 134 150 M64 163 Q100 173 136 163 M66 176 Q100 186 134 176 M78 146 L74 184 M92 150 L90 188 M108 150 L110 188 M122 146 L126 184" /></g><path d="M170 188 V60" stroke="#7A4A2A" strokeWidth="5" strokeLinecap="round" /><path d="M170 34 L178 62 H162Z" fill="#C4CAD4" stroke="#8A929E" strokeWidth="1.5" /><path d="M20 134 H60 V156 Q58 176 40 184 Q22 176 20 156Z" fill="#2F5FA8" stroke="#E8BE4A" strokeWidth="4" /><path d="M40 142 V174 M28 156 H52" stroke="#E8BE4A" strokeWidth="4" /></>,
+  },
+  // Le Cheval Bayard : robe baie, crinière, caparaçon aux quatre écus des fils Aymon
+  ÿ: {
+    body: '#8A4A2A', belly: '#C98A5A', head: '#96522E', eye: '#1F120A',
+    back: <path d="M142 166 Q186 160 184 196 Q172 188 166 194 Q160 180 140 184Z" fill="#2A1A14" />,
+    top: <>{ear(56, false, '#8A4A2A', '#D89A7A')}{ear(144, true, '#8A4A2A', '#D89A7A')}<path d="M84 50 Q86 14 112 18 Q104 26 122 30 Q112 36 124 46 Q112 48 114 74 Q104 62 98 76 Q86 66 84 50Z" fill="#2A1A14" /></>,
+    under: <path d="M72 106 Q74 92 100 92 Q126 92 128 106 Q130 136 100 138 Q70 136 72 106Z" fill="#E2B48A" />,
+    face: <><ellipse cx="88" cy="110" rx="4" ry="3" fill="#5A3020" /><ellipse cx="112" cy="110" rx="4" ry="3" fill="#5A3020" /><path d="M56 78 Q58 104 72 112 M144 78 Q142 104 128 112 M74 112 H126" stroke="#E8BE4A" strokeWidth="3.5" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M58 146 Q100 162 142 146 L148 180 Q100 194 52 180Z" fill="#2F5FA8" stroke="#E8BE4A" strokeWidth="3" />{[[66, '#B8323F'], [89, '#E8BE4A'], [111, '#4E8A4A'], [134, '#FFFDF6']].map(([cx, c]) => <path key={cx} d={`M${Number(cx) - 8} 160 h16 v9 q-1 8 -8 11 q-7 -3 -8 -11Z`} fill={String(c)} stroke="#1F2433" strokeWidth="1.2" />)}</>,
+  },
+  // La Cigogne d'Alsace : grand nœud noir, long bec rouge, plumes noires, bretzel
+  æ: {
+    body: '#F4F4EE', belly: '#FFFFFF', head: '#FAFAF4', eye: '#1F2433',
+    back: <path d="M58 116 Q12 134 22 186 Q36 176 42 186 Q50 170 62 174Z M142 116 Q188 134 178 186 Q164 176 158 186 Q150 170 138 174Z" fill="#2A2E3A" />,
+    top: <path d="M100 50 Q70 8 26 26 Q22 60 62 62 Q86 62 100 50 Q114 62 138 62 Q178 60 174 26 Q130 8 100 50Z M88 44 Q100 36 112 44 L110 60 H90Z" fill="#1F2433" stroke="#3E4456" strokeWidth="2" />,
+    under: <><ellipse cx="80" cy="88" rx="13" ry="12" fill="#E4E4DC" /><ellipse cx="120" cy="88" rx="13" ry="12" fill="#E4E4DC" /></>,
+    face: <><path d="M89 102 Q100 95 111 102 L101 156 H99Z" fill="#D8432F" stroke="#A82E20" strokeWidth="1.5" /><path d="M92 108 Q100 112 108 108" stroke="#A82E20" strokeWidth="1.5" fill="none" /></>,
+    front: <><path d="M82 184 V196 M118 184 V196" stroke="#D8432F" strokeWidth="6" strokeLinecap="round" /><path d="M150 168 Q134 154 146 144 Q158 140 160 156 Q162 140 174 144 Q186 154 170 168 Q160 174 150 168Z M152 166 L166 150 M168 166 L154 150" fill="none" stroke="#A8622A" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" /></>,
+  },
+  // Le Dahu farceur : chamois aux pattes inégales sur sa pente, edelweiss
+  Ë: {
+    body: '#B07A46', belly: '#F0DCB8', head: '#C08A54', eye: '#2A1A10',
+    back: <path d="M6 172 L196 192 V200 H6Z" fill="#6A9A5A" />,
+    top: <><path d="M78 52 Q74 14 60 2 Q90 4 92 48Z M122 52 Q126 14 140 2 Q110 4 108 48Z" fill="#4A3A2E" /><path d="M58 66 Q22 48 20 72 Q34 88 58 82Z M142 66 Q178 48 180 72 Q166 88 142 82Z" fill="#B07A46" /><path d="M54 70 Q34 60 30 72 Q40 80 56 78Z M146 70 Q166 60 170 72 Q160 80 144 78Z" fill="#F0C8A8" /></>,
+    under: <><path d="M70 62 Q66 96 86 122 L78 124 Q54 100 60 68Z M130 62 Q134 96 114 122 L122 124 Q146 100 140 68Z" fill="#5A3E28" opacity="0.75" /><ellipse cx="100" cy="110" rx="21" ry="15" fill="#F0DCB8" /></>,
+    face: <path d="M92 100 H108 L100 109Z" fill="#3A2A20" />,
+    front: <><path d="M68 170 V178 M132 172 V188" stroke="#7A5230" strokeWidth="18" strokeLinecap="round" /><path d="M58 178 H78 M122 189 H142" stroke="#3A2A20" strokeWidth="6" strokeLinecap="round" /><g transform="translate(160 150)">{[0, 60, 120, 180, 240, 300].map((a) => <ellipse key={a} cx="0" cy="-11" rx="5" ry="10" transform={`rotate(${a})`} fill="#FFFFFF" stroke="#D8DCD0" strokeWidth="1" />)}<circle r="6" fill="#E8BE4A" /><path d="M2 12 Q6 26 0 36" stroke="#4E8A4A" strokeWidth="3" fill="none" /></g></>,
+  },
+  // La Tarasque : crinière de lion, carapace à piquants, six pattes, ruban de Marthe
+  Ù: {
+    body: '#6A8A4A', belly: '#E2D29A', head: '#D8A04A', eye: '#5A1F14',
+    back: <><path d="M36 152 Q28 96 66 84 L62 64 L82 78 L92 58 L104 76 L120 58 L122 78 L142 66 L136 86 Q172 98 164 152 Q150 184 100 184 Q50 184 36 152Z" fill="#7A4E32" stroke="#54321E" strokeWidth="2.5" strokeLinejoin="round" /><path d="M150 168 Q192 176 186 138 L196 126 L178 124 Q176 152 148 150Z" fill="#6A8A4A" /></>,
+    top: <path d="M100 26 L112 36 L128 28 L132 44 L150 44 L146 62 L162 72 L150 86 L160 102 L144 110 L146 128 L128 126 L118 142 L100 132 L82 142 L72 126 L54 128 L56 110 L40 102 L50 86 L38 72 L54 62 L50 44 L68 44 L72 28 L88 36Z" fill="#A85A24" />,
+    under: <><circle cx="100" cy="86" r="40" fill="#D8A04A" /><ellipse cx="100" cy="110" rx="21" ry="14" fill="#F2DDAC" /></>,
+    face: <><path d="M90 99 H110 L100 109Z" fill="#5A2A1A" /><path d="M86 118 L89 126 L92 119 M108 119 L111 126 L114 118" fill="#FFFFFF" stroke="#C9C4B0" strokeWidth="1" /></>,
+    front: <><g fill="#6A8A4A" stroke="#4A6632" strokeWidth="2">{[44, 66, 88, 112, 134, 156].map((cx) => <ellipse key={cx} cx={cx} cy="187" rx="11" ry="8" />)}</g><path d="M66 140 Q100 158 134 140 L132 150 Q100 168 68 150Z" fill="#C8323F" /><path d="M100 158 L78 148 L80 172Z M100 158 L122 148 L120 172Z" fill="#C8323F" stroke="#8A1F2A" strokeWidth="1.5" /><circle cx="100" cy="159" r="5" fill="#8A1F2A" /></>,
+  },
+  // La Bête du Gévaudan : raie noire, crocs, gazette à la une
+  Ï: {
+    body: '#6A4A3A', belly: '#A88468', head: '#7A5644', eye: '#F2B83A',
+    back: <path d="M140 172 Q196 172 188 112 Q184 96 172 108 Q174 146 136 150Z M172 108 Q184 92 192 100 L188 124Z" fill="#4A3228" />,
+    top: <>{ear(50, false, '#5A3E30', '#B88A78')}{ear(150, true, '#5A3E30', '#B88A78')}<path d="M86 48 L92 26 L98 42 L106 22 L110 44 L118 30 L116 52 Q100 60 86 48Z M94 46 H106 L103 78 H97Z" fill="#2A1C16" /></>,
+    under: <ellipse cx="100" cy="112" rx="32" ry="20" fill="#A88468" />,
+    face: <><ellipse cx="100" cy="99" rx="9" ry="6" fill="#1F1410" /><path d="M72 112 Q100 130 128 112" stroke="#2A1A14" strokeWidth="3" fill="none" strokeLinecap="round" /><path d="M78 115 L82 127 L87 119 M94 121 L98 131 L102 121 M113 119 L118 127 L122 115" fill="#FFFFFF" stroke="#D8D2C4" strokeWidth="1" /><path d="M64 72 L88 78 M136 72 L112 78" stroke="#2A1C16" strokeWidth="5" strokeLinecap="round" /></>,
+    front: <g transform="rotate(-7 100 166)"><rect x="62" y="142" width="76" height="46" rx="2" fill="#FFFDF2" stroke="#B8AE94" strokeWidth="2" /><path d="M68 150 H132" stroke="#1F2433" strokeWidth="5" /><path d="M68 160 H96 M68 167 H96 M68 174 H96 M68 181 H90" stroke="#9A927C" strokeWidth="2" /><path d="M104 180 Q104 162 112 164 L112 158 L119 163 L128 160 Q132 166 128 180Z" fill="#4A3228" /></g>,
+  },
   // ───── Gardiens chinois (HSK 1 — Royaumes combattants, bêtes du Classique des monts et des mers) ─────
   // Nian : bête du Nouvel An, rouge, corne unique, crinière dorée, pétards
   年: {
@@ -2499,7 +2569,7 @@ export function BossCreature({ glyph, mood = 'idle', size = 180, title }: { glyp
       {sp.under}
       <Eyes mood={mood} color={sp.eye ?? INK} />
       {sp.face}
-      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È', 'à', 'è', 'ô', 'î'].includes(glyph) && <Mouth mood={mood} />}
+      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È', 'à', 'è', 'ô', 'î', 'æ', 'Ï'].includes(glyph) && <Mouth mood={mood} />}
       {sp.front}
     </svg>
   );

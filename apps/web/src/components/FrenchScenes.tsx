@@ -7,6 +7,8 @@ import type { ReactNode } from 'react';
  * tour de sœur Anne, lanternes de Chambord.
  * DELF A2, le Labyrinthe de Versailles : charmilles et fontaines muettes qui jaillissent quand le gardien est apaisé, pelote du
  * fil d'Ariane, Tortue, vase de la Grue, rocher du Dragon, volière, nénuphars, balance du Singe, façade du château.
+ * DELF B1, les légendes des provinces : menhirs de Carnac, tour de Mélusine, beffroi de Douai, rocher des quatre fils Aymon,
+ * nid de cigogne, pente du dahu, Tarasque, ombre de la Bête du Gévaudan, feu de la grande Veillée.
  * Dessins originaux, centrés sur (0, 0).
  */
 const TUFFEAU = '#F1E8D6';
@@ -360,6 +362,110 @@ function Versailles({ ...p }: P) {
   );
 }
 
+/** Menhirs de Carnac : la ronde s'arrête et les pierres s'alignent. */
+function Menhirs({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {[[-20, 11, -8], [-9, 17, 6], [3, 21, -5], [15, 15, 10]].map(([x, h, r]) => (
+        <g key={x} transform={`translate(${x} 0) rotate(${calm ? 0 : r!})`}><path d={`M-4.5 0 L-3.5 ${-h!} Q0 ${-h! - 4} 3.5 ${-h! + 1} L4.5 0Z`} fill="#9AA0A8" /><path d={`M0.5 0 L1.5 ${-h! - 1} L3.5 ${-h! + 1} L4.5 0Z`} fill="#7A808A" /></g>
+      ))}
+      {!calm && <path d="M-26 3 Q-4 9 21 3" fill="none" stroke={GOLD} strokeWidth="1.2" strokeDasharray="1 3" strokeLinecap="round" />}
+    </g>
+  );
+}
+
+/** Lusignan : la tour de Mélusine, dont la fenêtre s'éclaire quand elle revient. */
+function FairyTower({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-15 0 V-14 H-11 V-17 H-7 V-14 H11 V-17 H15 V0Z" fill={SHADE} /><rect x="-7" y="-30" width="14" height="30" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.7" />
+      <path d="M-9 -30 L0 -46 L9 -30Z" fill={SLATE} /><path d="M-2.5 -17 V-23 Q0 -26.5 2.5 -23 V-17Z" fill={calm ? GOLD : DARK} /><path d="M-3.5 0 V-6 Q0 -10 3.5 -6 V0Z" fill={WOOD} />
+      {calm && <path d="M14 -38 q-7 -7 -10 0 q5 0 10 3 q5 -3 10 -3 q-3 -7 -10 0Z" fill="#3E7A7A" />}
+    </g>
+  );
+}
+
+/** Beffroi de Douai, et ses fanions les jours de fête. */
+function Belfry({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-7" y="-28" width="14" height="28" fill="#B8937A" /><rect x="-8.5" y="-30" width="17" height="3" fill={SHADE} />
+      <path d="M-8 -30 V-36 L-5 -31 L0 -46 L5 -31 L8 -36 V-30Z" fill={SLATE} /><circle cx="0" cy="-22" r="3.6" fill={PAPER} stroke={GOLD} strokeWidth="1" /><path d="M0 -22 V-24.5 M0 -22 H2" stroke={DARK} strokeWidth="0.7" />
+      <path d="M-3 0 V-6 Q0 -10 3 -6 V0Z" fill={DARK} />
+      {calm && <><path d="M7 -26 Q20 -20 33 -24" stroke={DARK} strokeWidth="0.6" fill="none" />{[[11, -24.5, RED], [17, -22.5, GOLD], [23, -22.5, WATER], [29, -23.5, RED]].map(([x, y, c]) => <path key={x} d={`M${x} ${y} h4 l-2 5Z`} fill={String(c)} />)}</>}
+    </g>
+  );
+}
+
+/** Rocher des quatre fils Aymon, au-dessus de la Meuse : l'empreinte du sabot s'illumine. */
+function AymonRock({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-30 5 Q-15 1 0 5 T30 5 V9 H-30Z" fill={WATER} />
+      <path d="M-22 4 L-19 -13 L-15 -9 L-11 -20 L-6 -12 L-1 -23 L4 -13 L9 -18 L14 4Z" fill="#7A808C" /><path d="M-11 -20 L-6 -12 L-8 4 H-13Z M-1 -23 L4 -13 L4 4 H-1Z" fill="#9AA0AC" />
+      <path d="M17 -2 q0 -8 5 -8 q5 0 5 8 h-3 q0 -4.5 -2 -4.5 q-2 0 -2 4.500Z" fill={calm ? GOLD : SLATE} />
+    </g>
+  );
+}
+
+/** Maison à colombages d'Alsace et nid de cigogne. */
+function Timbered({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-13" y="-17" width="26" height="17" fill="#F2DDB4" /><path d="M-13 -17 V0 M13 -17 V0 M-13 -9 H13 M-4.5 -17 V0 M4.5 -17 V0 M-13 -9 L-4.5 -17 M13 -9 L4.5 -17" stroke={WOOD} strokeWidth="1.6" fill="none" />
+      <path d="M-17 -16 L-1 -33 H1 L17 -16Z" fill="#A8482F" /><rect x="5" y="-34" width="5" height="9" fill="#8A5A44" />
+      <path d="M0 -34 Q7.5 -30 15 -34 L13 -38 H2Z" fill={THATCH} /><path d="M-3 0 V-6 H3 V0Z" fill={WOOD} />
+      {calm
+        ? <g transform="translate(-23 -34)"><path d="M0 0 Q-9 -9 -15 -3 Q-7 -1 0 3 Q7 -1 15 -3 Q9 -9 0 0Z" fill={PAPER} stroke={DARK} strokeWidth="0.5" /><path d="M-15 -3 l5 -2 M15 -3 l-5 -2" stroke={DARK} strokeWidth="2" /><path d="M0 1 L-1 8" stroke={RED} strokeWidth="1.3" /></g>
+        : <g><path d="M7 -38 V-43" stroke={RED} strokeWidth="1" /><ellipse cx="7" cy="-46" rx="4.5" ry="3.5" fill={PAPER} stroke={DARK} strokeWidth="0.5" /><path d="M9 -46 h4" stroke={DARK} strokeWidth="2.4" /><path d="M4 -48 Q2 -54 1 -53" stroke={PAPER} strokeWidth="2.2" fill="none" /><path d="M1 -53 L-6 -51" stroke={RED} strokeWidth="1.3" /></g>}
+    </g>
+  );
+}
+
+/** Sommets des Alpes, et l'ombre du dahu dans la pente. */
+function Alps({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-30 0 L-12 -30 L-3 -16 L8 -36 L30 0Z" fill="#7A8AA4" /><path d="M-12 -30 L-17.5 -21 L-13 -23 L-10 -19 L-7 -22Z M8 -36 L1.5 -24 L6 -27 L9 -22 L12 -26 L15 -24.500Z" fill="#FFFFFF" />
+      <path d="M-30 0 Q-10 -10 30 0 V3 H-30Z" fill={LEAF} />
+      <g transform={`translate(${calm ? 6 : -10} -6) rotate(${calm ? 6 : -10}) scale(${calm ? 1 : 0.9})`}><path d="M-5 0 V-5 H5 L7 -9 L10 -8 L8 -4 L6 -3 V2 H4.5 V-2 H-3.5 V0Z" fill="#8A5A30" /><path d="M7 -9 Q7 -13 5 -14 M8.5 -9 Q9 -13 7.5 -14" stroke={DARK} strokeWidth="0.9" fill="none" /></g>
+    </g>
+  );
+}
+
+/** Tarascon : château au bord du Rhône ; la Tarasque dans l'eau, puis enrubannée. */
+function Tarascon({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-26 -2 V-22 H-23 V-25 H-20 V-22 H-16 V-25 H-13 V-22 H-9 V-25 H-6 V-22 H-3 V-2Z" fill="#E8D2A0" /><path d="M-19 -9 v-5 M-10 -9 v-5" stroke={DARK} strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M-30 -2 Q-15 -5 0 -2 T30 -2 V5 H-30Z" fill={WATER} />
+      <g transform={`translate(14 ${calm ? -4 : -1})`}><path d="M-10 1 Q-9 -10 0 -10 Q9 -10 10 1Z" fill="#7A4E32" /><path d="M-6 -8 l-1 -5 l4 3 M-1 -10 l1 -5 l2 5 M5 -9 l4 -4 v6" fill="#54321E" /><circle cx="-11" cy="-5" r="5" fill="#A85A24" /><circle cx="-11.5" cy="-5" r="3.2" fill="#D8A04A" /><circle cx="-12.5" cy="-5.5" r="0.7" fill={DARK} />{calm && <path d="M-9 -1 l-5 3 v-4Z M-9 -1 l5 3 v-4Z" fill={RED} />}</g>
+    </g>
+  );
+}
+
+/** Le Gévaudan : gazettes au vent et silhouette de la Bête, qui rapetisse. */
+function BeastShadow({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-30 2 Q-14 -10 4 -3 Q18 -9 30 2Z" fill={LEAF_DARK} />
+      <g transform={`translate(-3 -4) scale(${calm ? 0.6 : 1.3})`}><path d="M-13 0 L-11 -9 Q-17 -13 -17 -19 Q-12 -13 -7 -14 H4 L7 -20 L10 -16 L17 -13 L15 -10 L9 -8 L8 0 H5 L4 -6 H-6 L-9 0Z" fill={DARK} /><circle cx="10.5" cy="-14" r="0.9" fill={calm ? GOLD : RED} /></g>
+    </g>
+  );
+}
+
+/** Le feu de la grande Veillée, et Ma mère l'Oye qui écoute. */
+function Fireside({ ...p }: P) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-9 1 L9 -3 M-9 -3 L9 1" stroke={WOOD} strokeWidth="3.2" strokeLinecap="round" />
+      <path d="M-8 -3 Q-10 -13 -3 -18 Q-3 -13 0 -13 Q-1 -22 5 -26 Q3 -17 8 -13 Q11 -7 7 -3Z" fill={PUMPKIN} /><path d="M-4 -3 Q-5 -9 0 -13 Q5 -9 4 -3Z" fill={GOLD} />
+      <g transform="translate(23 1)"><ellipse cx="0" cy="-6" rx="8" ry="6" fill={PAPER} stroke={SHADE} strokeWidth="0.7" /><path d="M-5 -9 Q-7 -17 -5 -20" stroke={PAPER} strokeWidth="4" fill="none" strokeLinecap="round" /><circle cx="-5" cy="-21" r="3.5" fill={PAPER} /><path d="M-8 -21.5 L-13 -20 L-8 -19.500Z" fill={PUMPKIN} /><circle cx="-6" cy="-22" r="0.7" fill={DARK} /><path d="M-9 -24 Q-5 -29 0 -23 L-2 -19Z" fill={RED} /></g>
+      <Boot x={-24} y={2} s={0.7} />
+    </g>
+  );
+}
+
 export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Paris : le Pont-Neuf et les pages du livre emportées par le vent
   'delfa1-w1': (calm) => (<><PontNeuf x={-2} y={14} /><Pages x={2} y={calm ? -1 : -8} calm={calm} /><Tree x={32} y={13} s={0.8} /></>),
@@ -397,4 +503,22 @@ export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'delfa2-w8': (calm) => (<><Hedge x={-19} y={10} w={24} arch /><Plinth x={5} y={15}><g transform="translate(0 -12.5)"><Scales x={0} y={0} calm={calm} /></g></Plinth><Basin x={26} y={16} calm={calm} s={0.65} /></>),
   // Les Grandes Eaux devant le château
   'delfa2-final': (calm) => (<><Versailles x={0} y={9} /><Basin x={-18} y={17} calm s={0.6} /><Basin x={18} y={17} calm s={0.6} />{calm && <Basin x={0} y={19} calm s={0.7} h={26} />}</>),
+  // Bretagne : la ronde des Korrigans entre les menhirs
+  'delfb1-w1': (calm) => (<><Menhirs x={0} y={14} calm={calm} /></>),
+  // Poitou : la tour de Mélusine à Lusignan
+  'delfb1-w2': (calm) => (<><FairyTower x={-4} y={15} s={0.95} calm={calm} /><Tree x={24} y={14} s={0.8} /></>),
+  // Flandre : le beffroi de Douai pavoisé
+  'delfb1-w3': (calm) => (<><Cottage x={-19} y={14} s={0.8} /><Belfry x={4} y={14} calm={calm} s={0.9} /></>),
+  // Ardennes : le rocher des quatre fils Aymon
+  'delfb1-w4': (calm) => (<><AymonRock x={0} y={10} calm={calm} /></>),
+  // Alsace : le nid sur le toit
+  'delfb1-w5': (calm) => (<><Timbered x={2} y={15} calm={calm} s={0.9} /><Tree x={27} y={13} s={0.7} /></>),
+  // Alpes : la pente du dahu
+  'delfb1-w6': (calm) => (<><Alps x={0} y={14} calm={calm} /></>),
+  // Provence : la Tarasque dans le Rhône
+  'delfb1-w7': (calm) => (<><Tarascon x={0} y={13} calm={calm} /></>),
+  // Gévaudan : la Bête et ses gazettes
+  'delfb1-w8': (calm) => (<><BeastShadow x={0} y={14} calm={calm} /><Pages x={6} y={calm ? 15 : 2} s={0.8} calm={calm} /></>),
+  // Paris : la grande Veillée
+  'delfb1-final': () => (<><Fireside x={0} y={14} /></>),
 };

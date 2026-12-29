@@ -279,14 +279,153 @@ RIQUET = STORY('riquet-a-la-houppe', 'Ô', 'DELFA2', '#9A5A8A', ('Riquet à la h
   ]),
 ])
 
-FR_STORIES = [CHAPERON, CHAT, FEES, CENDRILLON, POUCET, BARBE, RIQUET]
+# ═════════════════════════ DELF B1 : plus-que-parfait, subjonctif, conditionnel, discours rapporté ═════════════════════════
+BELLE_BOIS = STORY('belle-au-bois-dormant', 'É', 'DELFB1', '#8A4A7A', ('La Belle au bois dormant', 'Sleeping Beauty'),
+  ('Cent ans de sommeil, un baiser qui n’existe pas chez Perrault… et une belle-mère que les autres versions ont oubliée.', 'A hundred years asleep, a kiss that isn’t in Perrault… and a mother-in-law the other versions left out.'), [
+  CH_('belle-au-bois-dormant-1', ('Le sommeil de cent ans', 'The hundred-year sleep'), [
+    [S('Un roi et une reine attendaient un enfant depuis si longtemps qu’ils n’y croyaient plus. Quand leur fille est née, ils ont invité sept fées au baptême.', 'A king and queen had been waiting for a child for so long that they no longer believed it would happen. When their daughter was born, they invited seven fairies to the christening.'),
+     S('Au milieu du repas, une vieille fée est entrée. On ne l’avait pas invitée, parce qu’on la croyait morte.', 'In the middle of the meal, an old fairy came in. She had not been invited, because people thought she was dead.')],
+    [S('Vexée, elle a annoncé que la princesse se percerait la main avec un fuseau et qu’elle en mourrait.', 'Offended, she announced that the princess would prick her hand on a spindle and that she would die of it.'),
+     S('Une jeune fée, qui s’était cachée derrière un rideau, a alors pris la parole : « Je ne peux pas défaire ce que mon aînée a fait. La princesse ne mourra pas ; elle dormira cent ans, et un prince viendra la réveiller. »', 'A young fairy, who had hidden behind a curtain, then spoke up: “I cannot undo what my elder has done. The princess will not die; she will sleep for a hundred years, and a prince will come to wake her.”')],
+    [S('Le roi a interdit tous les fuseaux du royaume. Mais quinze ans plus tard, en haut d’une tour, la princesse a rencontré une vieille femme qui filait et qui n’avait jamais entendu parler de l’interdiction.', 'The king banned every spindle in the kingdom. But fifteen years later, at the top of a tower, the princess met an old woman who was spinning and who had never heard of the ban.'),
+     S('À peine avait-elle touché le fuseau qu’elle s’est évanouie.', 'She had barely touched the spindle when she fainted.'),
+     S('Afin qu’elle ne soit pas seule à son réveil, la bonne fée a endormi tout le château, jusqu’au petit chien. Puis une forêt de ronces a poussé autour des murs.', 'So that she would not be alone when she woke up, the good fairy put the whole castle to sleep, right down to the little dog. Then a forest of brambles grew up around the walls.')],
+  ], [
+    W('le baptême', 'lə ba.tɛm', 'the christening'), W('vexé', 'vɛk.se', 'offended, hurt'), W('se percer', 'sə pɛʁ.se', 'to prick, to pierce'), W('le fuseau', 'lə fy.zo', 'the spindle'),
+    W('le rideau', 'lə ʁi.do', 'the curtain'), W('filer', 'fi.le', 'to spin (thread)'), W('s’évanouir', 'se.va.nwiʁ', 'to faint'), W('la ronce', 'la ʁɔ̃s', 'the bramble'),
+  ], [
+    Q('Why had the old fairy not been invited?', ['People thought she was dead', 'She lived too far away', 'She was the king’s enemy']),
+    Q('Why did the good fairy put everyone to sleep?', ['So the princess would not wake up alone', 'To punish the king', 'To hide from the old fairy']),
+  ]),
+  CH_('belle-au-bois-dormant-2', ('La belle-mère', 'The mother-in-law'), [
+    [S('Cent ans après, un prince qui chassait dans la région a demandé à qui appartenaient ces vieilles tours. Chacun lui a répondu selon ce qu’il avait entendu dire.', 'A hundred years later, a prince who was hunting in the area asked who those old towers belonged to. Everyone answered according to what they had heard.'),
+     S('Dès qu’il s’est approché, les ronces se sont écartées d’elles-mêmes. Dans une chambre dorée, il a vu la plus belle personne du monde et il s’est mis à genoux.', 'As soon as he came near, the brambles parted by themselves. In a golden room he saw the most beautiful person in the world, and he knelt down.'),
+     S('Le charme était fini. La princesse a ouvert les yeux : « C’est vous, mon prince ? Vous vous êtes bien fait attendre. »', 'The spell was over. The princess opened her eyes: “Is that you, my prince? You certainly kept me waiting.”')],
+    [S('Ils se sont mariés en secret, et ils ont eu deux enfants, Aurore et Jour. Le prince n’osait pas en parler à sa mère, car elle était de la famille des ogres.', 'They married in secret and had two children, Dawn and Day. The prince did not dare to tell his mother, because she came from a family of ogres.'),
+     S('Devenu roi, il est parti à la guerre. Aussitôt, la vieille reine a dit à son cuisinier : « Je veux manger la petite Aurore demain à mon dîner. »', 'Once he had become king, he went off to war. Straight away, the old queen told her cook: “I want to eat little Dawn for my dinner tomorrow.”')],
+    [S('Bien qu’il ait peur d’elle, le brave homme a caché la mère et les enfants, et il a servi de l’agneau à leur place.', 'Although he was afraid of her, the good man hid the mother and children, and served lamb instead.'),
+     S('Quand l’ogresse s’en est aperçue, elle a fait apporter une grande cuve pleine de serpents. Au même moment, le roi est entré dans la cour, alors qu’on ne l’attendait pas si tôt.', 'When the ogress realised, she had a big vat full of snakes brought in. At that very moment the king rode into the courtyard, although nobody expected him so soon.'),
+     S('Folle de rage, elle s’est jetée elle-même dans la cuve. Si le roi était arrivé une heure plus tard, l’histoire aurait fini autrement.', 'Mad with rage, she threw herself into the vat. If the king had arrived an hour later, the story would have ended differently.')],
+  ], [
+    W('chasser', 'ʃa.se', 'to hunt'), W('appartenir à', 'a.paʁ.tə.niʁ a', 'to belong to'), W('s’écarter', 'se.kaʁ.te', 'to move aside'), W('à genoux', 'a ʒə.nu', 'on one’s knees'),
+    W('oser', 'o.ze', 'to dare'), W('l’agneau', 'la.ɲo', 'the lamb'), W('la cuve', 'la kyv', 'the vat'), W('la rage', 'la ʁaʒ', 'the rage'),
+  ], [
+    Q('Why did the prince keep his marriage secret?', ['His mother came from a family of ogres', 'His father had forbidden it', 'The princess had asked him to']),
+    Q('How did the cook save the children?', ['He served lamb instead', 'He sent them to the king', 'He poisoned the queen']),
+  ]),
+])
+
+PEAU = STORY('peau-d-ane', 'Ç', 'DELFB1', '#C08A3A', ('Peau d’Âne', 'Donkeyskin'),
+  ('Trois robes impossibles, une peau d’âne et une bague dans un gâteau : une princesse décide de sa vie.', 'Three impossible dresses, a donkey’s skin and a ring in a cake: a princess takes charge of her own life.'), [
+  CH_('peau-d-ane-1', ('Trois robes impossibles', 'Three impossible dresses'), [
+    [S('Il était une fois un roi si riche que son âne, au lieu de fumier, donnait chaque matin des pièces d’or.', 'Once upon a time there was a king so rich that his donkey, instead of dung, gave gold coins every morning.'),
+     S('Avant de mourir, la reine lui avait fait promettre de n’épouser qu’une femme plus belle qu’elle. Or, dans tout le royaume, seule leur propre fille l’était.', 'Before she died, the queen had made him promise to marry only a woman more beautiful than herself. But in the whole kingdom, only their own daughter was.')],
+    [S('Rendu fou par le chagrin, le roi a déclaré qu’il épouserait la princesse. Désespérée, elle a couru chez sa marraine, la fée des Lilas.', 'Driven mad by grief, the king declared that he would marry the princess. In despair, she ran to her godmother, the Lilac Fairy.'),
+     S('« Il ne faut pas que tu acceptes, lui a dit la fée. Demande-lui des robes impossibles : il finira par renoncer. »', '“You must not agree,” the fairy told her. “Ask him for impossible dresses: in the end he will give up.”'),
+     S('La princesse a donc demandé une robe couleur du temps, puis une robe couleur de lune, puis une robe couleur de soleil. Chaque fois, les couturiers ont réussi.', 'So the princess asked for a dress the colour of the sky, then a dress the colour of the moon, then a dress the colour of the sun. Each time, the dressmakers succeeded.')],
+    [S('« Demande-lui la peau de son âne, a conseillé la fée. Jamais il ne te la donnera. » Pourtant, le lendemain, la peau était là.', '“Ask him for the skin of his donkey,” the fairy advised. “He will never give it to you.” Yet the next day, the skin was there.'),
+     S('Alors la princesse s’est couvert le visage de suie, elle s’est cachée sous la peau et elle a quitté le palais pendant la nuit.', 'So the princess covered her face with soot, hid under the skin and left the palace during the night.')],
+  ], [
+    W('l’âne', 'lɑn', 'the donkey'), W('la pièce d’or', 'la pjɛs dɔʁ', 'the gold coin'), W('le chagrin', 'lə ʃa.ɡʁɛ̃', 'grief, sorrow'), W('désespéré', 'de.zɛs.pe.ʁe', 'desperate, in despair'),
+    W('renoncer', 'ʁə.nɔ̃.se', 'to give up'), W('le couturier', 'lə ku.ty.ʁje', 'the dressmaker'), W('la peau', 'la po', 'the skin'), W('la suie', 'la sɥi', 'the soot'),
+  ], [
+    Q('Why did the fairy suggest the dresses?', ['She hoped the king would give up', 'She wanted them for herself', 'The princess loved fashion']),
+    Q('How did the princess leave the palace?', ['Hidden under a donkey’s skin', 'In a golden carriage', 'Dressed as a dressmaker']),
+  ]),
+  CH_('peau-d-ane-2', ('La bague dans le gâteau', 'The ring in the cake'), [
+    [S('Très loin de là, une fermière l’a engagée pour laver les torchons et nettoyer la cour. On se moquait d’elle et on l’appelait Peau d’Âne.', 'Far away from there, a farmer’s wife hired her to wash the dishcloths and clean the yard. People made fun of her and called her Donkeyskin.'),
+     S('Le dimanche, une fois sa porte fermée, elle ouvrait son coffre et essayait ses robes : ainsi, elle n’oubliait pas qui elle était.', 'On Sundays, once her door was shut, she would open her chest and try on her dresses: that way she did not forget who she was.')],
+    [S('Un jour, un prince qui visitait la ferme a regardé par la serrure. Il en est tombé si amoureux qu’il ne mangeait plus.', 'One day, a prince who was visiting the farm looked through the keyhole. He fell so much in love that he stopped eating.'),
+     S('Comme sa mère s’inquiétait, il a dit qu’il ne voulait qu’une chose : que Peau d’Âne lui fasse un gâteau.', 'As his mother was worried, he said that he wanted only one thing: for Donkeyskin to bake him a cake.'),
+     S('Dans la pâte, elle a laissé tomber sa bague. Certains disent que ce n’était pas un accident.', 'She dropped her ring into the dough. Some say that it was no accident.')],
+    [S('Le prince a annoncé qu’il épouserait celle dont le doigt irait à cette bague. Princesses, servantes, toutes sont venues ; aucune n’y est parvenue.', 'The prince announced that he would marry the woman whose finger fitted this ring. Princesses, servants, they all came; none of them managed it.'),
+     S('Quand Peau d’Âne a tendu la main, on a ri. Puis la peau a glissé, et l’on a vu la robe couleur de soleil.', 'When Donkeyskin held out her hand, people laughed. Then the skin slipped off, and they saw the dress the colour of the sun.'),
+     S('Son père, guéri de sa folie, est venu au mariage et lui a demandé pardon. Moralité : mieux vaut une vie dure qu’un devoir trahi.', 'Her father, cured of his madness, came to the wedding and asked her to forgive him. Moral: better a hard life than a duty betrayed.')],
+  ], [
+    W('engager', 'ɑ̃.ɡa.ʒe', 'to hire'), W('se moquer de', 'sə mɔ.ke də', 'to make fun of'), W('le coffre', 'lə kɔfʁ', 'the chest, the trunk'), W('la serrure', 'la se.ʁyʁ', 'the keyhole, the lock'),
+    W('la pâte', 'la pɑt', 'the dough'), W('la bague', 'la baɡ', 'the ring'), W('le doigt', 'lə dwa', 'the finger'), W('glisser', 'ɡli.se', 'to slip, to slide'),
+  ], [
+    Q('Why did she try on her dresses on Sundays?', ['Not to forget who she was', 'To sell them', 'To go to church']),
+    Q('Whom did the prince promise to marry?', ['The woman whose finger fitted the ring', 'The best cook in the kingdom', 'The richest princess']),
+  ]),
+])
+
+SOUHAITS = STORY('souhaits-ridicules', 'Â', 'DELFB1', '#7A5A32', ('Les Souhaits ridicules', 'The Ridiculous Wishes'),
+  ('Trois souhaits, un bûcheron, un boudin : que feriez-vous à sa place ?', 'Three wishes, a woodcutter, a black pudding: what would you do in his place?'), [
+  CH_('souhaits-ridicules-1', ('Trois souhaits', 'Three wishes'), [
+    [S('Un bûcheron, fatigué de sa vie, se plaignait que le ciel n’ait jamais réalisé un seul de ses désirs.', 'A woodcutter, tired of his life, was complaining that heaven had never granted a single one of his wishes.'),
+     S('Un jour, au milieu du bois, Jupiter lui est apparu, la foudre à la main. « Je ne veux rien ! a crié le pauvre homme. Pas de souhaits, pas de tonnerre, et restons-en là ! »', 'One day, in the middle of the wood, Jupiter appeared to him, thunderbolt in hand. “I don’t want anything!” cried the poor man. “No wishes, no thunder, and let’s leave it at that!”')],
+    [S('« N’aie pas peur, a répondu le dieu. Je t’accorde trois souhaits. Mais comme ton bonheur en dépend, réfléchis bien avant de les faire. »', '“Don’t be afraid,” replied the god. “I grant you three wishes. But since your happiness depends on them, think hard before you make them.”'),
+     S('Le bûcheron est rentré chez lui en sautant de joie. « Fanchon, faisons un grand feu : nous sommes riches ! Il suffit de souhaiter. »', 'The woodcutter went home jumping for joy. “Fanchon, let’s make a big fire: we’re rich! All we have to do is wish.”')],
+    [S('Sa femme, qui était prudente, lui a conseillé d’attendre le lendemain. « La nuit porte conseil », a-t-elle dit.', 'His wife, who was cautious, advised him to wait until the next day. “Sleep on it,” she said.'),
+     S('Il a trouvé que c’était une excellente idée. Bien installé devant la cheminée, un verre à la main, il a soupiré : « Avec un si bon feu, une aune de boudin viendrait bien à propos ! »', 'He thought it was an excellent idea. Comfortably settled by the fireplace, a glass in his hand, he sighed: “With such a good fire, a yard of black pudding would be just the thing!”')],
+  ], [
+    W('se plaindre', 'sə plɛ̃dʁ', 'to complain'), W('la foudre', 'la fudʁ', 'the lightning, the thunderbolt'), W('le tonnerre', 'lə tɔ.nɛʁ', 'the thunder'), W('accorder', 'a.kɔʁ.de', 'to grant'),
+    W('le bonheur', 'lə bɔ.nœʁ', 'happiness'), W('prudent', 'pʁy.dɑ̃', 'cautious'), W('la cheminée', 'la ʃə.mi.ne', 'the fireplace'), W('le boudin', 'lə bu.dɛ̃', 'the black pudding (sausage)'),
+  ], [
+    Q('What did Jupiter advise the woodcutter?', ['To think before wishing', 'To wish for gold', 'To keep it secret']),
+    Q('What did Fanchon suggest?', ['Waiting until the next day', 'Asking for a sausage', 'Sending Jupiter away']),
+  ]),
+  CH_('souhaits-ridicules-2', ('Le nez de Fanchon', 'Fanchon’s nose'), [
+    [S('À peine avait-il parlé qu’un très long boudin est sorti de la cheminée et s’est approché d’elle en serpentant.', 'He had barely spoken when a very long black pudding came out of the fireplace and wriggled towards her like a snake.'),
+     S('Fanchon a compris que son mari venait de gaspiller un souhait. « Tu aurais pu avoir un empire, de l’or, des diamants ! Et c’est du boudin que tu demandes ? »', 'Fanchon realised that her husband had just wasted a wish. “You could have had an empire, gold, diamonds! And you ask for black pudding?”')],
+    [S('« J’ai eu tort, a-t-il reconnu. Je ferai mieux la prochaine fois. » Mais elle continuait à lui faire des reproches.', '“I was wrong,” he admitted. “I’ll do better next time.” But she went on scolding him.'),
+     S('Il a fini par s’énerver : « Maudit boudin ! Je voudrais qu’il te pende au bout du nez ! »', 'In the end he lost his temper: “Cursed pudding! I wish it were hanging from the end of your nose!”'),
+     S('Aussitôt dit, aussitôt fait. Deux souhaits étaient perdus, et la pauvre Fanchon pouvait à peine parler.', 'No sooner said than done. Two wishes were gone, and poor Fanchon could barely speak.')],
+    [S('« Avec le dernier souhait, pensait le bûcheron, je pourrais devenir roi. Mais que dirait une reine avec un nez pareil ? »', '“With the last wish,” thought the woodcutter, “I could become king. But what would a queen say with a nose like that?”'),
+     S('Il lui a laissé le choix : être une reine au nez affreux, ou rester bûcheronne avec le nez qu’elle avait avant.', 'He let her choose: to be a queen with a dreadful nose, or to remain a woodcutter’s wife with the nose she had had before.'),
+     S('Elle n’a pas hésité longtemps. Ils n’ont eu ni couronne ni trésor, et ils se sont servis du dernier souhait pour redevenir ce qu’ils étaient.', 'She did not hesitate for long. They got neither crown nor treasure, and they used the last wish to become what they had been before.')],
+  ], [
+    W('gaspiller', 'ɡas.pi.je', 'to waste'), W('l’empire', 'lɑ̃.piʁ', 'the empire'), W('reconnaître', 'ʁə.kɔ.nɛtʁ', 'to admit, to recognise'), W('le reproche', 'lə ʁə.pʁɔʃ', 'the reproach'),
+    W('s’énerver', 'se.nɛʁ.ve', 'to lose one’s temper'), W('maudit', 'mo.di', 'cursed'), W('le nez', 'lə ne', 'the nose'), W('la couronne', 'la ku.ʁɔn', 'the crown'),
+  ], [
+    Q('What was the second wish?', ['That the pudding should hang from her nose', 'That they should be rich', 'That Jupiter should come back']),
+    Q('What did they do with the last wish?', ['They went back to how they were', 'They became king and queen', 'They kept it for later']),
+  ]),
+])
+
+BELLE_BETE = STORY('la-belle-et-la-bete', 'Ë', 'DELFB1', '#7E2A3A', ('La Belle et la Bête', 'Beauty and the Beast'),
+  ('Une rose cueillie sans permission, une promesse et un monstre très poli. D’après Jeanne-Marie Leprince de Beaumont.', 'A rose picked without permission, a promise and a very polite monster. After Jeanne-Marie Leprince de Beaumont.'), [
+  CH_('la-belle-et-la-bete-1', ('La rose', 'The rose'), [
+    [S('Un marchand qui avait perdu sa fortune vivait à la campagne avec ses enfants. La plus jeune était si aimable qu’on l’appelait la Belle.', 'A merchant who had lost his fortune lived in the country with his children. The youngest was so kind that they called her Beauty.'),
+     S('Un matin, avant de partir pour la ville, il a demandé à ses filles ce qu’elles désiraient. Les aînées voulaient des robes ; la Belle, qui ne voulait rien lui coûter, a demandé une rose.', 'One morning, before leaving for the city, he asked his daughters what they would like. The elder ones wanted dresses; Beauty, who didn’t want to cost him anything, asked for a rose.')],
+    [S('Au retour, il s’est perdu dans la neige. Au bout d’une allée brillait un château où tout était prêt, le feu, le souper, le lit, sans qu’il y ait personne.', 'On the way back, he got lost in the snow. At the end of an avenue shone a castle where everything was ready, the fire, supper, a bed, without anybody being there.'),
+     S('Le lendemain, en traversant le jardin, il s’est souvenu de sa promesse et il a cueilli une rose.', 'The next day, as he crossed the garden, he remembered his promise and picked a rose.')],
+    [S('Un grand bruit a retenti, et une Bête horrible est apparue. « Je vous ai sauvé la vie et vous me volez mes roses, que j’aime plus que tout au monde ! Il faut que vous mouriez, à moins qu’une de vos filles ne vienne à votre place. »', 'There was a loud noise, and a horrible Beast appeared. “I saved your life and you steal my roses, which I love more than anything in the world! You must die, unless one of your daughters comes in your place.”'),
+     S('Le marchand n’avait pas l’intention d’accepter. Mais quand la Belle a appris l’histoire, elle a déclaré : « C’est moi qui ai demandé la rose. C’est moi qui irai. »', 'The merchant had no intention of agreeing. But when Beauty heard the story, she declared: “I am the one who asked for the rose. I am the one who will go.”')],
+  ], [
+    W('le marchand', 'lə maʁ.ʃɑ̃', 'the merchant'), W('la fortune', 'la fɔʁ.tyn', 'the fortune'), W('aimable', 'ɛ.mabl', 'kind, pleasant'), W('l’allée', 'la.le', 'the avenue, the path'),
+    W('le souper', 'lə su.pe', 'the supper'), W('cueillir', 'kœ.jiʁ', 'to pick'), W('horrible', 'ɔ.ʁibl', 'horrible'), W('à moins que', 'a mwɛ̃ kə', 'unless'),
+  ], [
+    Q('Why did Beauty ask for only a rose?', ['She didn’t want to cost her father money', 'She hated dresses', 'She knew the Beast’s garden']),
+    Q('Why was the Beast angry?', ['The merchant had picked a rose', 'The merchant had eaten supper', 'The merchant had come at night']),
+  ]),
+  CH_('la-belle-et-la-bete-2', ('Le retour', 'The return'), [
+    [S('La Belle s’attendait à être dévorée ; elle a trouvé une bibliothèque, un clavecin et un appartement à son nom.', 'Beauty expected to be devoured; she found a library, a harpsichord and a set of rooms with her name on the door.'),
+     S('Chaque soir, la Bête lui rendait visite pendant le souper. « Je suis un monstre, disait-elle. — Il y a bien des hommes qui sont plus monstres que vous », répondait la Belle.', 'Every evening, the Beast visited her during supper. “I am a monster,” he would say. “There are plenty of men who are more monstrous than you,” Beauty would answer.'),
+     S('Et chaque soir, la Bête lui demandait si elle voulait être sa femme. Chaque soir, elle disait non, avec douceur.', 'And every evening, the Beast asked her if she would be his wife. Every evening she said no, gently.')],
+    [S('Un jour, un miroir magique lui a montré son père malade. La Bête l’a laissée partir, à condition qu’elle revienne au bout de huit jours. « Si vous ne revenez pas, je mourrai de chagrin. »', 'One day, a magic mirror showed her that her father was ill. The Beast let her go, provided that she came back after a week. “If you don’t come back, I shall die of grief.”'),
+     S('Ses sœurs, jalouses de son bonheur, ont fait semblant de pleurer pour qu’elle reste plus longtemps. La dixième nuit, elle a rêvé que la Bête était étendue dans l’herbe, mourante.', 'Her sisters, jealous of her happiness, pretended to cry so that she would stay longer. On the tenth night, she dreamed that the Beast was lying in the grass, dying.')],
+    [S('Elle est revenue aussitôt, et l’a trouvée près du canal. « Non, ma chère Bête, vous ne mourrez pas. Je croyais n’avoir que de l’amitié pour vous, mais je ne pourrais pas vivre sans vous voir. »', 'She came back at once, and found him by the canal. “No, my dear Beast, you will not die. I thought I felt only friendship for you, but I could not live without seeing you.”'),
+     S('Le château s’est illuminé. La Bête avait disparu ; à ses pieds se tenait un prince, qu’une méchante fée avait condamné à garder cette forme jusqu’à ce que quelqu’un consente à l’épouser.', 'The castle lit up. The Beast had disappeared; at her feet stood a prince, whom a wicked fairy had condemned to keep that shape until someone agreed to marry him.'),
+     S('« Et ma Bête, où est-elle ? » a demandé la Belle. « Vous la voyez devant vous », a répondu le prince.', '“And my Beast, where is he?” asked Beauty. “You see him before you,” replied the prince.')],
+  ], [
+    W('dévorer', 'de.vɔ.ʁe', 'to devour'), W('le clavecin', 'lə klav.sɛ̃', 'the harpsichord'), W('rendre visite à', 'ʁɑ̃dʁ vi.zit a', 'to visit (someone)'), W('le miroir', 'lə mi.ʁwaʁ', 'the mirror'),
+    W('jaloux', 'ʒa.lu', 'jealous'), W('faire semblant de', 'fɛʁ sɑ̃.blɑ̃ də', 'to pretend to'), W('l’amitié', 'la.mi.tje', 'friendship'), W('condamner', 'kɔ̃.da.ne', 'to condemn'),
+  ], [
+    Q('Why did Beauty stay longer than a week?', ['Her sisters pretended to cry', 'Her father forbade her to leave', 'She lost the magic mirror']),
+    Q('What had broken the prince’s curse?', ['Someone agreed to marry him', 'He read every book', 'A fairy forgave him']),
+  ]),
+])
+
+FR_STORIES = [CHAPERON, CHAT, FEES, CENDRILLON, POUCET, BARBE, RIQUET, BELLE_BOIS, PEAU, SOUHAITS, BELLE_BETE]
 mix(FR_STORIES)
 is_fr = lambda s: s['level'].startswith(('DELF', 'DALF'))
 data = json.load(open(P, encoding='utf-8'))
 data['stories'] = [s for s in data['stories'] if not is_fr(s)] + FR_STORIES
 data.setdefault('notices', {})['fr'] = {
-  'fr': 'Contes de Charles Perrault (Histoires ou contes du temps passé, 1697, domaine public), réécrits pour Koto Quest dans un français adapté à chaque niveau. La prononciation est notée en alphabet phonétique (API).',
-  'en': 'Tales by Charles Perrault (Histoires ou contes du temps passé, 1697, public domain), retold for Koto Quest in French suited to each level. Pronunciation is given in phonetic alphabet (IPA).'}
+  'fr': 'Contes de Charles Perrault (Histoires ou contes du temps passé, 1697, domaine public) et, au B1, de Jeanne-Marie Leprince de Beaumont (1756), réécrits pour Koto Quest dans un français adapté à chaque niveau. La prononciation est notée en alphabet phonétique (API).',
+  'en': 'Tales by Charles Perrault (Histoires ou contes du temps passé, 1697, public domain) and, at B1, by Jeanne-Marie Leprince de Beaumont (1756), retold for Koto Quest in French suited to each level. Pronunciation is given in phonetic alphabet (IPA).'}
 slugs = [c['slug'] for s in data['stories'] for c in s['chapters']]
 assert len(slugs) == len(set(slugs)), 'slug de chapitre en double'
 others, glyphs = {s['glyph'] for s in data['stories'] if not is_fr(s)}, [s['glyph'] for s in FR_STORIES]

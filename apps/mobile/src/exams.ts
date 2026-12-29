@@ -42,4 +42,5 @@ export const MOCK_EXAM: Record<string, string> = {
   CIMAC2: 'cimac2-official',
   DELFA1: 'delfa1-official',
   DELFA2: 'delfa2-official',
+  DELFB1: 'delfb1-official',
 };

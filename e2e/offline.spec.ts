@@ -1355,7 +1355,8 @@ test('hors ligne : apprendre le français pour le DELF (explications en anglais,
   await page.getByRole('button', { name: 'Suivant' }).click();
   await expect(page.getByRole('radio', { name: /DELF A1 — découverte/ })).toHaveAttribute('aria-checked', 'true');
   await expect(page.getByRole('radio', { name: /DELF A2 — survie/ })).toBeEnabled();
-  await expect(page.getByRole('radio', { name: /DELF B1 — seuil/ })).toBeDisabled();
+  await expect(page.getByRole('radio', { name: /DELF B1 — seuil/ })).toBeEnabled();
+  await expect(page.getByRole('radio', { name: /DELF B2 — avancé/ })).toBeDisabled();
   for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
   await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
 
@@ -1424,6 +1425,42 @@ test('hors ligne : français DELF A2, le Labyrinthe de Versailles (parcours, con
   await page.goto(FILE + '#/path?niveau=DELFA2');
   await expect(page.getByRole('heading', { name: 'DELF A2: The Labyrinth of Versailles' })).toBeVisible();
   await expect(page.getByText('The Great Owl').first()).toBeVisible();
+});
+
+test('hors ligne : français DELF B1, les Bottes de sept lieues (parcours, leçon, conte, examen)', async ({ page }) => {
+  const shot = (name: string, fullPage = false) => (process.env.SHOTS ? page.screenshot({ path: `${process.env.SHOTS}/${name}.png`, fullPage }) : null);
+  await page.goto(FILE);
+  await page.getByRole('radio', { name: /Français/ }).click();
+  await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
+  await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('radio', { name: /DELF B1 — seuil/ }).click();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+  await expect(page.getByRole('link', { name: 'Commencer la leçon' })).toBeVisible();
+
+  await page.goto(FILE + '#/path?niveau=DELFB1');
+  await expect(page.getByRole('heading', { name: 'DELF B1 : Les Bottes de sept lieues' })).toBeVisible();
+  await expect(page.getByText('Le Vieux Korrigan').first()).toBeVisible();
+  await shot('path', true);
+  await page.goto(FILE + '#/lesson/fr-plus-que-parfait');
+  await expect(page.getByText(/use the plus-que-parfait/)).toBeVisible();
+  await shot('lesson', true);
+
+  await page.goto(FILE + '#/lecture/belle-au-bois-dormant-1');
+  await expect(page.getByText(/ils ont invité sept fées au baptême/).first()).toBeVisible();
+
+  await page.evaluate(() => localStorage.setItem('koto-locale', 'en'));
+  await page.goto(FILE + '#/exam/delfb1-official');
+  await page.reload();
+  await expect(page.getByRole('heading', { name: /DELF B1 mock exam/ })).toBeVisible();
+  await expect(page.getByText(/45 questions in 115 minutes/)).toBeVisible();
+  await page.getByRole('button', { name: 'Start the exam' }).click();
+  await expect(page.getByText(/Vous entendez une conversation/).first()).toBeVisible();
+  await shot('exam');
+  await page.goto(FILE + '#/path?niveau=DELFB1');
+  await expect(page.getByRole('heading', { name: 'DELF B1: The Seven-League Boots' })).toBeVisible();
+  await expect(page.getByText('The Old Korrigan').first()).toBeVisible();
+  await shot('path-en');
 });
 
 test('hors ligne : caractères arabes, les sons de l’alphabet s’entendent sans voix arabe sur l’ordinateur', async ({ page }) => {
