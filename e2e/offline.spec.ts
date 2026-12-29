@@ -1357,7 +1357,8 @@ test('hors ligne : apprendre le français pour le DELF (explications en anglais,
   await expect(page.getByRole('radio', { name: /DELF A2 — survie/ })).toBeEnabled();
   await expect(page.getByRole('radio', { name: /DELF B1 — seuil/ })).toBeEnabled();
   await expect(page.getByRole('radio', { name: /DELF B2 — avancé/ })).toBeEnabled();
-  await expect(page.getByRole('radio', { name: /DALF C1 — autonome/ })).toBeDisabled();
+  await expect(page.getByRole('radio', { name: /DALF C1 — autonome/ })).toBeEnabled();
+  await expect(page.getByRole('radio', { name: /DALF C2 — maîtrise/ })).toBeDisabled();
   for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
   await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
 
@@ -1497,6 +1498,42 @@ test('hors ligne : français DELF B2, la Querelle des Contes (parcours, leçon, 
   await page.goto(FILE + '#/path?niveau=DELFB2');
   await expect(page.getByRole('heading', { name: 'DELF B2: The Quarrel of the Tales' })).toBeVisible();
   await expect(page.getByText('The Blue Bird', { exact: true }).first()).toBeVisible();
+  await shot('path-en');
+});
+
+test('hors ligne : français DALF C1, le Cabinet des fées (parcours, leçon, conte, examen)', async ({ page }) => {
+  const shot = (name: string, fullPage = false) => (process.env.SHOTS ? page.screenshot({ path: `${process.env.SHOTS}/${name}.png`, fullPage }) : null);
+  await page.goto(FILE);
+  await page.getByRole('radio', { name: /Français/ }).click();
+  await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
+  await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('radio', { name: /DALF C1 — autonome/ }).click();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+  await expect(page.getByRole('link', { name: 'Commencer la leçon' })).toBeVisible();
+
+  await page.goto(FILE + '#/path?niveau=DALFC1');
+  await expect(page.getByRole('heading', { name: 'DALF C1 : Le Cabinet des fées' })).toBeVisible();
+  await expect(page.getByText('Micromégas de Sirius', { exact: true }).first()).toBeVisible();
+  await shot('path', true);
+  await page.goto(FILE + '#/lesson/fr-subjonctif-imparfait');
+  await expect(page.getByText(/classical French uses the imperfect subjunctive/)).toBeVisible();
+  await shot('lesson', true);
+
+  await page.goto(FILE + '#/lecture/micromegas-1');
+  await expect(page.getByText(/huit lieues de haut/).first()).toBeVisible();
+
+  await page.evaluate(() => localStorage.setItem('koto-locale', 'en'));
+  await page.goto(FILE + '#/exam/dalfc1-official');
+  await page.reload();
+  await expect(page.getByRole('heading', { name: /DALF C1 mock exam/ })).toBeVisible();
+  await expect(page.getByText(/45 questions in 240 minutes/)).toBeVisible();
+  await page.getByRole('button', { name: 'Start the exam' }).click();
+  await expect(page.getByText(/Vous entendez un extrait d’entretien/).first()).toBeVisible();
+  await shot('exam');
+  await page.goto(FILE + '#/path?niveau=DALFC1');
+  await expect(page.getByRole('heading', { name: 'DALF C1: The Fairies’ Cabinet' })).toBeVisible();
+  await expect(page.getByText('Micromegas of Sirius', { exact: true }).first()).toBeVisible();
   await shot('path-en');
 });
 

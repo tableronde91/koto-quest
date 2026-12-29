@@ -649,6 +649,8 @@ export const EXAM_DELFB1 = DELF_OFFICIAL('DELFB1', 115, 20, 20, 5);
 export const EXAM_DELFB1_MOCK = DELF_MOCK('DELFB1');
 export const EXAM_DELFB2 = DELF_OFFICIAL('DELFB2', 150, 20, 20, 5);
 export const EXAM_DELFB2_MOCK = DELF_MOCK('DELFB2');
+export const EXAM_DALFC1 = DELF_OFFICIAL('DALFC1', 240, 20, 20, 5);
+export const EXAM_DALFC1_MOCK = DELF_MOCK('DALFC1');
 export const EXAM_GOETHEA1 = GOETHE_OFFICIAL('GOETHEA1', 65, 15, 15, 5);
 export const EXAM_GOETHEA1_MOCK = GOETHE_MOCK('GOETHEA1');
 export const EXAM_GOETHEA2 = GOETHE_OFFICIAL('GOETHEA2', 90, 20, 20, 5);
@@ -708,6 +710,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_DELFB1.slug]: EXAM_DELFB1,
   [EXAM_DELFB2_MOCK.slug]: EXAM_DELFB2_MOCK,
   [EXAM_DELFB2.slug]: EXAM_DELFB2,
+  [EXAM_DALFC1_MOCK.slug]: EXAM_DALFC1_MOCK,
+  [EXAM_DALFC1.slug]: EXAM_DALFC1,
   [EXAM_GOETHEA1_MOCK.slug]: EXAM_GOETHEA1_MOCK,
   [EXAM_GOETHEA1.slug]: EXAM_GOETHEA1,
   [EXAM_GOETHEA2_MOCK.slug]: EXAM_GOETHEA2_MOCK,
@@ -1101,6 +1105,14 @@ const TIPS_DELF_B2: Partial<Record<ExamSectionId, string>> = {
   writing: 'Production écrite : écris un texte de 250 mots avec une position claire, trois arguments illustrés, une objection réfutée et une proposition, dans un registre soutenu.',
 };
 
+/** Conseils propres au DALF C1 : implicite, longs textes d’idées, synthèse de 220 mots et essai de 250 mots. */
+const TIPS_DALF_C1: Partial<Record<ExamSectionId, string>> = {
+  grammar: 'Grammaire : reprends les leçons sur l’inversion, les hypothèses fines (quand bien même, pour peu que) et la concession (si puissant soit-il), puis entraîne-toi dans l’atelier DELF.',
+  listening: 'Écoute : au C1, on t’interroge souvent sur l’implicite. Repère le ton, les litotes et ce que l’orateur sous-entend, pas seulement les faits.',
+  reading: 'Lecture : lis de longs textes d’idées et note en marge la fonction de chaque paragraphe (exemple, concession, réfutation), puis l’intention de l’auteur.',
+  writing: 'Production écrite : entraîne-toi à croiser deux textes en 220 mots, sans avis personnel ni phrase recopiée, puis à défendre ta position en 250 mots.',
+};
+
 /** Conseils CIMA : lettres et vocalisation, écoute unique, textes sans voyelles. */
 const TIPS_CIMA: Partial<Record<ExamSectionId, string>> = {
   vocab: 'Vocabulaire : lance une séance de révision, puis relis les mots en masquant les voyelles brèves pour les reconnaître à leur silhouette.',
@@ -1192,7 +1204,7 @@ export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
   if (/^(DELF|DALF)/.test(level)) {
     const weakFr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakFr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
-    const tipsFr = { ...TIPS_DELF, ...(level === 'DELFA2' ? TIPS_DELF_A2 : level === 'DELFB1' ? TIPS_DELF_B1 : level === 'DELFB2' ? TIPS_DELF_B2 : {}) };
+    const tipsFr = { ...TIPS_DELF, ...(level === 'DELFA2' ? TIPS_DELF_A2 : level === 'DELFB1' ? TIPS_DELF_B1 : level === 'DELFB2' ? TIPS_DELF_B2 : level === 'DALFC1' ? TIPS_DALF_C1 : {}) };
     return weakFr.map((s) => tipsFr[s.id] ?? tipsFr.grammar!).filter(Boolean);
   }
   if (/^CIMA[ABC][12]$/.test(level)) {

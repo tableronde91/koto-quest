@@ -19,6 +19,9 @@ type Answers = Record<string, string | string[] | undefined>;
 
 // ───────────────────────── Examen blanc ─────────────────────────
 
+/** Les textes communs au français parlent du DELF ; au C1 et au C2, l'examen s'appelle DALF. */
+const named = (level: string | undefined, text: string) => (level?.startsWith('DALF') ? text.replaceAll('DELF', 'DALF') : text);
+
 export function ExamPage() {
   const { slug = '' } = useParams();
   const def = EXAMS[slug];
@@ -65,7 +68,7 @@ export function ExamPage() {
   );
 
   if (error) return <div className="flex flex-col gap-4"><ErrorBox error={error} /><Link to="/path" className="underline">{T("Retour au parcours")}</Link></div>;
-  if (result) return <ExamResult result={result} onAgain={start} />;
+  if (result) return <ExamResult level={def?.level} result={result} onAgain={start} />;
   if (exam) return busy ? <Spinner label={T("Correction de ta copie…")} /> : <ExamRunner exam={exam} onSubmit={submit} />;
 
   return (
@@ -84,7 +87,7 @@ export function ExamPage() {
       ) : cima ? (
         <p className="max-w-[52ch] text-lg">{def?.bank ? T("{0} questions en {1} minutes, d’après les épreuves du CIMA : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def.sections.reduce((n, x) => n + x.count, 0), def.durationMin, def.sections.map((x) => tr(x.title).toLowerCase()).join(', ')]) : T("{0} questions en {1} minutes, tirées des leçons du niveau : vocabulaire, grammaire et écoute.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25])}</p>
       ) : delf ? (
-        <p className="max-w-[52ch] text-lg">{def?.bank ? T("{0} questions en {1} minutes, réparties comme au DELF : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def.sections.reduce((n, x) => n + x.count, 0), def.durationMin, def.sections.map((x) => tr(x.title).toLowerCase()).join(', ')]) : T("{0} questions en {1} minutes, tirées des leçons du niveau : vocabulaire, grammaire et écoute.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25])}</p>
+        <p className="max-w-[52ch] text-lg">{def?.bank ? named(def.level, T("{0} questions en {1} minutes, réparties comme au DELF : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def.sections.reduce((n, x) => n + x.count, 0), def.durationMin, def.sections.map((x) => tr(x.title).toLowerCase()).join(', ')])) : T("{0} questions en {1} minutes, tirées des leçons du niveau : vocabulaire, grammaire et écoute.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25])}</p>
       ) : topik ? (
         <p className="max-w-[52ch] text-lg">{T("{0} questions en {1} minutes, réparties comme au TOPIK : {2}. Pas de correction pendant l’épreuve : tu peux revenir sur tes réponses avant de rendre ta copie.", [def ? def.sections.reduce((n, x) => n + x.count, 0) : 30, def?.durationMin ?? 25, def?.sections.map((x) => `${x.title.toLowerCase()} (${x.jpTitle})`).join(', ') ?? ''])}</p>
       ) : (
@@ -134,7 +137,7 @@ export function ExamPage() {
         <ul className="grid w-full max-w-xl gap-2 text-left text-sm sm:grid-cols-3">
           <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Tout en français")}</strong>{T("Consignes, questions et réponses, comme le jour J.")}</li>
           <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Écoute réelle")}</strong>{T("Dialogues et annonces à deux voix, 2 écoutes au maximum.")}</li>
-          <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{T("Barème du DELF")}</strong>{T("Réussite à partir de 50 %, avec au moins 20 % à chaque épreuve (5 points sur 25). La production orale n’est pas évaluée.")}</li>
+          <li className="rounded-2xl border border-line bg-surface p-3"><strong className="block">{named(def?.level, T("Barème du DELF"))}</strong>{T("Réussite à partir de 50 %, avec au moins 20 % à chaque épreuve (5 points sur 25). La production orale n’est pas évaluée.")}</li>
         </ul>
       )}
       {delf && (
@@ -258,7 +261,7 @@ function ExamRunner({ exam, onSubmit }: { exam: ExamStartDto; onSubmit: (a: Answ
   );
 }
 
-function ExamResult({ result, onAgain }: { result: ExamResultDto; onAgain: () => void }) {
+function ExamResult({ level, result, onAgain }: { level?: string; result: ExamResultDto; onAgain: () => void }) {
   const topik = result.scaled?.max.system === 'topik';
   const toeic = result.scaled?.max.system === 'toeic';
   const hsk = result.scaled?.max.system === 'hsk';
@@ -302,7 +305,7 @@ function ExamResult({ result, onAgain }: { result: ExamResultDto; onAgain: () =>
             : result.scaled
             ? T("Barème du JLPT : réussite à {0}/{1}, avec au moins {2}/{3} en langue et lecture et {4}/{5} en écoute. Questions rédigées par Koto Quest, non officielles.", [result.scaled.max.passTotal, result.scaled.max.total, result.scaled.max.passLanguage, result.scaled.max.language, result.scaled.max.passListening, result.scaled.max.listening])
             : study.fr && result.sectionMinPercent === 20
-            ? T("D’après le barème du DELF : réussite à {0} % au total, avec au moins {1} % à chaque épreuve. La production orale n’est pas évaluée. Questions rédigées par Koto Quest, non officielles.", [result.passPercent, result.sectionMinPercent])
+            ? named(level, T("D’après le barème du DELF : réussite à {0} % au total, avec au moins {1} % à chaque épreuve. La production orale n’est pas évaluée. Questions rédigées par Koto Quest, non officielles.", [result.passPercent, result.sectionMinPercent]))
             : study.ar && result.sectionMinPercent === 0
             ? T("Seuil Koto Quest : {0} % au total. Le vrai CIMA ne se réussit ni ne se rate : il attribue un niveau par compétence. L’oral n’est pas évalué ici. Questions rédigées par Koto Quest, non officielles.", [result.passPercent])
             : T("Seuil Koto Quest : {0} % au total et au moins {1} % dans chaque section. Examen blanc non officiel.", [result.passPercent, result.sectionMinPercent])}

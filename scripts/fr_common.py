@@ -81,6 +81,10 @@ def write_level(code, title, region, region_en, order_, worlds):
     path = f'content/{code.lower()}/{code.lower()}.json'
     os.makedirs(os.path.join(ROOT, f'content/{code.lower()}'), exist_ok=True)
     earlier = [p for p in DELF_PATHS if p != path and os.path.exists(os.path.join(ROOT, p))]
+    # Un identifiant de leçon partagé par deux niveaux ferait disparaître l'une des deux leçons à la mise en base.
+    lessons = lambda l: [x['slug'] for w in l['worlds'] for c in w['chapters'] for x in c['lessons']]
+    taken = {s for p in earlier for s in lessons(json.load(open(os.path.join(ROOT, p), encoding='utf-8')))}
+    if taken & set(lessons(level)): raise SystemExit(f'leçon déjà présente dans un autre niveau : {taken & set(lessons(level))}')
     seen = {}
     for it in items_of(level):
         if it['meaning'] in seen: raise SystemExit(f"sens en double : {it['meaning']} ({seen[it['meaning']]}, {it['slug']})")

@@ -1,0 +1,3857 @@
+{
+ "contentVersion": "2026.12.28",
+ "level": {
+  "code": "DALFC1",
+  "title": "DALF C1 : le Cabinet des fées",
+  "region": "Paris des Lumières",
+  "order": 56
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau C1 du CECRL et préparent au DALF C1, mais ne sont pas des listes officielles de France Éducation international.",
+ "worlds": [
+  {
+   "slug": "dalfc1-w1",
+   "title": "Le géant du café Procope",
+   "region": "Paris des Lumières",
+   "description": "Reconnaître le subjonctif imparfait, déceler l’ironie et manier l’inversion du sujet.",
+   "boss": {
+    "name": "Micromégas de Sirius",
+    "glyph": "∞",
+    "intro": "Micromégas, haut de huit lieues, s’est penché sur le café Procope pour écouter les philosophes. Il ne dit jamais tout à fait ce qu’il pense : entends ce qu’il sous-entend."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w1-c1",
+     "title": "Vu de très haut",
+     "lessons": [
+      {
+       "slug": "fr-subjonctif-imparfait",
+       "title": "Qu’il fût, qu’elle eût : le subjonctif imparfait",
+       "objective": "Reconnaître un temps réservé à l’écrit littéraire.",
+       "minutes": 11,
+       "explanation": [
+        "⁠After a past-tense verb, classical French uses the imperfect subjunctive where modern French uses the present: Il voulait qu’elle vînt = Il voulait qu’elle vienne. You only need to recognise it; using it in an exam essay would sound odd.⁠",
+        "⁠In practice you meet the il/elle form, which always has a circumflex: qu’il parlât, qu’il finît, qu’il fût, qu’il eût. Compare the passé simple without the accent: il fut, il eut, il finit.⁠",
+        "⁠With a past participle, eût and fût have a second use: they stand for the past conditional. Il eût préféré se taire = Il aurait préféré se taire. Hence the set phrase Qui l’eût cru ? (Who would have thought it?).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-si-fut",
+         "kind": "grammar",
+         "front": "qu’il fût",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠(that) he was / were (literary subjunctive)⁠"
+        },
+        {
+         "slug": "gram-fr-si-eut",
+         "kind": "grammar",
+         "front": "qu’elle eût",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠(that) she had (literary subjunctive)⁠"
+        },
+        {
+         "slug": "gram-fr-si-parlat",
+         "kind": "grammar",
+         "front": "qu’il parlât",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠(that) he spoke (literary subjunctive)⁠"
+        },
+        {
+         "slug": "gram-fr-si-vint",
+         "kind": "grammar",
+         "front": "qu’elle vînt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠(that) she came (literary subjunctive)⁠"
+        },
+        {
+         "slug": "gram-fr-eut-prefere",
+         "kind": "grammar",
+         "front": "il eût préféré",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he would have preferred (literary)⁠"
+        },
+        {
+         "slug": "fr-desuet",
+         "kind": "vocabulary",
+         "front": "désuet / désuète",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠old-fashioned, quaint⁠"
+        },
+        {
+         "slug": "fr-le-lecteur",
+         "kind": "vocabulary",
+         "front": "le lecteur / la lectrice",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the reader⁠"
+        },
+        {
+         "slug": "fr-le-philosophe",
+         "kind": "vocabulary",
+         "front": "le philosophe / la philosophe",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the philosopher⁠"
+        },
+        {
+         "slug": "fr-se-taire",
+         "kind": "vocabulary",
+         "front": "se taire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to keep silent, to stop talking⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le géant attendit que le philosophe se tût.",
+         "reading": null,
+         "fr": "⁠The giant waited for the philosopher to stop talking.⁠"
+        },
+        {
+         "jp": "Bien qu’il fût minuscule, l’homme parlait avec assurance.",
+         "reading": null,
+         "fr": "⁠Although he was tiny, the man spoke with confidence.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which form is the imperfect subjunctive?⁠",
+         "sentence": "Il fallait qu’elle ＿ le lendemain.",
+         "choices": [
+          "⁠partît⁠",
+          "⁠partit⁠",
+          "⁠parti⁠"
+         ],
+         "answer": "⁠partît⁠",
+         "explanation": "⁠The circumflex marks the subjunctive: qu’elle partît. Without it, partit is the passé simple.⁠",
+         "translation": "⁠She had to leave the next day.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which everyday form means the same as « eût aimé »?⁠",
+         "sentence": "Elle ＿ rester au café.",
+         "choices": [
+          "⁠aurait aimé⁠",
+          "⁠avait aimé⁠",
+          "⁠aura aimé⁠"
+         ],
+         "answer": "⁠aurait aimé⁠",
+         "explanation": "⁠Eût + past participle = past conditional.⁠",
+         "translation": "⁠She would have liked to stay at the café.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠In modern French, « Je craignais qu’il ne fût malade » becomes:⁠",
+         "sentence": "Je craignais qu’il ne ＿ malade.",
+         "choices": [
+          "⁠soit⁠",
+          "⁠était⁠",
+          "⁠serait⁠"
+         ],
+         "answer": "⁠soit⁠",
+         "explanation": "⁠Today the present subjunctive replaces the imperfect.⁠",
+         "translation": "⁠I was afraid he was ill.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il eût mieux valu se taire.",
+         "translation": "⁠It would have been better to say nothing.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Eût valu = aurait valu.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-ironie",
+       "title": "Ce n’est pas une lumière : ironie et litote",
+       "objective": "Comprendre ce qu’un auteur veut dire sans le dire.",
+       "minutes": 10,
+       "explanation": [
+        "⁠La litote says less to mean more: Ce n’est pas mauvais = it is very good. L’euphémisme softens: il nous a quittés = he has died. L’hyperbole exaggerates: Je te l’ai dit mille fois.⁠",
+        "⁠L’antiphrase says the opposite: Quel courage ! about someone who has just run away. The clues are a contradiction with the facts, praise that goes too far, or a tiny reason after a grand claim.⁠",
+        "⁠To describe the tone in an exam answer: ironique, moqueur, admiratif, indigné, amer (bitter), détaché. Un clin d’œil au lecteur is a knowing wink; un sous-entendu is something hinted at.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-litote",
+         "kind": "vocabulary",
+         "front": "la litote",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠understatement⁠"
+        },
+        {
+         "slug": "fr-l-antiphrase",
+         "kind": "vocabulary",
+         "front": "l’antiphrase",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠saying the opposite of what one means⁠"
+        },
+        {
+         "slug": "fr-l-euphemisme",
+         "kind": "vocabulary",
+         "front": "l’euphémisme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the euphemism⁠"
+        },
+        {
+         "slug": "fr-le-sous-entendu",
+         "kind": "vocabulary",
+         "front": "le sous-entendu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the insinuation, what is hinted at⁠"
+        },
+        {
+         "slug": "fr-sous-entendre",
+         "kind": "vocabulary",
+         "front": "sous-entendre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to imply⁠"
+        },
+        {
+         "slug": "fr-moqueur",
+         "kind": "vocabulary",
+         "front": "moqueur / moqueuse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠mocking⁠"
+        },
+        {
+         "slug": "fr-amer",
+         "kind": "vocabulary",
+         "front": "amer / amère",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠bitter⁠"
+        },
+        {
+         "slug": "fr-au-second-degre",
+         "kind": "vocabulary",
+         "front": "au second degré",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠tongue in cheek, not literally⁠"
+        },
+        {
+         "slug": "fr-au-pied-de-la-lettre",
+         "kind": "vocabulary",
+         "front": "au pied de la lettre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠literally (taking words at face value)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "« Votre discours m’a beaucoup reposé », dit-il au second degré.",
+         "reading": null,
+         "fr": "⁠“Your speech was most restful,” he said, tongue in cheek.⁠"
+        },
+        {
+         "jp": "Ne prends pas tout ce qu’il dit au pied de la lettre.",
+         "reading": null,
+         "fr": "⁠Don’t take everything he says literally.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠A litotes: choose the word that means it is far away.⁠",
+         "sentence": "Ce n’est pas tout ＿.",
+         "choices": [
+          "⁠près⁠",
+          "⁠loin⁠",
+          "⁠droit⁠"
+         ],
+         "answer": "⁠près⁠",
+         "explanation": "⁠Saying it is not very near = it is a long way. The litotes says less to mean more.⁠",
+         "translation": "⁠It’s not exactly next door.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Bravo, tu as encore cassé un verre !",
+         "translation": "⁠The speaker is full of admiration.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠An antiphrase: the praise contradicts the facts.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "« Il n’est pas idiot » pour « il est très intelligent », c’est une ＿.",
+         "choices": [
+          "⁠litote⁠",
+          "⁠antiphrase⁠",
+          "⁠hyperbole⁠"
+         ],
+         "answer": "⁠litote⁠",
+         "explanation": "⁠Less is said in order to suggest more: une litote. An antiphrase would say the exact opposite of what is meant.⁠",
+         "translation": "⁠“He’s no fool” for “he is very clever” is an understatement.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un philosophe⁠",
+           "jp": "J’ai lu votre livre en une soirée : je n’avais plus de somnifères."
+          }
+         ],
+         "translation": "⁠He is not paying a compliment.⁠",
+         "choices": [
+          "⁠Vous insinuez qu’il est ennuyeux ?⁠",
+          "⁠Merci, vous êtes trop aimable !⁠",
+          "⁠Vous devriez dormir davantage.⁠"
+         ],
+         "answer": "⁠Vous insinuez qu’il est ennuyeux ?⁠",
+         "explanation": "⁠He needed the book to fall asleep: the remark is ironic. Insinuer = to imply something unpleasant.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w1-c2",
+     "title": "L’art de la phrase",
+     "lessons": [
+      {
+       "slug": "fr-inversion",
+       "title": "À peine était-il assis : l’inversion",
+       "objective": "Placer le sujet après le verbe dans un style soutenu.",
+       "minutes": 10,
+       "explanation": [
+        "⁠At the head of a sentence, some words call for inversion in formal French: À peine était-il assis que…, Sans doute a-t-elle raison, Peut-être viendront-ils, Du moins le croit-il.⁠",
+        "⁠Aussi at the start of a clause does not mean “also” but “therefore”: Il pleuvait ; aussi sommes-nous restés. For “also”, put aussi after the verb.⁠",
+        "⁠With a noun, keep the noun and add a pronoun: Peut-être le roi viendra-t-il. The -t- only separates two vowels: viendra-t-il, a-t-elle. In speech, use que instead: Peut-être que le roi viendra.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-a-peine-que",
+         "kind": "grammar",
+         "front": "à peine… que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠hardly … when⁠"
+        },
+        {
+         "slug": "gram-fr-sans-doute-inv",
+         "kind": "grammar",
+         "front": "sans doute a-t-elle…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠she has probably … (formal inversion)⁠"
+        },
+        {
+         "slug": "gram-fr-peut-etre-inv",
+         "kind": "grammar",
+         "front": "peut-être viendra-t-il",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠perhaps he will come (formal inversion)⁠"
+        },
+        {
+         "slug": "gram-fr-aussi-inv",
+         "kind": "grammar",
+         "front": "aussi + inversion",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠therefore, and so (at the start of a clause)⁠"
+        },
+        {
+         "slug": "gram-fr-du-moins",
+         "kind": "grammar",
+         "front": "du moins",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠at least, or so (restricting a claim)⁠"
+        },
+        {
+         "slug": "gram-fr-encore-inv",
+         "kind": "grammar",
+         "front": "encore faut-il + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠one still has to⁠"
+        },
+        {
+         "slug": "fr-la-tournure",
+         "kind": "vocabulary",
+         "front": "la tournure",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the turn of phrase⁠"
+        },
+        {
+         "slug": "fr-soutenu",
+         "kind": "vocabulary",
+         "front": "soutenu / soutenue",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠formal, elevated (style)⁠"
+        },
+        {
+         "slug": "fr-l-aisance",
+         "kind": "vocabulary",
+         "front": "l’aisance",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠ease, fluency⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "À peine avait-il ouvert la bouche que tout le café éclata de rire.",
+         "reading": null,
+         "fr": "⁠Hardly had he opened his mouth when the whole café burst out laughing.⁠"
+        },
+        {
+         "jp": "Les pages s’étaient envolées ; aussi fallut-il les chercher dans tout Paris.",
+         "reading": null,
+         "fr": "⁠The pages had flown away; and so they had to be searched for all over Paris.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Sans doute ＿ oublié l’heure.",
+         "choices": [
+          "⁠a-t-il⁠",
+          "⁠il a⁠",
+          "⁠a-il⁠"
+         ],
+         "answer": "⁠a-t-il⁠",
+         "explanation": "⁠Sans doute at the head of a formal sentence: inversion, with -t- between two vowels.⁠",
+         "translation": "⁠He has probably forgotten the time.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "À peine étions-nous arrivés ＿ l’orage éclata.",
+         "choices": [
+          "⁠que⁠",
+          "⁠quand même⁠",
+          "⁠lorsqu’il⁠"
+         ],
+         "answer": "⁠que⁠",
+         "explanation": "⁠À peine… que: the second part starts with que.⁠",
+         "translation": "⁠Hardly had we arrived when the storm broke.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il était fatigué ; aussi est-il rentré.",
+         "translation": "⁠He went home because he was tired.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Aussi + inversion = therefore.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “Perhaps the king will change his mind.”⁠",
+         "answer": [
+          "⁠Peut-être⁠",
+          "⁠le roi⁠",
+          "⁠changera-t-il⁠",
+          "⁠d’avis.⁠"
+         ],
+         "explanation": "⁠The noun stays in front and a pronoun is added after the verb.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-w2",
+   "title": "Le Canard de Vaucanson",
+   "region": "Paris des Lumières",
+   "description": "Mettre une idée en relief, manier les négations fines et parler de démarche scientifique.",
+   "boss": {
+    "name": "Le Canard automate",
+    "glyph": "÷",
+    "intro": "Quatre cents pièces par aile : le Canard de Vaucanson bat des plumes de cuivre et prétend digérer comme un vrai. Démonte ses affirmations une à une, sans forcer le mécanisme."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w2-c1",
+     "title": "Les rouages de la phrase",
+     "lessons": [
+      {
+       "slug": "fr-mise-en-relief",
+       "title": "Ce n’est qu’en essayant que… : mettre en relief",
+       "objective": "Attirer l’attention sur un élément précis.",
+       "minutes": 10,
+       "explanation": [
+        "⁠You know c’est… qui and c’est… que. Add a restriction: Ce n’est qu’en essayant que l’on comprend (Only by trying does one understand). Or a contrast: C’est moins un jouet qu’une expérience.⁠",
+        "⁠Pull an element to the front and pick it up again: Ce mécanisme, je l’ai étudié. Pour ce qui est de + noun and En ce qui concerne + noun announce a topic; quant à often marks a contrast.⁠",
+        "⁠To single something out: à savoir (namely), en l’occurrence (in this case), notamment (in particular), ne serait-ce que (if only): Essaie, ne serait-ce qu’une fois.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-ce-n-est-que",
+         "kind": "grammar",
+         "front": "ce n’est qu’en… que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠only by doing … (does one)⁠"
+        },
+        {
+         "slug": "gram-fr-c-est-moins-que",
+         "kind": "grammar",
+         "front": "c’est moins… que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it is not so much … as⁠"
+        },
+        {
+         "slug": "gram-fr-pour-ce-qui-est",
+         "kind": "grammar",
+         "front": "pour ce qui est de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠as far as … goes⁠"
+        },
+        {
+         "slug": "gram-fr-en-ce-qui-concerne",
+         "kind": "grammar",
+         "front": "en ce qui concerne",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠with regard to⁠"
+        },
+        {
+         "slug": "gram-fr-ne-serait-ce-que",
+         "kind": "grammar",
+         "front": "ne serait-ce que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠if only (as a minimum)⁠"
+        },
+        {
+         "slug": "fr-a-savoir",
+         "kind": "vocabulary",
+         "front": "à savoir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠namely, that is to say⁠"
+        },
+        {
+         "slug": "fr-en-l-occurrence",
+         "kind": "vocabulary",
+         "front": "en l’occurrence",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in this case, as it happens⁠"
+        },
+        {
+         "slug": "fr-notamment",
+         "kind": "vocabulary",
+         "front": "notamment",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in particular, notably⁠"
+        },
+        {
+         "slug": "fr-le-rouage",
+         "kind": "vocabulary",
+         "front": "le rouage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the cog, the inner workings⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Ce n’est qu’en démontant la machine que l’on découvrit la supercherie.",
+         "reading": null,
+         "fr": "⁠Only by taking the machine apart did people discover the trick.⁠"
+        },
+        {
+         "jp": "Il manque une pièce, en l’occurrence la plus petite.",
+         "reading": null,
+         "fr": "⁠A part is missing, in this case the smallest one.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Ce n’est qu’après trois essais ＿ le canard a bougé.",
+         "choices": [
+          "⁠que⁠",
+          "⁠qui⁠",
+          "⁠dont⁠"
+         ],
+         "answer": "⁠que⁠",
+         "explanation": "⁠Ce n’est que… que: the emphasised element sits between the two.⁠",
+         "translation": "⁠It was only after three attempts that the duck moved.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Viens nous voir, ne ＿-ce qu’une heure.",
+         "choices": [
+          "⁠serait⁠",
+          "⁠sera⁠",
+          "⁠soit⁠"
+         ],
+         "answer": "⁠serait⁠",
+         "explanation": "⁠The set phrase ne serait-ce que = if only.⁠",
+         "translation": "⁠Come and see us, if only for an hour.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Une seule personne connaît le code, à ＿ la directrice.",
+         "choices": [
+          "⁠savoir⁠",
+          "⁠connaître⁠",
+          "⁠dire⁠"
+         ],
+         "answer": "⁠savoir⁠",
+         "explanation": "⁠À savoir introduces a precise identification.⁠",
+         "translation": "⁠Only one person knows the code, namely the director.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "C’est moins un échec qu’une étape.",
+         "translation": "⁠The speaker sees it above all as a step.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠C’est moins A que B: B is the better description.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-negations-fines",
+       "title": "Guère, nullement, non sans mal : négations fines",
+       "objective": "Doser une négation et repérer un « ne » qui ne nie rien.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Degrees: ne… guère (hardly), ne… nullement or aucunement (not in the least), ne… point (literary for pas). Nul, at the head of a sentence, means nobody: Nul n’est parfait.⁠",
+        "⁠Ne alone can negate after pouvoir, savoir, oser, cesser: Il ne cesse de parler. But after craindre, éviter, avant que, à moins que and comparisons, ne is explétif, an ornament: Il est plus rusé qu’il ne paraît (than he seems).⁠",
+        "⁠Two negatives make a cautious positive: non sans mal (not without difficulty), Ce n’est pas impossible, On ne peut pas ne pas y penser (one can’t help thinking of it).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-ne-guere",
+         "kind": "grammar",
+         "front": "ne… guère",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠hardly, not much⁠"
+        },
+        {
+         "slug": "gram-fr-ne-nullement",
+         "kind": "grammar",
+         "front": "ne… nullement",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠not in the least⁠"
+        },
+        {
+         "slug": "gram-fr-nul-ne",
+         "kind": "grammar",
+         "front": "nul ne…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠no one … (formal)⁠"
+        },
+        {
+         "slug": "gram-fr-ne-cesse-de",
+         "kind": "grammar",
+         "front": "il ne cesse de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he keeps on, he never stops⁠"
+        },
+        {
+         "slug": "gram-fr-non-sans",
+         "kind": "grammar",
+         "front": "non sans",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠not without⁠"
+        },
+        {
+         "slug": "gram-fr-plus-que-ne",
+         "kind": "grammar",
+         "front": "plus… qu’il ne paraît",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠more … than it seems⁠"
+        },
+        {
+         "slug": "fr-la-piece-meca",
+         "kind": "vocabulary",
+         "front": "le mécanisme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the mechanism⁠"
+        },
+        {
+         "slug": "fr-la-supercherie",
+         "kind": "vocabulary",
+         "front": "la supercherie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the trickery, the hoax⁠"
+        },
+        {
+         "slug": "fr-ruse",
+         "kind": "vocabulary",
+         "front": "rusé / rusée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠cunning, crafty⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le public n’était guère convaincu, mais il applaudit.",
+         "reading": null,
+         "fr": "⁠The audience was hardly convinced, but it applauded.⁠"
+        },
+        {
+         "jp": "Il a réparé l’automate, non sans mal.",
+         "reading": null,
+         "fr": "⁠He repaired the automaton, not without difficulty.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "＿ n’est censé ignorer la loi.",
+         "choices": [
+          "⁠Nul⁠",
+          "⁠Aucunement⁠",
+          "⁠Guère⁠"
+         ],
+         "answer": "⁠Nul⁠",
+         "explanation": "⁠Nul ne… = no one. This is a well-known legal principle.⁠",
+         "translation": "⁠Ignorance of the law is no excuse.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Elle est moins naïve qu’il ne le croit.",
+         "translation": "⁠He thinks she is more naive than she really is.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠After a comparison, ne is explétif: it does not negate anything.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Je n’ai guère dormi.",
+         "translation": "⁠The speaker slept well.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Ne… guère = hardly.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le téléphone ne ＿ de sonner.",
+         "choices": [
+          "⁠cesse⁠",
+          "⁠finit⁠",
+          "⁠arrête⁠"
+         ],
+         "answer": "⁠cesse⁠",
+         "explanation": "⁠With cesser, ne alone is enough: ne cesser de.⁠",
+         "translation": "⁠The phone keeps on ringing.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w2-c2",
+     "title": "La preuve par l’expérience",
+     "lessons": [
+      {
+       "slug": "fr-sciences",
+       "title": "Émettre une hypothèse : la démarche scientifique",
+       "objective": "Présenter une recherche et en mesurer les limites.",
+       "minutes": 10,
+       "explanation": [
+        "⁠The steps: émettre une hypothèse (to put forward), mener une expérience (to conduct an experiment), recueillir des données (to collect), en tirer une conclusion. Un chercheur, une chercheuse; un échantillon is the sample.⁠",
+        "⁠Strength of a result: l’étude démontre (proves), met en évidence (brings to light), laisse penser que, tend à montrer que. A careful writer picks the weakest verb that is true.⁠",
+        "⁠Careful: une expérience is both an experiment and experience; expérimenté means experienced. Évidence in French is something obvious: evidence is la preuve or les données.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-l-hypothese",
+         "kind": "vocabulary",
+         "front": "émettre une hypothèse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to put forward a hypothesis⁠"
+        },
+        {
+         "slug": "fr-mener",
+         "kind": "vocabulary",
+         "front": "mener une expérience",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to conduct an experiment⁠"
+        },
+        {
+         "slug": "fr-recueillir",
+         "kind": "vocabulary",
+         "front": "recueillir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to collect, to gather⁠"
+        },
+        {
+         "slug": "fr-l-echantillon",
+         "kind": "vocabulary",
+         "front": "l’échantillon",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the sample⁠"
+        },
+        {
+         "slug": "fr-le-chercheur",
+         "kind": "vocabulary",
+         "front": "le chercheur / la chercheuse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the researcher⁠"
+        },
+        {
+         "slug": "fr-mettre-en-evidence",
+         "kind": "vocabulary",
+         "front": "mettre en évidence",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to bring to light, to highlight⁠"
+        },
+        {
+         "slug": "fr-demontrer",
+         "kind": "vocabulary",
+         "front": "démontrer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to demonstrate, to prove⁠"
+        },
+        {
+         "slug": "fr-la-portee",
+         "kind": "vocabulary",
+         "front": "la portée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the scope, the significance⁠"
+        },
+        {
+         "slug": "fr-le-progres-sc",
+         "kind": "vocabulary",
+         "front": "la percée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the breakthrough⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "L’échantillon étant réduit, la portée de l’étude reste limitée.",
+         "reading": null,
+         "fr": "⁠As the sample is small, the scope of the study remains limited.⁠"
+        },
+        {
+         "jp": "Ces travaux tendent à montrer que le sommeil favorise la mémoire.",
+         "reading": null,
+         "fr": "⁠This work tends to show that sleep helps memory.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Les chercheurs ont ＿ une expérience sur deux cents volontaires.",
+         "choices": [
+          "⁠mené⁠",
+          "⁠émis⁠",
+          "⁠tiré⁠"
+         ],
+         "answer": "⁠mené⁠",
+         "explanation": "⁠Mener une expérience; émettre une hypothèse; tirer une conclusion.⁠",
+         "translation": "⁠The researchers conducted an experiment on two hundred volunteers.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "L’enquête ne porte que sur dix personnes : l’＿ est trop petit.",
+         "choices": [
+          "⁠échantillon⁠",
+          "⁠évidence⁠",
+          "⁠hypothèse⁠"
+         ],
+         "answer": "⁠échantillon⁠",
+         "explanation": "⁠Un échantillon = a sample.⁠",
+         "translation": "⁠The survey covers only ten people: the sample is too small.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "L’étude laisse penser que le bruit nuit à l’attention.",
+         "translation": "⁠The study gives definite proof.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Laisser penser que = to suggest: this is a cautious claim.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Canard⁠",
+           "jp": "Je digère, donc je vis : c’est scientifique !"
+          }
+         ],
+         "translation": "⁠Question his method.⁠",
+         "choices": [
+          "⁠Une seule observation ne suffit pas à le démontrer.⁠",
+          "⁠Votre échantillon est délicieux.⁠",
+          "⁠J’ai beaucoup d’expérience en cuisine.⁠"
+         ],
+         "answer": "⁠Une seule observation ne suffit pas à le démontrer.⁠",
+         "explanation": "⁠One observation is not a proof: you need repeated experiments.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-w3",
+   "title": "Les cendres du Phénix",
+   "region": "Paris des Lumières",
+   "description": "Ordonner des actions passées, suivre une évolution et parler de mémoire et de patrimoine.",
+   "boss": {
+    "name": "Le Phénix de Babylone",
+    "glyph": "≈",
+    "intro": "Au jardin du Luxembourg, le Phénix n’est plus qu’un tas de cendres tièdes. Il renaîtra si quelqu’un raconte sa vie dans l’ordre, sans confondre ce qui avait déjà brûlé et ce qui brûlait encore."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w3-c1",
+     "title": "Avant, pendant, après",
+     "lessons": [
+      {
+       "slug": "fr-passe-anterieur",
+       "title": "Quand il eut fini : le passé antérieur",
+       "objective": "Lire un récit à deux niveaux de passé.",
+       "minutes": 9,
+       "explanation": [
+        "⁠In a story told in the passé simple, the action just before it takes the passé antérieur: avoir or être in the passé simple + past participle. Quand il eut fini, il sortit. Dès qu’elle fut partie, tout changea.⁠",
+        "⁠You find it after quand, lorsque, dès que, après que, aussitôt que and à peine. In everyday French, use the plus-que-parfait or, more simply, après avoir + participle.⁠",
+        "⁠Do not confuse il eut fini (indicative, no accent: he had finished) with qu’il eût fini (subjunctive, accent). The little hat changes the mood.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-pa-eut",
+         "kind": "grammar",
+         "front": "quand il eut fini",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠when he had finished (literary)⁠"
+        },
+        {
+         "slug": "gram-fr-pa-fut",
+         "kind": "grammar",
+         "front": "dès qu’elle fut partie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠as soon as she had left (literary)⁠"
+        },
+        {
+         "slug": "gram-fr-aussitot-que",
+         "kind": "grammar",
+         "front": "aussitôt que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the moment that, immediately after⁠"
+        },
+        {
+         "slug": "gram-fr-apres-que",
+         "kind": "grammar",
+         "front": "après que + indicatif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠after (someone has done)⁠"
+        },
+        {
+         "slug": "gram-fr-sitot-dit",
+         "kind": "grammar",
+         "front": "sitôt dit, sitôt fait",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠no sooner said than done⁠"
+        },
+        {
+         "slug": "fr-renaitre",
+         "kind": "vocabulary",
+         "front": "renaître",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to be reborn, to revive⁠"
+        },
+        {
+         "slug": "fr-la-cendre",
+         "kind": "vocabulary",
+         "front": "la cendre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠ash⁠"
+        },
+        {
+         "slug": "fr-s-eteindre",
+         "kind": "vocabulary",
+         "front": "s’éteindre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to go out (fire), to pass away⁠"
+        },
+        {
+         "slug": "fr-raviver",
+         "kind": "vocabulary",
+         "front": "raviver",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to revive, to rekindle⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Lorsque le feu se fut éteint, un œuf apparut dans la cendre.",
+         "reading": null,
+         "fr": "⁠When the fire had gone out, an egg appeared in the ash.⁠"
+        },
+        {
+         "jp": "Après qu’il eut parlé, nul n’osa répondre.",
+         "reading": null,
+         "fr": "⁠After he had spoken, no one dared to answer.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Dès qu’il ＿ lu la lettre, il partit.",
+         "choices": [
+          "⁠eut⁠",
+          "⁠eût⁠",
+          "⁠fut⁠"
+         ],
+         "answer": "⁠eut⁠",
+         "explanation": "⁠Dès que takes the indicative: eut, without the circumflex.⁠",
+         "translation": "⁠As soon as he had read the letter, he left.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Quand les invités ＿ sortis, elle pleura.",
+         "choices": [
+          "⁠furent⁠",
+          "⁠eurent⁠",
+          "⁠fussent⁠"
+         ],
+         "answer": "⁠furent⁠",
+         "explanation": "⁠Sortir takes être: furent sortis.⁠",
+         "translation": "⁠When the guests had gone out, she wept.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Say the same in everyday French.⁠",
+         "sentence": "＿ dîné, il se coucha.",
+         "choices": [
+          "⁠Après avoir⁠",
+          "⁠Après que⁠",
+          "⁠Avant de⁠"
+         ],
+         "answer": "⁠Après avoir⁠",
+         "explanation": "⁠Après avoir + past participle, with the same subject.⁠",
+         "translation": "⁠After having dinner, he went to bed.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “Hardly had she closed the door when the wind rose.”⁠",
+         "answer": [
+          "⁠À peine⁠",
+          "⁠eut-elle fermé⁠",
+          "⁠la porte⁠",
+          "⁠que le vent⁠",
+          "⁠se leva.⁠"
+         ],
+         "explanation": "⁠À peine + inversion + que.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-evolution",
+       "title": "Au fur et à mesure, d’ores et déjà : suivre une évolution",
+       "objective": "Situer finement une action dans la durée.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Two changes that go together: au fur et à mesure que, à mesure que (as). À mesure que la ville grandit, les jardins rétrécissent. Plus… plus works too: Plus on lit, plus on doute.⁠",
+        "⁠Points in time: d’emblée (from the outset), d’ores et déjà (already, as of now), désormais (from now on), jadis (in days gone by), naguère (not long ago), à l’heure actuelle (at present).⁠",
+        "⁠Duration and limit: au fil des siècles (over the centuries), le temps de + infinitive (just long enough to), d’ici à ce que + subjunctive (by the time).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-au-fur-et-a-mesure",
+         "kind": "grammar",
+         "front": "au fur et à mesure que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠as (gradually, at the same pace)⁠"
+        },
+        {
+         "slug": "gram-fr-plus-plus",
+         "kind": "grammar",
+         "front": "plus… plus…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the more … the more …⁠"
+        },
+        {
+         "slug": "fr-d-emblee",
+         "kind": "vocabulary",
+         "front": "d’emblée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠from the outset, straight away⁠"
+        },
+        {
+         "slug": "fr-d-ores-et-deja",
+         "kind": "vocabulary",
+         "front": "d’ores et déjà",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠already, as of now⁠"
+        },
+        {
+         "slug": "fr-desormais",
+         "kind": "vocabulary",
+         "front": "désormais",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠from now on, henceforth⁠"
+        },
+        {
+         "slug": "fr-jadis",
+         "kind": "vocabulary",
+         "front": "jadis",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in days gone by⁠"
+        },
+        {
+         "slug": "fr-naguere",
+         "kind": "vocabulary",
+         "front": "naguère",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠not so long ago⁠"
+        },
+        {
+         "slug": "fr-au-fil-de",
+         "kind": "vocabulary",
+         "front": "au fil de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠over the course of⁠"
+        },
+        {
+         "slug": "fr-a-l-heure-actuelle",
+         "kind": "vocabulary",
+         "front": "à l’heure actuelle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠at the present time⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Au fil des siècles, le conte s’est transformé sans jamais disparaître.",
+         "reading": null,
+         "fr": "⁠Over the centuries, the tale has changed without ever dying out.⁠"
+        },
+        {
+         "jp": "Trente volumes sont d’ores et déjà imprimés.",
+         "reading": null,
+         "fr": "⁠Thirty volumes have already been printed.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le magasin a changé de propriétaire : ＿, il ouvrira le dimanche.",
+         "choices": [
+          "⁠désormais⁠",
+          "⁠jadis⁠",
+          "⁠naguère⁠"
+         ],
+         "answer": "⁠désormais⁠",
+         "explanation": "⁠Désormais opens a new period; jadis and naguère look back.⁠",
+         "translation": "⁠The shop has changed hands: from now on it will open on Sundays.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Elle a refusé d’＿, sans même lire le contrat.",
+         "choices": [
+          "⁠emblée⁠",
+          "⁠ores⁠",
+          "⁠ici⁠"
+         ],
+         "answer": "⁠emblée⁠",
+         "explanation": "⁠D’emblée = straight away.⁠",
+         "translation": "⁠She refused straight away, without even reading the contract.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Au ＿ et à mesure que nous montions, l’air se rafraîchissait.",
+         "choices": [
+          "⁠fur⁠",
+          "⁠fil⁠",
+          "⁠feu⁠"
+         ],
+         "answer": "⁠fur⁠",
+         "explanation": "⁠Fur only survives in this phrase.⁠",
+         "translation": "⁠As we climbed, the air grew cooler.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Naguère encore, on lisait ces contes à la veillée.",
+         "translation": "⁠The speaker is talking about the recent past.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Naguère comes from “il n’y a guère” : it is not long ago. Jadis is much further back.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w3-c2",
+     "title": "Ce qui mérite de durer",
+     "lessons": [
+      {
+       "slug": "fr-patrimoine",
+       "title": "Transmettre, restaurer, réinventer : le patrimoine",
+       "objective": "Débattre de culture, de mémoire et de création.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Le patrimoine is what a society inherits and passes on: monuments, but also recipes, songs and skills (un savoir-faire). To act on it: transmettre, préserver, restaurer, tomber dans l’oubli (to sink into oblivion).⁠",
+        "⁠The debate: figer une œuvre (to freeze it) or la réinventer? Authentique, une copie conforme, une adaptation fidèle. À quel prix ? is a useful question to open a paragraph.⁠",
+        "⁠Culture policy: une subvention (a grant), le mécénat (private patronage), l’accès à la culture. La culture de masse is opposed to la culture savante; the exam loves this contrast.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-patrimoine",
+         "kind": "vocabulary",
+         "front": "le patrimoine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠heritage⁠"
+        },
+        {
+         "slug": "fr-transmettre",
+         "kind": "vocabulary",
+         "front": "transmettre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to pass on, to hand down⁠"
+        },
+        {
+         "slug": "fr-le-savoir-faire",
+         "kind": "vocabulary",
+         "front": "le savoir-faire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠know-how, craft skills⁠"
+        },
+        {
+         "slug": "fr-tomber-dans-l-oubli",
+         "kind": "vocabulary",
+         "front": "tomber dans l’oubli",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to sink into oblivion⁠"
+        },
+        {
+         "slug": "fr-figer",
+         "kind": "vocabulary",
+         "front": "figer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to freeze, to fix in place⁠"
+        },
+        {
+         "slug": "fr-la-subvention",
+         "kind": "vocabulary",
+         "front": "la subvention",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the grant, the subsidy⁠"
+        },
+        {
+         "slug": "fr-le-mecenat",
+         "kind": "vocabulary",
+         "front": "le mécénat",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠patronage, sponsorship of the arts⁠"
+        },
+        {
+         "slug": "fr-la-posterite",
+         "kind": "vocabulary",
+         "front": "la postérité",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠posterity⁠"
+        },
+        {
+         "slug": "fr-perenne",
+         "kind": "vocabulary",
+         "front": "pérenne",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠lasting, long-term⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Sans subvention pérenne, ce musée finira par fermer.",
+         "reading": null,
+         "fr": "⁠Without lasting funding, this museum will end up closing.⁠"
+        },
+        {
+         "jp": "Ces artisans transmettent un savoir-faire vieux de trois siècles.",
+         "reading": null,
+         "fr": "⁠These craftspeople pass on know-how that is three centuries old.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Son œuvre est tombée dans l’＿ : plus personne ne la lit.",
+         "choices": [
+          "⁠oubli⁠",
+          "⁠avenir⁠",
+          "⁠écrit⁠"
+         ],
+         "answer": "⁠oubli⁠",
+         "explanation": "⁠Tomber dans l’oubli = to be forgotten.⁠",
+         "translation": "⁠Her work has sunk into oblivion: nobody reads it any more.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Une banque finance la restauration : c’est du ＿.",
+         "choices": [
+          "⁠mécénat⁠",
+          "⁠patrimoine⁠",
+          "⁠savoir-faire⁠"
+         ],
+         "answer": "⁠mécénat⁠",
+         "explanation": "⁠Private support for the arts = le mécénat.⁠",
+         "translation": "⁠A bank is funding the restoration: that is sponsorship.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "À trop vouloir protéger une tradition, on risque de la figer.",
+         "translation": "⁠Too much protection can stop a tradition from living.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Figer = to freeze.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une spectatrice⁠",
+           "jp": "Moderniser Molière ? Quel manque de respect !"
+          }
+         ],
+         "translation": "⁠You defend modern stagings.⁠",
+         "choices": [
+          "⁠Une œuvre que l’on cesse de réinventer finit par mourir.⁠",
+          "⁠Molière n’a pas répondu à ma lettre.⁠",
+          "⁠Je préfère les meubles modernes.⁠"
+         ],
+         "answer": "⁠Une œuvre que l’on cesse de réinventer finit par mourir.⁠",
+         "explanation": "⁠Answer with a principle, not with a personal taste.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-w4",
+   "title": "Sur la piste de la Chienne de la reine",
+   "region": "Paris des Lumières",
+   "description": "Doser sa certitude, construire des hypothèses et parler d’enquête et de justice.",
+   "boss": {
+    "name": "La Chienne de la reine",
+    "glyph": "√",
+    "intro": "Quelques traces dans le sable, et Zadig décrivit la Chienne de la reine sans l’avoir jamais vue. On le jeta en prison pour cela. Déduis avec prudence, et dis toujours à quel point tu en es sûr."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w4-c1",
+     "title": "Des traces dans le sable",
+     "lessons": [
+      {
+       "slug": "fr-degres-certitude",
+       "title": "Il se peut que, il y a fort à parier : doser sa certitude",
+       "objective": "Affirmer ni trop, ni trop peu.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Strong: Il ne fait aucun doute que, Force est de constater que (one has to admit that), both + indicative. Likely: Il y a fort à parier que (it’s a safe bet that) + indicative. Possible: Il se peut que + subjunctive.⁠",
+        "⁠Devoir and pouvoir express deduction: Elle a dû passer par ici (she must have). Il a pu se tromper (he may have). Il ne peut pas avoir vu ça (he can’t have).⁠",
+        "⁠The journalistic conditional reports without vouching: Le voleur serait en fuite (is reportedly on the run); Il aurait agi seul. It is not a condition: nothing has been confirmed.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-il-se-peut-que",
+         "kind": "grammar",
+         "front": "il se peut que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it may be that⁠"
+        },
+        {
+         "slug": "gram-fr-fort-a-parier",
+         "kind": "grammar",
+         "front": "il y a fort à parier que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it is a safe bet that⁠"
+        },
+        {
+         "slug": "gram-fr-force-est-de",
+         "kind": "grammar",
+         "front": "force est de constater que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠one has to admit that⁠"
+        },
+        {
+         "slug": "gram-fr-aucun-doute",
+         "kind": "grammar",
+         "front": "il ne fait aucun doute que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠there is no doubt that⁠"
+        },
+        {
+         "slug": "gram-fr-a-du",
+         "kind": "grammar",
+         "front": "elle a dû + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠she must have (deduction)⁠"
+        },
+        {
+         "slug": "gram-fr-a-pu",
+         "kind": "grammar",
+         "front": "il a pu + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he may have (deduction)⁠"
+        },
+        {
+         "slug": "gram-fr-cond-journal",
+         "kind": "grammar",
+         "front": "il serait en fuite",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he is reportedly on the run⁠"
+        },
+        {
+         "slug": "fr-l-indice",
+         "kind": "vocabulary",
+         "front": "l’indice",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the clue⁠"
+        },
+        {
+         "slug": "fr-deduire",
+         "kind": "vocabulary",
+         "front": "déduire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to deduce⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Les traces sont légères : l’animal a dû passer il y a une heure.",
+         "reading": null,
+         "fr": "⁠The tracks are light: the animal must have passed an hour ago.⁠"
+        },
+        {
+         "jp": "Selon la police, les tableaux auraient quitté le pays.",
+         "reading": null,
+         "fr": "⁠According to the police, the paintings have reportedly left the country.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Il se peut qu’elle ＿ déjà partie.",
+         "choices": [
+          "⁠soit⁠",
+          "⁠est⁠",
+          "⁠serait⁠"
+         ],
+         "answer": "⁠soit⁠",
+         "explanation": "⁠Il se peut que + subjunctive.⁠",
+         "translation": "⁠She may already have left.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "La lumière est éteinte : ils ＿ dû sortir.",
+         "choices": [
+          "⁠ont⁠",
+          "⁠auront⁠",
+          "⁠soient⁠"
+         ],
+         "answer": "⁠ont⁠",
+         "explanation": "⁠Avoir dû + infinitive: a deduction about the past.⁠",
+         "translation": "⁠The light is off: they must have gone out.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Le ministre aurait démissionné.",
+         "translation": "⁠The news is confirmed.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠The journalistic conditional: this is reported, not verified.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "＿ est de constater que rien n’a changé.",
+         "choices": [
+          "⁠Force⁠",
+          "⁠Faute⁠",
+          "⁠Fort⁠"
+         ],
+         "answer": "⁠Force⁠",
+         "explanation": "⁠The set phrase force est de + infinitive.⁠",
+         "translation": "⁠One has to admit that nothing has changed.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-hypotheses",
+       "title": "Quand bien même, pour peu que : hypothèses fines",
+       "objective": "Varier les hypothèses au-delà de « si ».",
+       "minutes": 11,
+       "explanation": [
+        "⁠With the subjunctive: à supposer que, en admettant que (supposing that), pour peu que (if only, it takes no more than): Pour peu qu’il pleuve, tout s’arrête. Si tant est que doubts: Je l’attends, si tant est qu’il vienne (if he comes at all).⁠",
+        "⁠With the conditional in both halves: quand bien même (even if): Quand bien même on me paierait, je refuserais.⁠",
+        "⁠Without any link word: Un mot de plus, et je pars. Sans toi, j’aurais échoué. Literary: N’eût été la pluie… (had it not been for the rain), fût-ce (even if it be): J’irai, fût-ce à pied.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-a-supposer-que",
+         "kind": "grammar",
+         "front": "à supposer que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠supposing that⁠"
+        },
+        {
+         "slug": "gram-fr-pour-peu-que",
+         "kind": "grammar",
+         "front": "pour peu que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠if only …, it only takes … for⁠"
+        },
+        {
+         "slug": "gram-fr-si-tant-est-que",
+         "kind": "grammar",
+         "front": "si tant est que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠if indeed (with doubt)⁠"
+        },
+        {
+         "slug": "gram-fr-quand-bien-meme",
+         "kind": "grammar",
+         "front": "quand bien même + conditionnel",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠even if (however unlikely)⁠"
+        },
+        {
+         "slug": "gram-fr-n-eut-ete",
+         "kind": "grammar",
+         "front": "n’eût été + nom",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠had it not been for⁠"
+        },
+        {
+         "slug": "gram-fr-fut-ce",
+         "kind": "grammar",
+         "front": "fût-ce",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠even if it be, be it⁠"
+        },
+        {
+         "slug": "gram-fr-faute-de-quoi",
+         "kind": "grammar",
+         "front": "faute de quoi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠failing which⁠"
+        },
+        {
+         "slug": "fr-la-piste",
+         "kind": "vocabulary",
+         "front": "la piste",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the trail, the lead⁠"
+        },
+        {
+         "slug": "fr-ecarter",
+         "kind": "vocabulary",
+         "front": "écarter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to rule out, to set aside⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Quand bien même il serait coupable, il aurait droit à un avocat.",
+         "reading": null,
+         "fr": "⁠Even if he were guilty, he would be entitled to a lawyer.⁠"
+        },
+        {
+         "jp": "Pour peu qu’on lui sourie, elle raconte toute sa vie.",
+         "reading": null,
+         "fr": "⁠You only have to smile at her and she tells you her whole life story.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "À supposer que tu ＿ raison, que ferons-nous ?",
+         "choices": [
+          "⁠aies⁠",
+          "⁠as⁠",
+          "⁠aurais⁠"
+         ],
+         "answer": "⁠aies⁠",
+         "explanation": "⁠À supposer que + subjunctive.⁠",
+         "translation": "⁠Supposing you are right, what will we do?⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Quand bien même il ＿ des excuses, je ne lui parlerais plus.",
+         "choices": [
+          "⁠ferait⁠",
+          "⁠fasse⁠",
+          "⁠fera⁠"
+         ],
+         "answer": "⁠ferait⁠",
+         "explanation": "⁠Quand bien même + conditional.⁠",
+         "translation": "⁠Even if he apologised, I wouldn’t speak to him any more.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Répondez avant lundi, ＿ de quoi votre dossier sera refusé.",
+         "choices": [
+          "⁠faute⁠",
+          "⁠force⁠",
+          "⁠cause⁠"
+         ],
+         "answer": "⁠faute⁠",
+         "explanation": "⁠Faute de quoi = otherwise, failing which.⁠",
+         "translation": "⁠Reply before Monday, failing which your application will be rejected.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il nous aidera, si tant est qu’il en soit capable.",
+         "translation": "⁠The speaker has doubts about his ability.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Si tant est que casts doubt on the condition itself.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w4-c2",
+     "title": "Devant les juges",
+     "lessons": [
+      {
+       "slug": "fr-justice",
+       "title": "Soupçonner, accuser, acquitter : la justice",
+       "objective": "Suivre une affaire et discuter d’une peine.",
+       "minutes": 10,
+       "explanation": [
+        "⁠The order of events: porter plainte (to press charges), une enquête, un suspect mis en examen (placed under formal investigation), un procès (a trial), un verdict: condamné or acquitté.⁠",
+        "⁠People: le juge, l’avocat, le procureur (public prosecutor), les jurés (jurors), la victime. Une peine is a sentence, une amende a fine; purger sa peine = to serve one’s sentence.⁠",
+        "⁠The principles of a debate: la présomption d’innocence, le bénéfice du doute, des circonstances atténuantes (mitigating circumstances), la récidive (reoffending), la réinsertion (return to society).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-porter-plainte",
+         "kind": "vocabulary",
+         "front": "porter plainte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to press charges, to file a complaint⁠"
+        },
+        {
+         "slug": "fr-l-enquete",
+         "kind": "vocabulary",
+         "front": "l’enquête",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the investigation, the inquiry⁠"
+        },
+        {
+         "slug": "fr-soupconner",
+         "kind": "vocabulary",
+         "front": "soupçonner",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to suspect (someone)⁠"
+        },
+        {
+         "slug": "fr-le-proces",
+         "kind": "vocabulary",
+         "front": "le procès",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the trial⁠"
+        },
+        {
+         "slug": "fr-l-avocat",
+         "kind": "vocabulary",
+         "front": "l’avocat / l’avocate",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the lawyer⁠"
+        },
+        {
+         "slug": "fr-la-peine",
+         "kind": "vocabulary",
+         "front": "la peine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the sentence (punishment)⁠"
+        },
+        {
+         "slug": "fr-acquitter",
+         "kind": "vocabulary",
+         "front": "acquitter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to acquit⁠"
+        },
+        {
+         "slug": "fr-coupable",
+         "kind": "vocabulary",
+         "front": "coupable",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠guilty⁠"
+        },
+        {
+         "slug": "fr-la-presomption",
+         "kind": "vocabulary",
+         "front": "la présomption d’innocence",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the presumption of innocence⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Faute de preuves, la cour l’a acquitté au bénéfice du doute.",
+         "reading": null,
+         "fr": "⁠For lack of proof, the court acquitted him, giving him the benefit of the doubt.⁠"
+        },
+        {
+         "jp": "L’avocate a invoqué des circonstances atténuantes.",
+         "reading": null,
+         "fr": "⁠The lawyer pleaded mitigating circumstances.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Tant qu’il n’est pas jugé, la ＿ d’innocence s’applique.",
+         "choices": [
+          "⁠présomption⁠",
+          "⁠peine⁠",
+          "⁠plainte⁠"
+         ],
+         "answer": "⁠présomption⁠",
+         "explanation": "⁠A person is innocent until proved guilty.⁠",
+         "translation": "⁠Until he has been tried, the presumption of innocence applies.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "On lui a volé son sac : elle a porté ＿.",
+         "choices": [
+          "⁠plainte⁠",
+          "⁠peine⁠",
+          "⁠procès⁠"
+         ],
+         "answer": "⁠plainte⁠",
+         "explanation": "⁠Porter plainte = to go to the police and file a complaint.⁠",
+         "translation": "⁠Her bag was stolen: she filed a complaint.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "L’accusé a été acquitté.",
+         "translation": "⁠He has to go to prison.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Acquitter = to declare not guilty.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le juge⁠",
+           "jp": "Vous avez décrit l’animal sans l’avoir vu ? Voilà qui est suspect !"
+          }
+         ],
+         "translation": "⁠Explain your reasoning.⁠",
+         "choices": [
+          "⁠Je n’ai fait que déduire : les traces parlaient d’elles-mêmes.⁠",
+          "⁠Je voudrais acheter ce chien.⁠",
+          "⁠La peine, c’est triste.⁠"
+         ],
+         "answer": "⁠Je n’ai fait que déduire : les traces parlaient d’elles-mêmes.⁠",
+         "explanation": "⁠Ne faire que + infinitive = to do nothing but: I merely deduced.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-w5",
+   "title": "Le secret du Taureau blanc",
+   "region": "Paris des Lumières",
+   "description": "Comprendre les expressions imagées, concéder avec élégance et éviter les mots qui se ressemblent.",
+   "boss": {
+    "name": "Le Taureau blanc",
+    "glyph": "≠",
+    "intro": "Dans les prés de la Villette broute un Taureau blanc qui fut roi. Il ne peut pas dire son nom, seulement des images. Prends-le par les cornes, mais pas au pied de la lettre."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w5-c1",
+     "title": "Parler par images",
+     "lessons": [
+      {
+       "slug": "fr-images",
+       "title": "Prendre le taureau par les cornes : les images",
+       "objective": "Comprendre des expressions figurées courantes à l’écrit.",
+       "minutes": 10,
+       "explanation": [
+        "⁠A dead metaphor hides in many press phrases: prendre le taureau par les cornes (to tackle a problem head-on), jeter de l’huile sur le feu (to add fuel to the fire), tirer la sonnette d’alarme (to sound the alarm).⁠",
+        "⁠Risk and failure: marcher sur des œufs (to tread carefully), l’arroseur arrosé (the biter bit), une épée de Damoclès (a threat hanging over someone), le talon d’Achille (the weak spot).⁠",
+        "⁠Do not change the words: idioms are fixed. In an essay, one image well placed is enough; two in the same sentence clash.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-taureau",
+         "kind": "vocabulary",
+         "front": "prendre le taureau par les cornes",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to tackle the problem head-on⁠"
+        },
+        {
+         "slug": "fr-l-huile-sur-le-feu",
+         "kind": "vocabulary",
+         "front": "jeter de l’huile sur le feu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to add fuel to the fire⁠"
+        },
+        {
+         "slug": "fr-la-sonnette",
+         "kind": "vocabulary",
+         "front": "tirer la sonnette d’alarme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to sound the alarm⁠"
+        },
+        {
+         "slug": "fr-sur-des-oeufs",
+         "kind": "vocabulary",
+         "front": "marcher sur des œufs",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to tread very carefully⁠"
+        },
+        {
+         "slug": "fr-le-talon-d-achille",
+         "kind": "vocabulary",
+         "front": "le talon d’Achille",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the weak spot, the Achilles heel⁠"
+        },
+        {
+         "slug": "fr-la-partie-emergee",
+         "kind": "vocabulary",
+         "front": "la partie émergée de l’iceberg",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the tip of the iceberg⁠"
+        },
+        {
+         "slug": "fr-faire-couler-de-l-encre",
+         "kind": "vocabulary",
+         "front": "faire couler beaucoup d’encre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to be much written about⁠"
+        },
+        {
+         "slug": "fr-passer-sous-silence",
+         "kind": "vocabulary",
+         "front": "passer sous silence",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to say nothing about, to keep quiet about⁠"
+        },
+        {
+         "slug": "fr-voir-d-un-bon-oeil",
+         "kind": "vocabulary",
+         "front": "voir d’un mauvais œil",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to take a dim view of⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Les médecins tirent la sonnette d’alarme depuis dix ans.",
+         "reading": null,
+         "fr": "⁠Doctors have been sounding the alarm for ten years.⁠"
+        },
+        {
+         "jp": "Cette affaire a fait couler beaucoup d’encre.",
+         "reading": null,
+         "fr": "⁠This affair has been much written about.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Au lieu de calmer les choses, il jette de l’huile sur le ＿.",
+         "choices": [
+          "⁠feu⁠",
+          "⁠pain⁠",
+          "⁠taureau⁠"
+         ],
+         "answer": "⁠feu⁠",
+         "explanation": "⁠Jeter de l’huile sur le feu = to make a quarrel worse.⁠",
+         "translation": "⁠Instead of calming things down, he is adding fuel to the fire.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Avec un client aussi susceptible, on marche sur des ＿.",
+         "choices": [
+          "⁠œufs⁠",
+          "⁠cornes⁠",
+          "⁠lumières⁠"
+         ],
+         "answer": "⁠œufs⁠",
+         "explanation": "⁠Marcher sur des œufs = to be extremely careful.⁠",
+         "translation": "⁠With such a touchy client, you have to tread very carefully.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Le rapport passe ce problème sous silence.",
+         "translation": "⁠The report does not mention the problem.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Passer sous silence = to leave out on purpose.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Les voisins voient ce projet d’un mauvais œil.",
+         "translation": "⁠The neighbours welcome the project.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Voir d’un mauvais œil = to disapprove of.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-concession-c1",
+       "title": "Si habile soit-il, il n’en est pas moins roi : concéder",
+       "objective": "Accorder un point tout en gardant l’avantage.",
+       "minutes": 11,
+       "explanation": [
+        "⁠However + adjective: si + adjective + que + subjunctive: Si puissant qu’il soit, il a peur. Inverted and more elegant: Si puissant soit-il. Also aussi… que and, literary, quelque… que. Tout… que usually takes the indicative: Tout roi qu’il est…⁠",
+        "⁠Ne pas en être moins: Il est riche, il n’en est pas moins seul (he is none the less lonely). Pour autant follows a negative: Il a gagné ; il n’est pas satisfait pour autant (for all that).⁠",
+        "⁠Il a beau pleuvoir, nous sortons you already know. Add quoi qu’il en soit (be that as it may), en dépit de (in spite of), and au demeurant (for all that, as it happens).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-si-que-soit",
+         "kind": "grammar",
+         "front": "si puissant qu’il soit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠however powerful he may be⁠"
+        },
+        {
+         "slug": "gram-fr-n-en-pas-moins",
+         "kind": "grammar",
+         "front": "il n’en est pas moins",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he is nonetheless …⁠"
+        },
+        {
+         "slug": "gram-fr-pour-autant",
+         "kind": "grammar",
+         "front": "pour autant",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠for all that (after a negative)⁠"
+        },
+        {
+         "slug": "gram-fr-tout-que",
+         "kind": "grammar",
+         "front": "tout roi qu’il est",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠king though he is⁠"
+        },
+        {
+         "slug": "gram-fr-quoi-qu-il-en-soit",
+         "kind": "grammar",
+         "front": "quoi qu’il en soit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠be that as it may⁠"
+        },
+        {
+         "slug": "fr-en-depit-de",
+         "kind": "vocabulary",
+         "front": "en dépit de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in spite of (formal)⁠"
+        },
+        {
+         "slug": "fr-habile",
+         "kind": "vocabulary",
+         "front": "habile",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠skilful, deft⁠"
+        },
+        {
+         "slug": "fr-puissant",
+         "kind": "vocabulary",
+         "front": "puissant / puissante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠powerful⁠"
+        },
+        {
+         "slug": "fr-l-emporter",
+         "kind": "vocabulary",
+         "front": "l’emporter sur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to prevail over, to outweigh⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Si brillante soit-elle, cette démonstration ne convainc personne.",
+         "reading": null,
+         "fr": "⁠However brilliant it may be, this demonstration convinces nobody.⁠"
+        },
+        {
+         "jp": "Le texte est court ; il n’en est pas moins difficile.",
+         "reading": null,
+         "fr": "⁠The text is short; it is difficult nonetheless.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Si riches qu’ils ＿, ils ne peuvent pas tout acheter.",
+         "choices": [
+          "⁠soient⁠",
+          "⁠sont⁠",
+          "⁠seraient⁠"
+         ],
+         "answer": "⁠soient⁠",
+         "explanation": "⁠Si + adjective + que + subjunctive.⁠",
+         "translation": "⁠However rich they may be, they can’t buy everything.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il s’est excusé ; elle ne lui a pas pardonné pour ＿.",
+         "choices": [
+          "⁠autant⁠",
+          "⁠moins⁠",
+          "⁠cela dit⁠"
+         ],
+         "answer": "⁠autant⁠",
+         "explanation": "⁠Pour autant, after a negative: for all that.⁠",
+         "translation": "⁠He apologised; she did not forgive him for all that.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "L’exercice est ludique ; il n’en est pas moins exigeant.",
+         "translation": "⁠The exercise is demanding.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Il n’en est pas moins = it is nonetheless.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “However talented she may be, she has to practise.”⁠",
+         "answer": [
+          "⁠Si douée⁠",
+          "⁠soit-elle,⁠",
+          "⁠elle doit⁠",
+          "⁠s’entraîner.⁠"
+         ],
+         "explanation": "⁠Si + adjective + inverted subjunctive.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w5-c2",
+     "title": "Des mots qui se ressemblent",
+     "lessons": [
+      {
+       "slug": "fr-paronymes",
+       "title": "Éminent ou imminent ? : les paronymes",
+       "objective": "Choisir le mot exact entre deux voisins.",
+       "minutes": 10,
+       "explanation": [
+        "⁠One letter changes everything: éminent (distinguished) / imminent (about to happen); la conjoncture (the economic situation) / la conjecture (a guess); recouvrir (to cover) / recouvrer (to regain: recouvrer la santé).⁠",
+        "⁠Other pairs: une allusion / une illusion; l’affection / l’infection; effraction (breaking in) / infraction (offence); collision (crash) / collusion (secret agreement); acception (sense of a word) / acceptation.⁠",
+        "⁠Careful with French–English lookalikes too: éventuellement = possibly, sensible = sensitive, achever = to finish off, délai = time allowed, not delay.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-eminent",
+         "kind": "vocabulary",
+         "front": "éminent / éminente",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠eminent, distinguished⁠"
+        },
+        {
+         "slug": "fr-imminent",
+         "kind": "vocabulary",
+         "front": "imminent / imminente",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠imminent, about to happen⁠"
+        },
+        {
+         "slug": "fr-la-conjoncture",
+         "kind": "vocabulary",
+         "front": "la conjoncture",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the economic situation, the current climate⁠"
+        },
+        {
+         "slug": "fr-la-conjecture",
+         "kind": "vocabulary",
+         "front": "la conjecture",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the conjecture, the guess⁠"
+        },
+        {
+         "slug": "fr-recouvrer",
+         "kind": "vocabulary",
+         "front": "recouvrer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to regain, to recover (health, money)⁠"
+        },
+        {
+         "slug": "fr-l-infraction",
+         "kind": "vocabulary",
+         "front": "l’infraction",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the offence, the breach of a rule⁠"
+        },
+        {
+         "slug": "fr-l-effraction",
+         "kind": "vocabulary",
+         "front": "l’effraction",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠breaking and entering⁠"
+        },
+        {
+         "slug": "fr-eventuellement",
+         "kind": "vocabulary",
+         "front": "éventuellement",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠possibly, if need be⁠"
+        },
+        {
+         "slug": "fr-sensible",
+         "kind": "vocabulary",
+         "front": "sensible",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠sensitive⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Une éminente historienne a donné la conférence.",
+         "reading": null,
+         "fr": "⁠A distinguished historian gave the lecture.⁠"
+        },
+        {
+         "jp": "Elle a recouvré la vue après l’opération.",
+         "reading": null,
+         "fr": "⁠She regained her sight after the operation.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le ciel est noir : l’orage est ＿.",
+         "choices": [
+          "⁠imminent⁠",
+          "⁠éminent⁠",
+          "⁠émergent⁠"
+         ],
+         "answer": "⁠imminent⁠",
+         "explanation": "⁠Imminent = about to happen.⁠",
+         "translation": "⁠The sky is black: a storm is imminent.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Dans la ＿ actuelle, les entreprises n’embauchent plus.",
+         "choices": [
+          "⁠conjoncture⁠",
+          "⁠conjecture⁠",
+          "⁠conjugaison⁠"
+         ],
+         "answer": "⁠conjoncture⁠",
+         "explanation": "⁠La conjoncture = the economic climate.⁠",
+         "translation": "⁠In the current climate, companies are no longer hiring.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Les voleurs sont entrés par ＿.",
+         "choices": [
+          "⁠effraction⁠",
+          "⁠infraction⁠",
+          "⁠affection⁠"
+         ],
+         "answer": "⁠effraction⁠",
+         "explanation": "⁠Entrer par effraction = to break in.⁠",
+         "translation": "⁠The burglars broke in.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Je passerai éventuellement demain.",
+         "translation": "⁠The visit is certain.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Éventuellement = possibly. For “eventually”, say finalement.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-w6",
+   "title": "L’automate du café de la Régence",
+   "region": "Paris des Lumières",
+   "description": "Anticiper une objection, débattre du travail et démasquer un raisonnement trompeur.",
+   "boss": {
+    "name": "Le Joueur d’échecs",
+    "glyph": "½",
+    "intro": "Au café de la Régence, le Joueur d’échecs mécanique bat tout le monde, même les machines qui lui parlent. Quelqu’un se cache-t-il dans le meuble ? Prévois trois coups d’avance, et ouvre le tiroir."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w6-c1",
+     "title": "Trois coups d’avance",
+     "lessons": [
+      {
+       "slug": "fr-strategies",
+       "title": "On m’objectera que… : devancer l’adversaire",
+       "objective": "Annoncer une objection pour mieux y répondre.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Raise the objection yourself: On m’objectera que…, D’aucuns diront que… (some will say, formal), Il est de bon ton de dire que… (it is fashionable to say). Then turn: Soit. Il n’empêche que…, Toujours est-il que… (the fact remains).⁠",
+        "⁠The rhetorical question carries the reader along: Qui oserait prétendre le contraire ? À quoi bon ? But do not leave a real question unanswered in an essay.⁠",
+        "⁠Encore que + subjunctive corrects yourself: C’est utile, encore que le coût soit élevé. A fortiori (all the more so), en l’état (as things stand) and a contrario give a scholarly tone.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-on-m-objectera",
+         "kind": "grammar",
+         "front": "on m’objectera que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠people will object that⁠"
+        },
+        {
+         "slug": "gram-fr-d-aucuns",
+         "kind": "grammar",
+         "front": "d’aucuns",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠some people (formal)⁠"
+        },
+        {
+         "slug": "gram-fr-il-n-empeche-que",
+         "kind": "grammar",
+         "front": "il n’empêche que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠all the same, that does not alter the fact that⁠"
+        },
+        {
+         "slug": "gram-fr-toujours-est-il",
+         "kind": "grammar",
+         "front": "toujours est-il que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the fact remains that⁠"
+        },
+        {
+         "slug": "gram-fr-encore-que",
+         "kind": "grammar",
+         "front": "encore que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠although, then again (correcting oneself)⁠"
+        },
+        {
+         "slug": "gram-fr-a-quoi-bon",
+         "kind": "grammar",
+         "front": "à quoi bon + infinitif ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠what is the point of …?⁠"
+        },
+        {
+         "slug": "fr-a-fortiori",
+         "kind": "vocabulary",
+         "front": "a fortiori",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠all the more so, a fortiori⁠"
+        },
+        {
+         "slug": "fr-devancer",
+         "kind": "vocabulary",
+         "front": "devancer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to get ahead of, to forestall⁠"
+        },
+        {
+         "slug": "fr-l-adversaire",
+         "kind": "vocabulary",
+         "front": "l’adversaire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the opponent⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "On m’objectera que la mesure coûte cher ; il n’empêche que l’inaction coûte davantage.",
+         "reading": null,
+         "fr": "⁠People will object that the measure is expensive; all the same, doing nothing costs more.⁠"
+        },
+        {
+         "jp": "D’aucuns y voient un progrès, encore que les preuves manquent.",
+         "reading": null,
+         "fr": "⁠Some see it as progress, although proof is lacking.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il a peut-être raison ; ＿ est-il qu’il n’a rien prouvé.",
+         "choices": [
+          "⁠toujours⁠",
+          "⁠jamais⁠",
+          "⁠encore⁠"
+         ],
+         "answer": "⁠toujours⁠",
+         "explanation": "⁠Toujours est-il que = the fact remains that.⁠",
+         "translation": "⁠He may be right; the fact remains that he has proved nothing.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "C’est une bonne idée, encore qu’elle ＿ difficile à appliquer.",
+         "choices": [
+          "⁠soit⁠",
+          "⁠est⁠",
+          "⁠sera⁠"
+         ],
+         "answer": "⁠soit⁠",
+         "explanation": "⁠Encore que + subjunctive.⁠",
+         "translation": "⁠It’s a good idea, although it is hard to put into practice.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "À quoi bon se plaindre ?",
+         "translation": "⁠The speaker thinks complaining is useful.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠À quoi bon… ? is a rhetorical question: there is no point.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Joueur d’échecs⁠",
+           "jp": "Une machine ne se trompe jamais. Échec !"
+          }
+         ],
+         "translation": "⁠Concede, then answer.⁠",
+         "choices": [
+          "⁠Soit. Toujours est-il que quelqu’un l’a construite.⁠",
+          "⁠D’aucuns jouent aux cartes.⁠",
+          "⁠À quoi bon les échecs ? Je rentre.⁠"
+         ],
+         "answer": "⁠Soit. Toujours est-il que quelqu’un l’a construite.⁠",
+         "explanation": "⁠Soit = granted. Then toujours est-il que brings in your decisive point.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-sophismes",
+       "title": "Amalgame et cercle vicieux : raisonnements trompeurs",
+       "objective": "Démasquer un argument qui ne tient pas.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Common faults: une généralisation abusive (one case becomes a rule), un amalgame (lumping different things together), un faux dilemme (only two choices offered), un procès d’intention (judging motives, not facts).⁠",
+        "⁠Corrélation n’est pas causalité: ice cream and sunburn both rise in summer. A cercle vicieux is a vicious circle; tourner en rond, to go round in circles.⁠",
+        "⁠To say so politely: Votre raisonnement ne tient pas (does not hold), C’est un raccourci (an oversimplification), Vous extrapolez, Cela ne va pas de soi (that is not self-evident).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-generalisation",
+         "kind": "vocabulary",
+         "front": "la généralisation abusive",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the sweeping generalisation⁠"
+        },
+        {
+         "slug": "fr-l-amalgame",
+         "kind": "vocabulary",
+         "front": "l’amalgame",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠lumping different things together⁠"
+        },
+        {
+         "slug": "fr-le-proces-d-intention",
+         "kind": "vocabulary",
+         "front": "le procès d’intention",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠judging someone on assumed motives⁠"
+        },
+        {
+         "slug": "fr-le-raccourci",
+         "kind": "vocabulary",
+         "front": "le raccourci",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the shortcut, the oversimplification⁠"
+        },
+        {
+         "slug": "fr-le-cercle-vicieux",
+         "kind": "vocabulary",
+         "front": "le cercle vicieux",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the vicious circle⁠"
+        },
+        {
+         "slug": "fr-le-prejuge",
+         "kind": "vocabulary",
+         "front": "le préjugé",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠prejudice, the preconceived idea⁠"
+        },
+        {
+         "slug": "gram-fr-aller-de-soi",
+         "kind": "grammar",
+         "front": "aller de soi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to be self-evident, to go without saying⁠"
+        },
+        {
+         "slug": "fr-tenir-debout",
+         "kind": "vocabulary",
+         "front": "ne pas tenir debout",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠not to hold water, to make no sense⁠"
+        },
+        {
+         "slug": "fr-fallacieux",
+         "kind": "vocabulary",
+         "front": "fallacieux / fallacieuse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠fallacious, misleading⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Confondre fraudeurs et chômeurs, c’est faire un amalgame.",
+         "reading": null,
+         "fr": "⁠Confusing benefit cheats with the unemployed is lumping different things together.⁠"
+        },
+        {
+         "jp": "Que la technique libère l’homme, cela ne va pas de soi.",
+         "reading": null,
+         "fr": "⁠It is by no means self-evident that technology sets people free.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Name the faulty reasoning.⁠",
+         "sentence": "« Mon voisin conduit mal, donc tous les gens du Nord conduisent mal. » C’est une ＿ abusive.",
+         "choices": [
+          "⁠généralisation⁠",
+          "⁠conjoncture⁠",
+          "⁠présomption⁠"
+         ],
+         "answer": "⁠généralisation⁠",
+         "explanation": "⁠One case turned into a rule: une généralisation abusive.⁠",
+         "translation": "⁠“My neighbour drives badly, so everyone from the north drives badly.” That is a sweeping generalisation.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il invente sans cesse des excuses qui ne tiennent pas ＿.",
+         "choices": [
+          "⁠debout⁠",
+          "⁠parole⁠",
+          "⁠compte⁠"
+         ],
+         "answer": "⁠debout⁠",
+         "explanation": "⁠Ne pas tenir debout = to make no sense.⁠",
+         "translation": "⁠He keeps making up excuses that don’t hold water.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Sans expérience, pas d’emploi ; sans emploi, pas d’expérience.",
+         "translation": "⁠This describes a vicious circle.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Each problem causes the other: un cercle vicieux.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un joueur⁠",
+           "jp": "Vous critiquez cette loi ? C’est que vous détestez votre pays !"
+          }
+         ],
+         "translation": "⁠He attacks your motives, not your arguments.⁠",
+         "choices": [
+          "⁠C’est un procès d’intention : parlons plutôt des faits.⁠",
+          "⁠Oui, la loi est très longue.⁠",
+          "⁠Mon pays préféré est la Belgique.⁠"
+         ],
+         "answer": "⁠C’est un procès d’intention : parlons plutôt des faits.⁠",
+         "explanation": "⁠Un procès d’intention = judging assumed motives. Bring the debate back to the facts.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w6-c2",
+     "title": "Qui fait tourner la machine ?",
+     "lessons": [
+      {
+       "slug": "fr-travail-c1",
+       "title": "Précarité, reconversion, sens : le travail",
+       "objective": "Débattre du monde du travail et de l’automatisation.",
+       "minutes": 9,
+       "explanation": [
+        "⁠The market: le chômage (unemployment), embaucher / licencier (to hire / to lay off), un CDI (permanent contract), un CDD (fixed-term contract), la précarité (job insecurity), la main-d’œuvre (labour force).⁠",
+        "⁠Change: l’automatisation, une reconversion (a career change), la formation continue (lifelong learning), une tâche répétitive. La pénibilité is how hard on the body a job is.⁠",
+        "⁠Meaning: s’épanouir (to thrive), la reconnaissance (recognition), le partage du travail. A classic question for the DALF: Le travail nous rend-il libres ou dépendants ?⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-chomage",
+         "kind": "vocabulary",
+         "front": "le chômage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠unemployment⁠"
+        },
+        {
+         "slug": "fr-embaucher",
+         "kind": "vocabulary",
+         "front": "embaucher",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to hire, to take on⁠"
+        },
+        {
+         "slug": "fr-licencier",
+         "kind": "vocabulary",
+         "front": "licencier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to lay off, to dismiss⁠"
+        },
+        {
+         "slug": "fr-la-precarite",
+         "kind": "vocabulary",
+         "front": "la précarité",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠job insecurity, precariousness⁠"
+        },
+        {
+         "slug": "fr-la-main-d-oeuvre",
+         "kind": "vocabulary",
+         "front": "la main-d’œuvre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the labour force⁠"
+        },
+        {
+         "slug": "fr-la-reconversion",
+         "kind": "vocabulary",
+         "front": "la reconversion",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the career change, retraining⁠"
+        },
+        {
+         "slug": "fr-la-tache",
+         "kind": "vocabulary",
+         "front": "la tâche",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the task⁠"
+        },
+        {
+         "slug": "fr-s-epanouir",
+         "kind": "vocabulary",
+         "front": "s’épanouir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to thrive, to blossom⁠"
+        },
+        {
+         "slug": "fr-la-reconnaissance",
+         "kind": "vocabulary",
+         "front": "la reconnaissance",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠recognition, gratitude⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "À quarante ans, il a entamé une reconversion et s’épanouit enfin.",
+         "reading": null,
+         "fr": "⁠At forty, he embarked on a career change and is thriving at last.⁠"
+        },
+        {
+         "jp": "L’automatisation supprime des tâches plutôt que des métiers.",
+         "reading": null,
+         "fr": "⁠Automation does away with tasks rather than jobs.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "L’usine ferme : trois cents ouvriers seront ＿.",
+         "choices": [
+          "⁠licenciés⁠",
+          "⁠embauchés⁠",
+          "⁠épanouis⁠"
+         ],
+         "answer": "⁠licenciés⁠",
+         "explanation": "⁠Licencier = to lay off.⁠",
+         "translation": "⁠The factory is closing: three hundred workers will be laid off.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Enchaîner des contrats de deux semaines, c’est vivre dans la ＿.",
+         "choices": [
+          "⁠précarité⁠",
+          "⁠reconnaissance⁠",
+          "⁠pérennité⁠"
+         ],
+         "answer": "⁠précarité⁠",
+         "explanation": "⁠Précarité = insecurity.⁠",
+         "translation": "⁠Going from one two-week contract to another means living in insecurity.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "L’entreprise manque de main-d’œuvre.",
+         "translation": "⁠The company has trouble finding enough workers.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠La main-d’œuvre = workers, the labour force.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une collègue⁠",
+           "jp": "Les robots finiront par prendre tous nos emplois."
+          }
+         ],
+         "translation": "⁠Qualify her statement.⁠",
+         "choices": [
+          "⁠C’est un raccourci : ils remplacent des tâches, rarement un métier entier.⁠",
+          "⁠Mon robot est en panne depuis mardi.⁠",
+          "⁠Alors, licencions les robots !⁠"
+         ],
+         "answer": "⁠C’est un raccourci : ils remplacent des tâches, rarement un métier entier.⁠",
+         "explanation": "⁠Point out the oversimplification, then draw a distinction.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-w7",
+   "title": "L’envol du Coq",
+   "region": "Paris des Lumières",
+   "description": "Remplacer les verbes passe-partout, parler d’écologie et analyser les fractures d’une société.",
+   "boss": {
+    "name": "Le Coq de la montgolfière",
+    "glyph": "↑",
+    "intro": "En 1783, un mouton, un canard et un Coq s’envolèrent de Versailles devant le roi. Depuis, le Coq raconte ce qu’il a vu d’en haut, mais avec toujours les mêmes mots. Offre-lui les verbes justes."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w7-c1",
+     "title": "Lâcher du lest",
+     "lessons": [
+      {
+       "slug": "fr-verbes-precis",
+       "title": "Faire, dire, avoir, mettre : trouver le verbe juste",
+       "objective": "Enrichir un texte en évitant les verbes passe-partout.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Faire: commettre une erreur, exercer un métier, accomplir un exploit, dresser une liste. Avoir: éprouver un sentiment, jouir d’une bonne réputation, bénéficier d’une aide. Mettre: consacrer du temps, instaurer une règle.⁠",
+        "⁠Il y a: replace it with a verb that shows something. Il y a un problème → Un problème se pose, subsiste (remains), surgit (crops up). Il y a beaucoup de touristes → Les touristes affluent.⁠",
+        "⁠The noun decides: relever un défi (to take up a challenge), susciter l’intérêt (to arouse), remédier à un problème (to remedy), assouvir sa curiosité (to satisfy). Learn the pair, not the verb alone.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-commettre",
+         "kind": "vocabulary",
+         "front": "commettre une erreur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to make a mistake (formal)⁠"
+        },
+        {
+         "slug": "fr-exercer",
+         "kind": "vocabulary",
+         "front": "exercer un métier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to practise a profession⁠"
+        },
+        {
+         "slug": "fr-eprouver",
+         "kind": "vocabulary",
+         "front": "éprouver",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to feel, to experience (an emotion)⁠"
+        },
+        {
+         "slug": "fr-beneficier",
+         "kind": "vocabulary",
+         "front": "bénéficier de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to benefit from, to enjoy (a right)⁠"
+        },
+        {
+         "slug": "fr-consacrer",
+         "kind": "vocabulary",
+         "front": "consacrer du temps à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to devote time to⁠"
+        },
+        {
+         "slug": "fr-relever-un-defi",
+         "kind": "vocabulary",
+         "front": "relever un défi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to take up a challenge⁠"
+        },
+        {
+         "slug": "fr-susciter",
+         "kind": "vocabulary",
+         "front": "susciter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to arouse, to give rise to⁠"
+        },
+        {
+         "slug": "fr-remedier",
+         "kind": "vocabulary",
+         "front": "remédier à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to remedy, to put right⁠"
+        },
+        {
+         "slug": "fr-subsister",
+         "kind": "vocabulary",
+         "front": "subsister",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to remain, to persist⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Ce premier vol suscita un enthousiasme immense.",
+         "reading": null,
+         "fr": "⁠This first flight aroused immense enthusiasm.⁠"
+        },
+        {
+         "jp": "Des doutes subsistent, auxquels il faudra remédier.",
+         "reading": null,
+         "fr": "⁠Doubts remain, and they will have to be dealt with.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Replace « a fait ».⁠",
+         "sentence": "Il a ＿ une grave erreur.",
+         "choices": [
+          "⁠commis⁠",
+          "⁠exercé⁠",
+          "⁠suscité⁠"
+         ],
+         "answer": "⁠commis⁠",
+         "explanation": "⁠Commettre une erreur, un crime, une faute.⁠",
+         "translation": "⁠He made a serious mistake.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Replace « a ».⁠",
+         "sentence": "Elle ＿ de la honte à l’idée de mentir.",
+         "choices": [
+          "⁠éprouve⁠",
+          "⁠bénéficie⁠",
+          "⁠consacre⁠"
+         ],
+         "answer": "⁠éprouve⁠",
+         "explanation": "⁠Éprouver un sentiment. Bénéficier needs de + an advantage.⁠",
+         "translation": "⁠She feels ashamed at the idea of lying.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Replace « met ».⁠",
+         "sentence": "Il ＿ ses soirées à l’étude des nuages.",
+         "choices": [
+          "⁠consacre⁠",
+          "⁠remédie⁠",
+          "⁠subsiste⁠"
+         ],
+         "answer": "⁠consacre⁠",
+         "explanation": "⁠Consacrer du temps à quelque chose.⁠",
+         "translation": "⁠He devotes his evenings to the study of clouds.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Cette annonce a suscité la colère.",
+         "translation": "⁠The announcement calmed people down.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Susciter = to give rise to.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-ecologie-c1",
+       "title": "Sobriété, biodiversité, greenwashing : l’écologie",
+       "objective": "Discuter d’un choix écologique sans slogans.",
+       "minutes": 10,
+       "explanation": [
+        "⁠The facts: le réchauffement climatique, la biodiversité, une espèce menacée, la sécheresse (drought), l’empreinte carbone (carbon footprint), épuiser les ressources (to use up).⁠",
+        "⁠The answers: la sobriété (using less by choice), les énergies renouvelables, taxer, inciter, interdire. L’écoblanchiment, or greenwashing, makes a company look greener than it is.⁠",
+        "⁠The debate: Qui doit payer ? Les petits gestes suffisent-ils ? Useful phrases: être tributaire de (to depend on), faire peser sur (to place the burden on), à long terme, coûte que coûte (at all costs).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-rechauffement",
+         "kind": "vocabulary",
+         "front": "le réchauffement climatique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠global warming⁠"
+        },
+        {
+         "slug": "fr-la-secheresse",
+         "kind": "vocabulary",
+         "front": "la sécheresse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠drought⁠"
+        },
+        {
+         "slug": "fr-l-empreinte",
+         "kind": "vocabulary",
+         "front": "l’empreinte carbone",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the carbon footprint⁠"
+        },
+        {
+         "slug": "fr-epuiser",
+         "kind": "vocabulary",
+         "front": "épuiser les ressources",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to use up resources⁠"
+        },
+        {
+         "slug": "fr-l-espece-menacee",
+         "kind": "vocabulary",
+         "front": "l’espèce menacée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the endangered species⁠"
+        },
+        {
+         "slug": "fr-la-sobriete",
+         "kind": "vocabulary",
+         "front": "la sobriété",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠sobriety, using less by choice⁠"
+        },
+        {
+         "slug": "fr-renouvelable",
+         "kind": "vocabulary",
+         "front": "renouvelable",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠renewable⁠"
+        },
+        {
+         "slug": "fr-l-ecoblanchiment",
+         "kind": "vocabulary",
+         "front": "l’écoblanchiment",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠greenwashing⁠"
+        },
+        {
+         "slug": "fr-coute-que-coute",
+         "kind": "vocabulary",
+         "front": "coûte que coûte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠at all costs⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Peindre un avion en vert relève de l’écoblanchiment.",
+         "reading": null,
+         "fr": "⁠Painting a plane green is a case of greenwashing.⁠"
+        },
+        {
+         "jp": "La sobriété ne saurait peser sur les seuls ménages modestes.",
+         "reading": null,
+         "fr": "⁠The effort of using less cannot fall on low-income households alone.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il n’a pas plu depuis avril : la ＿ menace les récoltes.",
+         "choices": [
+          "⁠sécheresse⁠",
+          "⁠sobriété⁠",
+          "⁠biodiversité⁠"
+         ],
+         "answer": "⁠sécheresse⁠",
+         "explanation": "⁠La sécheresse = drought.⁠",
+         "translation": "⁠It hasn’t rained since April: drought is threatening the crops.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le vent et le soleil sont des énergies ＿.",
+         "choices": [
+          "⁠renouvelables⁠",
+          "⁠menacées⁠",
+          "⁠épuisées⁠"
+         ],
+         "answer": "⁠renouvelables⁠",
+         "explanation": "⁠Renouvelable = renewable.⁠",
+         "translation": "⁠Wind and sun are renewable energies.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Cette marque a été accusée d’écoblanchiment.",
+         "translation": "⁠Its green image is considered misleading.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Écoblanchiment = greenwashing.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un passant⁠",
+           "jp": "Trier mes déchets ? Une goutte d’eau dans l’océan !"
+          }
+         ],
+         "translation": "⁠Answer without lecturing.⁠",
+         "choices": [
+          "⁠Certes, mais les gestes individuels préparent les choix collectifs.⁠",
+          "⁠L’océan est à deux heures d’ici.⁠",
+          "⁠Vous êtes un égoïste, voilà tout.⁠"
+         ],
+         "answer": "⁠Certes, mais les gestes individuels préparent les choix collectifs.⁠",
+         "explanation": "⁠Concede, then widen the point. An insult is never an argument.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w7-c2",
+     "title": "Vu d’en haut, vu d’en bas",
+     "lessons": [
+      {
+       "slug": "fr-societe",
+       "title": "Fracture, mixité, lien social : lire une société",
+       "objective": "Analyser les inégalités avec un vocabulaire neutre.",
+       "minutes": 9,
+       "explanation": [
+        "⁠The divides: les inégalités, la fracture numérique (the digital divide), l’exclusion, être défavorisé (disadvantaged), un clivage (a split in opinion). Le fossé se creuse = the gap is widening.⁠",
+        "⁠What holds things together: le lien social (the social bond), la solidarité, la mixité sociale (a social mix), l’intégration, vivre ensemble, used as a noun: le vivre-ensemble.⁠",
+        "⁠Neutral writing avoids eux and nous. Prefer les ménages modestes (low-income households), les personnes âgées, les pouvoirs publics (the authorities) and say who measures what.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-l-inegalite",
+         "kind": "vocabulary",
+         "front": "l’inégalité",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠inequality⁠"
+        },
+        {
+         "slug": "fr-la-fracture-numerique",
+         "kind": "vocabulary",
+         "front": "la fracture numérique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the digital divide⁠"
+        },
+        {
+         "slug": "fr-defavorise",
+         "kind": "vocabulary",
+         "front": "défavorisé / défavorisée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠disadvantaged, underprivileged⁠"
+        },
+        {
+         "slug": "fr-le-clivage",
+         "kind": "vocabulary",
+         "front": "le clivage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the split, the division (of opinion)⁠"
+        },
+        {
+         "slug": "fr-le-fosse",
+         "kind": "vocabulary",
+         "front": "le fossé",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the gap, the ditch⁠"
+        },
+        {
+         "slug": "fr-le-lien-social",
+         "kind": "vocabulary",
+         "front": "le lien social",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the social bond, social cohesion⁠"
+        },
+        {
+         "slug": "fr-la-mixite",
+         "kind": "vocabulary",
+         "front": "la mixité sociale",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠social mix, diversity of backgrounds⁠"
+        },
+        {
+         "slug": "fr-les-pouvoirs-publics",
+         "kind": "vocabulary",
+         "front": "les pouvoirs publics",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the public authorities⁠"
+        },
+        {
+         "slug": "fr-le-menage",
+         "kind": "vocabulary",
+         "front": "le ménage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the household⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le fossé se creuse entre les métropoles et les campagnes.",
+         "reading": null,
+         "fr": "⁠The gap is widening between big cities and the countryside.⁠"
+        },
+        {
+         "jp": "Un café qui ferme, c’est un peu de lien social qui disparaît.",
+         "reading": null,
+         "fr": "⁠When a café closes, a little social cohesion disappears.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Sans ordinateur ni réseau, ces villages subissent la fracture ＿.",
+         "choices": [
+          "⁠numérique⁠",
+          "⁠sociable⁠",
+          "⁠publique⁠"
+         ],
+         "answer": "⁠numérique⁠",
+         "explanation": "⁠La fracture numérique = the digital divide.⁠",
+         "translation": "⁠With neither computers nor a network, these villages suffer from the digital divide.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Entre riches et pauvres, le fossé se ＿.",
+         "choices": [
+          "⁠creuse⁠",
+          "⁠monte⁠",
+          "⁠tombe⁠"
+         ],
+         "answer": "⁠creuse⁠",
+         "explanation": "⁠Creuser = to dig: a gap that deepens.⁠",
+         "translation": "⁠The gap between rich and poor is widening.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ce quartier favorise la mixité sociale.",
+         "translation": "⁠People of different backgrounds live there together.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠La mixité sociale = a mix of social backgrounds.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Les habitants réclament l’aide des ＿ publics.",
+         "choices": [
+          "⁠pouvoirs⁠",
+          "⁠clivages⁠",
+          "⁠ménages⁠"
+         ],
+         "answer": "⁠pouvoirs⁠",
+         "explanation": "⁠Les pouvoirs publics = the authorities.⁠",
+         "translation": "⁠The residents are asking for help from the authorities.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-w8",
+   "title": "Le Griffon de la censure",
+   "region": "Paris des Lumières",
+   "description": "Assurer la cohésion d’un texte, rédiger une synthèse de 220 mots et construire un essai ou un exposé.",
+   "boss": {
+    "name": "Le Griffon censeur",
+    "glyph": "№",
+    "intro": "Rien ne s’imprime sans le sceau du Griffon. Il ne corrige pas les idées : il traque les redites, les copies et les opinions glissées en douce dans une synthèse. Rends-lui une page irréprochable."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc1-w8-c1",
+     "title": "Un seul fil, plusieurs voix",
+     "lessons": [
+      {
+       "slug": "fr-reprises",
+       "title": "Ce dernier, une telle mesure, à cet égard : les reprises",
+       "objective": "Relier les phrases sans se répéter.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Refer back without repeating: ce dernier / cette dernière (the latter), celui-ci, le premier… le second. Or name the idea with a summary noun: cette décision, ce constat (this observation), une telle mesure (such a measure).⁠",
+        "⁠Set phrases that hook on: à cet égard (in this respect), en la matière (in this area), dans cette optique (with this in mind), ce faisant (in so doing), à ce titre (as such).⁠",
+        "⁠A summary noun also judges: ce phénomène is neutral, ce fléau (this scourge) or cette aubaine (this godsend) is not. In a synthesis, stay neutral.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-ce-dernier",
+         "kind": "grammar",
+         "front": "ce dernier / cette dernière",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the latter⁠"
+        },
+        {
+         "slug": "gram-fr-un-tel",
+         "kind": "grammar",
+         "front": "un tel / une telle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠such a⁠"
+        },
+        {
+         "slug": "gram-fr-a-cet-egard",
+         "kind": "grammar",
+         "front": "à cet égard",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in this respect⁠"
+        },
+        {
+         "slug": "gram-fr-en-la-matiere",
+         "kind": "grammar",
+         "front": "en la matière",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in this area, on the subject⁠"
+        },
+        {
+         "slug": "gram-fr-dans-cette-optique",
+         "kind": "grammar",
+         "front": "dans cette optique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠with this in mind⁠"
+        },
+        {
+         "slug": "gram-fr-ce-faisant",
+         "kind": "grammar",
+         "front": "ce faisant",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in so doing⁠"
+        },
+        {
+         "slug": "fr-le-constat",
+         "kind": "vocabulary",
+         "front": "le constat",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the observation, the assessment⁠"
+        },
+        {
+         "slug": "fr-le-fleau",
+         "kind": "vocabulary",
+         "front": "le fléau",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the scourge⁠"
+        },
+        {
+         "slug": "fr-l-aubaine",
+         "kind": "vocabulary",
+         "front": "l’aubaine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the godsend, the windfall⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "La ville a interdit les voitures ; une telle mesure divise les commerçants.",
+         "reading": null,
+         "fr": "⁠The city has banned cars; such a measure divides the shopkeepers.⁠"
+        },
+        {
+         "jp": "L’autrice interroge un éditeur ; ce dernier reconnaît ses erreurs.",
+         "reading": null,
+         "fr": "⁠The author interviews a publisher; the latter admits his mistakes.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le maire a reçu l’architecte. Cette ＿, venue de Lyon, a présenté son projet.",
+         "choices": [
+          "⁠dernière⁠",
+          "⁠telle⁠",
+          "⁠égard⁠"
+         ],
+         "answer": "⁠dernière⁠",
+         "explanation": "⁠Cette dernière = the latter, the last person mentioned.⁠",
+         "translation": "⁠The mayor received the architect. The latter, who had come from Lyon, presented her project.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il a tout avoué ; ＿ faisant, il a perdu son poste.",
+         "choices": [
+          "⁠ce⁠",
+          "⁠en⁠",
+          "⁠se⁠"
+         ],
+         "answer": "⁠ce⁠",
+         "explanation": "⁠Ce faisant = in so doing.⁠",
+         "translation": "⁠He confessed everything; in so doing, he lost his job.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the neutral noun.⁠",
+         "sentence": "De plus en plus de citadins partent à la campagne. Ce ＿ s’observe partout en Europe.",
+         "choices": [
+          "⁠phénomène⁠",
+          "⁠fléau⁠",
+          "⁠scandale⁠"
+         ],
+         "answer": "⁠phénomène⁠",
+         "explanation": "⁠Fléau and scandale pass judgement; phénomène does not.⁠",
+         "translation": "⁠More and more city dwellers are moving to the country. This phenomenon can be seen all over Europe.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Pour les libraires, cette loi est une aubaine.",
+         "translation": "⁠The law helps the booksellers.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Une aubaine = a godsend.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-synthese",
+       "title": "Reformuler sans juger : la synthèse",
+       "objective": "Réunir deux ou trois textes en un seul, avec ses propres mots.",
+       "minutes": 12,
+       "explanation": [
+        "⁠The DALF C1 asks for a synthesis of about 220 words (200 to 240) from two or three documents. It is one new text with its own plan, not one summary after another. No opinion, no outside information, no copied sentences.⁠",
+        "⁠Method: note the ideas of each text in a table, group them by theme, find what they share and where they part. Then write: a sentence that sets the topic, two or three parts, linked: Les deux auteurs s’accordent sur…, tandis que…⁠",
+        "⁠Verbs to cross the sources: converger, se rejoindre (to agree), diverger, s’opposer, nuancer, compléter. L’un déplore… quand l’autre se félicite de… Keywords may be kept; whole phrases may not.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-synthese",
+         "kind": "vocabulary",
+         "front": "la synthèse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the synthesis, the combined summary⁠"
+        },
+        {
+         "slug": "fr-reformuler",
+         "kind": "vocabulary",
+         "front": "reformuler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to rephrase⁠"
+        },
+        {
+         "slug": "fr-s-accorder-sur",
+         "kind": "vocabulary",
+         "front": "s’accorder sur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to agree on⁠"
+        },
+        {
+         "slug": "fr-converger",
+         "kind": "vocabulary",
+         "front": "converger",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to converge⁠"
+        },
+        {
+         "slug": "fr-diverger",
+         "kind": "vocabulary",
+         "front": "diverger",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to differ, to diverge⁠"
+        },
+        {
+         "slug": "fr-nuancer",
+         "kind": "vocabulary",
+         "front": "nuancer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to qualify (a statement)⁠"
+        },
+        {
+         "slug": "fr-se-feliciter-de",
+         "kind": "vocabulary",
+         "front": "se féliciter de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to welcome, to be pleased about⁠"
+        },
+        {
+         "slug": "fr-la-problematique",
+         "kind": "vocabulary",
+         "front": "la problématique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the central question, the issue to discuss⁠"
+        },
+        {
+         "slug": "fr-objectif",
+         "kind": "vocabulary",
+         "front": "objectif / objective",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠objective, impartial⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Les deux documents s’accordent sur le constat, mais divergent quant aux remèdes.",
+         "reading": null,
+         "fr": "⁠The two documents agree on the assessment but differ on the remedies.⁠"
+        },
+        {
+         "jp": "L’un se félicite de cette évolution, quand l’autre la déplore.",
+         "reading": null,
+         "fr": "⁠One welcomes this development, while the other deplores it.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which sentence opening belongs in a synthesis?⁠",
+         "sentence": "＿, le télétravail modifie nos villes.",
+         "choices": [
+          "⁠Selon les deux auteurs⁠",
+          "⁠À mon humble avis⁠",
+          "⁠Je suis convaincu que⁠"
+         ],
+         "answer": "⁠Selon les deux auteurs⁠",
+         "explanation": "⁠A synthesis reports the documents and never gives your own opinion.⁠",
+         "translation": "⁠According to both authors, remote work is changing our cities.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Les textes ＿ : l’un défend la gratuité, l’autre la condamne.",
+         "choices": [
+          "⁠divergent⁠",
+          "⁠convergent⁠",
+          "⁠s’accordent⁠"
+         ],
+         "answer": "⁠divergent⁠",
+         "explanation": "⁠Diverger = to differ. Converger and s’accorder mean the opposite.⁠",
+         "translation": "⁠The texts differ: one defends free access, the other condemns it.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Dans une synthèse, on résume le premier texte, puis le second.",
+         "translation": "⁠This is the right method.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠A synthesis follows its own plan and brings the documents together by idea.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “Both authors agree on the urgency of the problem.”⁠",
+         "answer": [
+          "⁠Les deux auteurs⁠",
+          "⁠s’accordent⁠",
+          "⁠sur l’urgence⁠",
+          "⁠du problème.⁠"
+         ],
+         "explanation": "⁠S’accorder sur + noun.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc1-w8-c2",
+     "title": "Bon à tirer",
+     "lessons": [
+      {
+       "slug": "fr-essai",
+       "title": "Amorce, thèse, ouverture : l’essai et l’exposé",
+       "objective": "Construire un essai de 250 mots et un exposé oral.",
+       "minutes": 12,
+       "explanation": [
+        "⁠After the synthesis comes an essay of at least 250 words on the same topic. This time your opinion is expected. Respect the situation given: an article, a letter or a contribution, with the right reader in mind.⁠",
+        "⁠Introduction: une amorce (a fact or a scene that opens), the question, the plan. Development: une thèse per paragraph, an argument, an example, a transition. Conclusion: a clear answer, then une ouverture (a wider question).⁠",
+        "⁠Speaking: one hour to prepare, an exposé of 8 to 10 minutes based on several documents, then a debate with the examiners. Announce your plan (Je m’attacherai d’abord à montrer que…), move on (J’en viens à présent à…), never read your notes.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-l-amorce",
+         "kind": "vocabulary",
+         "front": "l’amorce",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the opening, the hook (of a text)⁠"
+        },
+        {
+         "slug": "fr-la-these",
+         "kind": "vocabulary",
+         "front": "la thèse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the main claim, the thesis⁠"
+        },
+        {
+         "slug": "fr-l-ouverture",
+         "kind": "vocabulary",
+         "front": "l’ouverture",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the opening, the wider question that ends an essay⁠"
+        },
+        {
+         "slug": "fr-l-expose",
+         "kind": "vocabulary",
+         "front": "l’exposé",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the presentation, the talk⁠"
+        },
+        {
+         "slug": "fr-etayer",
+         "kind": "vocabulary",
+         "front": "étayer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to back up, to support (an argument)⁠"
+        },
+        {
+         "slug": "fr-aborder",
+         "kind": "vocabulary",
+         "front": "aborder",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to tackle, to approach (a subject)⁠"
+        },
+        {
+         "slug": "gram-fr-je-m-attacherai",
+         "kind": "grammar",
+         "front": "je m’attacherai à montrer que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I shall endeavour to show that⁠"
+        },
+        {
+         "slug": "gram-fr-j-en-viens-a",
+         "kind": "grammar",
+         "front": "j’en viens à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I now come to⁠"
+        },
+        {
+         "slug": "gram-fr-au-terme-de",
+         "kind": "grammar",
+         "front": "au terme de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠at the end of (a process)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "J’en viens à présent à la question du financement.",
+         "reading": null,
+         "fr": "⁠I now come to the question of funding.⁠"
+        },
+        {
+         "jp": "Au terme de cette réflexion, il apparaît que la gratuité a un prix.",
+         "reading": null,
+         "fr": "⁠At the end of this discussion, it appears that free access has a price.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Deux exemples viennent ＿ cette thèse.",
+         "choices": [
+          "⁠étayer⁠",
+          "⁠aborder⁠",
+          "⁠devancer⁠"
+         ],
+         "answer": "⁠étayer⁠",
+         "explanation": "⁠Étayer une thèse = to support it with proof.⁠",
+         "translation": "⁠Two examples back up this claim.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "J’en ＿ maintenant à mon second point.",
+         "choices": [
+          "⁠viens⁠",
+          "⁠vais⁠",
+          "⁠pars⁠"
+         ],
+         "answer": "⁠viens⁠",
+         "explanation": "⁠En venir à = to come to (the next point).⁠",
+         "translation": "⁠I now come to my second point.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠L’examinatrice⁠",
+           "jp": "Votre conclusion ne contredit-elle pas votre premier argument ?"
+          }
+         ],
+         "translation": "⁠Defend your presentation.⁠",
+         "choices": [
+          "⁠Elle le nuance plutôt : permettez-moi de préciser.⁠",
+          "⁠Je ne sais plus, c’est écrit sur ma feuille.⁠",
+          "⁠Oui. Au revoir, Madame.⁠"
+         ],
+         "answer": "⁠Elle le nuance plutôt : permettez-moi de préciser.⁠",
+         "explanation": "⁠Accept the discussion and qualify: it is a debate, not an attack.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "L’essai du DALF C1 doit rester neutre.",
+         "translation": "⁠You must not give your opinion in it.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠The synthesis is neutral; the essay asks for your reasoned opinion.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc1-final",
+   "title": "L’imprimerie de la rue Serpente",
+   "region": "Paris des Lumières",
+   "description": "Examen blanc au format du DALF C1, en français : compréhension de l’oral, compréhension des écrits et production écrite (l’oral n’est pas évalué). Réussite à partir de 50 %, avec au moins 20 % à chaque épreuve.",
+   "exam": "dalfc1-official",
+   "chapters": []
+  }
+ ]
+}

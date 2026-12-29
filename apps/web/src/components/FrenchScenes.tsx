@@ -11,6 +11,8 @@ import type { ReactNode } from 'react';
  * nid de cigogne, pente du dahu, Tarasque, ombre de la Bête du Gévaudan, feu de la grande Veillée.
  * DELF B2, la Querelle des Contes : salon de la rue Saint-Benoît, théâtre, Pont au Change, Palais-Royal, bois de Vincennes, place
  * Royale, Observatoire, cour du Louvre et porte de l'Académie.
+ * DALF C1, le Cabinet des fées : café Procope, atelier de Vaucanson, Luxembourg, quai des Orfèvres, prés de la Villette, café de la
+ * Régence, montgolfière de Versailles, bureau de la censure et imprimerie de la rue Serpente.
  * Dessins originaux, centrés sur (0, 0).
  */
 const TUFFEAU = '#F1E8D6';
@@ -567,6 +569,109 @@ function LouvreFront({ calm = false, sphinx = true, ...p }: P & { calm?: boolean
   );
 }
 
+/** Café Procope : enseigne et terrasse, sous l'ombre de Micromégas puis sous ses étoiles. */
+function CafeProcope({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {calm
+        ? <g fill="#F2E2A0">{[[-24, -38], [-8, -43], [10, -39], [25, -42]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="1.400" />)}</g>
+        : <g><circle cx="13" cy="-36" r="9" fill="#8FC4D8" /><path d="M4 -37 Q4 -46 13 -46 Q22 -46 22 -37 Q18 -41 13 -41 Q8 -41 4 -37Z" fill={PAPER} /><circle cx="10" cy="-35" r="1.100" fill={DARK} /><circle cx="16" cy="-35" r="1.100" fill={DARK} /><path d="M17 -27 Q30 -26 30 0 H22 V-20Z" fill="#2E3E7A" /></g>}
+      <rect x="-20" y="-26" width="38" height="26" fill="#E8C9A0" stroke={SHADE} strokeWidth="0.700" /><path d="M-22 -26 L-18 -33 H16 L20 -26Z" fill={SLATE} />
+      {[-14, -1, 12].map((x) => <rect key={x} x={x - 3} y="-23" width="6" height="7" fill={calm ? GOLD : DARK} />)}
+      <rect x="-20" y="-14" width="38" height="3.500" fill={RED} /><path d="M-20 -10.500 q3.800 4 7.600 0 q3.800 4 7.600 0 q3.800 4 7.600 0 q3.800 4 7.600 0 q3.800 4 7.600 0Z" fill="#D8505A" />
+      <rect x="-4" y="-8" width="6" height="8" fill={WOOD} /><rect x="-17" y="-7" width="10" height="6" fill={calm ? GOLD : DARK} /><rect x="5" y="-7" width="10" height="6" fill={calm ? GOLD : DARK} />
+      {[-15, 12].map((x) => <g key={x}><path d={`M${x - 4} 2 H${x + 4} M${x} 2 V7 M${x - 2.500} 7 H${x + 2.500}`} stroke={WOOD} strokeWidth="1.400" /><rect x={x - 1.500} y="-0.500" width="3" height="2.300" fill={PAPER} /></g>)}
+    </g>
+  );
+}
+
+/** Atelier de Vaucanson : le Canard automate sur son socle, tiroir fermé puis ouvert. */
+function DuckWorkshop({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-20" y="-12" width="40" height="12" fill={WOOD} /><path d="M-22 -12 H22" stroke="#5A3418" strokeWidth="2" /><rect x={calm ? 6 : 4} y="-9" width="12" height="6" fill="#A86C3E" stroke="#5A3418" strokeWidth="0.700" transform={calm ? 'translate(5 2)' : undefined} />{calm && <path d="M12 -8 l1 -6 h8 l-1 7Z" fill={PAPER} stroke={SHADE} strokeWidth="0.500" />}
+      <path d="M-13 -13 Q-17 -26 -4 -25 Q6 -24 13 -28 Q14 -13 2 -12.500 H-8Z" fill="#C87A3E" /><path d="M-9 -22 Q-13 -30 -8 -34 L-5 -24Z" fill="#C87A3E" /><circle cx="-8" cy="-35" r="4.500" fill="#D88A4A" /><path d="M-12 -36 L-19 -34 L-12 -32.500Z" fill={GOLD} /><circle cx="-9.500" cy="-36" r="0.900" fill={DARK} />
+      <circle cx="1" cy="-19" r="4" fill="#5A3418" /><circle cx="1" cy="-19" r="2.600" fill={GOLD} /><circle cx="1" cy="-19" r="0.900" fill="#5A3418" />
+      <g transform="translate(-28 -8)"><circle r="7" fill="#8A7A5A" /><circle r="3" fill={SHADE} />{[0, 60, 120].map((a) => <path key={a} d="M0 -8.500 V8.500" stroke="#8A7A5A" strokeWidth="2.400" transform={`rotate(${a})`} />)}<circle r="2.500" fill={SHADE} /></g>
+      <g transform="translate(28 -5)"><circle r="5" fill={GOLD} />{[0, 45, 90, 135].map((a) => <path key={a} d="M0 -6.500 V6.500" stroke={GOLD} strokeWidth="1.800" transform={`rotate(${a})`} />)}<circle r="1.800" fill="#8A6A2A" /></g>
+    </g>
+  );
+}
+
+/** Jardin du Luxembourg : l'œuf dans les cendres, puis le Phénix au-dessus du bassin. */
+function PhoenixGarden({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-26" y="-20" width="52" height="12" fill={TUFFEAU} /><path d="M-28 -20 L-24 -28 H-14 L-10 -20Z M10 -20 L14 -28 H24 L28 -20Z M-9 -20 L-5 -25 H5 L9 -20Z" fill={SLATE} />{[-21, -14, -6, 0, 6, 14, 21].map((x) => <rect key={x} x={x - 1.300} y="-17" width="2.600" height="5" fill={WATER} />)}
+      <ellipse cx="0" cy="0" rx="25" ry="6.500" fill={SHADE} /><ellipse cx="0" cy="-0.500" rx="22" ry="5" fill={WATER} /><path d="M-7 1 Q0 -7 7 1Z" fill="#6A6470" />
+      {calm
+        ? <g transform="translate(0 -14)"><path d="M-2 0 Q-18 -4 -20 -20 Q-12 -14 -9 -16 Q-6 -8 0 -8 Q6 -8 9 -16 Q12 -14 20 -20 Q18 -4 2 0 L6 11 L0 7 L-6 11Z" fill="#F0852E" /><path d="M-3 -1 Q-3 -12 0 -13 Q3 -12 3 -1 L0 5Z" fill={RED} /><circle cx="0" cy="-14" r="3" fill="#E85A34" /><path d="M-2 -17 Q-2 -22 0 -24 Q2 -22 2 -17Z" fill={GOLD} /></g>
+        : <g><ellipse cx="0" cy="-5" rx="4" ry="5.200" fill="#F2D27A" stroke="#B8862A" strokeWidth="0.700" /><path d="M-10 -8 q2 -3 0 -6 M10 -8 q-2 -3 0 -6 M0 -13 q2 -3 0 -6" stroke="#8A8490" strokeWidth="1.300" fill="none" strokeLinecap="round" /></g>}
+    </g>
+  );
+}
+
+/** Quai des Orfèvres : traces dans le sable, puis la Chienne de la reine retrouvée. */
+function SpanielTrail({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-14" y="-24" width="36" height="22" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.700" /><path d="M-15 -24 L-12 -30 H20 L23 -24Z" fill={SLATE} /><rect x="-22" y="-28" width="9" height="26" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.700" /><path d="M-23 -28 L-17.500 -41 L-12 -28Z" fill={SLATE} />
+      {[-7, 1, 9, 17].map((x) => <rect key={x} x={x - 2} y="-20" width="4" height="7" fill={calm ? GOLD : DARK} />)}<path d="M1 -2 V-8 Q4 -12 7 -8 V-2Z" fill={WOOD} />
+      <path d="M-32 -2 H32 V9 H-32Z" fill="#E2C88A" />
+      <g fill="#9A7A3E">{[-27, -18, -9, 0].concat(calm ? [] : [9, 18, 27]).map((x, i) => <g key={x} transform={`translate(${x} ${i % 2 ? 5.500 : 2})`} opacity={i % 4 === 2 ? 0.450 : 1}><ellipse rx="1.900" ry="1.400" /><circle cx="-1.700" cy="-1.900" r="0.700" /><circle cy="-2.500" r="0.700" /><circle cx="1.700" cy="-1.900" r="0.700" /></g>)}</g>
+      {calm && <g transform="translate(15 6)"><path d="M-6 0 Q-7 -8 0 -9 H5 Q9 -7 8 0Z" fill="#F2E8D8" /><circle cx="-3" cy="-12" r="5" fill="#F6EEE0" /><path d="M0 -16 Q5 -15 4 -7 Q1 -6 0 -10Z M-6 -16 Q-10 -15 -9 -8 Q-7 -7 -6 -10Z" fill="#A85A2E" /><circle cx="-4.500" cy="-12.500" r="0.700" fill={DARK} /><circle cx="-1.500" cy="-12.500" r="0.700" fill={DARK} /><ellipse cx="-3" cy="-10" rx="1.200" ry="0.900" fill={DARK} /><path d="M8 -3 Q13 -5 12 -10" stroke="#A85A2E" strokeWidth="2" fill="none" strokeLinecap="round" /></g>}
+    </g>
+  );
+}
+
+/** Prés de la Villette : le Taureau blanc et son moulin, page sur la corne puis couronne retrouvée. */
+function BullMeadow({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-34 6 Q-10 -2 34 5 V9 H-34Z" fill={LEAF} /><g transform="translate(-22 0)"><path d="M-6 0 L-4 -18 H4 L6 0Z" fill={TUFFEAU} /><path d="M-5 -18 Q0 -25 5 -18Z" fill={SLATE} /><g transform={`translate(0 -17) rotate(${calm ? 20 : 45})`}><path d="M0 -13 V13 M-13 0 H13" stroke={WOOD} strokeWidth="1.300" /><path d="M0 -13 h3.500 v9 h-3.500Z M0 13 h-3.500 v-9 h3.500Z M13 0 v3.500 h-9 v-3.500Z M-13 0 v-3.500 h9 v3.500Z" fill={PAPER} /></g></g>
+      <g transform="translate(8 3)"><path d="M-14 0 V-10 Q-14 -17 -5 -17 H8 Q14 -17 14 -9 V0 H10 V-6 H-9 V0Z" fill="#FBF9F4" stroke={SHADE} strokeWidth="0.700" /><path d="M-14 -13 Q-18 -10 -17 -3" stroke={SHADE} strokeWidth="1.300" fill="none" /><ellipse cx="14" cy="-17" rx="6" ry="6.500" fill="#FBF9F4" stroke={SHADE} strokeWidth="0.700" /><ellipse cx="17" cy="-13.500" rx="4" ry="3" fill="#F2C8BC" /><circle cx="14.500" cy="-18.500" r="0.900" fill={DARK} /><path d="M10 -22 Q5 -23 5 -29 Q9 -26 13 -25Z M17 -23 Q22 -23 23 -29 Q19 -27 15 -25Z" fill="#D8C08A" />
+        {calm ? <path d="M9 -25 l-1 -7 l3.500 3 l2.500 -5 l2.500 5 l3.500 -3 l-1 7Z" fill={GOLD} /> : <g transform="rotate(-14 5 -30)"><rect x="0" y="-36" width="8" height="10" fill={PAPER} stroke={SHADE} strokeWidth="0.500" /><path d="M1.500 -33.500 H6.500 M1.500 -31 H6.500 M1.500 -28.500 H5" stroke={SHADE} strokeWidth="0.700" /></g>}</g>
+    </g>
+  );
+}
+
+/** Café de la Régence : l'automate joueur d'échecs, meuble fermé puis ouvert sur sa joueuse. */
+function ChessCabinet({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-21" y="-16" width="42" height="18" fill={WOOD} stroke="#5A3418" strokeWidth="0.800" /><path d="M-24 -16 H24 L21 -20 H-21Z" fill="#F0E2C0" stroke="#5A3418" strokeWidth="0.700" />{[-18, -9, 0, 9].map((x) => <path key={x} d={`M${x} -19.500 h4.500 l0.300 3 h-4.800Z`} fill="#5A3418" />)}
+      {calm
+        ? <g><rect x="-17" y="-13" width="15" height="13" fill={DARK} /><path d="M-17 -13 L-25 -11 V3 L-17 0Z" fill="#A86C3E" /><circle cx="-9.500" cy="-6.500" r="3" fill="#E8C4A0" /><path d="M-13 -7 Q-13 -11 -9.500 -11 Q-6 -11 -6 -7 Q-9 -9 -13 -7Z" fill="#8A4A2A" /><path d="M-14 0 Q-13 -4 -9.500 -4 Q-6 -4 -5 0Z" fill={LEAF} /></g>
+        : <rect x="-17" y="-13" width="15" height="13" fill="#A86C3E" stroke="#5A3418" strokeWidth="0.700" />}
+      <rect x="2" y="-13" width="15" height="13" fill="#A86C3E" stroke="#5A3418" strokeWidth="0.700" /><circle cx="4.500" cy="-6.500" r="0.900" fill={GOLD} />
+      <path d="M-7 -20 Q-8 -30 0 -30 Q8 -30 7 -20Z" fill="#7A2F4A" /><circle cx="0" cy="-34" r="5" fill="#E2B88A" /><path d="M-5.500 -33 Q-7 -41 0 -41 Q7 -41 5.500 -33 Q3 -37 0 -37 Q-3 -37 -5.500 -33Z" fill={PAPER} /><circle cx="-1.700" cy="-34" r="0.700" fill={DARK} /><circle cx="1.700" cy="-34" r="0.700" fill={DARK} /><path d="M6 -26 L14 -22" stroke="#7A2F4A" strokeWidth="3" strokeLinecap="round" />
+      <path d="M15 -20 v-4 h-1 v-3 h5 v3 h-1 v4Z" fill={DARK} /><path d="M-15 -20 l1 -4 a1.800 1.800 0 1 1 2 0 l1 4Z" fill="#FFFFFF" stroke={SHADE} strokeWidth="0.400" />
+    </g>
+  );
+}
+
+/** Montgolfière de Versailles : accrochée au toit, puis en plein ciel avec le Coq. */
+function BalloonFlight({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-30" y="-13" width="60" height="13" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.700" /><path d="M-31 -13 L-27 -20 H27 L31 -13Z" fill={SLATE} />{[-24, -15, -6, 6, 15, 24].map((x) => <rect key={x} x={x - 2} y="-10" width="4" height="7" fill={calm ? GOLD : WATER} />)}
+      <g transform={calm ? 'translate(4 -19)' : 'translate(-9 -14) rotate(-13)'}><path d="M-4 -4 L-8 -13 M4 -4 L8 -13" stroke={WOOD} strokeWidth="0.800" /><path d="M-7 -12 Q-15 -18 -12.500 -25 Q-9 -32 0 -32 Q9 -32 12.500 -25 Q15 -18 7 -12Z" fill="#3E6FB8" /><path d="M-13 -21 Q0 -16 13 -21 M-10 -28 Q0 -25 10 -28" stroke={GOLD} strokeWidth="1.500" fill="none" /><rect x="-4.500" y="-4.500" width="9" height="6" rx="1" fill="#C89A56" stroke="#8A6430" strokeWidth="0.700" /><circle cx="0" cy="-6.500" r="2.300" fill={PAPER} /><path d="M-1.500 -8.500 q0.500 -2 1.500 -1 q1 -1.500 2 1Z" fill={RED} /><path d="M2 -6.800 l2.500 0.800 l-2.500 0.700Z" fill={GOLD} /></g>
+    </g>
+  );
+}
+
+/** Imprimerie de la rue Serpente et bureau de la censure : presse à bras et sceau du Griffon. */
+function PrintingPress({ calm = false, griffin = false, ...p }: P & { calm?: boolean; griffin?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <path d="M-24 0 V-36 H-19 V0Z M1 0 V-36 H6 V0Z" fill={WOOD} /><rect x="-26" y="-39" width="34" height="5" fill="#5A3418" /><rect x="-10.500" y="-34" width="3" height="12" fill={GOLD} /><path d="M-9 -27 H12" stroke="#5A3418" strokeWidth="2" strokeLinecap="round" /><rect x="-18" y={calm ? -17 : -23} width="18" height="4" fill="#5A3418" /><rect x="-25" y="-12" width="33" height="4" fill="#A86C3E" /><rect x="-17" y="-14" width="16" height="2" fill={PAPER} />
+      {griffin
+        ? <g transform="translate(20 0)"><path d="M-6 -8 Q-15 -15 -12 -26 Q-5 -20 -2 -11Z M7 -8 Q15 -14 13 -24 Q7 -19 3 -11Z" fill="#6A4A28" /><path d="M-6 0 Q-8 -14 0 -14 Q8 -14 7 0Z" fill="#A8783A" /><circle cx="0" cy="-17" r="5" fill={PAPER} /><path d="M-4 -21 l-1.500 -4 l3.500 2Z M4 -21 l1.500 -4 l-3.500 2Z" fill={SHADE} /><path d="M-1.500 -16.500 L0 -11.500 L2 -16.500Z" fill={GOLD} /><circle cx="-2" cy="-18" r="0.800" fill={DARK} /><circle cx="2.200" cy="-18" r="0.800" fill={DARK} />{calm && <g><rect x="-6" y="-7" width="12" height="8" fill={PAPER} stroke={SHADE} strokeWidth="0.500" /><circle cx="2.500" cy="-2" r="2.300" fill={RED} /></g>}</g>
+        : <g>{[0, 1, 2, 3].map((i) => <rect key={i} x={13 + (i % 2)} y={-4 - i * 4} width="17" height="4" fill={[RED, LEAF, WATER, GOLD][i]} stroke={DARK} strokeWidth="0.300" />)}<path d="M15 -20 Q21 -24 22 -20 Q24 -24 30 -20 L29 -17 H16Z" fill={PAPER} stroke={SHADE} strokeWidth="0.500" /></g>}
+    </g>
+  );
+}
+
 export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Paris : le Pont-Neuf et les pages du livre emportées par le vent
   'delfa1-w1': (calm) => (<><PontNeuf x={-2} y={14} /><Pages x={2} y={calm ? -1 : -8} calm={calm} /><Tree x={32} y={13} s={0.8} /></>),
@@ -640,4 +745,22 @@ export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'delfb2-w8': (calm) => (<><LouvreFront x={0} y={9} calm={calm} /></>),
   // La séance à l'Académie : la porte est ouverte et les pages sont en ordre
   'delfb2-final': (calm) => (<><LouvreFront x={0} y={9} calm sphinx={false} /><Pages x={-16} y={18} s={0.9} calm={calm} /><Boot x={17} y={18} s={0.55} /></>),
+  // Le café Procope, sous le regard de Micromégas
+  'dalfc1-w1': (calm) => (<><CafeProcope x={-2} y={11} calm={calm} /></>),
+  // L'atelier de Vaucanson
+  'dalfc1-w2': (calm) => (<><DuckWorkshop x={1} y={13} calm={calm} /></>),
+  // Le jardin du Luxembourg et le Phénix
+  'dalfc1-w3': (calm) => (<><PhoenixGarden x={0} y={11} calm={calm} /></>),
+  // Le quai des Orfèvres
+  'dalfc1-w4': (calm) => (<><SpanielTrail x={0} y={9} calm={calm} /></>),
+  // Les prés de la Villette
+  'dalfc1-w5': (calm) => (<><BullMeadow x={0} y={9} calm={calm} /></>),
+  // Le café de la Régence
+  'dalfc1-w6': (calm) => (<><ChessCabinet x={0} y={14} calm={calm} /></>),
+  // La montgolfière de Versailles
+  'dalfc1-w7': (calm) => (<><BalloonFlight x={0} y={14} calm={calm} /></>),
+  // Le bureau de la censure
+  'dalfc1-w8': (calm) => (<><PrintingPress x={0} y={14} calm={calm} griffin /></>),
+  // L'imprimerie de la rue Serpente : les pages sont revenues
+  'dalfc1-final': (calm) => (<><PrintingPress x={0} y={13} calm /><Pages x={-4} y={18} s={0.85} calm={calm} /></>),
 };
