@@ -9,6 +9,8 @@ import type { ReactNode } from 'react';
  * fil d'Ariane, Tortue, vase de la Grue, rocher du Dragon, volière, nénuphars, balance du Singe, façade du château.
  * DELF B1, les légendes des provinces : menhirs de Carnac, tour de Mélusine, beffroi de Douai, rocher des quatre fils Aymon,
  * nid de cigogne, pente du dahu, Tarasque, ombre de la Bête du Gévaudan, feu de la grande Veillée.
+ * DELF B2, la Querelle des Contes : salon de la rue Saint-Benoît, théâtre, Pont au Change, Palais-Royal, bois de Vincennes, place
+ * Royale, Observatoire, cour du Louvre et porte de l'Académie.
  * Dessins originaux, centrés sur (0, 0).
  */
 const TUFFEAU = '#F1E8D6';
@@ -466,6 +468,105 @@ function Fireside({ ...p }: P) {
   );
 }
 
+/** Hôtel particulier de la rue Saint-Benoît : la fenêtre du salon et l'Oiseau bleu. */
+function SalonHouse({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-15" y="-26" width="30" height="26" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.7" /><path d="M-17 -26 L-13 -37 H13 L17 -26Z" fill={SLATE} /><path d="M-15 -13 H15" stroke={SHADE} strokeWidth="1.2" />
+      {[-9, 9].map((x) => <g key={x}><rect x={x - 3} y="-23" width="6" height="8" fill={calm ? GOLD : DARK} /><path d={`M${x} -23 V-15 M${x - 3} -19 H${x + 3}`} stroke={PAPER} strokeWidth="0.6" /></g>)}
+      <path d="M-3.500 0 V-7 Q0 -11 3.500 -7 V0Z" fill={WOOD} /><rect x="-12" y="-9" width="5" height="6" fill={DARK} /><rect x="7" y="-9" width="5" height="6" fill={DARK} />
+      <g transform={calm ? 'translate(-9 -26) scale(0.85)' : 'translate(22 -34)'}><path d="M-6 0 Q-3 -7 3 -5 L6 -9 L7 -4 Q6 3 -1 3 L-8 5Z" fill="#3E7AC2" /><path d="M-1 -2 Q-6 -10 -10 -7 Q-7 0 -1 1Z" fill="#7AB4EA" /><path d="M7 -5 l3.500 1 l-3.500 1Z" fill={GOLD} /></g>
+    </g>
+  );
+}
+
+/** Petit théâtre : rideau fermé, puis ouvert sur la lune et la chaise de la Chatte blanche. */
+function Playhouse({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-24" y="-30" width="48" height="30" fill="#7A3A2A" /><path d="M-26 -30 Q0 -44 26 -30Z" fill={GOLD} /><rect x="-19" y="-27" width="38" height="22" fill={calm ? '#33406E' : DARK} />
+      {calm
+        ? <><circle cx="9" cy="-20" r="4" fill="#F2E2A0" /><path d="M-3 -5 V-12 Q-6 -13 -5.500 -17 L-3.500 -15 H0.500 L2.500 -17 Q3 -13 0 -12 V-5Z" fill={PAPER} /><path d="M-19 -27 H-10 Q-12 -14 -19 -8Z M19 -27 H12 Q13 -14 19 -8Z" fill={RED} /></>
+        : <><path d="M-19 -27 H19 V-5 H-19Z" fill={RED} /><path d="M-13 -27 V-5 M-6.500 -27 V-5 M0 -27 V-5 M6.500 -27 V-5 M13 -27 V-5" stroke="#8A1F2E" strokeWidth="1.400" /></>}
+      <path d="M-19 -27 q4.750 5 9.500 0 q4.750 5 9.500 0 q4.750 5 9.500 0 q4.750 5 9.500 0" fill="#D8505A" stroke={GOLD} strokeWidth="0.700" /><rect x="-26" y="-5" width="52" height="5" fill={WOOD} />
+      {[-16, -8, 0, 8, 16].map((x) => <circle key={x} cx={x} cy="-5.500" r="1.300" fill={GOLD} />)}
+    </g>
+  );
+}
+
+/** Pont au Change : maisons de changeurs sur les arches, pièces en désordre puis en piles. */
+function MoneyBridge({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-32" y="-1" width="64" height="6" fill={WATER} /><path d="M-32 1 V-9 H32 V1 H26 A7 7 0 0 0 12 1 H7 A7 7 0 0 0 -7 1 H-12 A7 7 0 0 0 -26 1Z" fill={SHADE} />
+      {[[-24, 13, '#E8C9A0'], [-12, 17, TUFFEAU], [0, 14, '#E2B48A'], [12, 18, TUFFEAU], [24, 13, '#E8C9A0']].map(([x, h, c]) => { const X = Number(x), H = Number(h); return <g key={X}><rect x={X - 5.500} y={-9 - H} width="11" height={H} fill={String(c)} /><path d={`M${X - 6.500} ${-9 - H} L${X} ${-16 - H} L${X + 6.500} ${-9 - H}Z`} fill={SLATE} /><rect x={X - 1.800} y={-5 - H} width="3.600" height="4" fill={calm ? GOLD : DARK} /></g>; })}
+      {calm
+        ? [-8, 0, 8].map((x, k) => <g key={x}>{Array.from({ length: k + 2 }, (_, i) => <ellipse key={i} cx={x} cy={8 - i * 1.800} rx="3.400" ry="1.300" fill={GOLD} stroke="#B8862A" strokeWidth="0.400" />)}</g>)
+        : [[-20, 7], [-9, 9], [2, 6], [11, 9], [21, 7]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2.200" fill={GOLD} stroke="#B8862A" strokeWidth="0.500" />)}
+    </g>
+  );
+}
+
+/** Jardins du Palais-Royal : colonnade et Serpentin vert enroulé autour d'une colonne. */
+function PalaisRoyal({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-30" y="-30" width="60" height="6" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.700" /><path d="M-30 -30 L-27 -35 H27 L30 -30Z" fill={SLATE} />
+      {[-25, -12.500, 0, 12.500, 25].map((x) => <g key={x}><rect x={x - 2.500} y="-24" width="5" height="24" fill={TUFFEAU} /><path d={`M${x + 1} -24 V0`} stroke={SHADE} strokeWidth="1.500" /><path d={`M${x - 4} -24 h8 M${x - 4} 0 h8`} stroke={SHADE} strokeWidth="1.800" /></g>)}
+      {calm
+        ? <g><path d="M-10 4 q5 -5 10 0 t10 0" stroke="#3E9A5A" strokeWidth="3.400" fill="none" strokeLinecap="round" /><circle cx="11" cy="2" r="3" fill="#48A866" /><path d="M9 -0.500 l1 -3 l1.500 2 l1.500 -2 l0.500 3Z" fill={GOLD} /></g>
+        : <g><path d="M-3 -2 Q5 -4 3 -7 M-3 -9 Q5 -11 3 -14 M-3 -16 Q5 -18 3 -21" stroke="#3E9A5A" strokeWidth="3" fill="none" strokeLinecap="round" /><circle cx="5" cy="-22" r="3.200" fill="#48A866" /><circle cx="6" cy="-22.500" r="0.700" fill={RED} /></g>}
+    </g>
+  );
+}
+
+/** Bois de Vincennes : la Biche cachée, puis dans la clairière sous la lune. */
+function DoeWood({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <circle cx="4" cy="-33" r="5" fill="#F2E2A0" opacity={calm ? 1 : 0.45} />
+      <g transform={calm ? 'translate(2 2)' : 'translate(-9 0) scale(0.900)'}><path d="M-7 0 V-8 Q-7 -12 -2 -12 H4 L7 -19 Q12 -20 13 -16 L10 -14 L8 -8 V0 H6 V-6 H-4.500 V0Z" fill="#B87A4A" /><path d="M7 -18 l-4 -4 l1 5Z" fill="#B87A4A" /><circle cx="10" cy="-17" r="0.700" fill={DARK} /><path d="M-7 -10 l-3 1 l3 2Z" fill={PAPER} /><path d="M-3 -9.500 h0.100 M0 -8.500 h0.100 M3 -9.500 h0.100" stroke={PAPER} strokeWidth="1.400" strokeLinecap="round" /></g>
+      <Tree x={-24} y={1} s={1.250} /><Tree x={calm ? 26 : 4} y={3} s={1.100} />
+      <path d="M-34 3 Q-28 -4 -22 3 Q-17 -2 -12 3Z M14 4 Q20 -3 27 4Z" fill={LEAF_DARK} />
+    </g>
+  );
+}
+
+/** Place Royale : pavillons de brique, statue voilée puis tribune ouverte à tous. */
+function PlaceRoyale({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      {[-21, 0, 21].map((x) => <g key={x}><rect x={x - 10} y="-20" width="20" height="20" fill="#B8604A" /><path d={`M${x - 10} -20 V0 M${x + 10} -20 V0 M${x - 10} -11 H${x + 10}`} stroke={TUFFEAU} strokeWidth="1.800" /><path d={`M${x - 11} -20 L${x - 7} -31 H${x + 7} L${x + 11} -20Z`} fill={SLATE} /><path d={`M${x - 6} 0 V-5 Q${x - 3.500} -8 ${x - 1} -5 V0Z M${x + 1} 0 V-5 Q${x + 3.500} -8 ${x + 6} -5 V0Z`} fill={DARK} /><rect x={x - 5} y="-18" width="3.500" height="5" fill={calm ? GOLD : WATER} /><rect x={x + 1.500} y="-18" width="3.500" height="5" fill={calm ? GOLD : WATER} /></g>)}
+      <g transform="translate(0 5)"><rect x="-5" y="-5" width="10" height="5" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.700" /><ellipse cx="0" cy="-9" rx="5" ry="3.800" fill={PAPER} stroke={SHADE} strokeWidth="0.600" /><circle cx="5" cy="-11" r="2.400" fill="#5A4A42" />{calm && <path d="M3 -13 l0.500 -3 l1.500 1.500 l1.500 -1.500 l0.500 3Z" fill={GOLD} />}</g>
+      {calm && [[-15, RED], [-10, WATER], [11, LEAF], [16, GOLD]].map(([x, c]) => <g key={x} transform={`translate(${x} 6)`}><circle cx="0" cy="-6" r="1.700" fill="#E8C4A0" /><path d="M-2.300 0 V-3 Q0 -5.500 2.300 -3 V0Z" fill={String(c)} /></g>)}
+    </g>
+  );
+}
+
+/** L'Observatoire de Paris : lunette sur le toit, constellation qui apparaît. */
+function Observatory({ calm = false, ...p }: P & { calm?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-14" y="-24" width="28" height="24" fill={TUFFEAU} stroke={SHADE} strokeWidth="0.700" /><path d="M-22 0 V-22 L-19 -25 H-14 V0Z M22 0 V-22 L19 -25 H14 V0Z" fill={SHADE} /><path d="M-23 -25 H23" stroke={TUFFEAU} strokeWidth="2.400" />
+      {[-9, 0, 9].map((x) => <path key={x} d={`M${x - 2.500} -8 V-17 Q${x} -20.500 ${x + 2.500} -17 V-8Z`} fill={WATER} />)}<rect x="-2.500" y="-6" width="5" height="6" fill={WOOD} />
+      <path d="M-2 -26 L1 -31 L4 -26" stroke={WOOD} strokeWidth="1.200" fill="none" /><g transform="translate(1 -31) rotate(-35)"><rect x="-6" y="-1.700" width="12" height="3.400" fill={GOLD} /><rect x="5" y="-2.300" width="3" height="4.600" fill="#B8862A" /></g>
+      {calm && <><path d="M-26 -36 L-18 -41 L-10 -37 L-4 -43" stroke="#FFFFFF" strokeWidth="0.500" fill="none" opacity="0.900" />{[[-26, -36], [-18, -41], [-10, -37], [-4, -43]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="1.500" fill="#FFF6C8" />)}<ellipse cx="-16" cy="-27" rx="4" ry="2.600" fill="#6AA84A" /><circle cx="-13.500" cy="-29.500" r="1.200" fill="#6AA84A" /></>}
+    </g>
+  );
+}
+
+/** Cour du Louvre : colonnade de Claude Perrault et Sphinx devant la porte. */
+function LouvreFront({ calm = false, sphinx = true, ...p }: P & { calm?: boolean; sphinx?: boolean }) {
+  return (
+    <g transform={at(p)}>
+      <rect x="-32" y="-24" width="64" height="24" fill={TUFFEAU} /><path d="M-32 -24 H32 V-27 H-32Z M-32 -9 H32" fill={SHADE} stroke={SHADE} strokeWidth="1" /><path d="M-10 -27 L0 -35 L10 -27Z" fill={TUFFEAU} stroke={SHADE} strokeWidth="1" />
+      {[-29, -25, -19, -15, 15, 19, 25, 29].map((x) => <path key={x} d={`M${x} -23 V-10`} stroke="#FFFFFF" strokeWidth="2" />)}{[-22, 22].map((x) => <rect key={x} x={x - 1.500} y="-20" width="3" height="8" fill={SLATE} />)}
+      <path d="M-5 0 V-12 Q0 -18 5 -12 V0Z" fill={calm ? GOLD : WOOD} />{calm && <path d="M-5 0 V-12 L-9 -10 V2Z M5 0 V-12 L9 -10 V2Z" fill={WOOD} />}
+      {sphinx && <g transform={`translate(${calm ? 21 : 0} 7) scale(${calm ? 0.850 : 1.050})`}><path d="M-10 0 V-3 Q-9 -8 -2 -8 H2 V-13 Q6 -16 9 -12 L10 -6 L12 0Z" fill="#D8B26A" /><path d="M3 -7 L2.500 -13 Q6 -18 9.500 -13 L10 -7 L8 -11 H5Z" fill="#2F5FA8" /><circle cx="6.400" cy="-11" r="2.600" fill="#E8C48A" /><circle cx="7.300" cy="-11.300" r="0.500" fill={DARK} /><path d="M-4 -8 Q-10 -15 -14 -14 Q-10 -6 -4 -6Z" fill="#B8863A" /><rect x="-13" y="0" width="27" height="3" fill={SHADE} /></g>}
+    </g>
+  );
+}
+
 export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   // Paris : le Pont-Neuf et les pages du livre emportées par le vent
   'delfa1-w1': (calm) => (<><PontNeuf x={-2} y={14} /><Pages x={2} y={calm ? -1 : -8} calm={calm} /><Tree x={32} y={13} s={0.8} /></>),
@@ -521,4 +622,22 @@ export const FRENCH_SCENES: Record<string, (calm: boolean) => ReactNode> = {
   'delfb1-w8': (calm) => (<><BeastShadow x={0} y={14} calm={calm} /><Pages x={6} y={calm ? 15 : 2} s={0.8} calm={calm} /></>),
   // Paris : la grande Veillée
   'delfb1-final': () => (<><Fireside x={0} y={14} /></>),
+  // Rue Saint-Benoît : le salon de l'Oiseau bleu
+  'delfb2-w1': (calm) => (<><SalonHouse x={-3} y={14} calm={calm} s={0.95} /></>),
+  // Le théâtre de la Chatte blanche
+  'delfb2-w2': (calm) => (<><Playhouse x={0} y={14} calm={calm} /></>),
+  // Le Pont au Change et ses changeurs
+  'delfb2-w3': (calm) => (<><MoneyBridge x={0} y={8} calm={calm} /></>),
+  // Les jardins du Palais-Royal
+  'delfb2-w4': (calm) => (<><PalaisRoyal x={0} y={12} calm={calm} /></>),
+  // Le bois de Vincennes
+  'delfb2-w5': (calm) => (<><DoeWood x={0} y={12} calm={calm} /></>),
+  // La place Royale
+  'delfb2-w6': (calm) => (<><PlaceRoyale x={0} y={10} calm={calm} /></>),
+  // L'Observatoire
+  'delfb2-w7': (calm) => (<><Observatory x={2} y={15} calm={calm} /></>),
+  // La cour du Louvre
+  'delfb2-w8': (calm) => (<><LouvreFront x={0} y={9} calm={calm} /></>),
+  // La séance à l'Académie : la porte est ouverte et les pages sont en ordre
+  'delfb2-final': (calm) => (<><LouvreFront x={0} y={9} calm sphinx={false} /><Pages x={-16} y={18} s={0.9} calm={calm} /><Boot x={17} y={18} s={0.55} /></>),
 };

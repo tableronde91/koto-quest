@@ -1,0 +1,3849 @@
+{
+ "contentVersion": "2026.12.28",
+ "level": {
+  "code": "DELFB2",
+  "title": "DELF B2 : la Querelle des Contes",
+  "region": "Paris des salons",
+  "order": 57
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau B2 du CECRL et préparent au DELF B2, mais ne sont pas des listes officielles de France Éducation international.",
+ "worlds": [
+  {
+   "slug": "delfb2-w1",
+   "title": "Le salon de l’Oiseau bleu",
+   "region": "Paris des salons",
+   "description": "Lire un récit littéraire au passé simple, situer un fait avant un autre dans l’avenir et choisir le registre qui convient.",
+   "boss": {
+    "name": "L’Oiseau bleu",
+    "glyph": "&",
+    "intro": "Rue Saint-Benoît, l’Oiseau bleu chante chaque nuit un récit que les savants jugent vulgaire. Lis-le jusqu’au bout et trouve le ton juste : il se posera sur ton épaule."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w1-c1",
+     "title": "Il chanta jusqu’à l’aube",
+     "lessons": [
+      {
+       "slug": "fr-passe-simple",
+       "title": "Il fut, elle vit : le passé simple",
+       "objective": "Reconnaître le temps des récits écrits.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Novels, tales and history books use the passé simple where speech uses the passé composé: il entra = il est entré. You need to recognise it, not to say it.⁠",
+        "⁠Verbs in -er: il parla, ils parlèrent. Most others: il finit, ils finirent; il voulut, ils voulurent. Venir and tenir are special: il vint, ils tinrent. The il and ils forms are by far the most common.⁠",
+        "⁠Learn these on sight: il fut (être), il eut (avoir), il fit (faire), il vit (voir), il prit (prendre), il dut (devoir), il put (pouvoir). The imparfait still paints the background: Il pleuvait quand elle sortit.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-ps-er",
+         "kind": "grammar",
+         "front": "il parla / ils parlèrent",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he spoke / they spoke (passé simple)⁠"
+        },
+        {
+         "slug": "gram-fr-ps-fut",
+         "kind": "grammar",
+         "front": "il fut / il eut",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he was / he had (passé simple)⁠"
+        },
+        {
+         "slug": "gram-fr-ps-fit",
+         "kind": "grammar",
+         "front": "il fit / il vit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he did / he saw (passé simple)⁠"
+        },
+        {
+         "slug": "gram-fr-ps-vint",
+         "kind": "grammar",
+         "front": "il vint / il prit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he came / he took (passé simple)⁠"
+        },
+        {
+         "slug": "fr-le-recit",
+         "kind": "vocabulary",
+         "front": "le récit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the narrative, the account⁠"
+        },
+        {
+         "slug": "fr-l-ecrivain",
+         "kind": "vocabulary",
+         "front": "l’écrivain / l’écrivaine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the writer⁠"
+        },
+        {
+         "slug": "fr-l-aube",
+         "kind": "vocabulary",
+         "front": "l’aube",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠dawn⁠"
+        },
+        {
+         "slug": "fr-s-ecrier",
+         "kind": "vocabulary",
+         "front": "s’écrier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to exclaim, to cry out⁠"
+        },
+        {
+         "slug": "fr-s-emparer",
+         "kind": "vocabulary",
+         "front": "s’emparer de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to seize, to take hold of⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "L’oiseau se posa sur la fenêtre et attendit que la princesse s’éveille.",
+         "reading": null,
+         "fr": "⁠The bird settled on the window and waited for the princess to wake up.⁠"
+        },
+        {
+         "jp": "« Qui êtes-vous ? » s’écria-t-elle. Il ne répondit rien.",
+         "reading": null,
+         "fr": "⁠“Who are you?” she cried. He made no reply.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which form means the same as « a fait » in a novel?⁠",
+         "sentence": "Le roi ＿ construire une tour.",
+         "choices": [
+          "⁠fit⁠",
+          "⁠fut⁠",
+          "⁠faisait⁠"
+         ],
+         "answer": "⁠fit⁠",
+         "explanation": "⁠Faire → il fit. Il fut is être.⁠",
+         "translation": "⁠The king had a tower built.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Elle ouvrit la porte et ＿ un oiseau bleu.",
+         "choices": [
+          "⁠vit⁠",
+          "⁠vint⁠",
+          "⁠vécut⁠"
+         ],
+         "answer": "⁠vit⁠",
+         "explanation": "⁠Voir → elle vit. Vint is venir, vécut is vivre.⁠",
+         "translation": "⁠She opened the door and saw a blue bird.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Ils se ＿ et eurent beaucoup d’enfants.",
+         "choices": [
+          "⁠marièrent⁠",
+          "⁠marient⁠",
+          "⁠marier⁠"
+         ],
+         "answer": "⁠marièrent⁠",
+         "explanation": "⁠The classic ending of tales: -er verbs take -èrent with ils.⁠",
+         "translation": "⁠They got married and had many children.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il fut roi pendant trente ans.",
+         "translation": "⁠He is still king.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Fut is the passé simple of être: the reign is over.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-futur-anterieur",
+       "title": "Quand tu auras fini : le futur antérieur",
+       "objective": "Dire ce qui sera déjà fait à un moment de l’avenir.",
+       "minutes": 9,
+       "explanation": [
+        "⁠The futur antérieur is avoir or être in the future + past participle: j’aurai fini, elle sera partie. It shows that one future action comes before another.⁠",
+        "⁠After quand, lorsque, dès que, une fois que, French uses it where English uses the present perfect: Je t’appellerai quand j’aurai lu ton texte = when I have read your text.⁠",
+        "⁠With d’ici, it sets a deadline: D’ici lundi, nous aurons terminé. It can also express a guess about the past: Il n’est pas là ? Il aura manqué son train (he must have missed his train).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-fa-avoir",
+         "kind": "grammar",
+         "front": "j’aurai fini",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I will have finished⁠"
+        },
+        {
+         "slug": "gram-fr-fa-etre",
+         "kind": "grammar",
+         "front": "elle sera partie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠she will have left⁠"
+        },
+        {
+         "slug": "gram-fr-une-fois-que",
+         "kind": "grammar",
+         "front": "une fois que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠once (something is done)⁠"
+        },
+        {
+         "slug": "gram-fr-d-ici",
+         "kind": "grammar",
+         "front": "d’ici lundi / d’ici là",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠by Monday / by then⁠"
+        },
+        {
+         "slug": "fr-lorsque",
+         "kind": "vocabulary",
+         "front": "lorsque",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠when (written style)⁠"
+        },
+        {
+         "slug": "fr-achever",
+         "kind": "vocabulary",
+         "front": "achever",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to complete, to bring to an end⁠"
+        },
+        {
+         "slug": "fr-le-delai",
+         "kind": "vocabulary",
+         "front": "le délai",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the time limit, the deadline⁠"
+        },
+        {
+         "slug": "fr-publier",
+         "kind": "vocabulary",
+         "front": "publier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to publish⁠"
+        },
+        {
+         "slug": "fr-le-manuscrit",
+         "kind": "vocabulary",
+         "front": "le manuscrit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the manuscript⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Dès que vous aurez signé, nous publierons le manuscrit.",
+         "reading": null,
+         "fr": "⁠As soon as you have signed, we will publish the manuscript.⁠"
+        },
+        {
+         "jp": "D’ici la fin du mois, elle aura achevé son troisième roman.",
+         "reading": null,
+         "fr": "⁠By the end of the month, she will have completed her third novel.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Tu pourras sortir quand tu ＿ tes devoirs.",
+         "choices": [
+          "⁠auras fini⁠",
+          "⁠as fini⁠",
+          "⁠avais fini⁠"
+         ],
+         "answer": "⁠auras fini⁠",
+         "explanation": "⁠Two future actions, one before the other: futur antérieur.⁠",
+         "translation": "⁠You can go out when you have finished your homework.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Une fois que les invités ＿ partis, nous rangerons.",
+         "choices": [
+          "⁠seront⁠",
+          "⁠auront⁠",
+          "⁠étaient⁠"
+         ],
+         "answer": "⁠seront⁠",
+         "explanation": "⁠Partir takes être: seront partis.⁠",
+         "translation": "⁠Once the guests have left, we will tidy up.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "＿ demain, le salon aura changé d’avis.",
+         "choices": [
+          "⁠D’ici⁠",
+          "⁠Depuis⁠",
+          "⁠Pendant⁠"
+         ],
+         "answer": "⁠D’ici⁠",
+         "explanation": "⁠D’ici + a moment in the future = by.⁠",
+         "translation": "⁠By tomorrow, the salon will have changed its mind.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il aura oublié notre rendez-vous.",
+         "translation": "⁠The speaker is guessing why he is not there.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠The futur antérieur can express a likely explanation: he must have forgotten.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w1-c2",
+     "title": "Le ton juste",
+     "lessons": [
+      {
+       "slug": "fr-registres",
+       "title": "Bouquin, livre, ouvrage : les registres",
+       "objective": "Reconnaître un registre familier, courant ou soutenu.",
+       "minutes": 9,
+       "explanation": [
+        "⁠The same thing can be said in three registers: un bouquin (familier), un livre (courant), un ouvrage (soutenu). Bosser, travailler, œuvrer. The exam expects neutral or formal French in writing.⁠",
+        "⁠Casual speech drops the ne (Je sais pas), shortens words (t’as, y a) and uses fillers such as du coup, quoi, bref. You will hear them; do not write them in an essay.⁠",
+        "⁠Formal signs: inverted questions (Puis-je… ?), nous rather than on, vouloir bien, veuillez + infinitive (please…), and ne without pas after pouvoir, savoir, oser: Je ne saurais vous dire.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-bouquin",
+         "kind": "vocabulary",
+         "front": "le bouquin",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the book (casual)⁠"
+        },
+        {
+         "slug": "fr-l-ouvrage",
+         "kind": "vocabulary",
+         "front": "l’ouvrage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the work, the book (formal)⁠"
+        },
+        {
+         "slug": "fr-bosser",
+         "kind": "vocabulary",
+         "front": "bosser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to work (casual)⁠"
+        },
+        {
+         "slug": "fr-le-boulot",
+         "kind": "vocabulary",
+         "front": "le boulot",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the job (casual)⁠"
+        },
+        {
+         "slug": "fr-le-type",
+         "kind": "vocabulary",
+         "front": "le type",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the guy (casual)⁠"
+        },
+        {
+         "slug": "gram-fr-puis-je",
+         "kind": "grammar",
+         "front": "Puis-je… ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠May I…? (formal)⁠"
+        },
+        {
+         "slug": "gram-fr-veuillez",
+         "kind": "grammar",
+         "front": "veuillez + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠please … (formal instruction)⁠"
+        },
+        {
+         "slug": "fr-du-coup",
+         "kind": "vocabulary",
+         "front": "du coup",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠so, as a result (spoken)⁠"
+        },
+        {
+         "slug": "fr-bref",
+         "kind": "vocabulary",
+         "front": "bref",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in short, anyway⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "T’as fini ton bouquin ? — Non, j’ai trop de boulot en ce moment.",
+         "reading": null,
+         "fr": "⁠Have you finished your book? — No, I’ve got too much work on just now.⁠"
+        },
+        {
+         "jp": "Veuillez patienter. Puis-je vous proposer un siège ?",
+         "reading": null,
+         "fr": "⁠Please wait. May I offer you a seat?⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which word fits a formal letter?⁠",
+         "sentence": "Votre ＿ a retenu toute notre attention.",
+         "choices": [
+          "⁠ouvrage⁠",
+          "⁠bouquin⁠",
+          "⁠truc⁠"
+         ],
+         "answer": "⁠ouvrage⁠",
+         "explanation": "⁠Ouvrage is formal, bouquin and truc are casual.⁠",
+         "translation": "⁠We read your work with great interest.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "＿ trouver ci-joint mon curriculum vitæ.",
+         "choices": [
+          "⁠Veuillez⁠",
+          "⁠Voulez⁠",
+          "⁠Veux⁠"
+         ],
+         "answer": "⁠Veuillez⁠",
+         "explanation": "⁠Veuillez + infinitive is the set phrase in letters.⁠",
+         "translation": "⁠Please find my CV attached.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le directeur⁠",
+           "jp": "Puis-je vous être utile ?"
+          }
+         ],
+         "translation": "⁠You are in a very formal office.⁠",
+         "choices": [
+          "⁠Volontiers. Pourriez-vous me renseigner ?⁠",
+          "⁠Ouais, vas-y, dis-moi tout.⁠",
+          "⁠T’inquiète, je bosse.⁠"
+         ],
+         "answer": "⁠Volontiers. Pourriez-vous me renseigner ?⁠",
+         "explanation": "⁠Answer in the same register: vous, conditional, full forms.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ce type bosse trop.",
+         "translation": "⁠This sentence would suit an official report.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Type and bosser are casual. In a report: Cet homme travaille trop.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-w2",
+   "title": "Au théâtre de la Chatte blanche",
+   "region": "Paris des salons",
+   "description": "Condenser ses phrases avec le participe présent, relier avec lequel et auquel, et critiquer un spectacle.",
+   "boss": {
+    "name": "La Chatte blanche",
+    "glyph": ";",
+    "intro": "Des mains sans corps lèvent le rideau, et la Chatte blanche attend la critique. Pas de « j’aime » ni de « c’est nul » : elle exige des phrases bien liées et un jugement argumenté."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w2-c1",
+     "title": "Le rideau se lève",
+     "lessons": [
+      {
+       "slug": "fr-participe-present",
+       "title": "Ayant faim, étant seul : les participes",
+       "objective": "Condenser une phrase avec un participe.",
+       "minutes": 10,
+       "explanation": [
+        "⁠The participe présent (nous stem + -ant, without en) replaces qui + verb: les personnes habitant ici = qui habitent ici. It also gives a reason: Étant malade, elle n’a pas joué. It never agrees and belongs to writing.⁠",
+        "⁠For an earlier action, use ayant or étant + past participle: Ayant perdu son billet, il n’a pas pu entrer. Étant arrivée en retard, elle est restée debout. Étant is often dropped: Arrivée en retard, elle…⁠",
+        "⁠Used as an adjective, the -ant form does agree: une histoire passionnante, des scènes surprenantes. Spelling may differ: fatiguant (tiring someone) but fatigant (tiring).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-part-present",
+         "kind": "grammar",
+         "front": "habitant / ayant / étant",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠living / having / being (participle, no agreement)⁠"
+        },
+        {
+         "slug": "gram-fr-ayant-fini",
+         "kind": "grammar",
+         "front": "ayant fini",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠having finished⁠"
+        },
+        {
+         "slug": "gram-fr-adj-verbal",
+         "kind": "grammar",
+         "front": "passionnant / passionnante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠fascinating (adjective, agrees)⁠"
+        },
+        {
+         "slug": "fr-le-comedien",
+         "kind": "vocabulary",
+         "front": "le comédien / la comédienne",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the actor / the actress⁠"
+        },
+        {
+         "slug": "fr-la-scene",
+         "kind": "vocabulary",
+         "front": "la scène",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the stage, the scene⁠"
+        },
+        {
+         "slug": "fr-la-piece-theatre",
+         "kind": "vocabulary",
+         "front": "la pièce de théâtre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the play⁠"
+        },
+        {
+         "slug": "fr-le-public",
+         "kind": "vocabulary",
+         "front": "le public",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the audience⁠"
+        },
+        {
+         "slug": "fr-decevant",
+         "kind": "vocabulary",
+         "front": "décevant / décevante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠disappointing⁠"
+        },
+        {
+         "slug": "fr-applaudir",
+         "kind": "vocabulary",
+         "front": "applaudir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to applaud⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le comédien principal étant malade, la représentation est annulée.",
+         "reading": null,
+         "fr": "⁠As the lead actor is ill, the performance is cancelled.⁠"
+        },
+        {
+         "jp": "Ayant oublié son texte, elle a improvisé une scène surprenante.",
+         "reading": null,
+         "fr": "⁠Having forgotten her lines, she improvised a surprising scene.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Les spectateurs ＿ un billet peuvent entrer.",
+         "choices": [
+          "⁠ayant⁠",
+          "⁠ayants⁠",
+          "⁠en ayant⁠"
+         ],
+         "answer": "⁠ayant⁠",
+         "explanation": "⁠It replaces qui ont: participe présent, no agreement, no en.⁠",
+         "translation": "⁠Spectators with a ticket may go in.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Quelle soirée ＿ !",
+         "choices": [
+          "⁠fatigante⁠",
+          "⁠fatiguant⁠",
+          "⁠fatigué⁠"
+         ],
+         "answer": "⁠fatigante⁠",
+         "explanation": "⁠An adjective here: it agrees with soirée and loses the u.⁠",
+         "translation": "⁠What a tiring evening!⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "＿ raté le début, je n’ai rien compris.",
+         "choices": [
+          "⁠Ayant⁠",
+          "⁠Étant⁠",
+          "⁠Avoir⁠"
+         ],
+         "answer": "⁠Ayant⁠",
+         "explanation": "⁠Rater takes avoir: ayant raté = having missed.⁠",
+         "translation": "⁠Having missed the beginning, I didn’t understand a thing.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ne connaissant personne, il est parti tôt.",
+         "translation": "⁠He left early because he knew nobody.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠The participle gives the reason: as he knew nobody.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-relatifs-composes",
+       "title": "La raison pour laquelle… : lequel, auquel, duquel",
+       "objective": "Relier deux idées après une préposition.",
+       "minutes": 11,
+       "explanation": [
+        "⁠After a preposition, a thing is picked up by lequel, laquelle, lesquels, lesquelles: la scène sur laquelle il joue, l’outil avec lequel elle travaille. For a person, qui is more natural: l’ami avec qui je suis venu.⁠",
+        "⁠With à and de they merge: à + lequel → auquel, à + lesquels → auxquels, de + lequel → duquel, de + lesquelles → desquelles. But à laquelle and de laquelle stay in two words. Le projet auquel je pense.⁠",
+        "⁠For a plain de, keep dont (la pièce dont je parle). Use duquel after a longer preposition: près de, à côté de, au cours de: le théâtre à côté duquel j’habite.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-sur-laquelle",
+         "kind": "grammar",
+         "front": "sur lequel / sur laquelle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on which⁠"
+        },
+        {
+         "slug": "gram-fr-auquel",
+         "kind": "grammar",
+         "front": "auquel / à laquelle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to which, that … to⁠"
+        },
+        {
+         "slug": "gram-fr-duquel",
+         "kind": "grammar",
+         "front": "à côté duquel / de laquelle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠next to which⁠"
+        },
+        {
+         "slug": "gram-fr-raison-laquelle",
+         "kind": "grammar",
+         "front": "la raison pour laquelle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the reason why⁠"
+        },
+        {
+         "slug": "fr-le-decor",
+         "kind": "vocabulary",
+         "front": "le décor",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the set, the scenery⁠"
+        },
+        {
+         "slug": "fr-le-metteur",
+         "kind": "vocabulary",
+         "front": "le metteur en scène / la metteuse en scène",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the stage director⁠"
+        },
+        {
+         "slug": "fr-assister",
+         "kind": "vocabulary",
+         "front": "assister à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to attend, to be present at⁠"
+        },
+        {
+         "slug": "fr-faire-allusion",
+         "kind": "vocabulary",
+         "front": "faire allusion à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to refer to, to hint at⁠"
+        },
+        {
+         "slug": "fr-la-representation",
+         "kind": "vocabulary",
+         "front": "la représentation",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the performance⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Voici le décor dans lequel l’histoire se déroule.",
+         "reading": null,
+         "fr": "⁠Here is the set in which the story takes place.⁠"
+        },
+        {
+         "jp": "La scène à laquelle vous faites allusion a été supprimée.",
+         "reading": null,
+         "fr": "⁠The scene you are referring to has been cut.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "C’est un spectacle ＿ je m’intéresse beaucoup.",
+         "choices": [
+          "⁠auquel⁠",
+          "⁠lequel⁠",
+          "⁠dont⁠"
+         ],
+         "answer": "⁠auquel⁠",
+         "explanation": "⁠S’intéresser à + un spectacle → auquel.⁠",
+         "translation": "⁠It’s a show I’m very interested in.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "La chaise sur ＿ il est assis est cassée.",
+         "choices": [
+          "⁠laquelle⁠",
+          "⁠lequel⁠",
+          "⁠que⁠"
+         ],
+         "answer": "⁠laquelle⁠",
+         "explanation": "⁠Sur + la chaise → sur laquelle.⁠",
+         "translation": "⁠The chair he is sitting on is broken.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Le parc près ＿ nous habitons ferme à vingt heures.",
+         "choices": [
+          "⁠duquel⁠",
+          "⁠dont⁠",
+          "⁠auquel⁠"
+         ],
+         "answer": "⁠duquel⁠",
+         "explanation": "⁠After près de, dont is impossible: près duquel.⁠",
+         "translation": "⁠The park we live near closes at eight.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “That is the reason why I refused.”⁠",
+         "answer": [
+          "⁠C’est⁠",
+          "⁠la raison⁠",
+          "⁠pour laquelle⁠",
+          "⁠j’ai refusé.⁠"
+         ],
+         "explanation": "⁠La raison → pour laquelle, feminine.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w2-c2",
+     "title": "La plume du critique",
+     "lessons": [
+      {
+       "slug": "fr-critique",
+       "title": "Un chef-d’œuvre ? : critiquer une œuvre",
+       "objective": "Présenter une œuvre et donner un jugement nuancé.",
+       "minutes": 9,
+       "explanation": [
+        "⁠To present: Il s’agit de + noun (It is about…; the subject is always il), L’intrigue se déroule à… (the plot takes place in…), Le film traite de… (deals with…).⁠",
+        "⁠To judge: un chef-d’œuvre, une réussite, bouleversant (deeply moving), captivant; or un échec, ennuyeux, prévisible (predictable), sans intérêt. Tone it down with plutôt, un tantinet, quelque peu.⁠",
+        "⁠A balanced review praises, then qualifies: Si les acteurs sont excellents, le scénario, lui, manque de rythme. Here si does not mean if: it contrasts (while…).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-chef-d-oeuvre",
+         "kind": "vocabulary",
+         "front": "le chef-d’œuvre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the masterpiece⁠"
+        },
+        {
+         "slug": "gram-fr-il-s-agit-de",
+         "kind": "grammar",
+         "front": "il s’agit de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it is about, it is a matter of⁠"
+        },
+        {
+         "slug": "fr-l-intrigue",
+         "kind": "vocabulary",
+         "front": "l’intrigue",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the plot⁠"
+        },
+        {
+         "slug": "fr-se-derouler",
+         "kind": "vocabulary",
+         "front": "se dérouler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to take place, to unfold⁠"
+        },
+        {
+         "slug": "fr-bouleversant",
+         "kind": "vocabulary",
+         "front": "bouleversant / bouleversante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠deeply moving⁠"
+        },
+        {
+         "slug": "fr-previsible",
+         "kind": "vocabulary",
+         "front": "prévisible",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠predictable⁠"
+        },
+        {
+         "slug": "fr-l-echec",
+         "kind": "vocabulary",
+         "front": "l’échec",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the failure⁠"
+        },
+        {
+         "slug": "fr-manquer-de",
+         "kind": "vocabulary",
+         "front": "manquer de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to lack⁠"
+        },
+        {
+         "slug": "fr-la-critique",
+         "kind": "vocabulary",
+         "front": "la critique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the review, criticism⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Il s’agit d’une comédie dont l’intrigue se déroule à Paris.",
+         "reading": null,
+         "fr": "⁠It’s a comedy whose plot is set in Paris.⁠"
+        },
+        {
+         "jp": "Si le début est captivant, la fin reste prévisible et manque de rythme.",
+         "reading": null,
+         "fr": "⁠While the beginning is gripping, the end is predictable and lacks pace.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Dans ce roman, ＿ d’une famille de musiciens.",
+         "choices": [
+          "⁠il s’agit⁠",
+          "⁠le roman s’agit⁠",
+          "⁠ça agit⁠"
+         ],
+         "answer": "⁠il s’agit⁠",
+         "explanation": "⁠Il s’agit de is impersonal: the subject can only be il.⁠",
+         "translation": "⁠This novel is about a family of musicians.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "On devine tout dès la première scène : c’est ＿.",
+         "choices": [
+          "⁠prévisible⁠",
+          "⁠bouleversant⁠",
+          "⁠captivant⁠"
+         ],
+         "answer": "⁠prévisible⁠",
+         "explanation": "⁠If you can guess everything, it is predictable.⁠",
+         "translation": "⁠You can guess everything from the first scene: it’s predictable.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Si la musique est superbe, le texte, lui, est faible.",
+         "translation": "⁠The speaker liked everything.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Here si contrasts: the music is superb, but the text is weak.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠La Chatte blanche⁠",
+           "jp": "Eh bien, qu’avez-vous pensé de ma pièce ?"
+          }
+         ],
+         "translation": "⁠She wants an honest but polite answer.⁠",
+         "choices": [
+          "⁠Elle est captivante, même si la fin manque un peu de rythme.⁠",
+          "⁠C’est nul, point final.⁠",
+          "⁠Il s’agit de moi.⁠"
+         ],
+         "answer": "⁠Elle est captivante, même si la fin manque un peu de rythme.⁠",
+         "explanation": "⁠Praise first, then qualify: that is a balanced judgement.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-w3",
+   "title": "Le comptoir du Nain jaune",
+   "region": "Paris des salons",
+   "description": "Nuancer une cause, montrer une conséquence et parler d’argent et de consommation.",
+   "boss": {
+    "name": "Le Nain jaune",
+    "glyph": "…",
+    "intro": "Sur le Pont au Change, le Nain jaune prête à tout le monde et n’oublie aucune dette. Remonte de l’effet à la cause, lis les petites lignes, et il te rendra le conte qu’il gardait en gage."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w3-c1",
+     "title": "À qui la faute ?",
+     "lessons": [
+      {
+       "slug": "fr-cause-nuance",
+       "title": "Faute de temps, à force d’efforts : nuancer la cause",
+       "objective": "Expliquer une cause avec précision.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Each link word adds something: faute de (for lack of), à force de (by dint of repeating), en raison de (owing to, official), suite à (following), sous prétexte de or que (on the pretext of: you do not believe it).⁠",
+        "⁠Known reason, placed first: comme, puisque (since, as you know), étant donné que, vu que (given that). Comme il pleuvait, nous sommes rentrés. Puisque tu insistes, j’accepte.⁠",
+        "⁠D’autant plus que adds a stronger reason: Je suis content, d’autant plus que je ne m’y attendais pas (all the more so because…). Ce n’est pas que + subjunctive… mais rejects a reason: Ce n’est pas que je sois fatigué, mais…⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-faute-de",
+         "kind": "grammar",
+         "front": "faute de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠for lack of⁠"
+        },
+        {
+         "slug": "gram-fr-a-force-de",
+         "kind": "grammar",
+         "front": "à force de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠by doing (something) again and again⁠"
+        },
+        {
+         "slug": "gram-fr-en-raison-de",
+         "kind": "grammar",
+         "front": "en raison de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠owing to⁠"
+        },
+        {
+         "slug": "gram-fr-sous-pretexte",
+         "kind": "grammar",
+         "front": "sous prétexte que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on the pretext that⁠"
+        },
+        {
+         "slug": "gram-fr-puisque",
+         "kind": "grammar",
+         "front": "puisque",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠since, seeing that⁠"
+        },
+        {
+         "slug": "gram-fr-etant-donne-que",
+         "kind": "grammar",
+         "front": "étant donné que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠given that⁠"
+        },
+        {
+         "slug": "gram-fr-d-autant-plus-que",
+         "kind": "grammar",
+         "front": "d’autant plus que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠all the more so because⁠"
+        },
+        {
+         "slug": "fr-la-dette",
+         "kind": "vocabulary",
+         "front": "la dette",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the debt⁠"
+        },
+        {
+         "slug": "fr-insister",
+         "kind": "vocabulary",
+         "front": "insister",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to insist⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Faute de moyens, le théâtre a fermé ses portes.",
+         "reading": null,
+         "fr": "⁠For lack of funds, the theatre has closed its doors.⁠"
+        },
+        {
+         "jp": "Il refuse de payer sous prétexte qu’il n’a rien signé.",
+         "reading": null,
+         "fr": "⁠He refuses to pay on the pretext that he signed nothing.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "＿ répéter, elle a fini par apprendre le poème.",
+         "choices": [
+          "⁠À force de⁠",
+          "⁠Faute de⁠",
+          "⁠En raison de⁠"
+         ],
+         "answer": "⁠À force de⁠",
+         "explanation": "⁠À force de + infinitive: repeated effort leads to a result.⁠",
+         "translation": "⁠By repeating it over and over, she ended up learning the poem.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Le vol est retardé ＿ mauvais temps.",
+         "choices": [
+          "⁠en raison du⁠",
+          "⁠à force du⁠",
+          "⁠faute du⁠"
+         ],
+         "answer": "⁠en raison du⁠",
+         "explanation": "⁠En raison de: neutral, official cause.⁠",
+         "translation": "⁠The flight is delayed owing to bad weather.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "＿ tu sais tout, explique-nous !",
+         "choices": [
+          "⁠Puisque⁠",
+          "⁠Faute de⁠",
+          "⁠À cause de⁠"
+         ],
+         "answer": "⁠Puisque⁠",
+         "explanation": "⁠Puisque gives a reason the other person already knows.⁠",
+         "translation": "⁠Since you know everything, explain it to us!⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il est parti sous prétexte qu’il était malade.",
+         "translation": "⁠The speaker believes he was ill.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Sous prétexte que: the speaker doubts the reason given.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-consequence-verbes",
+       "title": "D’où, au point que, entraîner : la conséquence",
+       "objective": "Montrer l’effet d’un événement.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Verbs of consequence avoid repeating donc: causer, provoquer (to cause, suddenly), entraîner (to lead to), permettre de (to make possible). La hausse des prix a entraîné une baisse des ventes.⁠",
+        "⁠Link words: par conséquent, de sorte que (so that), au point que (to such an extent that), d’où + noun, without a verb: Il a tout perdu, d’où sa colère (hence his anger).⁠",
+        "⁠De sorte que + indicative is a result; + subjunctive is an aim: Il a parlé fort, de sorte que tout le monde a entendu (and they did) / de sorte que tout le monde entende (so that they would).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-entrainer",
+         "kind": "vocabulary",
+         "front": "entraîner",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to lead to, to bring about⁠"
+        },
+        {
+         "slug": "fr-provoquer",
+         "kind": "vocabulary",
+         "front": "provoquer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to cause, to trigger⁠"
+        },
+        {
+         "slug": "fr-par-consequent",
+         "kind": "vocabulary",
+         "front": "par conséquent",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠consequently⁠"
+        },
+        {
+         "slug": "gram-fr-de-sorte-que",
+         "kind": "grammar",
+         "front": "de sorte que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠so that, in such a way that⁠"
+        },
+        {
+         "slug": "gram-fr-au-point-que",
+         "kind": "grammar",
+         "front": "au point que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to such an extent that⁠"
+        },
+        {
+         "slug": "gram-fr-d-ou",
+         "kind": "grammar",
+         "front": "d’où + nom",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠hence (+ noun)⁠"
+        },
+        {
+         "slug": "fr-la-hausse",
+         "kind": "vocabulary",
+         "front": "la hausse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the rise⁠"
+        },
+        {
+         "slug": "fr-la-baisse",
+         "kind": "vocabulary",
+         "front": "la baisse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the fall, the drop⁠"
+        },
+        {
+         "slug": "fr-la-crise",
+         "kind": "vocabulary",
+         "front": "la crise",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the crisis⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "La crise a provoqué la fermeture de nombreuses boutiques.",
+         "reading": null,
+         "fr": "⁠The crisis caused many shops to close.⁠"
+        },
+        {
+         "jp": "Le pain a augmenté, d’où le mécontentement de la population.",
+         "reading": null,
+         "fr": "⁠Bread has gone up, hence the people’s discontent.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Ses retards répétés ont ＿ son renvoi.",
+         "choices": [
+          "⁠entraîné⁠",
+          "⁠évité⁠",
+          "⁠empêché⁠"
+         ],
+         "answer": "⁠entraîné⁠",
+         "explanation": "⁠Entraîner = to lead to. Éviter and empêcher would mean he kept his job.⁠",
+         "translation": "⁠His repeated lateness led to his dismissal.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il n’avait pas mangé, ＿ sa mauvaise humeur.",
+         "choices": [
+          "⁠d’où⁠",
+          "⁠donc⁠",
+          "⁠de sorte que⁠"
+         ],
+         "answer": "⁠d’où⁠",
+         "explanation": "⁠Before a noun with no verb: d’où.⁠",
+         "translation": "⁠He hadn’t eaten, hence his bad mood.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Il s’est tu, de sorte que personne n’＿ rien su.",
+         "choices": [
+          "⁠a⁠",
+          "⁠ait⁠",
+          "⁠aura⁠"
+         ],
+         "answer": "⁠a⁠",
+         "explanation": "⁠A real result: indicative.⁠",
+         "translation": "⁠He kept quiet, so nobody knew anything.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Elle travaille au point qu’elle en oublie de manger.",
+         "translation": "⁠She works so much that she forgets to eat.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Au point que shows how far it goes.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w3-c2",
+     "title": "Les petites lignes",
+     "lessons": [
+      {
+       "slug": "fr-consommation",
+       "title": "Consommer moins, consommer mieux : l’argent",
+       "objective": "Parler de budget, d’achats et de publicité.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Spending: dépenser, faire des économies, un budget, le pouvoir d’achat (purchasing power), être à découvert (overdrawn). Afford has no single verb: Je ne peux pas me permettre ce voyage, or Je n’ai pas les moyens.⁠",
+        "⁠Consumer habits: acheter d’occasion (second-hand), faire réparer, la durée de vie (lifespan), le gaspillage (waste). Someone who rejects advertising may denounce la surconsommation.⁠",
+        "⁠Numbers that sell: une réduction de 20 %, à moitié prix (half price), hors taxes. Coûter les yeux de la tête = to cost an arm and a leg.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-depenser",
+         "kind": "vocabulary",
+         "front": "dépenser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to spend (money)⁠"
+        },
+        {
+         "slug": "fr-le-pouvoir-d-achat",
+         "kind": "vocabulary",
+         "front": "le pouvoir d’achat",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠purchasing power⁠"
+        },
+        {
+         "slug": "gram-fr-avoir-les-moyens",
+         "kind": "grammar",
+         "front": "avoir les moyens de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to be able to afford to⁠"
+        },
+        {
+         "slug": "fr-d-occasion",
+         "kind": "vocabulary",
+         "front": "d’occasion",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠second-hand⁠"
+        },
+        {
+         "slug": "fr-le-gaspillage",
+         "kind": "vocabulary",
+         "front": "le gaspillage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠waste, wastefulness⁠"
+        },
+        {
+         "slug": "fr-la-publicite",
+         "kind": "vocabulary",
+         "front": "la publicité",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠advertising, the advert⁠"
+        },
+        {
+         "slug": "fr-le-consommateur",
+         "kind": "vocabulary",
+         "front": "le consommateur / la consommatrice",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the consumer⁠"
+        },
+        {
+         "slug": "fr-l-emprunt",
+         "kind": "vocabulary",
+         "front": "l’emprunt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the loan⁠"
+        },
+        {
+         "slug": "fr-les-yeux-de-la-tete",
+         "kind": "vocabulary",
+         "front": "coûter les yeux de la tête",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to cost an arm and a leg⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Nous n’avons pas les moyens d’acheter une voiture neuve ; nous en cherchons une d’occasion.",
+         "reading": null,
+         "fr": "⁠We can’t afford to buy a new car; we are looking for a second-hand one.⁠"
+        },
+        {
+         "jp": "La publicité pousse les consommateurs à dépenser plus que nécessaire.",
+         "reading": null,
+         "fr": "⁠Advertising pushes consumers to spend more than they need to.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Ce sac coûte les yeux de la ＿ !",
+         "choices": [
+          "⁠tête⁠",
+          "⁠main⁠",
+          "⁠bouche⁠"
+         ],
+         "answer": "⁠tête⁠",
+         "explanation": "⁠Coûter les yeux de la tête: literally, the eyes in your head.⁠",
+         "translation": "⁠This bag costs an arm and a leg!⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Les prix montent, mais pas les salaires : le ＿ diminue.",
+         "choices": [
+          "⁠pouvoir d’achat⁠",
+          "⁠gaspillage⁠",
+          "⁠consommateur⁠"
+         ],
+         "answer": "⁠pouvoir d’achat⁠",
+         "explanation": "⁠Purchasing power is what your wages allow you to buy.⁠",
+         "translation": "⁠Prices are rising but wages are not: purchasing power is falling.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Elle s’habille presque uniquement d’occasion.",
+         "translation": "⁠She mostly buys used clothes.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠D’occasion = second-hand.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Nain jaune⁠",
+           "jp": "Signez ici ! Vous rembourserez… plus tard."
+          }
+         ],
+         "translation": "⁠He hands you a contract with very small print.⁠",
+         "choices": [
+          "⁠Je préfère lire le contrat avant de m’engager.⁠",
+          "⁠Je l’ai déjà acheté d’occasion.⁠",
+          "⁠Mes yeux sont dans ma tête.⁠"
+         ],
+         "answer": "⁠Je préfère lire le contrat avant de m’engager.⁠",
+         "explanation": "⁠S’engager = to commit yourself: read first.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-w4",
+   "title": "Le pacte de Serpentin vert",
+   "region": "Paris des salons",
+   "description": "Faire une concession, poser des conditions et négocier un compromis.",
+   "boss": {
+    "name": "Le Serpentin vert",
+    "glyph": "±",
+    "intro": "Dans les jardins du Palais-Royal, le Serpentin vert veut bien t’aider, à condition que tu ne cherches pas à voir son visage. Concède, négocie, tiens parole : c’est ainsi que l’on convainc un serpent."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w4-c1",
+     "title": "Quoi que l’on dise",
+     "lessons": [
+      {
+       "slug": "fr-concession-b2",
+       "title": "Quel que soit, quoique, quitte à : la concession",
+       "objective": "Reconnaître un fait sans changer d’avis.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Quoique + subjunctive = bien que. Do not confuse it with quoi que (two words, whatever): Quoi que tu fasses, il sera mécontent. Also: où que tu ailles (wherever), qui que ce soit (anyone at all).⁠",
+        "⁠Whatever + noun is quel que soit, which agrees: quel que soit le prix, quelle que soit la raison, quels que soient les risques.⁠",
+        "⁠Quitte à + infinitive accepts a risk: Je dirai la vérité, quitte à déplaire (even if it means upsetting people). Certes… mais admits a point first: Certes, c’est cher, mais c’est solide.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-quoique",
+         "kind": "grammar",
+         "front": "quoique + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠though, although (one word)⁠"
+        },
+        {
+         "slug": "gram-fr-quoi-que",
+         "kind": "grammar",
+         "front": "quoi que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠whatever (one does)⁠"
+        },
+        {
+         "slug": "gram-fr-quel-que-soit",
+         "kind": "grammar",
+         "front": "quel que soit / quelle que soit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠whatever the … may be⁠"
+        },
+        {
+         "slug": "gram-fr-ou-que",
+         "kind": "grammar",
+         "front": "où que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠wherever⁠"
+        },
+        {
+         "slug": "gram-fr-quitte-a",
+         "kind": "grammar",
+         "front": "quitte à + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠even if it means doing⁠"
+        },
+        {
+         "slug": "gram-fr-certes-mais",
+         "kind": "grammar",
+         "front": "certes… mais",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠admittedly … but⁠"
+        },
+        {
+         "slug": "fr-le-risque",
+         "kind": "vocabulary",
+         "front": "le risque",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the risk⁠"
+        },
+        {
+         "slug": "fr-les-apparences",
+         "kind": "vocabulary",
+         "front": "les apparences",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠appearances⁠"
+        },
+        {
+         "slug": "fr-mefiant",
+         "kind": "vocabulary",
+         "front": "méfiant / méfiante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠suspicious, wary⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Quelles que soient les apparences, je lui fais confiance.",
+         "reading": null,
+         "fr": "⁠Whatever the appearances, I trust him.⁠"
+        },
+        {
+         "jp": "Il a décidé de tout dire, quitte à perdre ses amis.",
+         "reading": null,
+         "fr": "⁠He decided to tell all, even if it meant losing his friends.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "＿ soit la réponse, prévenez-moi.",
+         "choices": [
+          "⁠Quelle que⁠",
+          "⁠Quel que⁠",
+          "⁠Quoique⁠"
+         ],
+         "answer": "⁠Quelle que⁠",
+         "explanation": "⁠La réponse is feminine: quelle que soit.⁠",
+         "translation": "⁠Whatever the answer is, let me know.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "＿ tu dises, je ne changerai pas d’avis.",
+         "choices": [
+          "⁠Quoi que⁠",
+          "⁠Quoique⁠",
+          "⁠Quel que⁠"
+         ],
+         "answer": "⁠Quoi que⁠",
+         "explanation": "⁠Whatever you say: quoi que, two words.⁠",
+         "translation": "⁠Whatever you say, I won’t change my mind.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Où que nous ＿, il nous retrouve.",
+         "choices": [
+          "⁠allions⁠",
+          "⁠allons⁠",
+          "⁠irons⁠"
+         ],
+         "answer": "⁠allions⁠",
+         "explanation": "⁠Où que + subjunctive.⁠",
+         "translation": "⁠Wherever we go, he finds us.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Partons plus tôt, quitte à attendre sur place.",
+         "translation": "⁠The speaker accepts that they may have to wait.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Quitte à = even if it means waiting there.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-conditions",
+       "title": "À condition que, à moins que : poser ses conditions",
+       "objective": "Accepter ou refuser sous conditions.",
+       "minutes": 10,
+       "explanation": [
+        "⁠With the subjunctive: à condition que (provided that), pourvu que (as long as), à moins que (unless, often with a ne that is not negative): Nous sortirons, à moins qu’il ne pleuve.⁠",
+        "⁠Same subject: à condition de, à moins de + infinitive. Vous pouvez entrer à condition de vous taire.⁠",
+        "⁠With the conditional: au cas où (in case): Prends un parapluie au cas où il pleuvrait. With the indicative: sauf si (except if). In speech: sinon (otherwise), autrement.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-a-condition-que",
+         "kind": "grammar",
+         "front": "à condition que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠provided that⁠"
+        },
+        {
+         "slug": "gram-fr-a-moins-que",
+         "kind": "grammar",
+         "front": "à moins que + (ne) subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠unless⁠"
+        },
+        {
+         "slug": "gram-fr-au-cas-ou",
+         "kind": "grammar",
+         "front": "au cas où + conditionnel",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in case⁠"
+        },
+        {
+         "slug": "gram-fr-sans-que",
+         "kind": "grammar",
+         "front": "sans que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠without (someone) doing⁠"
+        },
+        {
+         "slug": "fr-sauf-si",
+         "kind": "vocabulary",
+         "front": "sauf si",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠except if⁠"
+        },
+        {
+         "slug": "fr-sinon",
+         "kind": "vocabulary",
+         "front": "sinon",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠otherwise, or else⁠"
+        },
+        {
+         "slug": "fr-exiger",
+         "kind": "vocabulary",
+         "front": "exiger",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to demand, to require⁠"
+        },
+        {
+         "slug": "fr-s-engager",
+         "kind": "vocabulary",
+         "front": "s’engager à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to commit to⁠"
+        },
+        {
+         "slug": "fr-tenir-parole",
+         "kind": "vocabulary",
+         "front": "tenir parole",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to keep one’s word⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "J’accepte, à condition que vous teniez parole.",
+         "reading": null,
+         "fr": "⁠I accept, provided that you keep your word.⁠"
+        },
+        {
+         "jp": "Note mon numéro au cas où tu aurais un problème.",
+         "reading": null,
+         "fr": "⁠Write down my number in case you have a problem.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Tu peux venir à condition que tu ＿ calme.",
+         "choices": [
+          "⁠sois⁠",
+          "⁠es⁠",
+          "⁠serais⁠"
+         ],
+         "answer": "⁠sois⁠",
+         "explanation": "⁠À condition que + subjunctive.⁠",
+         "translation": "⁠You can come provided that you stay calm.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Emporte un livre au cas où tu ＿ attendre.",
+         "choices": [
+          "⁠devrais⁠",
+          "⁠doives⁠",
+          "⁠devais⁠"
+         ],
+         "answer": "⁠devrais⁠",
+         "explanation": "⁠Au cas où + conditional, not subjunctive.⁠",
+         "translation": "⁠Take a book in case you have to wait.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Il est entré sans que personne ne le ＿.",
+         "choices": [
+          "⁠voie⁠",
+          "⁠voit⁠",
+          "⁠verra⁠"
+         ],
+         "answer": "⁠voie⁠",
+         "explanation": "⁠Sans que + subjunctive of voir.⁠",
+         "translation": "⁠He came in without anyone seeing him.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Nous partirons samedi, à moins qu’il ne neige.",
+         "translation": "⁠If it snows, they will leave.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠À moins que = unless: snow would stop them. This ne is not a negation.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w4-c2",
+     "title": "Trouver un terrain d’entente",
+     "lessons": [
+      {
+       "slug": "fr-negocier",
+       "title": "Couper la poire en deux : négocier",
+       "objective": "Défendre ses intérêts et trouver un compromis.",
+       "minutes": 9,
+       "explanation": [
+        "⁠To open: Je comprends votre position, toutefois… To propose: Et si nous partagions les frais ? Que diriez-vous de… ? (What would you say to…?). To hold firm: Je ne peux pas aller plus loin.⁠",
+        "⁠To give ground: céder (to give in), faire un geste (to make a goodwill gesture), trouver un terrain d’entente (to find common ground), couper la poire en deux (to split the difference, literally to cut the pear in two).⁠",
+        "⁠To settle: Marché conclu ! (It’s a deal!), parvenir à un accord (to reach an agreement). À l’amiable = out of court, on friendly terms.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-negocier",
+         "kind": "vocabulary",
+         "front": "négocier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to negotiate⁠"
+        },
+        {
+         "slug": "fr-ceder",
+         "kind": "vocabulary",
+         "front": "céder",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to give in, to give way⁠"
+        },
+        {
+         "slug": "fr-le-compromis",
+         "kind": "vocabulary",
+         "front": "le compromis",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the compromise⁠"
+        },
+        {
+         "slug": "fr-terrain-d-entente",
+         "kind": "vocabulary",
+         "front": "trouver un terrain d’entente",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to find common ground⁠"
+        },
+        {
+         "slug": "fr-couper-la-poire",
+         "kind": "vocabulary",
+         "front": "couper la poire en deux",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to split the difference⁠"
+        },
+        {
+         "slug": "fr-parvenir",
+         "kind": "vocabulary",
+         "front": "parvenir à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to manage to, to reach⁠"
+        },
+        {
+         "slug": "gram-fr-que-diriez-vous",
+         "kind": "grammar",
+         "front": "Que diriez-vous de… ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠What would you say to …?⁠"
+        },
+        {
+         "slug": "fr-marche-conclu",
+         "kind": "vocabulary",
+         "front": "Marché conclu !",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠It’s a deal!⁠"
+        },
+        {
+         "slug": "fr-faire-un-geste",
+         "kind": "vocabulary",
+         "front": "faire un geste",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to make a goodwill gesture⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Après trois heures de discussion, ils sont parvenus à un accord.",
+         "reading": null,
+         "fr": "⁠After three hours of talks, they reached an agreement.⁠"
+        },
+        {
+         "jp": "Vous demandez cent euros, j’en propose soixante : coupons la poire en deux.",
+         "reading": null,
+         "fr": "⁠You’re asking a hundred euros, I’m offering sixty: let’s split the difference.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un vendeur⁠",
+           "jp": "Le meuble est à deux cents euros, je ne baisse pas le prix."
+          }
+         ],
+         "translation": "⁠There is a scratch on the piece of furniture.⁠",
+         "choices": [
+          "⁠Il est abîmé : vous pourriez faire un geste, non ?⁠",
+          "⁠D’accord, coupons le meuble en deux.⁠",
+          "⁠Je suis parvenu au magasin.⁠"
+         ],
+         "answer": "⁠Il est abîmé : vous pourriez faire un geste, non ?⁠",
+         "explanation": "⁠Give a reason, then ask politely for a gesture.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Personne ne veut ＿ : la grève continue.",
+         "choices": [
+          "⁠céder⁠",
+          "⁠exiger⁠",
+          "⁠insister⁠"
+         ],
+         "answer": "⁠céder⁠",
+         "explanation": "⁠Céder = to give in.⁠",
+         "translation": "⁠Nobody wants to give in: the strike goes on.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Que ＿-vous d’un rendez-vous lundi ?",
+         "choices": [
+          "⁠diriez⁠",
+          "⁠disiez⁠",
+          "⁠dirai⁠"
+         ],
+         "answer": "⁠diriez⁠",
+         "explanation": "⁠The polite conditional: Que diriez-vous de… ?⁠",
+         "translation": "⁠What would you say to a meeting on Monday?⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ils ont fini par couper la poire en deux.",
+         "translation": "⁠Each side gave up something.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Couper la poire en deux = to split the difference.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-w5",
+   "title": "La Biche au bois",
+   "region": "Paris des salons",
+   "description": "Exprimer une réaction à un fait passé, employer le subjonctif dans les relatives et parler de santé et de stress.",
+   "boss": {
+    "name": "La Biche au bois",
+    "glyph": "Ÿ",
+    "intro": "Princesse la nuit, Biche le jour, elle fuit dès qu’on l’approche dans le bois de Vincennes. Elle attend quelqu’un qui sache l’écouter et qui soit désolé de ce qu’elle a vécu."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w5-c1",
+     "title": "Sous les arbres",
+     "lessons": [
+      {
+       "slug": "fr-subjonctif-passe",
+       "title": "Je suis désolé qu’elle soit partie : le subjonctif passé",
+       "objective": "Réagir à ce qui s’est déjà passé.",
+       "minutes": 10,
+       "explanation": [
+        "⁠When the action after que is already over, use the past subjunctive: avoir or être in the subjunctive + past participle. Je regrette que tu aies refusé. Je suis ravie qu’il soit venu.⁠",
+        "⁠Compare: J’ai peur qu’il parte (that he may leave) and J’ai peur qu’il soit parti (that he has left).⁠",
+        "⁠Also after avant que and jusqu’à ce que: Rentrons avant qu’il ne soit trop tard. But après que takes the indicative: après qu’elle est partie.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-subj-passe-avoir",
+         "kind": "grammar",
+         "front": "que tu aies refusé",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠(that) you refused (past subjunctive)⁠"
+        },
+        {
+         "slug": "gram-fr-subj-passe-etre",
+         "kind": "grammar",
+         "front": "qu’elle soit partie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠(that) she has left (past subjunctive)⁠"
+        },
+        {
+         "slug": "gram-fr-avant-que",
+         "kind": "grammar",
+         "front": "avant que + (ne) subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠before (someone does)⁠"
+        },
+        {
+         "slug": "gram-fr-jusqu-a-ce-que",
+         "kind": "grammar",
+         "front": "jusqu’à ce que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠until (something happens)⁠"
+        },
+        {
+         "slug": "fr-ravi",
+         "kind": "vocabulary",
+         "front": "ravi / ravie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠delighted⁠"
+        },
+        {
+         "slug": "fr-le-soulagement",
+         "kind": "vocabulary",
+         "front": "le soulagement",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠relief⁠"
+        },
+        {
+         "slug": "fr-la-honte",
+         "kind": "vocabulary",
+         "front": "la honte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠shame⁠"
+        },
+        {
+         "slug": "fr-deplorer",
+         "kind": "vocabulary",
+         "front": "déplorer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to deplore, to be very sorry about⁠"
+        },
+        {
+         "slug": "fr-blesser",
+         "kind": "vocabulary",
+         "front": "blesser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to hurt, to wound⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Quel soulagement que vous l’ayez retrouvée !",
+         "reading": null,
+         "fr": "⁠What a relief that you have found her!⁠"
+        },
+        {
+         "jp": "Attends ici jusqu’à ce que je revienne.",
+         "reading": null,
+         "fr": "⁠Wait here until I come back.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Je suis étonné qu’il ＿ tout dépensé hier.",
+         "choices": [
+          "⁠ait⁠",
+          "⁠a⁠",
+          "⁠soit⁠"
+         ],
+         "answer": "⁠ait⁠",
+         "explanation": "⁠Dépenser takes avoir: qu’il ait dépensé.⁠",
+         "translation": "⁠I’m surprised that he spent everything yesterday.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Nous regrettons que vous ne ＿ pas venus.",
+         "choices": [
+          "⁠soyez⁠",
+          "⁠ayez⁠",
+          "⁠êtes⁠"
+         ],
+         "answer": "⁠soyez⁠",
+         "explanation": "⁠Venir takes être: que vous soyez venus.⁠",
+         "translation": "⁠We are sorry that you didn’t come.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Partons avant qu’il ne ＿ trop tard.",
+         "choices": [
+          "⁠soit⁠",
+          "⁠est⁠",
+          "⁠sera⁠"
+         ],
+         "answer": "⁠soit⁠",
+         "explanation": "⁠Avant que + subjunctive.⁠",
+         "translation": "⁠Let’s go before it’s too late.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "J’ai peur qu’elle se soit perdue.",
+         "translation": "⁠The speaker fears that she has already got lost.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠The past subjunctive refers to something that may have already happened.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-subjonctif-relatives",
+       "title": "Quelqu’un qui sache écouter : le subjonctif après qui et que",
+       "objective": "Décrire ce que l’on cherche ou ce qui est unique.",
+       "minutes": 9,
+       "explanation": [
+        "⁠If you do not know whether the person or thing exists, use the subjunctive: Je cherche un guide qui sache l’arabe (any such guide). If it is real, use the indicative: J’ai un guide qui sait l’arabe.⁠",
+        "⁠After a superlative, le seul, le premier, l’unique, the subjunctive marks a personal judgement: C’est le plus beau conte que j’aie lu. C’est la seule qui me comprenne.⁠",
+        "⁠After a negative: Il n’y a personne qui puisse m’aider. Je ne connais rien qui soit aussi beau.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-chercher-qui-subj",
+         "kind": "grammar",
+         "front": "je cherche quelqu’un qui + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I’m looking for someone who … (may not exist)⁠"
+        },
+        {
+         "slug": "gram-fr-le-plus-que-subj",
+         "kind": "grammar",
+         "front": "le plus beau que j’aie vu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the most beautiful I have ever seen⁠"
+        },
+        {
+         "slug": "gram-fr-le-seul-qui",
+         "kind": "grammar",
+         "front": "le seul qui + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the only one who …⁠"
+        },
+        {
+         "slug": "gram-fr-personne-qui",
+         "kind": "grammar",
+         "front": "il n’y a personne qui + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠there is nobody who …⁠"
+        },
+        {
+         "slug": "fr-unique",
+         "kind": "vocabulary",
+         "front": "unique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠unique, only⁠"
+        },
+        {
+         "slug": "fr-rare",
+         "kind": "vocabulary",
+         "front": "rare",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠rare, uncommon⁠"
+        },
+        {
+         "slug": "fr-fiable",
+         "kind": "vocabulary",
+         "front": "fiable",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠reliable⁠"
+        },
+        {
+         "slug": "fr-la-qualite",
+         "kind": "vocabulary",
+         "front": "la qualité",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the quality⁠"
+        },
+        {
+         "slug": "fr-le-defaut",
+         "kind": "vocabulary",
+         "front": "le défaut",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the flaw, the shortcoming⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Nous cherchons une personne qui ait de la patience et qui soit fiable.",
+         "reading": null,
+         "fr": "⁠We are looking for a person who has patience and who is reliable.⁠"
+        },
+        {
+         "jp": "C’est le bois le plus calme que je connaisse.",
+         "reading": null,
+         "fr": "⁠It’s the quietest wood I know.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Je voudrais un appartement qui ＿ un balcon.",
+         "choices": [
+          "⁠ait⁠",
+          "⁠a⁠",
+          "⁠aura⁠"
+         ],
+         "answer": "⁠ait⁠",
+         "explanation": "⁠You do not have it yet, and it may not exist: subjunctive.⁠",
+         "translation": "⁠I would like a flat with a balcony.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "J’ai trouvé un appartement qui ＿ un balcon !",
+         "choices": [
+          "⁠a⁠",
+          "⁠ait⁠",
+          "⁠aie⁠"
+         ],
+         "answer": "⁠a⁠",
+         "explanation": "⁠It exists: indicative.⁠",
+         "translation": "⁠I’ve found a flat with a balcony!⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Tu es le seul à qui je ＿ parler.",
+         "choices": [
+          "⁠puisse⁠",
+          "⁠pouvoir⁠",
+          "⁠pu⁠"
+         ],
+         "answer": "⁠puisse⁠",
+         "explanation": "⁠Le seul… + subjunctive: que je puisse.⁠",
+         "translation": "⁠You’re the only one I can talk to.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “It’s the best film I have ever seen.”⁠",
+         "answer": [
+          "⁠C’est⁠",
+          "⁠le meilleur film⁠",
+          "⁠que j’aie⁠",
+          "⁠jamais vu.⁠"
+         ],
+         "explanation": "⁠Superlative + que + subjunctive.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w5-c2",
+     "title": "Reprendre son souffle",
+     "lessons": [
+      {
+       "slug": "fr-sante-stress",
+       "title": "Prendre du recul : santé, stress et sommeil",
+       "objective": "Parler de bien-être et conseiller avec tact.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Symptoms: être épuisé (exhausted), débordé (snowed under), l’insomnie, l’angoisse (anxiety). Causes: le surmenage (overwork), le manque de sommeil.⁠",
+        "⁠Remedies: prendre du recul (to step back), se détendre (to relax), lever le pied (to ease off), se confier à quelqu’un (to open up to someone), consulter un médecin.⁠",
+        "⁠Tactful advice: Tu ferais mieux de + infinitive (You’d better…), Il vaudrait mieux que + subjunctive, Et si tu essayais de… ? Avoid Il faut que with someone who is already under pressure.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-epuise",
+         "kind": "vocabulary",
+         "front": "épuisé / épuisée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠exhausted⁠"
+        },
+        {
+         "slug": "fr-deborde",
+         "kind": "vocabulary",
+         "front": "débordé / débordée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠snowed under⁠"
+        },
+        {
+         "slug": "fr-le-surmenage",
+         "kind": "vocabulary",
+         "front": "le surmenage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠overwork⁠"
+        },
+        {
+         "slug": "fr-le-sommeil",
+         "kind": "vocabulary",
+         "front": "le sommeil",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠sleep⁠"
+        },
+        {
+         "slug": "fr-se-detendre",
+         "kind": "vocabulary",
+         "front": "se détendre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to relax⁠"
+        },
+        {
+         "slug": "fr-prendre-du-recul",
+         "kind": "vocabulary",
+         "front": "prendre du recul",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to step back, to get some perspective⁠"
+        },
+        {
+         "slug": "fr-se-confier",
+         "kind": "vocabulary",
+         "front": "se confier à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to open up to, to confide in⁠"
+        },
+        {
+         "slug": "gram-fr-ferais-mieux-de",
+         "kind": "grammar",
+         "front": "tu ferais mieux de + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠you had better …⁠"
+        },
+        {
+         "slug": "gram-fr-il-vaudrait-mieux",
+         "kind": "grammar",
+         "front": "il vaudrait mieux que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it would be better if …⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Tu as l’air épuisée. Tu ferais mieux de lever le pied quelques jours.",
+         "reading": null,
+         "fr": "⁠You look exhausted. You’d better ease off for a few days.⁠"
+        },
+        {
+         "jp": "Il vaudrait mieux que vous consultiez un médecin.",
+         "reading": null,
+         "fr": "⁠It would be better if you saw a doctor.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Il vaudrait mieux que tu te ＿ tôt.",
+         "choices": [
+          "⁠couches⁠",
+          "⁠coucherais⁠",
+          "⁠coucher⁠"
+         ],
+         "answer": "⁠couches⁠",
+         "explanation": "⁠Il vaudrait mieux que + subjunctive.⁠",
+         "translation": "⁠It would be better if you went to bed early.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Avec trois dossiers à rendre demain, je suis ＿.",
+         "choices": [
+          "⁠débordé⁠",
+          "⁠détendu⁠",
+          "⁠ravi⁠"
+         ],
+         "answer": "⁠débordé⁠",
+         "explanation": "⁠Débordé = snowed under.⁠",
+         "translation": "⁠With three files due tomorrow, I’m snowed under.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un collègue⁠",
+           "jp": "Je ne dors plus, je pense au travail toute la nuit…"
+          }
+         ],
+         "translation": "⁠Your colleague needs tactful advice.⁠",
+         "choices": [
+          "⁠Tu ferais mieux d’en parler à un médecin.⁠",
+          "⁠Tu ferais mieux de dormir au travail.⁠",
+          "⁠Moi, je dors très bien, merci.⁠"
+         ],
+         "answer": "⁠Tu ferais mieux d’en parler à un médecin.⁠",
+         "explanation": "⁠Tu ferais mieux de + infinitive.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Elle devrait prendre du recul.",
+         "translation": "⁠She should think about it from a certain distance.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Prendre du recul = to step back and get some perspective.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-w6",
+   "title": "Le Mouton de la place Royale",
+   "region": "Paris des salons",
+   "description": "Rapporter une position avec le verbe juste, dire qui fait faire quoi, et parler de citoyenneté.",
+   "boss": {
+    "name": "Le Mouton royal",
+    "glyph": "=",
+    "intro": "Ce Mouton était roi avant qu’une fée ne le punisse. Il en a gardé une idée : une loi doit être la même pour tous. Rapporte fidèlement chaque voix de la place, et il donnera la sienne aux contes."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w6-c1",
+     "title": "Chacun sa version",
+     "lessons": [
+      {
+       "slug": "fr-verbes-introducteurs",
+       "title": "Il nie, elle reconnaît : le verbe juste",
+       "objective": "Rapporter une position en montrant l’intention.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Dire says little. Prétendre = to claim (you have doubts; it does not mean “pretend”, which is faire semblant). Reconnaître = to admit, nier = to deny, souligner = to stress, rappeler = to point out again.⁠",
+        "⁠Constructions: nier avoir fait (deny doing), reprocher à quelqu’un de + infinitive, accuser quelqu’un de + infinitive, inciter quelqu’un à + infinitive. If the action is over: Il l’accuse d’avoir menti.⁠",
+        "⁠A named source with a neutral tone: d’après, aux yeux de (in the eyes of), l’auteur estime que… (the author considers that…). Your summary must not add your own opinion.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-pretendre",
+         "kind": "vocabulary",
+         "front": "prétendre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to claim (without proof)⁠"
+        },
+        {
+         "slug": "fr-nier",
+         "kind": "vocabulary",
+         "front": "nier",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to deny⁠"
+        },
+        {
+         "slug": "fr-souligner",
+         "kind": "vocabulary",
+         "front": "souligner",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to stress, to underline⁠"
+        },
+        {
+         "slug": "fr-estimer",
+         "kind": "vocabulary",
+         "front": "estimer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to consider, to be of the opinion⁠"
+        },
+        {
+         "slug": "gram-fr-reprocher-de",
+         "kind": "grammar",
+         "front": "reprocher à quelqu’un de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to blame someone for⁠"
+        },
+        {
+         "slug": "gram-fr-accuser-de",
+         "kind": "grammar",
+         "front": "accuser quelqu’un de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to accuse someone of⁠"
+        },
+        {
+         "slug": "fr-inciter",
+         "kind": "vocabulary",
+         "front": "inciter à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to encourage to, to urge to⁠"
+        },
+        {
+         "slug": "gram-fr-faire-semblant",
+         "kind": "grammar",
+         "front": "faire semblant de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to pretend to⁠"
+        },
+        {
+         "slug": "gram-fr-aux-yeux-de",
+         "kind": "grammar",
+         "front": "aux yeux de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in the eyes of⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le ministre nie avoir reçu cette lettre.",
+         "reading": null,
+         "fr": "⁠The minister denies having received this letter.⁠"
+        },
+        {
+         "jp": "On lui reproche de ne pas avoir consulté les habitants.",
+         "reading": null,
+         "fr": "⁠He is blamed for not having consulted the residents.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il ＿ être médecin, mais personne ne l’a jamais vu soigner.",
+         "choices": [
+          "⁠prétend⁠",
+          "⁠reconnaît⁠",
+          "⁠nie⁠"
+         ],
+         "answer": "⁠prétend⁠",
+         "explanation": "⁠Prétendre: he claims it, and the speaker doubts it.⁠",
+         "translation": "⁠He claims to be a doctor, but nobody has ever seen him treat anyone.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Elle l’accuse ＿ copié son texte.",
+         "choices": [
+          "⁠d’avoir⁠",
+          "⁠avoir⁠",
+          "⁠à avoir⁠"
+         ],
+         "answer": "⁠d’avoir⁠",
+         "explanation": "⁠Accuser quelqu’un de + past infinitive.⁠",
+         "translation": "⁠She accuses him of having copied her text.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Cette campagne incite les jeunes ＿ voter.",
+         "choices": [
+          "⁠à⁠",
+          "⁠de⁠",
+          "⁠pour⁠"
+         ],
+         "answer": "⁠à⁠",
+         "explanation": "⁠Inciter quelqu’un à + infinitive.⁠",
+         "translation": "⁠This campaign encourages young people to vote.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Le voleur a nié.",
+         "translation": "⁠The thief confessed.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Nier = to deny. He did the opposite.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-faire-faire",
+       "title": "Faire faire, se faire voler, laisser dire",
+       "objective": "Dire qui fait agir qui.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Faire + infinitive = to have something done, or to make someone do something: Je fais réparer ma voiture. Il fait rire tout le monde. The participle fait never agrees here: Je les ai fait attendre.⁠",
+        "⁠Se faire + infinitive often has a passive meaning, usually unpleasant: Il s’est fait voler son téléphone (He had his phone stolen). Se voir is its formal cousin: Elle s’est vu refuser l’entrée (She was refused entry).⁠",
+        "⁠Laisser + infinitive = to let: Laisse-le parler. With pronouns, they go before faire: Je le lui ferai lire (I’ll have him read it).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-faire-inf",
+         "kind": "grammar",
+         "front": "faire + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to have (something) done, to make (someone) do⁠"
+        },
+        {
+         "slug": "gram-fr-se-faire-inf",
+         "kind": "grammar",
+         "front": "se faire + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to get (something done to you)⁠"
+        },
+        {
+         "slug": "gram-fr-se-voir-inf",
+         "kind": "grammar",
+         "front": "se voir refuser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to be refused (formal)⁠"
+        },
+        {
+         "slug": "gram-fr-laisser-inf",
+         "kind": "grammar",
+         "front": "laisser + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to let (someone) do⁠"
+        },
+        {
+         "slug": "fr-obliger",
+         "kind": "vocabulary",
+         "front": "obliger à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to force to⁠"
+        },
+        {
+         "slug": "fr-autoriser",
+         "kind": "vocabulary",
+         "front": "autoriser à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to authorise to, to allow to⁠"
+        },
+        {
+         "slug": "fr-soigner",
+         "kind": "vocabulary",
+         "front": "soigner",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to treat, to look after (a patient)⁠"
+        },
+        {
+         "slug": "fr-respecter",
+         "kind": "vocabulary",
+         "front": "respecter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to respect, to comply with⁠"
+        },
+        {
+         "slug": "fr-la-loi",
+         "kind": "vocabulary",
+         "front": "la loi",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the law⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "La mairie fait planter cent arbres sur la place.",
+         "reading": null,
+         "fr": "⁠The city council is having a hundred trees planted on the square.⁠"
+        },
+        {
+         "jp": "Il s’est fait arrêter pour excès de vitesse.",
+         "reading": null,
+         "fr": "⁠He got pulled over for speeding.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Je me suis ＿ couper les cheveux.",
+         "choices": [
+          "⁠fait⁠",
+          "⁠faite⁠",
+          "⁠faits⁠"
+         ],
+         "answer": "⁠fait⁠",
+         "explanation": "⁠Before an infinitive, fait never agrees.⁠",
+         "translation": "⁠I had my hair cut.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Ne ＿ pas les enfants jouer sur la route.",
+         "choices": [
+          "⁠laisse⁠",
+          "⁠fais⁠",
+          "⁠vois⁠"
+         ],
+         "answer": "⁠laisse⁠",
+         "explanation": "⁠Laisser + infinitive = to let.⁠",
+         "translation": "⁠Don’t let the children play on the road.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Nous faisons construire une maison.",
+         "translation": "⁠They are building it with their own hands.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Faire construire: someone else builds it for them.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “She had her bag stolen on the train.”⁠",
+         "answer": [
+          "⁠Elle s’est fait⁠",
+          "⁠voler⁠",
+          "⁠son sac⁠",
+          "⁠dans le train.⁠"
+         ],
+         "explanation": "⁠Se faire + infinitive for something that happens to you.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w6-c2",
+     "title": "La voix de chacun",
+     "lessons": [
+      {
+       "slug": "fr-citoyen",
+       "title": "Voter, manifester, débattre : la vie citoyenne",
+       "objective": "Parler de droits, de lois et d’engagement.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Institutions: le maire (mayor), le député (MP), l’Assemblée nationale (the parliament that votes on laws). Les élections, un électeur, un parti. Citizens have des droits (rights) and des devoirs (duties).⁠",
+        "⁠To act: voter, signer une pétition, manifester (to demonstrate), faire grève (to go on strike), s’engager pour une cause.⁠",
+        "⁠Careful with false friends: une manifestation is a demonstration (or an event), la politique is politics or a policy, un syndicat is a trade union.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-citoyen",
+         "kind": "vocabulary",
+         "front": "le citoyen / la citoyenne",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the citizen⁠"
+        },
+        {
+         "slug": "fr-le-droit",
+         "kind": "vocabulary",
+         "front": "le droit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the right, the law (as a subject)⁠"
+        },
+        {
+         "slug": "fr-le-devoir",
+         "kind": "vocabulary",
+         "front": "le devoir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the duty⁠"
+        },
+        {
+         "slug": "fr-l-egalite",
+         "kind": "vocabulary",
+         "front": "l’égalité",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠equality⁠"
+        },
+        {
+         "slug": "fr-voter",
+         "kind": "vocabulary",
+         "front": "voter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to vote⁠"
+        },
+        {
+         "slug": "fr-l-electeur",
+         "kind": "vocabulary",
+         "front": "l’électeur / l’électrice",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the voter⁠"
+        },
+        {
+         "slug": "fr-manifester",
+         "kind": "vocabulary",
+         "front": "manifester",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to demonstrate, to protest⁠"
+        },
+        {
+         "slug": "fr-la-greve",
+         "kind": "vocabulary",
+         "front": "la grève",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the strike⁠"
+        },
+        {
+         "slug": "fr-le-syndicat",
+         "kind": "vocabulary",
+         "front": "le syndicat",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the trade union⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Des milliers de citoyens ont manifesté pour défendre leurs droits.",
+         "reading": null,
+         "fr": "⁠Thousands of citizens demonstrated to defend their rights.⁠"
+        },
+        {
+         "jp": "Les syndicats appellent à la grève à partir de lundi.",
+         "reading": null,
+         "fr": "⁠The unions are calling for a strike from Monday.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Les conducteurs de bus sont en ＿ : il faut marcher.",
+         "choices": [
+          "⁠grève⁠",
+          "⁠devoir⁠",
+          "⁠droit⁠"
+         ],
+         "answer": "⁠grève⁠",
+         "explanation": "⁠Être en grève = to be on strike.⁠",
+         "translation": "⁠The bus drivers are on strike: we have to walk.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "En France, on a le ＿ de vote à dix-huit ans.",
+         "choices": [
+          "⁠droit⁠",
+          "⁠devoir⁠",
+          "⁠syndicat⁠"
+         ],
+         "answer": "⁠droit⁠",
+         "explanation": "⁠Le droit de vote = the right to vote.⁠",
+         "translation": "⁠In France you have the right to vote at eighteen.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Une grande manifestation a bloqué le centre-ville.",
+         "translation": "⁠People were protesting in the streets.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Une manifestation = a demonstration.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une voisine⁠",
+           "jp": "De toute façon, voter ne sert à rien."
+          }
+         ],
+         "translation": "⁠You disagree, politely.⁠",
+         "choices": [
+          "⁠Je ne partage pas votre avis : chaque voix compte.⁠",
+          "⁠J’ai une belle voix, merci.⁠",
+          "⁠Oui, la grève est à midi.⁠"
+         ],
+         "answer": "⁠Je ne partage pas votre avis : chaque voix compte.⁠",
+         "explanation": "⁠Une voix is a voice and also a vote.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-w7",
+   "title": "L’Observatoire de la Grenouille",
+   "region": "Paris des salons",
+   "description": "Commenter des chiffres, écrire avec des noms plutôt qu’avec des verbes, et débattre du progrès et du numérique.",
+   "boss": {
+    "name": "La Grenouille bienfaisante",
+    "glyph": "%",
+    "intro": "Sur le toit de l’Observatoire, la Grenouille compte les étoiles et vérifie tout deux fois. « Combien de lecteurs aiment les contes ? » Apporte-lui des chiffres, et une conclusion qui ne leur fasse pas dire n’importe quoi."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w7-c1",
+     "title": "Compter les étoiles",
+     "lessons": [
+      {
+       "slug": "fr-donnees",
+       "title": "La plupart, un tiers, le double : commenter des chiffres",
+       "objective": "Présenter des données et une évolution.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Proportions: la moitié (half), un tiers (a third), un quart, les trois quarts, la plupart des + a plural noun and verb (most), la majorité, une minorité. La plupart des gens pensent que…⁠",
+        "⁠Trends: augmenter de 10 % (by), passer de 20 à 30 % (from… to), doubler, diminuer, stagner, atteindre (to reach). The preposition matters: augmenter de 10 = by ten, augmenter à 10 = to ten.⁠",
+        "⁠Caution: environ (about), près de (nearly), plus d’un Français sur deux (more than one in two), selon un sondage (a poll). A figure is not a cause: say est lié à (is linked to) unless it is proven.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-moitie",
+         "kind": "vocabulary",
+         "front": "la moitié",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠half⁠"
+        },
+        {
+         "slug": "fr-un-tiers",
+         "kind": "vocabulary",
+         "front": "un tiers / un quart",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠a third / a quarter⁠"
+        },
+        {
+         "slug": "gram-fr-la-plupart",
+         "kind": "grammar",
+         "front": "la plupart des",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠most (of the)⁠"
+        },
+        {
+         "slug": "fr-augmenter",
+         "kind": "vocabulary",
+         "front": "augmenter de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to increase by⁠"
+        },
+        {
+         "slug": "fr-diminuer",
+         "kind": "vocabulary",
+         "front": "diminuer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to decrease⁠"
+        },
+        {
+         "slug": "fr-atteindre",
+         "kind": "vocabulary",
+         "front": "atteindre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to reach⁠"
+        },
+        {
+         "slug": "fr-environ",
+         "kind": "vocabulary",
+         "front": "environ",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠about, roughly⁠"
+        },
+        {
+         "slug": "fr-le-sondage",
+         "kind": "vocabulary",
+         "front": "le sondage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the opinion poll⁠"
+        },
+        {
+         "slug": "gram-fr-un-sur-deux",
+         "kind": "grammar",
+         "front": "un Français sur deux",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠one French person in two⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Selon un sondage, près d’un jeune sur trois lit tous les jours.",
+         "reading": null,
+         "fr": "⁠According to a poll, nearly one young person in three reads every day.⁠"
+        },
+        {
+         "jp": "Le nombre de visiteurs est passé de mille à deux mille : il a doublé.",
+         "reading": null,
+         "fr": "⁠The number of visitors went from a thousand to two thousand: it doubled.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "La plupart des élèves ＿ réussi.",
+         "choices": [
+          "⁠ont⁠",
+          "⁠a⁠",
+          "⁠est⁠"
+         ],
+         "answer": "⁠ont⁠",
+         "explanation": "⁠La plupart des + plural noun takes a plural verb.⁠",
+         "translation": "⁠Most of the pupils passed.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Le prix, de 100 €, a augmenté ＿ 10 € : il est de 110 €.",
+         "choices": [
+          "⁠de⁠",
+          "⁠à⁠",
+          "⁠par⁠"
+         ],
+         "answer": "⁠de⁠",
+         "explanation": "⁠By ten: augmenter de.⁠",
+         "translation": "⁠The price, 100 €, went up by 10 €: it is now 110 €.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Vingt-cinq pour cent, c’est un ＿.",
+         "choices": [
+          "⁠quart⁠",
+          "⁠tiers⁠",
+          "⁠demi⁠"
+         ],
+         "answer": "⁠quart⁠",
+         "explanation": "⁠25% = a quarter.⁠",
+         "translation": "⁠Twenty-five per cent is a quarter.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Deux habitants sur dix ont répondu.",
+         "translation": "⁠Twenty per cent of the residents answered.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Deux sur dix = two in ten.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-nominaliser",
+       "title": "L’arrivée, la hausse, le refus : écrire avec des noms",
+       "objective": "Transformer un verbe ou un adjectif en nom pour condenser.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Written French loves nouns. Parce que les prix ont baissé → la baisse des prix. Quand elle est arrivée → à son arrivée. This helps you summarise and avoid strings of que.⁠",
+        "⁠From verbs: arriver → l’arrivée, départ from partir, refuser → le refus, choisir → le choix, échouer → l’échec, découvrir → la découverte, croître → la croissance.⁠",
+        "⁠From adjectives, usually feminine: beau → la beauté, libre → la liberté, lent → la lenteur, juste → la justice, fragile → la fragilité, riche → la richesse.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-decouverte",
+         "kind": "vocabulary",
+         "front": "la découverte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the discovery⁠"
+        },
+        {
+         "slug": "fr-le-choix",
+         "kind": "vocabulary",
+         "front": "le choix",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the choice⁠"
+        },
+        {
+         "slug": "fr-le-refus",
+         "kind": "vocabulary",
+         "front": "le refus",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the refusal⁠"
+        },
+        {
+         "slug": "fr-la-croissance",
+         "kind": "vocabulary",
+         "front": "la croissance",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠growth⁠"
+        },
+        {
+         "slug": "fr-la-lenteur",
+         "kind": "vocabulary",
+         "front": "la lenteur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠slowness⁠"
+        },
+        {
+         "slug": "fr-la-richesse",
+         "kind": "vocabulary",
+         "front": "la richesse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠wealth, richness⁠"
+        },
+        {
+         "slug": "fr-la-fiabilite",
+         "kind": "vocabulary",
+         "front": "la fiabilité",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠reliability⁠"
+        },
+        {
+         "slug": "gram-fr-a-son-arrivee",
+         "kind": "grammar",
+         "front": "à son arrivée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on his arrival, when he arrived⁠"
+        },
+        {
+         "slug": "gram-fr-des-son-retour",
+         "kind": "grammar",
+         "front": "dès son retour",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠as soon as he is back⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "La découverte de cette étoile a surpris les savants.",
+         "reading": null,
+         "fr": "⁠The discovery of this star surprised the scholars.⁠"
+        },
+        {
+         "jp": "Dès son retour, elle a annoncé son refus.",
+         "reading": null,
+         "fr": "⁠As soon as she was back, she announced her refusal.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Turn the verb into a noun: « découvrir ».⁠",
+         "sentence": "La ＿ d’un vaccin a sauvé des millions de vies.",
+         "choices": [
+          "⁠découverte⁠",
+          "⁠découvrement⁠",
+          "⁠découvrance⁠"
+         ],
+         "answer": "⁠découverte⁠",
+         "explanation": "⁠Découvrir → la découverte.⁠",
+         "translation": "⁠The discovery of a vaccine saved millions of lives.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Turn the adjective into a noun: « lent ».⁠",
+         "sentence": "On critique la ＿ des travaux.",
+         "choices": [
+          "⁠lenteur⁠",
+          "⁠lentesse⁠",
+          "⁠lentité⁠"
+         ],
+         "answer": "⁠lenteur⁠",
+         "explanation": "⁠Lent → la lenteur.⁠",
+         "translation": "⁠People criticise how slow the building work is.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Quand il a refusé, tout le monde a été surpris. → Son ＿ a surpris tout le monde.",
+         "choices": [
+          "⁠refus⁠",
+          "⁠choix⁠",
+          "⁠retour⁠"
+         ],
+         "answer": "⁠refus⁠",
+         "explanation": "⁠Refuser → le refus.⁠",
+         "translation": "⁠His refusal surprised everyone.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "À leur arrivée, la salle était pleine.",
+         "translation": "⁠The room was full when they arrived.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠À leur arrivée = quand ils sont arrivés.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w7-c2",
+     "title": "Le progrès en question",
+     "lessons": [
+      {
+       "slug": "fr-numerique",
+       "title": "Écrans, données, robots : le numérique en débat",
+       "objective": "Peser les avantages et les risques d’une technologie.",
+       "minutes": 9,
+       "explanation": [
+        "⁠Le numérique is digital technology; digital in French is about fingers. Un logiciel (software), un fil d’actualité (news feed), l’intelligence artificielle (IA), les données personnelles (personal data), la vie privée (privacy).⁠",
+        "⁠To weigh up: un atout or un avantage (an advantage), un inconvénient (a drawback), un enjeu (what is at stake), le revers de la médaille (the other side of the coin).⁠",
+        "⁠To go beyond for and against: Tout dépend de l’usage que l’on en fait. Encore faut-il que + subjunctive (provided, however, that…): L’outil est utile, encore faut-il que chacun y ait accès.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-numerique",
+         "kind": "vocabulary",
+         "front": "le numérique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠digital technology⁠"
+        },
+        {
+         "slug": "fr-les-donnees",
+         "kind": "vocabulary",
+         "front": "les données personnelles",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠personal data⁠"
+        },
+        {
+         "slug": "fr-la-vie-privee",
+         "kind": "vocabulary",
+         "front": "la vie privée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠privacy, private life⁠"
+        },
+        {
+         "slug": "fr-l-ecran",
+         "kind": "vocabulary",
+         "front": "l’écran",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the screen⁠"
+        },
+        {
+         "slug": "fr-l-atout",
+         "kind": "vocabulary",
+         "front": "l’atout",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the asset, the strong point⁠"
+        },
+        {
+         "slug": "fr-l-inconvenient",
+         "kind": "vocabulary",
+         "front": "l’inconvénient",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the drawback⁠"
+        },
+        {
+         "slug": "fr-l-enjeu",
+         "kind": "vocabulary",
+         "front": "l’enjeu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠what is at stake, the issue⁠"
+        },
+        {
+         "slug": "fr-le-revers",
+         "kind": "vocabulary",
+         "front": "le revers de la médaille",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the other side of the coin⁠"
+        },
+        {
+         "slug": "gram-fr-tout-depend-de",
+         "kind": "grammar",
+         "front": "tout dépend de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it all depends on⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le télétravail a des atouts ; le revers de la médaille, c’est l’isolement.",
+         "reading": null,
+         "fr": "⁠Remote work has its strong points; the other side of the coin is isolation.⁠"
+        },
+        {
+         "jp": "La protection des données personnelles est un enjeu majeur.",
+         "reading": null,
+         "fr": "⁠Protecting personal data is a major issue.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le principal ＿ de cette application, c’est son prix : elle est trop chère.",
+         "choices": [
+          "⁠inconvénient⁠",
+          "⁠atout⁠",
+          "⁠écran⁠"
+         ],
+         "answer": "⁠inconvénient⁠",
+         "explanation": "⁠Too expensive is a drawback: un inconvénient.⁠",
+         "translation": "⁠The main drawback of this app is its price: it is too expensive.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Sans mot de passe, votre vie ＿ n’est pas protégée.",
+         "choices": [
+          "⁠privée⁠",
+          "⁠publique⁠",
+          "⁠chère⁠"
+         ],
+         "answer": "⁠privée⁠",
+         "explanation": "⁠La vie privée = privacy.⁠",
+         "translation": "⁠Without a password, your privacy is not protected.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Encore faut-il que tout le monde y ＿ accès.",
+         "choices": [
+          "⁠ait⁠",
+          "⁠a⁠",
+          "⁠aura⁠"
+         ],
+         "answer": "⁠ait⁠",
+         "explanation": "⁠Encore faut-il que + subjunctive.⁠",
+         "translation": "⁠Provided, however, that everyone has access to it.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "L’enjeu, c’est notre liberté.",
+         "translation": "⁠Our freedom is at stake.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Un enjeu = what is at stake.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-w8",
+   "title": "Les énigmes du Sphinx",
+   "region": "Paris des salons",
+   "description": "Construire une argumentation, débattre avec courtoisie et écrire un texte formel de 250 mots.",
+   "boss": {
+    "name": "Le Sphinx des Anciens",
+    "glyph": "“",
+    "intro": "Dans la cour du Louvre, le Sphinx ne parle que par citations et dévore les arguments mal construits. Réponds avec ordre, concède ce qui est vrai, réfute le reste : il s’écartera de la porte de l’Académie."
+   },
+   "chapters": [
+    {
+     "slug": "delfb2-w8-c1",
+     "title": "L’ordre des idées",
+     "lessons": [
+      {
+       "slug": "fr-connecteurs",
+       "title": "Or, toutefois, d’ailleurs : les mots qui relient",
+       "objective": "Enchaîner ses arguments avec précision.",
+       "minutes": 10,
+       "explanation": [
+        "⁠To add: en outre, par ailleurs (besides, on another point), d’ailleurs (what is more, in passing), voire (or even). To contrast: toutefois, néanmoins (nevertheless), or. To rephrase: autrement dit (in other words).⁠",
+        "⁠Or has no English equivalent: it brings in a fact that changes the picture, often before donc. Tous les hommes sont mortels ; or Socrate est un homme ; donc…⁠",
+        "⁠To order: tout d’abord, ensuite, enfin. To finish: en somme, en définitive. One per idea is enough; piling them up does not make an argument.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-en-outre",
+         "kind": "vocabulary",
+         "front": "en outre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠furthermore⁠"
+        },
+        {
+         "slug": "fr-d-ailleurs",
+         "kind": "vocabulary",
+         "front": "d’ailleurs",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠as a matter of fact, by the way⁠"
+        },
+        {
+         "slug": "fr-par-ailleurs",
+         "kind": "vocabulary",
+         "front": "par ailleurs",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in addition, on a different note⁠"
+        },
+        {
+         "slug": "fr-toutefois",
+         "kind": "vocabulary",
+         "front": "toutefois",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠however (formal)⁠"
+        },
+        {
+         "slug": "fr-neanmoins",
+         "kind": "vocabulary",
+         "front": "néanmoins",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠nonetheless⁠"
+        },
+        {
+         "slug": "fr-or",
+         "kind": "vocabulary",
+         "front": "or",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠now, and yet (introducing a decisive fact)⁠"
+        },
+        {
+         "slug": "fr-autrement-dit",
+         "kind": "vocabulary",
+         "front": "autrement dit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in other words⁠"
+        },
+        {
+         "slug": "fr-voire",
+         "kind": "vocabulary",
+         "front": "voire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠or even, indeed⁠"
+        },
+        {
+         "slug": "fr-en-somme",
+         "kind": "vocabulary",
+         "front": "en somme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠all in all, in short⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "On dit que les contes sont pour les enfants. Or, à la cour, tout le monde en lit.",
+         "reading": null,
+         "fr": "⁠People say that tales are for children. And yet, at court, everybody reads them.⁠"
+        },
+        {
+         "jp": "Ce projet est long, voire impossible ; toutefois, il mérite d’être étudié.",
+         "reading": null,
+         "fr": "⁠This project is long, or even impossible; however, it deserves to be studied.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il jurait être resté chez lui. ＿, trois témoins l’ont vu au théâtre.",
+         "choices": [
+          "⁠Or⁠",
+          "⁠Donc⁠",
+          "⁠Autrement dit⁠"
+         ],
+         "answer": "⁠Or⁠",
+         "explanation": "⁠Or brings in the fact that changes everything.⁠",
+         "translation": "⁠He swore he had stayed at home. And yet three witnesses saw him at the theatre.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il est bilingue, ＿ sa mère était traductrice.",
+         "choices": [
+          "⁠d’ailleurs⁠",
+          "⁠toutefois⁠",
+          "⁠voire⁠"
+         ],
+         "answer": "⁠d’ailleurs⁠",
+         "explanation": "⁠D’ailleurs adds a supporting remark in passing.⁠",
+         "translation": "⁠He’s bilingual; his mother was a translator, as a matter of fact.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Cela prendra des mois, ＿ des années.",
+         "choices": [
+          "⁠voire⁠",
+          "⁠or⁠",
+          "⁠néanmoins⁠"
+         ],
+         "answer": "⁠voire⁠",
+         "explanation": "⁠Voire goes one step further: or even.⁠",
+         "translation": "⁠It will take months, or even years.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il a perdu son emploi. Autrement dit, il est au chômage.",
+         "translation": "⁠The second sentence says the same thing differently.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Autrement dit = in other words.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-debattre",
+       "title": "Permettez-moi d’en douter : débattre",
+       "objective": "Prendre la parole, réfuter et concéder à l’oral.",
+       "minutes": 9,
+       "explanation": [
+        "⁠To come in: Si je peux me permettre… To keep the floor: Laissez-moi terminer. To check: Si je comprends bien, vous pensez que…, Qu’entendez-vous par là ? (What do you mean by that?).⁠",
+        "⁠To concede, then answer: J’admets que…, mais; Vous n’avez pas tort, cela dit… (that said). To refute: Je ne partage pas ce point de vue, Permettez-moi d’en douter, C’est justement le contraire.⁠",
+        "⁠The oral exam is a defended point of view, then a debate with the examiner. They will contradict you on purpose: hold your position calmly, with an example.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-si-je-peux",
+         "kind": "grammar",
+         "front": "Si je peux me permettre…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠If I may say so, …⁠"
+        },
+        {
+         "slug": "gram-fr-laissez-moi",
+         "kind": "grammar",
+         "front": "Laissez-moi terminer.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Let me finish.⁠"
+        },
+        {
+         "slug": "gram-fr-qu-entendez-vous",
+         "kind": "grammar",
+         "front": "Qu’entendez-vous par là ?",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠What do you mean by that?⁠"
+        },
+        {
+         "slug": "gram-fr-permettez-moi",
+         "kind": "grammar",
+         "front": "Permettez-moi d’en douter.",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠Allow me to doubt it.⁠"
+        },
+        {
+         "slug": "fr-cela-dit",
+         "kind": "vocabulary",
+         "front": "cela dit",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠that said⁠"
+        },
+        {
+         "slug": "fr-admettre",
+         "kind": "vocabulary",
+         "front": "admettre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to accept, to acknowledge⁠"
+        },
+        {
+         "slug": "fr-refuter",
+         "kind": "vocabulary",
+         "front": "réfuter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to refute⁠"
+        },
+        {
+         "slug": "fr-convaincre",
+         "kind": "vocabulary",
+         "front": "convaincre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to convince⁠"
+        },
+        {
+         "slug": "fr-le-point-de-vue",
+         "kind": "vocabulary",
+         "front": "le point de vue",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the point of view⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Vous n’avez pas tort ; cela dit, votre exemple est un cas isolé.",
+         "reading": null,
+         "fr": "⁠You’re not wrong; that said, your example is an isolated case.⁠"
+        },
+        {
+         "jp": "Si je comprends bien, vous voudriez interdire les contes ?",
+         "reading": null,
+         "fr": "⁠If I understand you correctly, you would like to ban fairy tales?⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Le Sphinx⁠",
+           "jp": "Tout ce qui est nouveau est mauvais !"
+          }
+         ],
+         "translation": "⁠Contradict it politely.⁠",
+         "choices": [
+          "⁠Permettez-moi d’en douter : l’imprimerie aussi fut nouvelle.⁠",
+          "⁠Oui, j’ai acheté du nouveau.⁠",
+          "⁠Laissez-moi dormir.⁠"
+         ],
+         "answer": "⁠Permettez-moi d’en douter : l’imprimerie aussi fut nouvelle.⁠",
+         "explanation": "⁠Refute politely, then give an example.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Laissez-moi ＿, je n’ai pas fini ma phrase.",
+         "choices": [
+          "⁠terminer⁠",
+          "⁠convaincre⁠",
+          "⁠réfuter⁠"
+         ],
+         "answer": "⁠terminer⁠",
+         "explanation": "⁠The set phrase to keep the floor.⁠",
+         "translation": "⁠Let me finish, I haven’t ended my sentence.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Qu’＿-vous par « progrès » ?",
+         "choices": [
+          "⁠entendez⁠",
+          "⁠écoutez⁠",
+          "⁠comprenez⁠"
+         ],
+         "answer": "⁠entendez⁠",
+         "explanation": "⁠Entendre par = to mean by.⁠",
+         "translation": "⁠What do you mean by “progress”?⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "J’admets que c’est coûteux. Cela dit, c’est nécessaire.",
+         "translation": "⁠The speaker has changed sides.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠A concession: they accept one point but keep their opinion.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "delfb2-w8-c2",
+     "title": "La porte de l’Académie",
+     "lessons": [
+      {
+       "slug": "fr-texte-argumente",
+       "title": "250 mots pour convaincre : lettre et article",
+       "objective": "Rédiger une lettre de contestation ou un article d’opinion.",
+       "minutes": 12,
+       "explanation": [
+        "⁠The DELF B2 asks for one text of at least 250 words: a formal letter, a contribution to a debate or an article. Plan ten minutes: a position, three arguments with examples, one objection answered, a proposal.⁠",
+        "⁠Opening a letter: Je me permets d’attirer votre attention sur… (I would like to draw your attention to…). Protesting: Je tiens à exprimer mon désaccord, Cette décision me paraît injustifiée, Il me semble inacceptable que + subjunctive.⁠",
+        "⁠Requesting and closing: Je vous demande donc de bien vouloir réexaminer…, Dans l’attente de votre réponse, je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-attirer-attention",
+         "kind": "grammar",
+         "front": "attirer l’attention sur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to draw attention to⁠"
+        },
+        {
+         "slug": "gram-fr-je-tiens-a",
+         "kind": "grammar",
+         "front": "je tiens à + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I am keen to, I wish to (stress)⁠"
+        },
+        {
+         "slug": "fr-le-desaccord",
+         "kind": "vocabulary",
+         "front": "le désaccord",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the disagreement⁠"
+        },
+        {
+         "slug": "fr-injustifie",
+         "kind": "vocabulary",
+         "front": "injustifié / injustifiée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠unjustified⁠"
+        },
+        {
+         "slug": "fr-inacceptable",
+         "kind": "vocabulary",
+         "front": "inacceptable",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠unacceptable⁠"
+        },
+        {
+         "slug": "fr-la-mesure",
+         "kind": "vocabulary",
+         "front": "la mesure",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the measure (decision taken)⁠"
+        },
+        {
+         "slug": "fr-la-solution",
+         "kind": "vocabulary",
+         "front": "la solution",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the solution⁠"
+        },
+        {
+         "slug": "gram-fr-dans-l-attente",
+         "kind": "grammar",
+         "front": "Dans l’attente de votre réponse,…",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I look forward to your reply …⁠"
+        },
+        {
+         "slug": "gram-fr-bien-vouloir",
+         "kind": "grammar",
+         "front": "bien vouloir + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to be so kind as to⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Je me permets d’attirer votre attention sur la fermeture de la bibliothèque.",
+         "reading": null,
+         "fr": "⁠I would like to draw your attention to the closure of the library.⁠"
+        },
+        {
+         "jp": "Je vous demande de bien vouloir réexaminer cette mesure, qui me paraît injustifiée.",
+         "reading": null,
+         "fr": "⁠I ask you to be so kind as to reconsider this measure, which seems to me unjustified.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Il me semble inacceptable que l’on ＿ ce lieu.",
+         "choices": [
+          "⁠ferme⁠",
+          "⁠fermera⁠",
+          "⁠fermerait⁠"
+         ],
+         "answer": "⁠ferme⁠",
+         "explanation": "⁠A judgement + que takes the subjunctive.⁠",
+         "translation": "⁠I find it unacceptable that this place should be closed.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Je ＿ à exprimer mon désaccord.",
+         "choices": [
+          "⁠tiens⁠",
+          "⁠veux⁠",
+          "⁠dois⁠"
+         ],
+         "answer": "⁠tiens⁠",
+         "explanation": "⁠Tenir à + infinitive = to be keen to, to insist on.⁠",
+         "translation": "⁠I wish to express my disagreement.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “I look forward to your reply.”⁠",
+         "answer": [
+          "⁠Dans⁠",
+          "⁠l’attente⁠",
+          "⁠de votre⁠",
+          "⁠réponse,⁠"
+         ],
+         "explanation": "⁠The set phrase that leads into the closing formula.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Dans l’attente de votre réponse, je vous prie d’agréer mes salutations distinguées.",
+         "translation": "⁠This sentence opens the letter.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠It closes a formal letter.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "delfb2-final",
+   "title": "La séance à l’Académie",
+   "region": "Paris des salons",
+   "description": "Examen blanc au format du DELF B2, en français : compréhension de l’oral, compréhension des écrits et production écrite (l’oral n’est pas évalué). Réussite à partir de 50 %, avec au moins 20 % à chaque épreuve.",
+   "exam": "delfb2-official",
+   "chapters": []
+  }
+ ]
+}

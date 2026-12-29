@@ -1,0 +1,783 @@
+{
+ "slug": "delfb2",
+ "level": "DELFB2",
+ "contentVersion": "2026.12.29",
+ "notice": "Questions rédigées par Koto Quest au format du DELF B2 (France Éducation international : consignes et documents en français, réussite à 50 sur 100 avec au moins 5 sur 25 par épreuve). La production écrite se fait ici en format à choix, et la production orale n’est pas évaluée. Ce n’est pas un sujet officiel.",
+ "parts": [
+  {
+   "id": "o-entretiens",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 1⁠",
+   "title": "Entretiens et débats",
+   "prompt": "⁠Vous entendez un extrait d’entretien ou de débat. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 8,
+   "questions": [
+    {
+     "choices": [
+      "⁠Il voulait voir le fruit de son travail⁠",
+      "⁠Il ne s’entendait plus avec son équipe⁠",
+      "⁠Il souhaitait gagner davantage⁠"
+     ],
+     "answer": "⁠Il voulait voir le fruit de son travail⁠",
+     "explanation": "⁠Transcript: Woman: Vous avez quitté un poste de directeur pour devenir menuisier. Vos proches ont dû être surpris… / Man: Surpris, oui, et même inquiets. On m’a demandé si je traversais une crise. En réalité, je n’ai rien fui du tout : je gagnais bien ma vie et j’aimais mon équipe. Simplement, je ne voyais jamais le résultat de mon travail. Aujourd’hui, quand je livre une table, je sais à quoi j’ai passé ma semaine.⁠",
+     "text": "⁠★ Pourquoi cet homme a-t-il changé de métier ?⁠",
+     "audio": "F|Vous avez quitté un poste de directeur pour devenir menuisier. Vos proches ont dû être surpris…\nM|Surpris, oui, et même inquiets. On m’a demandé si je traversais une crise. En réalité, je n’ai rien fui du tout : je gagnais bien ma vie et j’aimais mon équipe. Simplement, je ne voyais jamais le résultat de mon travail. Aujourd’hui, quand je livre une table, je sais à quoi j’ai passé ma semaine."
+    },
+    {
+     "choices": [
+      "⁠La gratuité n’attire guère de nouveaux publics⁠",
+      "⁠Les musées gratuits perdent des visiteurs⁠",
+      "⁠Les écoles visitent trop de musées⁠"
+     ],
+     "answer": "⁠La gratuité n’attire guère de nouveaux publics⁠",
+     "explanation": "⁠Transcript: Woman: Faut-il rendre les musées gratuits ? Vous êtes économiste, et vous n’êtes pas convaincu. / Man: L’intention est généreuse, mais regardons les chiffres. Quand un musée devient gratuit, les visiteurs sont plus nombreux, certes ; or ce sont surtout les mêmes personnes qui reviennent plus souvent. Si l’on veut toucher un nouveau public, mieux vaut financer des sorties scolaires et des transports.⁠",
+     "text": "⁠★ Quel est l’argument principal de l’économiste ?⁠",
+     "audio": "F|Faut-il rendre les musées gratuits ? Vous êtes économiste, et vous n’êtes pas convaincu.\nM|L’intention est généreuse, mais regardons les chiffres. Quand un musée devient gratuit, les visiteurs sont plus nombreux, certes ; or ce sont surtout les mêmes personnes qui reviennent plus souvent. Si l’on veut toucher un nouveau public, mieux vaut financer des sorties scolaires et des transports."
+    },
+    {
+     "choices": [
+      "⁠Elle refuse de confondre vitesse et progrès⁠",
+      "⁠Elle regrette les temps anciens⁠",
+      "⁠Elle a renoncé à la technologie⁠"
+     ],
+     "answer": "⁠Elle refuse de confondre vitesse et progrès⁠",
+     "explanation": "⁠Transcript: Man: Votre livre s’intitule « Éloge de la lenteur ». Vous êtes contre le progrès ? / Woman: On me le demande à chaque fois ! Je prends l’avion, j’ai un téléphone et je n’ai aucune envie de retourner au Moyen Âge. Ce que je critique, c’est l’idée que tout ce qui va vite serait forcément meilleur.⁠",
+     "text": "⁠★ Quelle est la position de l’autrice ?⁠",
+     "audio": "M|Votre livre s’intitule « Éloge de la lenteur ». Vous êtes contre le progrès ?\nF|On me le demande à chaque fois ! Je prends l’avion, j’ai un téléphone et je n’ai aucune envie de retourner au Moyen Âge. Ce que je critique, c’est l’idée que tout ce qui va vite serait forcément meilleur."
+    },
+    {
+     "choices": [
+      "⁠Il y est favorable malgré des débuts difficiles⁠",
+      "⁠Il demande le retour des voitures⁠",
+      "⁠Il estime que le maire a menti⁠"
+     ],
+     "answer": "⁠Il y est favorable malgré des débuts difficiles⁠",
+     "explanation": "⁠Transcript: Woman: Le maire affirme que la fermeture de la rue aux voitures a relancé le commerce. Vous qui êtes libraire, vous confirmez ? / Man: Pour les cafés, c’est indéniable. Quant à moi, j’ai perdu des clients la première année. Cela dit, je ne reviendrais pas en arrière : on respire, on se parle, et les ventes finissent par remonter.⁠",
+     "text": "⁠★ Que pense le libraire de la fermeture de la rue ?⁠",
+     "audio": "F|Le maire affirme que la fermeture de la rue aux voitures a relancé le commerce. Vous qui êtes libraire, vous confirmez ?\nM|Pour les cafés, c’est indéniable. Quant à moi, j’ai perdu des clients la première année. Cela dit, je ne reviendrais pas en arrière : on respire, on se parle, et les ventes finissent par remonter."
+    },
+    {
+     "choices": [
+      "⁠De ne pas avoir prévenu sa sœur⁠",
+      "⁠D’avoir publié le livre⁠",
+      "⁠D’avoir inventé certains passages⁠"
+     ],
+     "answer": "⁠De ne pas avoir prévenu sa sœur⁠",
+     "explanation": "⁠Transcript: Man: On vous reproche d’avoir écrit sur votre propre famille. / Woman: Ma sœur ne m’a pas parlé pendant six mois, c’est vrai. Si c’était à refaire, je lui ferais lire le manuscrit avant sa parution. Mais je n’en changerais pas une ligne.⁠",
+     "text": "⁠★ Que regrette la romancière ?⁠",
+     "audio": "M|On vous reproche d’avoir écrit sur votre propre famille.\nF|Ma sœur ne m’a pas parlé pendant six mois, c’est vrai. Si c’était à refaire, je lui ferais lire le manuscrit avant sa parution. Mais je n’en changerais pas une ligne."
+    },
+    {
+     "choices": [
+      "⁠ne sont qu’une cause parmi d’autres⁠",
+      "⁠sont les principaux responsables⁠",
+      "⁠n’ont aucun effet sur le sommeil⁠"
+     ],
+     "answer": "⁠ne sont qu’une cause parmi d’autres⁠",
+     "explanation": "⁠Transcript: Woman: Docteur, les Français dorment en moyenne moins qu’il y a cinquante ans. La faute aux écrans ? / Man: Ils ont bon dos, les écrans ! Ils jouent un rôle, bien sûr, mais on oublie les trajets plus longs, le bruit et surtout les horaires décalés. Un tiers de mes patients travaillent tôt le matin ou tard le soir.⁠",
+     "text": "⁠★ Selon le médecin, les écrans…⁠",
+     "audio": "F|Docteur, les Français dorment en moyenne moins qu’il y a cinquante ans. La faute aux écrans ?\nM|Ils ont bon dos, les écrans ! Ils jouent un rôle, bien sûr, mais on oublie les trajets plus longs, le bruit et surtout les horaires décalés. Un tiers de mes patients travaillent tôt le matin ou tard le soir."
+    },
+    {
+     "choices": [
+      "⁠En les rencontrant régulièrement⁠",
+      "⁠En leur envoyant des notes secrètes⁠",
+      "⁠En organisant des examens⁠"
+     ],
+     "answer": "⁠En les rencontrant régulièrement⁠",
+     "explanation": "⁠Transcript: Man: Vous dirigez une école où les élèves ne reçoivent pas de notes avant douze ans. Comment les parents réagissent-ils ? / Woman: Au début, ils sont perdus : ils ont peur que leur enfant prenne du retard sans qu’ils le sachent. Nous les recevons donc tous les deux mois avec les travaux de l’élève. Au bout d’un an, rares sont ceux qui réclament des notes.⁠",
+     "text": "⁠★ Comment l’école rassure-t-elle les parents ?⁠",
+     "audio": "M|Vous dirigez une école où les élèves ne reçoivent pas de notes avant douze ans. Comment les parents réagissent-ils ?\nF|Au début, ils sont perdus : ils ont peur que leur enfant prenne du retard sans qu’ils le sachent. Nous les recevons donc tous les deux mois avec les travaux de l’élève. Au bout d’un an, rares sont ceux qui réclament des notes."
+    },
+    {
+     "choices": [
+      "⁠Que les visites soient mieux réparties⁠",
+      "⁠Que les touristes ne viennent plus⁠",
+      "⁠Que les loyers des touristes augmentent⁠"
+     ],
+     "answer": "⁠Que les visites soient mieux réparties⁠",
+     "explanation": "⁠Transcript: Woman: Le tourisme rapporte de l’argent à votre île. De quoi vous plaignez-vous ? / Man: Je ne me plains pas des touristes, je me plains du calendrier. Quatre-vingts pour cent des visiteurs arrivent en juillet et en août. L’eau manque, les loyers flambent, et en novembre tout est fermé. Qu’ils viennent, mais qu’ils viennent toute l’année !⁠",
+     "text": "⁠★ Que souhaite cet habitant ?⁠",
+     "audio": "F|Le tourisme rapporte de l’argent à votre île. De quoi vous plaignez-vous ?\nM|Je ne me plains pas des touristes, je me plains du calendrier. Quatre-vingts pour cent des visiteurs arrivent en juillet et en août. L’eau manque, les loyers flambent, et en novembre tout est fermé. Qu’ils viennent, mais qu’ils viennent toute l’année !"
+    },
+    {
+     "choices": [
+      "⁠L’intégration des nouveaux employés⁠",
+      "⁠La baisse de la qualité des dossiers⁠",
+      "⁠Le coût du matériel⁠"
+     ],
+     "answer": "⁠L’intégration des nouveaux employés⁠",
+     "explanation": "⁠Transcript: Man: Le télétravail, vous y étiez opposée ? / Woman: Farouchement. Je pensais que les équipes allaient se défaire. Deux ans plus tard, je dois admettre que je me suis trompée sur un point : les dossiers avancent. En revanche, les nouveaux, eux, peinent à trouver leur place. Nous leur demandons donc d’être présents les six premiers mois.⁠",
+     "text": "⁠★ Quelle limite du télétravail la femme souligne-t-elle ?⁠",
+     "audio": "M|Le télétravail, vous y étiez opposée ?\nF|Farouchement. Je pensais que les équipes allaient se défaire. Deux ans plus tard, je dois admettre que je me suis trompée sur un point : les dossiers avancent. En revanche, les nouveaux, eux, peinent à trouver leur place. Nous leur demandons donc d’être présents les six premiers mois."
+    },
+    {
+     "choices": [
+      "⁠Une traduction imparfaite vaut mieux que rien⁠",
+      "⁠La poésie est impossible à traduire⁠",
+      "⁠Il faut lire les poèmes dans leur langue⁠"
+     ],
+     "answer": "⁠Une traduction imparfaite vaut mieux que rien⁠",
+     "explanation": "⁠Transcript: Woman: Traduire un poème, n’est-ce pas le trahir ? / Man: C’est une jolie formule, mais elle est paresseuse. Sans traducteurs, la plupart d’entre nous n’auraient jamais lu ni Homère ni les contes d’Andersen. Je préfère une perte partielle à une absence totale.⁠",
+     "text": "⁠★ Que répond le traducteur ?⁠",
+     "audio": "F|Traduire un poème, n’est-ce pas le trahir ?\nM|C’est une jolie formule, mais elle est paresseuse. Sans traducteurs, la plupart d’entre nous n’auraient jamais lu ni Homère ni les contes d’Andersen. Je préfère une perte partielle à une absence totale."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-exposes",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 2⁠",
+   "title": "Conférences et reportages",
+   "prompt": "⁠Vous entendez un extrait de conférence ou de reportage. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 6,
+   "questions": [
+    {
+     "choices": [
+      "⁠À des adultes instruits⁠",
+      "⁠Aux enfants des paysans⁠",
+      "⁠Aux élèves des écoles⁠"
+     ],
+     "answer": "⁠À des adultes instruits⁠",
+     "explanation": "⁠Transcript: Woman: On imagine souvent que les contes de fées ont été écrits pour les enfants. Il n’en est rien. À la fin du dix-septième siècle, c’est dans les salons parisiens, entre adultes cultivés, que des femmes comme Madame d’Aulnoy ou Mademoiselle Lhéritier les racontent et les publient. On y parle de mariage forcé, de pouvoir et d’argent, sous le masque du merveilleux.⁠",
+     "text": "⁠★ Selon la conférencière, à qui s’adressaient d’abord ces contes ?⁠",
+     "audio": "F|On imagine souvent que les contes de fées ont été écrits pour les enfants. Il n’en est rien. À la fin du dix-septième siècle, c’est dans les salons parisiens, entre adultes cultivés, que des femmes comme Madame d’Aulnoy ou Mademoiselle Lhéritier les racontent et les publient. On y parle de mariage forcé, de pouvoir et d’argent, sous le masque du merveilleux."
+    },
+    {
+     "choices": [
+      "⁠À critiquer sans danger⁠",
+      "⁠À faire rire les enfants⁠",
+      "⁠À enseigner la nature⁠"
+     ],
+     "answer": "⁠À critiquer sans danger⁠",
+     "explanation": "⁠Transcript: Woman: Pourquoi le merveilleux ? Parce qu’il protège. Critiquer un père ou un roi était risqué ; faire parler une chatte ou un oiseau l’était beaucoup moins.⁠",
+     "text": "⁠★ À quoi servaient les personnages animaux ?⁠",
+     "audio": "F|Pourquoi le merveilleux ? Parce qu’il protège. Critiquer un père ou un roi était risqué ; faire parler une chatte ou un oiseau l’était beaucoup moins."
+    },
+    {
+     "choices": [
+      "⁠Trop de ruches nuisent aux abeilles sauvages⁠",
+      "⁠Les fleurs des villes sont empoisonnées⁠",
+      "⁠Les habitants détruisent les ruches⁠"
+     ],
+     "answer": "⁠Trop de ruches nuisent aux abeilles sauvages⁠",
+     "explanation": "⁠Transcript: Man: Les abeilles des villes se portent-elles mieux que celles des campagnes ? Pendant longtemps, on l’a cru, car elles y trouvent des fleurs variées et peu de pesticides. Mais l’installation de centaines de ruches sur les toits a eu un effet inattendu : la nourriture ne suffit plus, et les abeilles sauvages, moins connues, en font les frais.⁠",
+     "text": "⁠★ Quel problème le reportage met-il en évidence ?⁠",
+     "audio": "M|Les abeilles des villes se portent-elles mieux que celles des campagnes ? Pendant longtemps, on l’a cru, car elles y trouvent des fleurs variées et peu de pesticides. Mais l’installation de centaines de ruches sur les toits a eu un effet inattendu : la nourriture ne suffit plus, et les abeilles sauvages, moins connues, en font les frais."
+    },
+    {
+     "choices": [
+      "⁠Ses résultats sont intéressants mais à vérifier⁠",
+      "⁠Elle prouve que le clavier est inutile⁠",
+      "⁠Elle montre qu’il faut écrire davantage⁠"
+     ],
+     "answer": "⁠Ses résultats sont intéressants mais à vérifier⁠",
+     "explanation": "⁠Transcript: Woman: Dans notre laboratoire, nous avons demandé à deux groupes de prendre des notes, l’un à la main, l’autre au clavier. Les seconds ont écrit davantage, mais ils ont moins bien répondu aux questions de compréhension. Notre hypothèse est la suivante : écrire à la main oblige à résumer, donc à réfléchir. Je précise que l’étude portait sur soixante personnes seulement ; il faudra la confirmer.⁠",
+     "text": "⁠★ Que faut-il retenir de cette étude ?⁠",
+     "audio": "F|Dans notre laboratoire, nous avons demandé à deux groupes de prendre des notes, l’un à la main, l’autre au clavier. Les seconds ont écrit davantage, mais ils ont moins bien répondu aux questions de compréhension. Notre hypothèse est la suivante : écrire à la main oblige à résumer, donc à réfléchir. Je précise que l’étude portait sur soixante personnes seulement ; il faudra la confirmer."
+    },
+    {
+     "choices": [
+      "⁠Le retour à une fabrication plus lente⁠",
+      "⁠L’arrivée de nouvelles machines⁠",
+      "⁠La baisse du prix de la farine⁠"
+     ],
+     "answer": "⁠Le retour à une fabrication plus lente⁠",
+     "explanation": "⁠Transcript: Man: Le pain français a failli perdre son goût. Dans les années soixante, on a voulu produire plus vite, avec des pâtes qui reposaient à peine. Ce sont quelques boulangers têtus, soutenus par des consommateurs déçus, qui ont imposé le retour aux méthodes lentes. Depuis, une loi protège l’appellation « pain de tradition ».⁠",
+     "text": "⁠★ Qu’est-ce qui a sauvé le goût du pain ?⁠",
+     "audio": "M|Le pain français a failli perdre son goût. Dans les années soixante, on a voulu produire plus vite, avec des pâtes qui reposaient à peine. Ce sont quelques boulangers têtus, soutenus par des consommateurs déçus, qui ont imposé le retour aux méthodes lentes. Depuis, une loi protège l’appellation « pain de tradition »."
+    },
+    {
+     "choices": [
+      "⁠Celle qui s’étend sur de grandes distances⁠",
+      "⁠Celle dont les logements sont petits⁠",
+      "⁠Celle qui a beaucoup de transports en commun⁠"
+     ],
+     "answer": "⁠Celle qui s’étend sur de grandes distances⁠",
+     "explanation": "⁠Transcript: Woman: Contrairement à une idée reçue, les villes ne sont pas toujours plus polluantes que les campagnes. Par habitant, un citadin émet souvent moins de gaz carbonique : son logement est plus petit et il se déplace davantage en transports en commun. C’est la ville étalée, avec ses longues banlieues, qui pose problème.⁠",
+     "text": "⁠★ Quelle forme de ville est critiquée ?⁠",
+     "audio": "F|Contrairement à une idée reçue, les villes ne sont pas toujours plus polluantes que les campagnes. Par habitant, un citadin émet souvent moins de gaz carbonique : son logement est plus petit et il se déplace davantage en transports en commun. C’est la ville étalée, avec ses longues banlieues, qui pose problème."
+    },
+    {
+     "choices": [
+      "⁠Elle est utile, mais ne suffit pas⁠",
+      "⁠Elle a réglé le problème⁠",
+      "⁠Elle coûte trop cher⁠"
+     ],
+     "answer": "⁠Elle est utile, mais ne suffit pas⁠",
+     "explanation": "⁠Transcript: Man: À Marseille, un collectif récupère les bateaux de plaisance abandonnés. Leur coque, faite de plastique et de fibre de verre, ne se recycle pas. L’équipe les découpe donc pour en faire des bancs, des abris de bus et même un petit théâtre. « On ne réglera pas le problème à nous seuls, reconnaît la fondatrice, mais on le rend visible. »⁠",
+     "text": "⁠★ Que dit la fondatrice de son action ?⁠",
+     "audio": "M|À Marseille, un collectif récupère les bateaux de plaisance abandonnés. Leur coque, faite de plastique et de fibre de verre, ne se recycle pas. L’équipe les découpe donc pour en faire des bancs, des abris de bus et même un petit théâtre. « On ne réglera pas le problème à nous seuls, reconnaît la fondatrice, mais on le rend visible. »"
+    },
+    {
+     "choices": [
+      "⁠Qu’on l’utilise au quotidien⁠",
+      "⁠Que l’école l’interdise⁠",
+      "⁠Qu’elle devienne obligatoire⁠"
+     ],
+     "answer": "⁠Qu’on l’utilise au quotidien⁠",
+     "explanation": "⁠Transcript: Woman: Un mot sur les langues régionales. Le breton, l’occitan ou l’alsacien ont reculé tout au long du vingtième siècle, notamment parce que l’école les interdisait. Aujourd’hui, des classes bilingues voient le jour. Leur succès est réel, mais une langue ne vit pas seulement à l’école : encore faut-il qu’on la parle à la maison et dans la rue.⁠",
+     "text": "⁠★ Selon l’intervenante, que faut-il pour qu’une langue survive ?⁠",
+     "audio": "F|Un mot sur les langues régionales. Le breton, l’occitan ou l’alsacien ont reculé tout au long du vingtième siècle, notamment parce que l’école les interdisait. Aujourd’hui, des classes bilingues voient le jour. Leur succès est réel, mais une langue ne vit pas seulement à l’école : encore faut-il qu’on la parle à la maison et dans la rue."
+    },
+    {
+     "choices": [
+      "⁠La ville est trop éclairée⁠",
+      "⁠Le bâtiment est en ruine⁠",
+      "⁠Les astronomes ont disparu⁠"
+     ],
+     "answer": "⁠La ville est trop éclairée⁠",
+     "explanation": "⁠Transcript: Man: L’Observatoire de Paris, construit à partir de 1667 sur les plans de Claude Perrault, le frère du conteur, est le plus ancien encore en activité. Paradoxalement, on n’y observe plus guère le ciel : les lumières de la ville sont trop vives. On y travaille surtout sur la mesure du temps et l’histoire de l’astronomie.⁠",
+     "text": "⁠★ Pourquoi observe-t-on peu le ciel à l’Observatoire de Paris ?⁠",
+     "audio": "M|L’Observatoire de Paris, construit à partir de 1667 sur les plans de Claude Perrault, le frère du conteur, est le plus ancien encore en activité. Paradoxalement, on n’y observe plus guère le ciel : les lumières de la ville sont trop vives. On y travaille surtout sur la mesure du temps et l’histoire de l’astronomie."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "o-courts",
+   "section": "listening",
+   "jpTitle": "⁠Oral — Exercice 3⁠",
+   "title": "Documents courts",
+   "prompt": "⁠Vous entendez un document court. Écoutez et choisissez la bonne réponse.⁠",
+   "count": 6,
+   "questions": [
+    {
+     "choices": [
+      "⁠Changer de date gratuitement⁠",
+      "⁠Se faire rembourser demain⁠",
+      "⁠Voyager gratuitement en bus⁠"
+     ],
+     "answer": "⁠Changer de date gratuitement⁠",
+     "explanation": "⁠Transcript: Narrator: En raison d’un mouvement de grève, un train sur trois circulera demain entre Paris et Lille. Les voyageurs qui le souhaitent pourront reporter leur trajet sans frais, à condition d’en faire la demande avant ce soir minuit.⁠",
+     "text": "⁠★ Que peuvent faire les voyageurs ?⁠",
+     "audio": "N|En raison d’un mouvement de grève, un train sur trois circulera demain entre Paris et Lille. Les voyageurs qui le souhaitent pourront reporter leur trajet sans frais, à condition d’en faire la demande avant ce soir minuit."
+    },
+    {
+     "choices": [
+      "⁠Contrasté : il gardera certaines habitudes⁠",
+      "⁠Négatif : il abandonne tout⁠",
+      "⁠Parfait : il va continuer un an⁠"
+     ],
+     "answer": "⁠Contrasté : il gardera certaines habitudes⁠",
+     "explanation": "⁠Transcript: Woman: Notre chroniqueur a passé une semaine sans plastique. Bilan ? / Man: J’ai dépensé vingt euros de plus, j’ai oublié mes bocaux deux fois, et j’ai découvert que mon épicier était un homme charmant. Je ne tiendrai pas un an, mais j’ai gardé quelques réflexes.⁠",
+     "text": "⁠★ Quel est le bilan du chroniqueur ?⁠",
+     "audio": "F|Notre chroniqueur a passé une semaine sans plastique. Bilan ?\nM|J’ai dépensé vingt euros de plus, j’ai oublié mes bocaux deux fois, et j’ai découvert que mon épicier était un homme charmant. Je ne tiendrai pas un an, mais j’ai gardé quelques réflexes."
+    },
+    {
+     "choices": [
+      "⁠Les jeunes achètent d’occasion, mais autant qu’avant⁠",
+      "⁠Les jeunes achètent beaucoup moins de vêtements⁠",
+      "⁠Les jeunes préfèrent les vêtements neufs⁠"
+     ],
+     "answer": "⁠Les jeunes achètent d’occasion, mais autant qu’avant⁠",
+     "explanation": "⁠Transcript: Woman: Selon une enquête publiée ce matin, la moitié des moins de trente ans déclarent acheter leurs vêtements d’occasion. Attention toutefois : ils n’en achètent pas moins pour autant.⁠",
+     "text": "⁠★ Que révèle l’enquête ?⁠",
+     "audio": "F|Selon une enquête publiée ce matin, la moitié des moins de trente ans déclarent acheter leurs vêtements d’occasion. Attention toutefois : ils n’en achètent pas moins pour autant."
+    },
+    {
+     "choices": [
+      "⁠Choisir entre deux propositions⁠",
+      "⁠Repeindre le salon⁠",
+      "⁠Payer cinquante euros de plus⁠"
+     ],
+     "answer": "⁠Choisir entre deux propositions⁠",
+     "explanation": "⁠Transcript: Man: Je vous appelle au sujet de l’appartement. Le propriétaire est prêt à baisser le loyer de cinquante euros, à moins que vous ne préfériez qu’il fasse repeindre le salon. Il faudrait qu’il connaisse votre choix d’ici vendredi.⁠",
+     "text": "⁠★ Que doit faire la personne appelée ?⁠",
+     "audio": "M|Je vous appelle au sujet de l’appartement. Le propriétaire est prêt à baisser le loyer de cinquante euros, à moins que vous ne préfériez qu’il fasse repeindre le salon. Il faudrait qu’il connaisse votre choix d’ici vendredi."
+    },
+    {
+     "choices": [
+      "⁠Elle conteste la décision⁠",
+      "⁠Elle accepte de fermer⁠",
+      "⁠Elle s’excuse auprès des habitants⁠"
+     ],
+     "answer": "⁠Elle conteste la décision⁠",
+     "explanation": "⁠Transcript: Woman: Le tribunal a donné raison aux habitants : l’usine devra réduire le bruit la nuit. L’entreprise, qui conteste les mesures effectuées, a annoncé qu’elle ferait appel.⁠",
+     "text": "⁠★ Comment l’entreprise réagit-elle ?⁠",
+     "audio": "F|Le tribunal a donné raison aux habitants : l’usine devra réduire le bruit la nuit. L’entreprise, qui conteste les mesures effectuées, a annoncé qu’elle ferait appel."
+    },
+    {
+     "choices": [
+      "⁠Un geste commercial⁠",
+      "⁠Un remboursement complet⁠",
+      "⁠Une lettre d’excuses⁠"
+     ],
+     "answer": "⁠Un geste commercial⁠",
+     "explanation": "⁠Transcript: Man: Madame, je comprends votre mécontentement. Je ne peux pas vous rembourser les billets, puisque le concert a bien eu lieu. En revanche, je peux vous offrir deux places pour le mois prochain.⁠",
+     "text": "⁠★ Que propose l’employé ?⁠",
+     "audio": "M|Madame, je comprends votre mécontentement. Je ne peux pas vous rembourser les billets, puisque le concert a bien eu lieu. En revanche, je peux vous offrir deux places pour le mois prochain."
+    },
+    {
+     "choices": [
+      "⁠Le livre était presque inconnu⁠",
+      "⁠L’autrice a refusé le prix⁠",
+      "⁠L’éditrice n’aimait pas le livre⁠"
+     ],
+     "answer": "⁠Le livre était presque inconnu⁠",
+     "explanation": "⁠Transcript: Woman: Le prix du roman étranger a été attribué hier soir à un premier livre, tiré à huit cents exemplaires seulement. Son éditrice, qui l’avait publié contre l’avis de tous, n’a pas caché son émotion.⁠",
+     "text": "⁠★ Qu’est-ce qui est surprenant dans ce prix ?⁠",
+     "audio": "F|Le prix du roman étranger a été attribué hier soir à un premier livre, tiré à huit cents exemplaires seulement. Son éditrice, qui l’avait publié contre l’avis de tous, n’a pas caché son émotion."
+    },
+    {
+     "choices": [
+      "⁠Visiter le château avec un guide⁠",
+      "⁠Se promener dans le parc⁠",
+      "⁠Louer le château⁠"
+     ],
+     "answer": "⁠Visiter le château avec un guide⁠",
+     "explanation": "⁠Transcript: Narrator: Suite aux intempéries, l’accès au parc est interdit jusqu’à nouvel ordre. Les visites guidées sont maintenues, mais elles auront lieu à l’intérieur du château.⁠",
+     "text": "⁠★ Que peut-on encore faire ?⁠",
+     "audio": "N|Suite aux intempéries, l’accès au parc est interdit jusqu’à nouvel ordre. Les visites guidées sont maintenues, mais elles auront lieu à l’intérieur du château."
+    },
+    {
+     "choices": [
+      "⁠De déformer ses sources⁠",
+      "⁠D’être mal écrit⁠",
+      "⁠De manquer d’humour⁠"
+     ],
+     "answer": "⁠De déformer ses sources⁠",
+     "explanation": "⁠Transcript: Man: Tu as lu son article ? / Woman: Oui. C’est brillant, drôle, bien écrit… et totalement faux. Il cite trois études dont aucune ne dit ce qu’il prétend.⁠",
+     "text": "⁠★ Que reproche la femme à l’article ?⁠",
+     "audio": "M|Tu as lu son article ?\nF|Oui. C’est brillant, drôle, bien écrit… et totalement faux. Il cite trois études dont aucune ne dit ce qu’il prétend."
+    }
+   ],
+   "listening": true
+  },
+  {
+   "id": "e-article",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 1⁠",
+   "title": "Un article d’information",
+   "prompt": "⁠Lisez l’article et choisissez la bonne réponse.⁠",
+   "count": 7,
+   "questions": [
+    {
+     "choices": [
+      "⁠Il plaçait son siècle au niveau de l’Antiquité⁠",
+      "⁠Il se moquait de la maladie du roi⁠",
+      "⁠Il insultait Boileau⁠"
+     ],
+     "answer": "⁠Il plaçait son siècle au niveau de l’Antiquité⁠",
+     "explanation": "⁠Answer: Il plaçait son siècle au niveau de l’Antiquité⁠",
+     "text": "⁠★ Pourquoi le poème de Perrault a-t-il fait scandale ?⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠on peut l’estimer sans la vénérer⁠",
+      "⁠elle est ennuyeuse⁠",
+      "⁠il faut cesser de l’étudier⁠"
+     ],
+     "answer": "⁠on peut l’estimer sans la vénérer⁠",
+     "explanation": "⁠Adorable here keeps its strong sense: to be adored, like a god. Admire, but do not worship.⁠",
+     "text": "⁠★ « L’Antiquité est admirable, mais pas adorable » : cela signifie que…⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠prendre l’Antiquité pour modèle⁠",
+      "⁠inventer des formes nouvelles⁠",
+      "⁠écrire pour les salons⁠"
+     ],
+     "answer": "⁠prendre l’Antiquité pour modèle⁠",
+     "explanation": "⁠Answer: prendre l’Antiquité pour modèle⁠",
+     "text": "⁠★ Selon les Anciens, un artiste doit…⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠Le savoir progresse avec le temps⁠",
+      "⁠Les arts ne changent jamais⁠",
+      "⁠Le grec est une langue inutile⁠"
+     ],
+     "answer": "⁠Le savoir progresse avec le temps⁠",
+     "explanation": "⁠Answer: Le savoir progresse avec le temps⁠",
+     "text": "⁠★ Sur quelle idée les Modernes s’appuient-ils ?⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠Savoir qui a le droit de juger le beau⁠",
+      "⁠Choisir un nouveau roi⁠",
+      "⁠Décider de la langue des écoles⁠"
+     ],
+     "answer": "⁠Savoir qui a le droit de juger le beau⁠",
+     "explanation": "⁠Answer: Savoir qui a le droit de juger le beau⁠",
+     "text": "⁠★ Quel est l’enjeu caché de la Querelle, d’après l’article ?⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠Les Contes poursuivent la même démonstration⁠",
+      "⁠Les Contes ont mis fin à la Querelle⁠",
+      "⁠Les Contes ont été écrits par les Anciens⁠"
+     ],
+     "answer": "⁠Les Contes poursuivent la même démonstration⁠",
+     "explanation": "⁠Answer: Les Contes poursuivent la même démonstration⁠",
+     "text": "⁠★ Quel lien l’auteur établit-il entre la Querelle et les Contes ?⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠Une réconciliation de façade⁠",
+      "⁠La victoire des Anciens⁠",
+      "⁠La mort de Boileau⁠"
+     ],
+     "answer": "⁠Une réconciliation de façade⁠",
+     "explanation": "⁠Sans que ni l’un ni l’autre ait vraiment changé d’avis: they made peace in public, but kept their opinions.⁠",
+     "text": "⁠★ Que s’est-il passé en 1694 ?⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠ce débat revient à chaque époque⁠",
+      "⁠le jeu vidéo n’est pas un art⁠",
+      "⁠plus personne ne lit Perrault⁠"
+     ],
+     "answer": "⁠ce débat revient à chaque époque⁠",
+     "explanation": "⁠Answer: ce débat revient à chaque époque⁠",
+     "text": "⁠★ Dans le dernier paragraphe, l’auteur suggère que…⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    },
+    {
+     "choices": [
+      "⁠amusé⁠",
+      "⁠indigné⁠",
+      "⁠triste⁠"
+     ],
+     "answer": "⁠amusé⁠",
+     "explanation": "⁠Quelqu’un d’autre pour sourire en pensant à Perrault: the author is amused.⁠",
+     "text": "⁠★ Le ton de la dernière phrase est plutôt…⁠",
+     "passage": "⁠QUAND LES MODERNES ONT OSÉ\n\nLe 27 janvier 1687, l’Académie française fête la guérison de Louis XIV. Charles Perrault y fait lire un poème, « Le Siècle de Louis le Grand », dans lequel il affirme que l’on peut comparer son époque, « sans craindre d’être injuste », à celle de l’empereur Auguste. L’Antiquité, dit-il en somme, est admirable, mais pas adorable. Le poète Nicolas Boileau, scandalisé, se lève et parle d’une honte pour l’Académie.\n\nAinsi éclate au grand jour la Querelle des Anciens et des Modernes. Pour les Anciens, Homère et Virgile ont atteint la perfection : tout l’art consiste à les imiter. Pour les Modernes, les connaissances s’accumulent, si bien que les hommes d’aujourd’hui en savent davantage que leurs prédécesseurs ; pourquoi en irait-il autrement des arts ?\n\nOn aurait tort de n’y voir qu’une dispute de spécialistes. Derrière la question littéraire se cachent des enjeux de pouvoir : qui décide de ce qui est beau ? Les savants, qui lisent le grec, ou le public des salons, où les femmes jouent un rôle essentiel ? En défendant le goût de ce public, Perrault prend parti. Ses contes, publiés dix ans plus tard, prolongent d’ailleurs le débat : ils prouvent qu’un récit français, transmis par les nourrices, peut valoir une fable antique.\n\nLes deux adversaires se réconcilient publiquement en 1694, sans que ni l’un ni l’autre ait vraiment changé d’avis. La querelle, elle, n’a jamais tout à fait cessé. Chaque fois qu’une forme nouvelle apparaît, roman, cinéma, bande dessinée ou jeu vidéo, il se trouve quelqu’un pour déclarer que ce n’est pas de l’art, et quelqu’un d’autre pour sourire en pensant à Perrault.⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-tribune",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 2⁠",
+   "title": "Un texte argumentatif",
+   "prompt": "⁠Lisez la tribune et choisissez la bonne réponse.⁠",
+   "count": 7,
+   "questions": [
+    {
+     "choices": [
+      "⁠Il faut éclairer moins et mieux⁠",
+      "⁠Il faut supprimer tout éclairage⁠",
+      "⁠Il faut éclairer davantage les parkings⁠"
+     ],
+     "answer": "⁠Il faut éclairer moins et mieux⁠",
+     "explanation": "⁠Answer: Il faut éclairer moins et mieux⁠",
+     "text": "⁠★ Quelle est la thèse de Marion Delcourt ?⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠On perçoit la lumière comme un bienfait⁠",
+      "⁠Les journaux refusent d’en parler⁠",
+      "⁠Elle n’a aucun effet⁠"
+     ],
+     "answer": "⁠On perçoit la lumière comme un bienfait⁠",
+     "explanation": "⁠Answer: On perçoit la lumière comme un bienfait⁠",
+     "text": "⁠★ Pourquoi, selon elle, la pollution lumineuse passe-t-elle inaperçue ?⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠À cause de l’éclairage de la ville⁠",
+      "⁠Parce qu’ils aiment les couchers de soleil⁠",
+      "⁠Parce qu’ils n’ont plus de crayon bleu⁠"
+     ],
+     "answer": "⁠À cause de l’éclairage de la ville⁠",
+     "explanation": "⁠Answer: À cause de l’éclairage de la ville⁠",
+     "text": "⁠★ Pourquoi ses enfants dessinent-ils le ciel en orange ?⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠Elle le reconnaît, puis le réfute⁠",
+      "⁠Elle l’ignore⁠",
+      "⁠Elle l’accepte sans réserve⁠"
+     ],
+     "answer": "⁠Elle le reconnaît, puis le réfute⁠",
+     "explanation": "⁠L’argument mérite d’être pris au sérieux… Mais les faits sont têtus: a concession followed by a refutation.⁠",
+     "text": "⁠★ Comment traite-t-elle l’argument de la sécurité ?⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠se sentir en sécurité ne suffit pas à l’être⁠",
+      "⁠il ne faut rassurer personne⁠",
+      "⁠la lumière protège toujours⁠"
+     ],
+     "answer": "⁠se sentir en sécurité ne suffit pas à l’être⁠",
+     "explanation": "⁠Answer: se sentir en sécurité ne suffit pas à l’être⁠",
+     "text": "⁠★ « Ce qui rassure n’est pas toujours ce qui protège » veut dire que…⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠Éteindre les vitrines après la fermeture⁠",
+      "⁠Fermer les magasins plus tôt⁠",
+      "⁠Interdire les parkings⁠"
+     ],
+     "answer": "⁠Éteindre les vitrines après la fermeture⁠",
+     "explanation": "⁠Answer: Éteindre les vitrines après la fermeture⁠",
+     "text": "⁠★ Laquelle de ces mesures l’autrice propose-t-elle ?⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠Il est inférieur à celui du gaspillage⁠",
+      "⁠Il est trop élevé pour les communes⁠",
+      "⁠Il est impossible à calculer⁠"
+     ],
+     "answer": "⁠Il est inférieur à celui du gaspillage⁠",
+     "explanation": "⁠Answer: Il est inférieur à celui du gaspillage⁠",
+     "text": "⁠★ Que dit-elle du coût des solutions ?⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠un avantage qui cache un danger⁠",
+      "⁠un présent trop cher⁠",
+      "⁠une nourriture dangereuse⁠"
+     ],
+     "answer": "⁠un avantage qui cache un danger⁠",
+     "explanation": "⁠Un cadeau empoisonné = a poisoned chalice: it looks like a gift but does harm.⁠",
+     "text": "⁠★ L’expression « un cadeau empoisonné » désigne…⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    },
+    {
+     "choices": [
+      "⁠une part de la vie à respecter⁠",
+      "⁠une erreur de la nature⁠",
+      "⁠un moment à oublier⁠"
+     ],
+     "answer": "⁠une part de la vie à respecter⁠",
+     "explanation": "⁠Answer: une part de la vie à respecter⁠",
+     "text": "⁠★ Dans la conclusion, la nuit est présentée comme…⁠",
+     "passage": "⁠RENDEZ-NOUS LA NUIT\n\nIl y a vingt ans, on pouvait encore voir la Voie lactée depuis mon jardin. Aujourd’hui, un parking désert brille à deux heures du matin, et mes enfants dessinent le ciel en orange. On s’indigne, à juste titre, de la pollution de l’air et de l’eau. Celle de la lumière, en revanche, passe inaperçue, sans doute parce qu’elle ressemble à un cadeau.\n\nC’est pourtant un cadeau empoisonné. Les oiseaux migrateurs s’égarent, les insectes meurent par millions autour des lampadaires, et notre propre sommeil en souffre. Sans parler de la facture : dans une petite commune, l’éclairage public peut représenter plus du tiers de la consommation d’électricité.\n\nOn m’objecte toujours la sécurité. L’argument mérite d’être pris au sérieux : personne n’a envie de rentrer chez soi dans le noir. Mais les faits sont têtus. Plusieurs communes qui éteignent leurs lumières entre minuit et cinq heures n’ont pas constaté de hausse des cambriolages. Ce qui rassure n’est pas toujours ce qui protège.\n\nJe ne réclame pas l’obscurité totale. Des lampes orientées vers le sol, des détecteurs de présence, des vitrines éteintes une fois les magasins fermés : les solutions existent, et elles coûtent moins cher que le problème. Encore faut-il que nous acceptions une idée toute simple. La nuit n’est pas un défaut du jour qu’il faudrait corriger. C’est la moitié de notre vie.\n\nMarion Delcourt, institutrice et astronome amateur⁠"
+    }
+   ]
+  },
+  {
+   "id": "e-forum",
+   "section": "reading",
+   "jpTitle": "⁠Écrits — Exercice 3⁠",
+   "title": "Des points de vue sur un forum",
+   "prompt": "⁠Lisez les messages. Qui exprime cette opinion ?⁠",
+   "count": 6,
+   "questions": [
+    {
+     "choices": [
+      "⁠Antoine⁠",
+      "⁠Samira⁠",
+      "⁠Lucile⁠",
+      "⁠Yanis⁠"
+     ],
+     "answer": "⁠Antoine⁠",
+     "explanation": "⁠His paper was anonymous: he was judged without anyone looking at his address.⁠",
+     "text": "⁠★ Qui pense que l’examen garantit l’égalité entre les candidats ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    },
+    {
+     "choices": [
+      "⁠Samira⁠",
+      "⁠Antoine⁠",
+      "⁠Lucile⁠",
+      "⁠Yanis⁠"
+     ],
+     "answer": "⁠Samira⁠",
+     "explanation": "⁠She much prefers work done throughout the year.⁠",
+     "text": "⁠★ Qui voudrait remplacer l’examen par un travail régulier ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    },
+    {
+     "choices": [
+      "⁠Lucile⁠",
+      "⁠Samira⁠",
+      "⁠Antoine⁠",
+      "⁠Yanis⁠"
+     ],
+     "answer": "⁠Lucile⁠",
+     "explanation": "⁠Gardons l’examen, mais changeons ce qu’on y fait.⁠",
+     "text": "⁠★ Qui souhaite conserver l’examen en modifiant son contenu ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    },
+    {
+     "choices": [
+      "⁠Yanis⁠",
+      "⁠Samira⁠",
+      "⁠Antoine⁠",
+      "⁠Lucile⁠"
+     ],
+     "answer": "⁠Yanis⁠",
+     "explanation": "⁠L’importance démesurée qu’on lui donne = the excessive importance given to it.⁠",
+     "text": "⁠★ Qui trouve que l’on accorde trop de poids à l’examen ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    },
+    {
+     "choices": [
+      "⁠Samira⁠",
+      "⁠Antoine⁠",
+      "⁠Lucile⁠",
+      "⁠Yanis⁠"
+     ],
+     "answer": "⁠Samira⁠",
+     "explanation": "⁠Marking continuous work takes up her Sundays.⁠",
+     "text": "⁠★ Qui reconnaît que la solution défendue lui donne plus de travail ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    },
+    {
+     "choices": [
+      "⁠Yanis⁠",
+      "⁠Samira⁠",
+      "⁠Antoine⁠",
+      "⁠Lucile⁠"
+     ],
+     "answer": "⁠Yanis⁠",
+     "explanation": "⁠His failure pushed him towards a job he loves.⁠",
+     "text": "⁠★ Qui tire une conclusion positive d’un échec ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    },
+    {
+     "choices": [
+      "⁠Lucile⁠",
+      "⁠Samira⁠",
+      "⁠Antoine⁠",
+      "⁠Yanis⁠"
+     ],
+     "answer": "⁠Lucile⁠",
+     "explanation": "⁠À quoi bon réciter des dates… ? = What is the point of reciting dates?⁠",
+     "text": "⁠★ Qui estime que la mémoire n’est plus l’essentiel ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    },
+    {
+     "choices": [
+      "⁠Antoine⁠",
+      "⁠Samira⁠",
+      "⁠Lucile⁠",
+      "⁠Yanis⁠"
+     ],
+     "answer": "⁠Antoine⁠",
+     "explanation": "⁠His parents were factory workers and nobody could help him with his coursework.⁠",
+     "text": "⁠★ Qui évoque son milieu social pour justifier son avis ?⁠",
+     "passage": "⁠FORUM : « LE BAC, LES CONCOURS, LES EXAMENS… FAUT-IL ENCORE ÉVALUER AINSI ? »\n\nA. SAMIRA — Je suis professeure depuis quinze ans. Un examen mesure surtout la capacité à résister au stress un matin de juin. Je lui préfère de loin des travaux suivis toute l’année, même si leur correction me prend mes dimanches.\n\nB. ANTOINE — Supprimer les examens ? Quelle drôle d’idée ! Mes parents étaient ouvriers et personne ne pouvait m’aider pour mes dossiers. Le jour du concours, ma copie était anonyme. C’est la seule fois où l’on m’a jugé sans regarder mon adresse.\n\nC. LUCILE — Gardons l’examen, mais changeons ce qu’on y fait. À quoi bon réciter des dates que chacun trouve en trois secondes ? Donnons des documents aux candidats et demandons-leur de réfléchir.\n\nD. YANIS — J’ai raté mon bac deux fois. Sur le moment, j’ai cru que ma vie était finie. Avec le recul, cet échec m’a poussé vers un métier que j’adore. Le problème, à mon sens, ce n’est pas l’examen, c’est l’importance démesurée qu’on lui donne.⁠"
+    }
+   ]
+  },
+  {
+   "id": "p-position",
+   "section": "writing",
+   "jpTitle": "⁠Production écrite — Prendre position⁠",
+   "title": "Prendre position",
+   "prompt": "⁠Lisez le sujet et choisissez le passage le mieux écrit.⁠",
+   "count": 3,
+   "questions": [
+    {
+     "choices": [
+      "⁠Certes, les réseaux sociaux permettent de s’informer rapidement. Toutefois, quelle que soit la source, il convient de la vérifier. À force de partager sans lire, nous finissons par propager des erreurs, d’où la nécessité d’un véritable apprentissage à l’école.⁠",
+      "⁠Certes, les réseaux sociaux permettent de s’informer rapidement. Toutefois, quelque soit la source, il convient de la vérifier. Faute de partager sans lire, nous finissons par propager des erreurs, d’où il faut un véritable apprentissage à l’école.⁠",
+      "⁠Les réseaux sociaux, c’est nul. Tout le monde ment. Moi, j’ai arrêté. Du coup, faites pareil, quoi.⁠"
+     ],
+     "answer": "⁠Certes, les réseaux sociaux permettent de s’informer rapidement. Toutefois, quelle que soit la source, il convient de la vérifier. À force de partager sans lire, nous finissons par propager des erreurs, d’où la nécessité d’un véritable apprentissage à l’école.⁠",
+     "explanation": "⁠Quelle que soit (agrees with la source), à force de (repeated action), d’où + noun. The third text is too casual and gives no argument.⁠",
+     "text": "⁠★ « Faut-il apprendre à s’informer à l’école ? » Vous écrivez un article pour un journal étudiant.⁠"
+    },
+    {
+     "choices": [
+      "⁠La gratuité des transports séduit, d’autant plus que les prix de l’essence augmentent. Or, sans bus supplémentaires, elle ne profiterait qu’à ceux qui en ont déjà un devant leur porte. Il vaudrait donc mieux que la ville investisse d’abord dans de nouvelles lignes.⁠",
+      "⁠La gratuité des transports séduit, d’autant plus les prix de l’essence augmentent. Or, sans bus supplémentaires, elle ne profiterait que ceux qui en ont déjà un devant leur porte. Il vaudrait donc mieux que la ville investit d’abord dans de nouvelles lignes.⁠",
+      "⁠La gratuité des transports est une bonne chose et une mauvaise chose. Certains sont pour. D’autres sont contre. C’est compliqué.⁠"
+     ],
+     "answer": "⁠La gratuité des transports séduit, d’autant plus que les prix de l’essence augmentent. Or, sans bus supplémentaires, elle ne profiterait qu’à ceux qui en ont déjà un devant leur porte. Il vaudrait donc mieux que la ville investisse d’abord dans de nouvelles lignes.⁠",
+     "explanation": "⁠D’autant plus que, profiter à, il vaudrait mieux que + subjunctive (investisse).⁠",
+     "text": "⁠★ « Faut-il rendre les transports gratuits ? » Vous donnez votre opinion dans le journal municipal.⁠"
+    },
+    {
+     "choices": [
+      "⁠Je ne partage pas l’avis de ceux qui voudraient interdire les écrans aux adolescents. Que l’on fixe des limites, soit ; mais une interdiction totale les pousserait à se cacher. Mieux vaut leur donner les moyens de se protéger eux-mêmes.⁠",
+      "⁠Je ne partage pas l’avis de ceux qui voudraient interdire les écrans aux adolescents. Qu’on fixe des limites, soit ; mais une interdiction totale leur pousserait de se cacher. Mieux vaut leur donner les moyens de se protéger leur-mêmes.⁠",
+      "⁠Je suis d’accord avec tout le monde : il faut interdire les écrans et il ne faut pas les interdire.⁠"
+     ],
+     "answer": "⁠Je ne partage pas l’avis de ceux qui voudraient interdire les écrans aux adolescents. Que l’on fixe des limites, soit ; mais une interdiction totale les pousserait à se cacher. Mieux vaut leur donner les moyens de se protéger eux-mêmes.⁠",
+     "explanation": "⁠Pousser quelqu’un à (les pousserait à), eux-mêmes; the concession Que + subjunctive…, soit; mais….⁠",
+     "text": "⁠★ « Faut-il interdire les écrans aux moins de seize ans ? » Vous réagissez sur un forum.⁠"
+    },
+    {
+     "choices": [
+      "⁠On reproche souvent aux jeunes de ne plus lire. Il n’en est rien : ils lisent autrement. Il est vrai que les longs romans leur font parfois peur, mais jamais ils n’ont autant écrit ni commenté. Plutôt que de déplorer leurs habitudes, apprenons à en tirer parti.⁠",
+      "⁠On reproche souvent les jeunes de ne plus lire. Il n’en est rien : ils lisent autrement. Il est vrai que les longs romans les font parfois peur, mais jamais ils ont autant écrit. Plutôt de déplorer leurs habitudes, apprenons d’en tirer parti.⁠",
+      "⁠Les jeunes ne lisent plus. Avant, on lisait. C’était mieux avant. Tout était mieux avant.⁠"
+     ],
+     "answer": "⁠On reproche souvent aux jeunes de ne plus lire. Il n’en est rien : ils lisent autrement. Il est vrai que les longs romans leur font parfois peur, mais jamais ils n’ont autant écrit ni commenté. Plutôt que de déplorer leurs habitudes, apprenons à en tirer parti.⁠",
+     "explanation": "⁠Reprocher à quelqu’un de, faire peur à quelqu’un (leur font peur), plutôt que de + infinitive, apprendre à.⁠",
+     "text": "⁠★ « Les jeunes ne lisent plus » : vous répondez à cette affirmation dans un magazine.⁠"
+    },
+    {
+     "choices": [
+      "⁠Vivre à l’étranger ne se résume pas à apprendre une langue. Ayant passé un an à Montréal, j’y ai surtout découvert mes propres habitudes, auxquelles je n’avais jamais prêté attention. C’est la raison pour laquelle je recommande cette expérience à tous.⁠",
+      "⁠Vivre à l’étranger ne se résume pas d’apprendre une langue. Ayant passer un an à Montréal, j’y ai surtout découvert mes propres habitudes, lesquelles je n’avais jamais prêté attention. C’est la raison que je recommande cette expérience à tous.⁠",
+      "⁠J’ai habité à Montréal. Il faisait froid. J’ai mangé des crêpes. Voilà pourquoi il faut partir.⁠"
+     ],
+     "answer": "⁠Vivre à l’étranger ne se résume pas à apprendre une langue. Ayant passé un an à Montréal, j’y ai surtout découvert mes propres habitudes, auxquelles je n’avais jamais prêté attention. C’est la raison pour laquelle je recommande cette expérience à tous.⁠",
+     "explanation": "⁠Se résumer à, ayant + past participle (passé), prêter attention à → auxquelles, la raison pour laquelle.⁠",
+     "text": "⁠★ « Partir étudier à l’étranger : une expérience indispensable ? » Vous témoignez.⁠"
+    }
+   ]
+  },
+  {
+   "id": "p-lettre",
+   "section": "writing",
+   "jpTitle": "⁠Production écrite — Lettre formelle⁠",
+   "title": "Écrire une lettre formelle",
+   "prompt": "⁠Lisez la situation et choisissez le meilleur texte.⁠",
+   "count": 2,
+   "questions": [
+    {
+     "choices": [
+      "⁠Madame la Maire, au nom de l’association des parents, je me permets d’attirer votre attention sur la fermeture annoncée de la bibliothèque. Bien que nous comprenions les contraintes de votre budget, cette mesure nous paraît injustifiée. Nous vous demandons donc de bien vouloir nous recevoir afin d’étudier d’autres solutions.⁠",
+      "⁠Madame la Maire, au nom de l’association des parents, je me permets d’attirer votre attention à la fermeture annoncée de la bibliothèque. Bien que nous comprenons les contraintes de votre budget, cette mesure nous paraît injustifiée. Nous vous demandons donc de vouloir bien recevoir nous.⁠",
+      "⁠Madame la Maire, vous fermez la bibliothèque, c’est une honte ! Vous ne lisez donc jamais ? On viendra tous lundi devant chez vous.⁠"
+     ],
+     "answer": "⁠Madame la Maire, au nom de l’association des parents, je me permets d’attirer votre attention sur la fermeture annoncée de la bibliothèque. Bien que nous comprenions les contraintes de votre budget, cette mesure nous paraît injustifiée. Nous vous demandons donc de bien vouloir nous recevoir afin d’étudier d’autres solutions.⁠",
+     "explanation": "⁠Attirer l’attention sur, bien que + subjunctive (comprenions), bien vouloir nous recevoir. A formal protest stays courteous and proposes something.⁠",
+     "text": "⁠★ La ville veut fermer la bibliothèque. Vous écrivez à la maire au nom d’une association.⁠"
+    },
+    {
+     "choices": [
+      "⁠Monsieur le Directeur, je tiens à vous faire part de l’inquiétude du personnel concernant les nouveaux horaires. Ceux-ci ont été décidés sans que nous ayons été consultés. Nous serions prêts à les accepter, à condition que deux jours de télétravail soient maintenus.⁠",
+      "⁠Monsieur le Directeur, je tiens de vous faire part de l’inquiétude du personnel concernant les nouveaux horaires. Ceux-ci ont été décidés sans que nous avons été consultés. Nous serions prêts à les accepter, à condition que deux jours de télétravail sont maintenus.⁠",
+      "⁠Salut chef, les horaires, ça le fait pas du tout. Tout le monde râle. Tu peux changer ça ?⁠"
+     ],
+     "answer": "⁠Monsieur le Directeur, je tiens à vous faire part de l’inquiétude du personnel concernant les nouveaux horaires. Ceux-ci ont été décidés sans que nous ayons été consultés. Nous serions prêts à les accepter, à condition que deux jours de télétravail soient maintenus.⁠",
+     "explanation": "⁠Tenir à, sans que and à condition que + subjunctive (ayons été, soient). The third text has the wrong register.⁠",
+     "text": "⁠★ Votre entreprise change les horaires. Vous écrivez au directeur au nom de vos collègues.⁠"
+    },
+    {
+     "choices": [
+      "⁠Madame, Monsieur, ayant assisté à votre festival le 12 juillet, je souhaite vous faire part de ma déception. Le concert pour lequel j’avais réservé a été annulé une heure avant, sans qu’aucune explication nous soit donnée. Je vous saurais gré de bien vouloir me rembourser.⁠",
+      "⁠Madame, Monsieur, étant assisté à votre festival le 12 juillet, je souhaite vous faire part de ma déception. Le concert que j’avais réservé pour a été annulé une heure avant, sans aucune explication nous est donnée. Je vous saurais gré que me rembourser.⁠",
+      "⁠Madame, Monsieur, votre festival était formidable et tout s’est bien passé. C’est pourquoi je demande un remboursement.⁠"
+     ],
+     "answer": "⁠Madame, Monsieur, ayant assisté à votre festival le 12 juillet, je souhaite vous faire part de ma déception. Le concert pour lequel j’avais réservé a été annulé une heure avant, sans qu’aucune explication nous soit donnée. Je vous saurais gré de bien vouloir me rembourser.⁠",
+     "explanation": "⁠Ayant assisté à, pour lequel, sans que + subjunctive, je vous saurais gré de (I would be grateful if you…).⁠",
+     "text": "⁠★ Un concert a été annulé au dernier moment. Vous écrivez aux organisateurs.⁠"
+    },
+    {
+     "choices": [
+      "⁠Monsieur le Rédacteur en chef, l’article paru le 3 mai sur notre quartier m’a surprise. Vous y affirmez que les habitants auraient peur de sortir le soir. Or aucun de mes voisins n’a été interrogé. Je vous serais reconnaissante de publier ce témoignage, qui apporte un autre éclairage.⁠",
+      "⁠Monsieur le Rédacteur en chef, l’article paru le 3 mai sur notre quartier m’a surprise. Vous y affirmez que les habitants auraient peur de sortir le soir. Or aucun de mes voisins a été interrogé. Je vous serais reconnaissante de publier ce témoignage, quel apporte un autre éclairage.⁠",
+      "⁠Monsieur, votre journal est rempli de mensonges depuis toujours et vous le savez parfaitement. N’écrivez plus jamais sur nous.⁠"
+     ],
+     "answer": "⁠Monsieur le Rédacteur en chef, l’article paru le 3 mai sur notre quartier m’a surprise. Vous y affirmez que les habitants auraient peur de sortir le soir. Or aucun de mes voisins n’a été interrogé. Je vous serais reconnaissante de publier ce témoignage, qui apporte un autre éclairage.⁠",
+     "explanation": "⁠Aucun… n’a (ne is needed), or bringing in the decisive fact, qui for the subject.⁠",
+     "text": "⁠★ Un journal a donné une mauvaise image de votre quartier. Vous répondez.⁠"
+    }
+   ]
+  }
+ ]
+}

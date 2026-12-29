@@ -244,6 +244,75 @@ const SPECIES: Record<string, Species> = {
     face: <><ellipse cx="100" cy="99" rx="9" ry="6" fill="#1F1410" /><path d="M72 112 Q100 130 128 112" stroke="#2A1A14" strokeWidth="3" fill="none" strokeLinecap="round" /><path d="M78 115 L82 127 L87 119 M94 121 L98 131 L102 121 M113 119 L118 127 L122 115" fill="#FFFFFF" stroke="#D8D2C4" strokeWidth="1" /><path d="M64 72 L88 78 M136 72 L112 78" stroke="#2A1C16" strokeWidth="5" strokeLinecap="round" /></>,
     front: <g transform="rotate(-7 100 166)"><rect x="62" y="142" width="76" height="46" rx="2" fill="#FFFDF2" stroke="#B8AE94" strokeWidth="2" /><path d="M68 150 H132" stroke="#1F2433" strokeWidth="5" /><path d="M68 160 H96 M68 167 H96 M68 174 H96 M68 181 H90" stroke="#9A927C" strokeWidth="2" /><path d="M104 180 Q104 162 112 164 L112 158 L119 163 L128 160 Q132 166 128 180Z" fill="#4A3228" /></g>,
   },
+  // ───── Gardiens français (DELF B2 — la Querelle des Contes, personnages de Mme d'Aulnoy) ─────
+  // L'Oiseau bleu : aigrette, couronne de roi, plume d'oie d'écrivain
+  '&': {
+    body: '#3E7AC2', belly: '#BFE0F2', head: '#4A8AD2', eye: '#16284A',
+    back: <><path d="M58 118 Q6 110 10 172 Q28 158 34 178 Q46 164 62 168Z M142 118 Q194 110 190 172 Q172 158 166 178 Q154 164 138 168Z" fill="#2A5A9E" /><path d="M84 176 L72 200 L92 192 L100 200 L108 192 L128 200 L116 176Z" fill="#2A5A9E" /></>,
+    top: <><path d="M92 50 Q62 30 60 8 Q86 14 96 44 Q92 14 106 0 Q116 18 104 44 Q118 18 140 14 Q136 36 108 50Z" fill="#7AB4EA" /></>,
+    face: <path d="M88 98 Q100 92 112 98 L100 118Z" fill="#E8A83A" stroke="#B87A1E" strokeWidth="1.5" strokeLinejoin="round" />,
+    front: <><path d="M74 54 L70 32 L84 43 L100 28 L116 43 L130 32 L126 54 Q100 44 74 54Z" fill="#E8BE4A" stroke="#B8862A" strokeWidth="1.5" strokeLinejoin="round" /><circle cx="100" cy="42" r="3.5" fill="#B8323F" /><g transform="rotate(24 158 146)"><path d="M158 188 V126" stroke="#8A7A5A" strokeWidth="2.5" /><path d="M158 166 Q142 144 158 104 Q176 140 158 166Z" fill="#FFFDF6" stroke="#CFC6B0" strokeWidth="1.5" /></g></>,
+  },
+  // La Chatte blanche : voile noir de deuil, collier et médaillon, éventail
+  ';': {
+    body: '#F6F3EE', belly: '#FFFFFF', head: '#FBF9F5', eye: '#2F7A8A',
+    back: <><path d="M136 168 Q196 172 184 116 Q180 100 168 108 Q176 150 130 154Z" fill="#E6E0D6" /><path d="M54 62 Q30 120 44 184 L70 178 L66 80Z M146 62 Q170 120 156 184 L130 178 L134 80Z" fill="#3A3450" opacity="0.85" /></>,
+    top: <>{ear(50, false, '#F6F3EE', '#F2B8B8')}{ear(150, true, '#F6F3EE', '#F2B8B8')}</>,
+    face: <><path d="M94 101 H106 L100 108Z" fill="#E08A94" /><path d="M66 104 L44 100 M66 110 L46 114 M134 104 L156 100 M134 110 L154 114" stroke="#B8AEA0" strokeWidth="2" strokeLinecap="round" /></>,
+    front: <><path d="M58 62 Q100 30 142 62 Q100 46 58 62Z" fill="#3A3450" /><path d="M70 130 Q100 150 130 130" stroke="#3E9A9A" strokeWidth="5" fill="none" /><ellipse cx="100" cy="150" rx="9" ry="11" fill="#E8BE4A" stroke="#B8862A" strokeWidth="1.5" /><path d="M100 144 q5 5 0 11 q-5 -6 0 -11Z" fill="#B8323F" /><g transform="translate(42 164) rotate(-18)"><path d="M0 12 L-26 -14 Q0 -38 26 -14Z" fill="#B8323F" /><path d="M0 12 L-15 -23 M0 12 L0 -27 M0 12 L15 -23" stroke="#F2C8A0" strokeWidth="2" /><circle cx="0" cy="12" r="3" fill="#E8BE4A" /></g></>,
+  },
+  // Le Nain jaune : justaucorps jaune, grand chapeau, balance de changeur, bourse
+  '…': {
+    body: '#E2B22E', belly: '#F6DE8A', head: '#F0C49A', eye: '#3A2410',
+    top: <path d="M54 78 Q50 40 100 40 Q150 40 146 78Z" fill="#8A5A2A" />,
+    under: <path d="M60 104 Q64 156 100 162 Q136 156 140 104 Q122 126 100 122 Q78 126 60 104Z" fill="#C8782A" />,
+    face: <><ellipse cx="100" cy="102" rx="11" ry="9" fill="#E09A72" /><path d="M66 72 L90 78 M134 72 L110 78" stroke="#C8782A" strokeWidth="6" strokeLinecap="round" /></>,
+    front: <><ellipse cx="100" cy="58" rx="66" ry="11" fill="#C8961E" /><path d="M66 58 Q64 14 100 12 Q136 14 134 58Z" fill="#E2B22E" /><path d="M66 48 Q100 58 134 48 V58 Q100 68 66 58Z" fill="#7A3A20" /><rect x="92" y="46" width="16" height="15" rx="2" fill="none" stroke="#F6E6A8" strokeWidth="3" /><path d="M126 32 Q160 -4 172 26 Q152 20 132 44Z" fill="#7A3A20" /><g stroke="#8A6A2A" strokeWidth="3" fill="none" strokeLinecap="round"><path d="M42 118 V132 M18 136 H66 M18 136 L10 156 M18 136 L26 156 M66 136 L58 162 M66 136 L74 162" /></g><path d="M7 156 H29 Q18 168 7 156Z M55 162 H77 Q66 174 55 162Z" fill="#E8BE4A" stroke="#8A6A2A" strokeWidth="1.5" /><path d="M146 150 Q132 178 156 184 Q180 178 166 150Z" fill="#8A4A2A" /><path d="M144 150 H168" stroke="#E8BE4A" strokeWidth="4" strokeLinecap="round" /><circle cx="156" cy="168" r="6" fill="#E8BE4A" /></>,
+  },
+  // Le Serpentin vert : anneaux d'émeraude, crête, petites ailes, traité scellé
+  '±': {
+    body: '#3E9A5A', belly: '#D8ECA0', head: '#48A866', eye: '#7A1F2A',
+    back: <><path d="M52 118 Q12 78 8 122 Q20 118 22 136 Q34 126 42 142 Q50 134 60 142Z M148 118 Q188 78 192 122 Q180 118 178 136 Q166 126 158 142 Q150 134 140 142Z" fill="#8ACB6A" stroke="#2F7A46" strokeWidth="1.500" /><path d="M136 176 Q196 190 184 150 Q178 138 168 146 Q176 168 134 160Z" fill="#3E9A5A" /></>,
+    top: <path d="M66 58 L62 26 L80 42 L88 14 L100 36 L112 14 L120 42 L138 26 L134 58 Q100 34 66 58Z" fill="#E8C24A" stroke="#B8902A" strokeWidth="1.5" strokeLinejoin="round" />,
+    under: <><path d="M62 72 q6 -6 12 0 M76 60 q6 -6 12 0 M112 60 q6 -6 12 0 M126 72 q6 -6 12 0 M94 54 q6 -6 12 0" stroke="#2F7A46" strokeWidth="2.5" fill="none" strokeLinecap="round" /><ellipse cx="100" cy="110" rx="26" ry="15" fill="#8ACB6A" /></>,
+    face: <><path d="M93 103 h1 M106 103 h1" stroke="#2F6338" strokeWidth="4" strokeLinecap="round" /><path d="M100 121 V136 M100 136 l-5 7 M100 136 l5 7" stroke="#C8323F" strokeWidth="3" fill="none" strokeLinecap="round" /></>,
+    front: <><path d="M72 146 Q100 156 128 146 M69 158 Q100 169 131 158 M74 170 Q100 180 126 170" stroke="#8AB85A" strokeWidth="3" fill="none" /><g transform="rotate(10 158 158)"><path d="M138 132 H176 V176 H138Z" fill="#FFFDF2" stroke="#C8BC9A" strokeWidth="1.500" /><path d="M134 128 H180 V136 H134Z" fill="#EADFC0" stroke="#C8BC9A" strokeWidth="1.5" /><path d="M144 144 H170 M144 151 H170 M144 158 H160" stroke="#8A8270" strokeWidth="2" /><circle cx="167" cy="168" r="7" fill="#B8323F" /></g></>,
+  },
+  // La Biche au bois : grands yeux, taches, guirlande de fleurs, croissant de lune
+  Ÿ: {
+    body: '#B87A4A', belly: '#F4E2C4', head: '#C48854', eye: '#2A1A10',
+    back: <path d="M144 158 Q168 146 166 166 Q160 174 142 172Z" fill="#F4E2C4" />,
+    top: <><path d="M60 66 Q14 34 12 64 Q26 90 60 86Z M140 66 Q186 34 188 64 Q174 90 140 86Z" fill="#B87A4A" /><path d="M56 70 Q26 52 24 66 Q36 80 58 80Z M144 70 Q174 52 176 66 Q164 80 142 80Z" fill="#F0C0A8" /></>,
+    under: <><ellipse cx="100" cy="110" rx="24" ry="17" fill="#F4E2C4" /><path d="M94 44 Q100 78 106 44Z" fill="#8A5630" /></>,
+    face: <><ellipse cx="100" cy="102" rx="8" ry="5.500" fill="#3A2418" /><path d="M68 74 L62 68 M74 70 L70 63 M132 74 L138 68 M126 70 L130 63" stroke="#2A1A10" strokeWidth="2.5" strokeLinecap="round" /></>,
+    front: <><g fill="#F4E2C4">{[[58, 132], [66, 148], [60, 162], [142, 132], [134, 148], [140, 162]].map(([cx, cy]) => <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="4" />)}</g><path d="M60 58 Q100 34 140 58" stroke="#4E8A4A" strokeWidth="5" fill="none" strokeLinecap="round" />{[[64, 55, '#E88AA0'], [82, 46, '#FFFDF6'], [100, 43, '#E88AA0'], [118, 46, '#FFFDF6'], [136, 55, '#E88AA0']].map(([cx, cy, c]) => <g key={cx}><circle cx={cx} cy={cy} r="7.5" fill={String(c)} stroke="#C86A84" strokeWidth="1" /><circle cx={cx} cy={cy} r="2.800" fill="#E8BE4A" /></g>)}<path d="M94 20 A13 13 0 1 0 108 30 A10 10 0 0 1 94 20Z" fill="#F2E2A0" stroke="#C8A84A" strokeWidth="1.500" /></>,
+  },
+  // Le Mouton royal : toison bouclée, cornes, couronne, écharpe et table de la loi
+  '=': {
+    body: '#F2ECDD', belly: '#FFFDF4', head: '#5A4A42', eye: '#F2D27A',
+    back: <g fill="#E4DAC4">{[[52, 122], [44, 144], [52, 166], [148, 122], [156, 144], [148, 166]].map(([cx, cy]) => <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r="18" />)}</g>,
+    top: <><path d="M58 66 Q10 48 14 92 Q22 118 46 104 Q32 102 34 86 Q40 76 58 84Z M142 66 Q190 48 186 92 Q178 118 154 104 Q168 102 166 86 Q160 76 142 84Z" fill="#C8A878" stroke="#8A6A42" strokeWidth="2" /></>,
+    under: <><g fill="#F7F1E2">{[[66, 56], [82, 46], [100, 42], [118, 46], [134, 56], [90, 58], [110, 58]].map(([cx, cy]) => <circle key={cx} cx={cx} cy={cy} r="13" />)}</g><ellipse cx="100" cy="110" rx="22" ry="15" fill="#8A7466" /></>,
+    face: <path d="M92 101 H108 L100 109Z" fill="#2A1F1A" />,
+    front: <><path d="M76 42 L72 16 L87 29 L100 10 L113 29 L128 16 L124 42 Q100 33 76 42Z" fill="#E8BE4A" stroke="#B8862A" strokeWidth="1.5" strokeLinejoin="round" /><path d="M58 126 Q104 142 138 172 L126 180 Q98 154 54 140Z" fill="#2F5FA8" stroke="#E8BE4A" strokeWidth="2" /><g transform="rotate(-8 44 164)"><path d="M26 184 V152 Q26 142 44 142 Q62 142 62 152 V184Z" fill="#D8D2C4" stroke="#A8A090" strokeWidth="2" /><path d="M34 158 H54 M34 168 H54" stroke="#5A4A42" strokeWidth="4" strokeLinecap="round" /></g></>,
+  },
+  // La Grenouille bienfaisante : bonnet d'astronome, longue-vue, constellations
+  '%': {
+    body: '#6AA84A', belly: '#E8F0B8', head: '#78B856', eye: '#1F3A1A',
+    top: <><circle cx="72" cy="56" r="19" fill="#78B856" /><circle cx="128" cy="56" r="19" fill="#78B856" /></>,
+    under: <><circle cx="80" cy="84" r="15" fill="#F6F8DC" /><circle cx="120" cy="84" r="15" fill="#F6F8DC" /></>,
+    face: <path d="M94 102 h1 M105 102 h1" stroke="#3E6A2A" strokeWidth="3.5" strokeLinecap="round" />,
+    front: <><path d="M62 50 L110 2 L138 50 Q100 36 62 50Z" fill="#2E3E7A" /><path d="M58 52 Q100 34 142 52 L140 60 Q100 44 60 60Z" fill="#E8BE4A" /><path d="M107 17 l2.500 5 l5.500 0.600 l-4 4 l1 5.500 l-5 -2.700 l-5 2.700 l1 -5.500 l-4 -4 l5.500 -0.600Z M88 32 l1.500 3 l3.500 0.400 l-2.500 2.500 l0.500 3.500 l-3 -1.700 l-3 1.700 l0.500 -3.500 l-2.500 -2.500 l3.500 -0.400Z" fill="#F2E2A0" /><g transform="rotate(-32 156 142)"><rect x="126" y="134" width="30" height="16" rx="2" fill="#8A5A2A" /><rect x="152" y="130" width="28" height="24" rx="2" fill="#B87A3A" /><path d="M126 134 V150 M152 130 V154 M178 130 V154" stroke="#E8BE4A" strokeWidth="4" /></g><path d="M80 146 L92 158 L108 148 L120 162" stroke="#6AA84A" strokeWidth="2" fill="none" /><g fill="#3E7A2A"><circle cx="80" cy="146" r="3" /><circle cx="92" cy="158" r="3" /><circle cx="108" cy="148" r="3" /><circle cx="120" cy="162" r="3" /></g></>,
+  },
+  // Le Sphinx des Anciens : némès rayé, ailes, corps de lion sur un socle, laurier
+  '“': {
+    body: '#D8B26A', belly: '#F0D89A', head: '#E8C48A', eye: '#5A2A1A',
+    back: <><path d="M56 122 Q2 92 4 44 Q26 54 32 72 Q44 66 50 84 Q62 86 66 118Z M144 122 Q198 92 196 44 Q174 54 168 72 Q156 66 150 84 Q138 86 134 118Z" fill="#B8863A" stroke="#8A6224" strokeWidth="2" strokeLinejoin="round" /><path d="M138 174 Q190 178 180 144" stroke="#C89A52" strokeWidth="8" fill="none" strokeLinecap="round" /><circle cx="180" cy="142" r="8" fill="#8A6224" /></>,
+    top: <><path d="M100 34 Q50 34 46 84 L34 146 H64 L70 92 H130 L136 146 H166 L154 84 Q150 34 100 34Z" fill="#2F5FA8" /><path d="M46 98 L66 102 M42 112 L64 116 M39 126 L62 130 M154 98 L134 102 M158 112 L136 116 M161 126 L138 130" stroke="#E8BE4A" strokeWidth="5" /></>,
+    under: <path d="M56 74 Q62 40 100 40 Q138 40 144 74 Q100 54 56 74Z" fill="#2F5FA8" stroke="#E8BE4A" strokeWidth="3" />,
+    face: <><path d="M68 72 Q80 64 92 71 M108 71 Q120 64 132 72" stroke="#5A2A1A" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M100 92 L95 105 H104" stroke="#B88A52" strokeWidth="2.500" fill="none" strokeLinecap="round" strokeLinejoin="round" /></>,
+    front: <><path d="M58 60 Q74 30 98 34 M142 60 Q126 30 102 34" stroke="#4E8A4A" strokeWidth="3" fill="none" /><g fill="#5EA05A">{[[62, 50, -50], [72, 40, -35], [86, 33, -15], [138, 50, 50], [128, 40, 35], [114, 33, 15]].map(([cx, cy, r]) => <ellipse key={cx} cx={cx} cy={cy} rx="8" ry="4" transform={`rotate(${r} ${cx} ${cy})`} />)}</g><path d="M40 184 H160 V198 H40Z" fill="#C9C2B2" stroke="#9A927E" strokeWidth="2" /><path d="M62 184 q0 -12 16 -12 q16 0 16 12 M106 184 q0 -12 16 -12 q16 0 16 12" fill="#E2BE78" stroke="#A87C3A" strokeWidth="2" /></>,
+  },
   // ───── Gardiens chinois (HSK 1 — Royaumes combattants, bêtes du Classique des monts et des mers) ─────
   // Nian : bête du Nouvel An, rouge, corne unique, crinière dorée, pétards
   年: {
@@ -2569,7 +2638,7 @@ export function BossCreature({ glyph, mood = 'idle', size = 180, title }: { glyp
       {sp.under}
       <Eyes mood={mood} color={sp.eye ?? INK} />
       {sp.face}
-      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È', 'à', 'è', 'ô', 'î', 'æ', 'Ï'].includes(glyph) && <Mouth mood={mood} />}
+      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È', 'à', 'è', 'ô', 'î', 'æ', 'Ï', '&'].includes(glyph) && <Mouth mood={mood} />}
       {sp.front}
     </svg>
   );

@@ -2167,6 +2167,57 @@ story['levels']['DELFB1'] = {
       ('On ne t’a pas interrompu·e une seule fois. Niveau DELF B1 validé : tu peux raconter, imaginer, regretter et convaincre, d’un bout à l’autre de la France !', 'Nobody interrupted you once. DELF B1 level complete: you can tell stories, imagine, regret and persuade, from one end of France to the other!')),
    },
 }
+# ───────── DELF B2 : la Querelle des Contes, de salon en salon jusqu'à l'Académie ─────────
+story['levels']['DELFB2'] = {
+   'glyph': 'Q', 'jp': 'Qui l’eût cru ?', 'color': '#4A3A7A',
+   'saga': B('La Querelle des Contes', 'The Quarrel of the Tales'),
+   'hero': B('Avocat·e des contes', 'Advocate of the tales'),
+   'short': B('La route des salons', 'The road of the salons'),
+   'prologue': B(
+     'Une affiche est clouée sur la porte du Louvre : « Les contes sont l’affaire des nourrices. Qu’on les brûle, ou qu’on les défende ! » Signé : les Anciens. Monsieur Perrault, que l’âge fatigue, te tend sa perruque et sa plume. « J’ai déjà eu ma querelle, dit-il. Celle-ci est pour toi. » Le Chat botté a noté huit noms sur un carnet : huit personnages qui pourraient témoigner, si toutefois tu sais les convaincre. La séance aura lieu dans huit jours.',
+     'A notice has been nailed to the door of the Louvre: “Tales are a matter for nursemaids. Let them be burned, or let someone defend them!” Signed: the Ancients. Monsieur Perrault, weary with age, hands you his wig and his pen. “I have already had my quarrel,” he says. “This one is yours.” Puss in Boots has written eight names in a notebook: eight characters who might testify, provided that you can persuade them. The session will take place in eight days.'),
+   'epilogue': B(
+     'On vote. Les voix sont si partagées que le président recompte trois fois. Puis le doyen des Anciens se lève, tire de sa manche un petit livre bleu tout usé et avoue : « Ma grand-mère me les racontait. » Personne ne brûlera rien. Dehors, la Biche danse avec le Sphinx, et le Nain jaune offre à boire, ce que nul n’avait jamais vu. Monsieur Perrault récupère sa perruque, mais il te laisse la plume.',
+     'They vote. The votes are so evenly split that the president counts them three times. Then the oldest of the Ancients stands up, takes a small, worn blue book from his sleeve and confesses: “My grandmother used to tell me these.” Nobody will burn anything. Outside, the Doe is dancing with the Sphinx, and the Yellow Dwarf is buying the drinks, something no one had ever seen. Monsieur Perrault takes back his wig, but he leaves you the pen.'),
+   'chapters': {
+    'delfb2-w1': CHAP(('La fenêtre de la rue Saint-Benoît', 'The window in the rue Saint-Benoît'),
+      ('Premier témoin : l’Oiseau bleu. Il ne se pose que chez Madame d’Aulnoy, à la nuit tombée, et n’accorde sa confiance qu’à ceux qui savent lire une histoire comme elle fut écrite. Lis à voix haute, sans rien moderniser, puis parle-lui d’égal à égal.',
+       'First witness: the Blue Bird. He settles only at Madame d’Aulnoy’s, after nightfall, and trusts only those who can read a story the way it was written. Read aloud, without modernising anything, then talk to him as an equal.'),
+      ('« Quand tu auras gagné, dit-il, tu m’ouvriras toutes les fenêtres de Paris. » Il chanta, et tout le salon posa ses éventails.', '“When you have won,” he says, “you will open every window in Paris for me.” He sang, and the whole salon laid down its fans.')),
+    'delfb2-w2': CHAP(('La critique de minuit', 'The midnight review'),
+      ('Au théâtre, la Chatte blanche joue chaque soir devant une salle vide : une critique de trois mots a fait fuir le public. Assiste à la pièce, ne cache pas ses faiblesses et rends-lui justice avec des phrases dignes d’elle.',
+       'At the theatre, the White Cat performs every evening to an empty house: a three-word review drove the audience away. Attend the play, don’t hide its weaknesses, and do it justice with sentences worthy of her.'),
+      ('Ton article paraît à l’aube ; le soir, on refuse du monde. Derrière son voile, la Chatte blanche ronronne : elle viendra témoigner.', 'Your article comes out at dawn; by evening, people are being turned away. Behind her veil, the White Cat purrs: she will come and testify.')),
+    'delfb2-w3': CHAP(('La dette du pont', 'The debt on the bridge'),
+      ('Sur le Pont au Change, le Nain jaune détient le manuscrit d’un conte, laissé en gage pour trois écus. À force d’intérêts, la dette atteint maintenant le prix d’un carrosse. D’où vient une telle somme ? Remonte la chaîne des causes.',
+       'On the Pont au Change, the Yellow Dwarf is holding the manuscript of a tale, left as security for three écus. With all the interest, the debt is now worth as much as a carriage. Where does such a sum come from? Trace the chain of causes.'),
+      ('Une virgule mal placée, et tout s’écroule : le Nain te doit trois écus. Il paie, vexé, puis demande à garder une copie du conte.', 'One misplaced comma, and the whole thing collapses: the Dwarf owes you three écus. He pays up, offended, then asks to keep a copy of the tale.')),
+    'delfb2-w4': CHAP(('Le visage du serpent', 'The serpent’s face'),
+      ('Au Palais-Royal, le Serpentin vert accepte de témoigner, à condition de rester caché. Les Anciens, eux, exigent de voir son visage. Quoi qu’il arrive, tu lui as donné ta parole : trouve un arrangement qui ne trahisse personne.',
+       'At the Palais-Royal, the Green Serpent agrees to testify, on condition that he stays hidden. The Ancients, for their part, demand to see his face. Whatever happens, you have given him your word: find an arrangement that betrays nobody.'),
+      ('Il parlera derrière un paravent, et l’on jugera ses mots, non ses écailles. « Marché conclu », souffle le serpent.', 'He will speak from behind a screen, and people will judge his words, not his scales. “It’s a deal,” hisses the serpent.')),
+    'delfb2-w5': CHAP(('La clairière', 'The clearing'),
+      ('Dans le bois de Vincennes, la Biche s’enfuit dès qu’une branche craque. On l’a chassée, blessée, puis on lui a demandé pourquoi elle avait peur. Il lui faudrait quelqu’un qui sache se taire, attendre, et regretter ce qui lui est arrivé.',
+       'In the woods of Vincennes, the Doe flees whenever a branch cracks. She was hunted, wounded, and then asked why she was afraid. She needs someone who knows how to be silent, to wait, and to be sorry for what happened to her.'),
+      ('La nuit tombe et une jeune femme s’assoit près de toi. « Tu es la première personne qui ne m’ait pas poursuivie », dit-elle.', 'Night falls and a young woman sits down beside you. “You are the first person who has not chased me,” she says.')),
+    'delfb2-w6': CHAP(('Une voix, une voix', 'One voice, one vote'),
+      ('Place Royale, le Mouton a réuni les cuisinières, les porteurs d’eau et les marquises. Tous ont leur mot à dire sur les contes, et chacun déforme celui du voisin. Rapporte fidèlement ce qu’ils affirment, nient ou réclament.',
+       'On the place Royale, the Ram has gathered the cooks, the water carriers and the marchionesses. They all have something to say about the tales, and each one distorts what their neighbour said. Report faithfully what they claim, deny or demand.'),
+      ('Trois cents signatures, sans une seule tache d’encre. « J’étais roi, dit le Mouton, et l’on ne m’avait jamais autant écouté. »', 'Three hundred signatures, without a single ink stain. “I was a king,” says the Ram, “and nobody had ever listened to me so much.”')),
+    'delfb2-w7': CHAP(('Combien d’étoiles, combien de lecteurs ?', 'How many stars, how many readers?'),
+      ('« Les contes corrompent la jeunesse : c’est prouvé ! » écrivent les Anciens. Prouvé par qui ? Sur le toit de l’Observatoire, la Grenouille ouvre ses registres. Lis les chiffres sans leur faire dire plus qu’ils ne disent.',
+       '“Tales corrupt the young: it has been proved!” write the Ancients. Proved by whom? On the roof of the Observatory, the Frog opens her registers. Read the figures without making them say more than they do.'),
+      ('L’enquête portait sur deux enfants, dont l’un dormait. La Grenouille range sa lunette et prend son bonnet : elle vient avec toi.', 'The study involved two children, one of whom was asleep. The Frog puts away her telescope and picks up her hat: she is coming with you.')),
+    'delfb2-w8': CHAP(('Le gardien de la porte', 'The keeper of the door'),
+      ('La cour du Louvre est déserte. Devant la porte, le Sphinx pose trois énigmes, comme à Thèbes : « Qu’est-ce qu’une idée sans exemple ? Un exemple sans idée ? Un débat sans adversaire ? » On ne passe qu’avec une réponse bien ordonnée.',
+       'The courtyard of the Louvre is deserted. In front of the door, the Sphinx sets three riddles, as in Thebes: “What is an idea without an example? An example without an idea? A debate without an opponent?” You only get past with a well-ordered answer.'),
+      ('Le Sphinx réfléchit longtemps. « Personne ne m’avait jamais contredit poliment. » Il replie ses ailes et pousse la porte.', 'The Sphinx thinks for a long time. “Nobody had ever contradicted me politely.” It folds its wings and pushes the door open.')),
+    'delfb2-final': CHAP(('La séance à l’Académie', 'The session at the Academy'),
+      ('Quarante fauteuils, quarante perruques. Tes huit témoins attendent derrière toi, et le Sphinx a pris place au premier rang. Il faut tout écouter, tout lire, puis plaider : deux cent cinquante mots pour sauver les contes.',
+       'Forty armchairs, forty wigs. Your eight witnesses are waiting behind you, and the Sphinx has taken a seat in the front row. You must listen to everything, read everything, then plead your case: two hundred and fifty words to save the tales.'),
+      ('Un silence, puis un seul applaudissement, venu du camp adverse. Niveau DELF B2 validé : tu sais nuancer, négocier et convaincre, même ceux qui ne voulaient pas t’écouter !', 'Silence, then a single round of applause, from the opposing side. DELF B2 level complete: you can qualify, negotiate and persuade, even those who did not want to listen to you!')),
+   },
+}
 out = os.path.join(os.path.dirname(__file__), '..', 'content/story/story.json')
 json.dump(story, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(sum(len(l['chapters']) for l in story['levels'].values()), 'chapitres')

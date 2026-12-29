@@ -418,14 +418,151 @@ BELLE_BETE = STORY('la-belle-et-la-bete', 'Ë', 'DELFB1', '#7E2A3A', ('La Belle 
   ]),
 ])
 
-FR_STORIES = [CHAPERON, CHAT, FEES, CENDRILLON, POUCET, BARBE, RIQUET, BELLE_BOIS, PEAU, SOUHAITS, BELLE_BETE]
+# ═════════════════════════ DELF B2 : contes au passé simple (Mme d'Aulnoy, Mlle Lhéritier) ═════════════════════════
+OISEAU = STORY('l-oiseau-bleu', 'Æ', 'DELFB2', '#3E7AC2', ('L’Oiseau bleu', 'The Blue Bird'),
+  ('Un roi changé en oiseau, une fenêtre et beaucoup de malentendus. D’après Madame d’Aulnoy.', 'A king turned into a bird, a window and a great many misunderstandings. After Madame d’Aulnoy.'), [
+  CH_('l-oiseau-bleu-1', ('La fenêtre de la tour', 'The tower window'), [
+    [S('Un roi veuf avait une fille, Florine, aussi gaie que belle. Il épousa une veuve dont la fille, Truitonne, devait son nom à ses taches de rousseur et sa réputation à son caractère.', 'A widowed king had a daughter, Florine, as cheerful as she was beautiful. He married a widow whose daughter, Truitonne, owed her name to her freckles and her reputation to her temper.'),
+     S('Lorsque le roi Charmant vint en visite, la reine cacha les robes de Florine et para Truitonne de diamants. Peine perdue : il ne vit que Florine.', 'When King Charming came to visit, the queen hid Florine’s dresses and decked Truitonne out in diamonds. It was no use: he had eyes only for Florine.')],
+    [S('Furieuse, la reine fit enfermer la jeune fille dans une tour. Puis, une nuit sans lune, elle conduisit le roi auprès de Truitonne en lui faisant croire que c’était Florine. Il lui donna sa bague et jura de l’épouser.', 'Furious, the queen had the girl locked up in a tower. Then, one moonless night, she led the king to Truitonne, making him believe she was Florine. He gave her his ring and swore to marry her.'),
+     S('Quand il découvrit la ruse, il refusa tout net. « Choisissez, dit la fée Soussio, marraine de Truitonne : l’épouser, ou être oiseau pendant sept ans. »', 'When he discovered the trick, he flatly refused. “Choose,” said the fairy Soussio, Truitonne’s godmother: “marry her, or be a bird for seven years.”'),
+     S('À peine eut-il répondu que ses bras se couvrirent de plumes bleues, et il s’envola par la fenêtre.', 'He had scarcely answered when his arms were covered in blue feathers, and he flew out of the window.')],
+    [S('Il chercha si longtemps qu’il finit par trouver la tour. Chaque nuit, pendant deux ans, il se posa sur le bord de la fenêtre, et les deux amants parlèrent jusqu’à l’aube.', 'He searched for so long that he ended up finding the tower. Every night, for two years, he settled on the window sill, and the two lovers talked until dawn.'),
+     S('Une espionne les entendit. La reine fit alors attacher des couteaux aux branches du cyprès où il se reposait. Blessé, l’oiseau crut que Florine l’avait trahi, et ne revint plus.', 'A spy overheard them. The queen then had knives tied to the branches of the cypress tree where he rested. Wounded, the bird believed that Florine had betrayed him, and never came back.')],
+  ], [
+    W('veuf / veuve', 'vœf / vœv', 'widowed; the widower / the widow'), W('la tache de rousseur', 'la taʃ də ʁu.sœʁ', 'the freckle'), W('enfermer', 'ɑ̃.fɛʁ.me', 'to lock up'), W('jurer', 'ʒy.ʁe', 'to swear'),
+    W('la ruse', 'la ʁyz', 'the trick, cunning'), W('la plume', 'la plym', 'the feather'), W('l’espion / l’espionne', 'lɛs.pjɔ̃ / lɛs.pjɔn', 'the spy'), W('trahir', 'tʁa.iʁ', 'to betray'),
+  ], [
+    Q('Why did Charming promise to marry Truitonne?', ['He thought he was speaking to Florine', 'He wanted her diamonds', 'The king ordered him to']),
+    Q('Why did the bird stop coming?', ['He believed Florine had betrayed him', 'The seven years were over', 'He had forgotten the way']),
+  ]),
+  CH_('l-oiseau-bleu-2', ('Le cabinet des échos', 'The chamber of echoes'), [
+    [S('Le vieux roi mourut, le peuple chassa la reine et Florine fut libérée. Déguisée en paysanne, elle partit à pied à la recherche de son oiseau.', 'The old king died, the people drove the queen out and Florine was set free. Disguised as a peasant, she set off on foot to look for her bird.'),
+     S('Une vieille femme qu’elle avait aidée lui remit quatre œufs. « Casse-les quand tu seras au désespoir », lui conseilla-t-elle. C’était une fée.', 'An old woman she had helped gave her four eggs. “Break them when you are in despair,” she advised. She was a fairy.')],
+    [S('Florine arriva dans la capitale de Charmant et y apprit une terrible nouvelle : ayant retrouvé sa forme humaine à condition de se marier, il épouserait Truitonne le lendemain.', 'Florine arrived in Charming’s capital and learned terrible news there: having got his human shape back on condition that he married, he was to wed Truitonne the next day.'),
+     S('Elle cassa un œuf, dont sortit un carrosse d’acier tiré par des souris vertes. Truitonne le voulut aussitôt. « Je ne demande pas d’argent, répondit la paysanne, mais une nuit dans le cabinet des échos. »', 'She broke an egg, and out came a steel carriage drawn by green mice. Truitonne wanted it at once. “I ask for no money,” replied the peasant girl, “only a night in the chamber of echoes.”'),
+     S('Tout ce que l’on murmurait dans cette pièce s’entendait dans la chambre du roi. Florine y pleura jusqu’au matin ; mais Charmant, qui ne dormait plus, prenait chaque soir un remède, et il n’entendit rien.', 'Everything whispered in that room could be heard in the king’s bedroom. Florine wept there until morning; but Charming, who could no longer sleep, took a remedy every evening, and he heard nothing.')],
+    [S('Un domestique, qui dormait à côté, lui rapporta ces plaintes. La nuit suivante, Charmant ne but pas son remède.', 'A servant who slept next door told him of the weeping. The next night, Charming did not drink his remedy.'),
+     S('« Oiseau bleu, couleur du temps, murmura la voix, m’as-tu donc oubliée ? » Il courut, il la reconnut, et chacun raconta à l’autre ce qu’on lui avait fait croire.', '“Blue bird, colour of the sky,” whispered the voice, “have you forgotten me, then?” He ran, he recognised her, and each told the other what they had been made to believe.'),
+     S('Quant à Truitonne, elle entra en criant si fort que la bonne fée la changea en truie. Il aurait suffi, dit-on, que les deux amants se parlent plus tôt.', 'As for Truitonne, she came in shouting so loudly that the good fairy turned her into a sow. All it would have taken, they say, was for the two lovers to talk to each other sooner.')],
+  ], [
+    W('chasser', 'ʃa.se', 'to drive out'), W('déguisé', 'de.ɡi.ze', 'disguised'), W('à la recherche de', 'a la ʁə.ʃɛʁʃ də', 'in search of'), W('le désespoir', 'lə de.zɛs.pwaʁ', 'despair'),
+    W('l’acier', 'la.sje', 'steel'), W('murmurer', 'myʁ.my.ʁe', 'to whisper'), W('le remède', 'lə ʁə.mɛd', 'the remedy'), W('le domestique', 'lə dɔ.mɛs.tik', 'the servant'),
+  ], [
+    Q('What did Florine ask for in exchange for the carriage?', ['A night in the chamber of echoes', 'A large sum of money', 'Truitonne’s ring']),
+    Q('Why did Charming not hear her at first?', ['He had taken a sleeping remedy', 'He had left the palace', 'The room had no echo']),
+  ]),
+])
+
+CHATTE = STORY('la-chatte-blanche', 'Ï', 'DELFB2', '#6A5A9A', ('La Chatte blanche', 'The White Cat'),
+  ('Trois épreuves absurdes, un château servi par des mains sans corps et une chatte qui en sait long. D’après Madame d’Aulnoy.', 'Three absurd tasks, a castle served by bodiless hands and a cat who knows more than she says. After Madame d’Aulnoy.'), [
+  CH_('la-chatte-blanche-1', ('Les mains sans corps', 'The bodiless hands'), [
+    [S('Un roi craignait que ses trois fils ne lui prennent sa couronne avant qu’il ne soit mort. Afin de les éloigner, il promit son royaume à celui qui lui rapporterait, au bout d’un an, le plus petit chien du monde.', 'A king feared that his three sons would take his crown before he was dead. In order to send them away, he promised his kingdom to the one who would bring him, after a year, the smallest dog in the world.'),
+     S('Les princes se séparèrent sans jalousie. Le plus jeune, surpris par l’orage dans une forêt, aperçut une lumière et frappa à la porte d’un château de porcelaine.', 'The princes parted without jealousy. The youngest, caught by a storm in a forest, saw a light and knocked at the door of a porcelain castle.')],
+    [S('Des mains sans corps, tenant des flambeaux, le poussèrent doucement à travers soixante salons. On le sécha, on l’habilla, on le conduisit à table.', 'Bodiless hands, holding torches, gently pushed him through sixty drawing rooms. He was dried, dressed and led to the table.'),
+     S('Une petite silhouette entra alors, couverte d’un long voile noir. C’était la plus jolie chatte blanche qui eût jamais existé. « Fils de roi, dit-elle, sois le bienvenu. »', 'Then a small figure came in, covered by a long black veil. She was the prettiest white cat that had ever existed. “Son of a king,” she said, “be welcome.”')],
+    [S('Elle avait de l’esprit et l’on ne s’ennuyait jamais auprès d’elle : chasses à dos de singe, concerts de matous, longues conversations. L’année passa si vite qu’il en oublia sa mission.', 'She was witty and one was never bored in her company: hunting on monkey-back, tomcat concerts, long conversations. The year went by so fast that he forgot his mission.'),
+     S('Ce fut la Chatte qui la lui rappela. Elle lui remit un gland : « Approche-le de ton oreille. » À l’intérieur, on aboyait.', 'It was the Cat who reminded him of it. She handed him an acorn: “Hold it to your ear.” Inside, something was barking.'),
+     S('Devant toute la cour, il ouvrit le gland. Le chien passa au travers d’une bague sans la toucher.', 'Before the whole court, he opened the acorn. The dog walked through a ring without touching it.')],
+  ], [
+    W('craindre', 'kʁɛ̃dʁ', 'to fear'), W('éloigner', 'e.lwa.ɲe', 'to send away'), W('l’orage', 'lɔ.ʁaʒ', 'the thunderstorm'), W('le flambeau', 'lə flɑ̃.bo', 'the torch'),
+    W('le voile', 'lə vwal', 'the veil'), W('avoir de l’esprit', 'a.vwaʁ də lɛs.pʁi', 'to be witty'), W('le gland', 'lə ɡlɑ̃', 'the acorn'), W('aboyer', 'a.bwa.je', 'to bark'),
+  ], [
+    Q('Why did the king send his sons away?', ['He was afraid they would take his crown', 'He wanted a pet', 'They had quarrelled']),
+    Q('Who reminded the prince of his mission?', ['The White Cat', 'His brothers', 'A bodiless hand']),
+  ]),
+  CH_('la-chatte-blanche-2', ('La troisième épreuve', 'The third task'), [
+    [S('Le roi, embarrassé, exigea alors une toile si fine qu’elle passerait par le trou d’une aiguille. Un an plus tard, le prince cassa devant lui une noix.', 'The king, in an awkward position, then demanded a cloth so fine that it would pass through the eye of a needle. A year later, the prince cracked a walnut before him.'),
+     S('Il y trouva une noisette, dans la noisette un noyau de cerise, dans le noyau un grain de blé, dans le blé un grain de millet. On commençait à rire. Il en tira quatre cents mètres de toile, où étaient peints tous les animaux de la terre.', 'In it he found a hazelnut, in the hazelnut a cherry stone, in the stone a grain of wheat, in the wheat a grain of millet. People were beginning to laugh. He drew out four hundred metres of cloth, painted with every animal on earth.')],
+    [S('« Il faut un héritier marié, déclara le roi, à bout d’arguments. Que chacun revienne avec une princesse ; la plus belle décidera. »', '“An heir must be married,” declared the king, who had run out of arguments. “Let each of you come back with a princess; the most beautiful will settle it.”'),
+     S('À la fin de la troisième année, la Chatte blanche dit au prince : « Pour ramener ta princesse, il faut que tu me coupes la tête et la queue, et que tu les jettes au feu. — Jamais ! » s’écria-t-il.', 'At the end of the third year, the White Cat said to the prince: “To bring back your princess, you must cut off my head and my tail and throw them into the fire.” “Never!” he cried.'),
+     S('Elle insista tant qu’il finit par obéir, en tremblant. Une jeune femme se dressa devant lui : ayant refusé d’épouser un nain choisi par les fées, elle avait été condamnée à cette forme jusqu’à ce qu’un homme l’aimât pour son esprit.', 'She insisted so much that he finally obeyed, trembling. A young woman rose up before him: having refused to marry a dwarf chosen by the fairies, she had been condemned to that shape until a man should love her for her mind.')],
+    [S('Elle se présenta à la cour dans un rocher de cristal. Le roi balbutia qu’elle méritait sa couronne.', 'She arrived at court inside a crystal rock. The king stammered that she deserved his crown.'),
+     S('« Sire, répondit-elle, je ne suis pas venue vous prendre un royaume : j’en possède six. Permettez que je vous en offre un, ainsi qu’à chacun de vos fils aînés. Il nous en restera trois. »', '“Sire,” she replied, “I have not come to take a kingdom from you: I own six. Allow me to offer you one, and one to each of your elder sons. We shall still have three left.”')],
+  ], [
+    W('la toile', 'la twal', 'the cloth, the canvas'), W('l’aiguille', 'le.ɡɥij', 'the needle'), W('la noix', 'la nwa', 'the walnut'), W('le noyau', 'lə nwa.jo', 'the stone (of a fruit)'),
+    W('l’héritier', 'le.ʁi.tje', 'the heir'), W('être à bout de', 'ɛtʁ a bu də', 'to have run out of'), W('trembler', 'tʁɑ̃.ble', 'to tremble'), W('balbutier', 'bal.by.sje', 'to stammer'),
+  ], [
+    Q('What did the prince have to do to break the spell?', ['Cut off the Cat’s head and tail', 'Marry a fairy', 'Steal the king’s crown']),
+    Q('How did the princess settle the question of the kingdom?', ['She gave kingdoms away', 'She took the king’s crown', 'She chose the eldest son']),
+  ]),
+])
+
+FINETTE = STORY('l-adroite-princesse', 'Ù', 'DELFB2', '#B8862A', ('L’Adroite Princesse', 'The Discreet Princess'),
+  ('Trois sœurs, trois quenouilles de verre et une héroïne qui se défend toute seule. D’après Marie-Jeanne Lhéritier, nièce de Perrault.', 'Three sisters, three glass distaffs and a heroine who looks after herself. After Marie-Jeanne Lhéritier, Perrault’s niece.'), [
+  CH_('l-adroite-princesse-1', ('Les quenouilles de verre', 'The glass distaffs'), [
+    [S('Un roi avait trois filles. Nonchalante se levait à midi et oubliait la moitié de ses vêtements ; Babillarde parlait du matin au soir, sans que l’on sût toujours de quoi ; Finette pensait à tout.', 'A king had three daughters. Nonchalante got up at noon and forgot half her clothes; Babillarde talked from morning to night, without anyone always knowing what about; Finette thought of everything.'),
+     S('C’était elle qui avait deviné le piège caché dans un traité et sauvé le royaume. L’ambassadeur trompeur, le prince Riche-Cautèle, ne le lui avait pas pardonné.', 'It was she who had spotted the trap hidden in a treaty and saved the kingdom. The deceitful ambassador, Prince Riche-Cautèle, had not forgiven her for it.')],
+    [S('Devant partir à la guerre, le roi demanda à une fée trois quenouilles de verre, qui se briseraient si leur propriétaire manquait à sa parole. Puis il enferma ses filles dans une tour, à condition qu’elles n’ouvrent à personne.', 'As he had to go off to war, the king asked a fairy for three glass distaffs, which would break if their owner failed to keep her word. Then he shut his daughters up in a tower, on condition that they open the door to nobody.'),
+     S('On montait les repas dans un panier, au moyen d’une poulie. Au bout de quelques jours, les deux aînées s’ennuyaient à mourir.', 'Meals were hauled up in a basket by means of a pulley. After a few days, the two elder sisters were bored to death.')],
+    [S('Un soir, une vieille mendiante supplia qu’on l’abritât du froid. Malgré l’avis de Finette, ses sœurs la hissèrent dans le panier. Sous les haillons se cachait Riche-Cautèle.', 'One evening, an old beggar woman pleaded to be sheltered from the cold. Against Finette’s advice, her sisters hauled her up in the basket. Under the rags hid Riche-Cautèle.'),
+     S('Il jura à Nonchalante qu’il l’aimait, puis tint le même discours à Babillarde. Chacune promit de l’épouser, et deux quenouilles se brisèrent.', 'He swore to Nonchalante that he loved her, then gave Babillarde the same speech. Each promised to marry him, and two distaffs shattered.')],
+  ], [
+    W('adroit', 'a.dʁwa', 'skilful, clever'), W('deviner', 'də.vi.ne', 'to guess'), W('le piège', 'lə pjɛʒ', 'the trap'), W('le traité', 'lə tʁɛ.te', 'the treaty'),
+    W('se briser', 'sə bʁi.ze', 'to shatter'), W('le panier', 'lə pa.nje', 'the basket'), W('supplier', 'sy.pli.je', 'to beg, to plead'), W('les haillons', 'le ɑ.jɔ̃', 'rags'),
+  ], [
+    Q('Why did Riche-Cautèle hold a grudge against Finette?', ['She had seen through his treaty', 'She had refused to feed him', 'She had broken his distaff']),
+    Q('What did a broken distaff mean?', ['Its owner had broken her word', 'The war was lost', 'The tower was open']),
+  ]),
+  CH_('l-adroite-princesse-2', ('Méfiance est mère de sûreté', 'Better safe than sorry'), [
+    [S('Restait Finette. Le prince enfonça sa porte ; il la trouva un marteau à la main. « Approchez, dit-elle, et je vous fends la tête. »', 'That left Finette. The prince broke down her door; he found her with a hammer in her hand. “Come any closer,” she said, “and I’ll split your head open.”'),
+     S('Feignant de céder, elle lui proposa de patienter et lui prépara un lit moelleux… au-dessus d’un trou qui donnait dans les égouts du château. Il s’y jeta avec élégance, et disparut.', 'Pretending to give in, she suggested that he wait and made him up a soft bed… over a hole that led into the castle sewers. He threw himself onto it elegantly, and vanished.')],
+    [S('Couvert de bleus, il ne rêva plus que de vengeance. Il la fit enlever et lui montra un tonneau hérissé de lames, dans lequel il comptait la faire rouler du haut d’une montagne.', 'Covered in bruises, he now dreamed only of revenge. He had her kidnapped and showed her a barrel bristling with blades, in which he meant to roll her down a mountain.'),
+     S('Comme il se penchait pour vérifier que les pointes étaient bien aiguisées, Finette l’y poussa d’un coup de pied. Le tonneau dévala la pente.', 'As he leaned over to check that the points were nice and sharp, Finette kicked him in. The barrel hurtled down the slope.')],
+    [S('Avant de mourir, il fit jurer à son frère, l’honnête Bel-à-Voir, d’épouser Finette et de la tuer le soir des noces. Désespéré, le jeune homme se crut obligé de tenir parole.', 'Before he died, he made his brother, the honest Bel-à-Voir, swear to marry Finette and to kill her on their wedding night. In despair, the young man felt bound to keep his word.'),
+     S('Mais elle, qui trouvait son mari bien triste pour un jour de fête, avait couché à sa place une poupée de paille. Il frappa, fondit en larmes et jeta son épée au loin.', 'But she, who found her husband rather sad for a day of celebration, had laid a straw doll in her place. He struck, burst into tears and flung his sword away.'),
+     S('« Arrêtez ! dit Finette en sortant de derrière le rideau. Une promesse injuste n’oblige personne. » Ils vécurent heureux, et elle garda sa quenouille intacte sur la cheminée.', '“Stop!” said Finette, coming out from behind the curtain. “An unjust promise binds no one.” They lived happily, and she kept her distaff, unbroken, on the mantelpiece.')],
+  ], [
+    W('le marteau', 'lə maʁ.to', 'the hammer'), W('feindre', 'fɛ̃dʁ', 'to feign, to pretend'), W('moelleux', 'mwa.lø', 'soft'), W('l’égout', 'le.ɡu', 'the sewer'),
+    W('la vengeance', 'la vɑ̃.ʒɑ̃s', 'revenge'), W('le tonneau', 'lə tɔ.no', 'the barrel'), W('se pencher', 'sə pɑ̃.ʃe', 'to lean over'), W('la paille', 'la pɑj', 'straw'),
+  ], [
+    Q('What happened to Riche-Cautèle at the top of the mountain?', ['Finette pushed him into his own barrel', 'He slipped on the snow', 'His brother betrayed him']),
+    Q('What is Finette’s conclusion?', ['An unjust promise binds no one', 'A promise must always be kept', 'Princes cannot be trusted']),
+  ]),
+])
+
+BICHE = STORY('la-biche-au-bois', 'Ü', 'DELFB2', '#4E7A4A', ('La Biche au bois', 'The Doe in the Wood'),
+  ('Une princesse qui ne doit pas voir le jour, un carrosse fendu et une flèche tirée trop vite. D’après Madame d’Aulnoy.', 'A princess who must not see daylight, a slashed carriage and an arrow shot too soon. After Madame d’Aulnoy.'), [
+  CH_('la-biche-au-bois-1', ('Le carrosse sans fenêtres', 'The carriage without windows'), [
+    [S('Une reine sans enfant fut conduite par une écrevisse, qui était fée, jusqu’à un palais de diamant. On lui prédit une fille, Désirée ; mais, au baptême, la reine oublia d’inviter l’Écrevisse.', 'A queen without children was led by a crayfish, who was a fairy, to a diamond palace. She was told she would have a daughter, Désirée; but, at the christening, the queen forgot to invite the Crayfish.'),
+     S('« Ingrate ! tonna la fée. Si votre fille voit la lumière du jour avant ses vingt ans, elle aura lieu de s’en repentir. » On bâtit donc un palais sans fenêtres, éclairé par mille bougies.', '“Ungrateful woman!” thundered the fairy. “If your daughter sees the light of day before she is twenty, she will have cause to regret it.” So a palace was built without windows, lit by a thousand candles.')],
+    [S('Les années passèrent. Le prince Guerrier, à qui l’on avait envoyé le portrait de Désirée, en tomba si éperdument amoureux qu’il en perdit l’appétit et parlait au tableau.', 'The years went by. Prince Guerrier, who had been sent Désirée’s portrait, fell so desperately in love that he lost his appetite and talked to the painting.'),
+     S('Il ne restait que trois mois à attendre ; on le crut mourant. Le roi consentit alors à laisser partir sa fille, pourvu que son carrosse fût fermé de toutes parts.', 'There were only three months left to wait; he was thought to be dying. The king then agreed to let his daughter leave, provided that her carriage was closed on all sides.')],
+    [S('Parmi ses dames voyageait Longue-Épine, que la jalousie rongeait. En plein midi, sa mère sortit un grand couteau et fendit le toit du carrosse.', 'Among her ladies travelled Longue-Épine, who was eaten up with jealousy. In the middle of the day, her mother took out a large knife and slashed open the roof of the carriage.'),
+     S('À peine le soleil l’eut-il touchée que Désirée bondit par la portière et s’enfuit dans la forêt, sous la forme d’une biche blanche. Seule la fidèle Giroflée courut derrière elle.', 'The sun had scarcely touched her when Désirée leapt out of the door and fled into the forest in the form of a white doe. Only faithful Giroflée ran after her.')],
+  ], [
+    W('l’écrevisse', 'le.kʁə.vis', 'the crayfish'), W('prédire', 'pʁe.diʁ', 'to foretell'), W('ingrat', 'ɛ̃.ɡʁa', 'ungrateful'), W('la bougie', 'la bu.ʒi', 'the candle'),
+    W('le tableau', 'lə ta.blo', 'the painting'), W('la jalousie', 'la ʒa.lu.zi', 'jealousy'), W('fendre', 'fɑ̃dʁ', 'to split, to slash open'), W('s’enfuir', 'sɑ̃.fɥiʁ', 'to run away'),
+  ], [
+    Q('Why was Désirée raised without daylight?', ['A fairy had cursed her', 'She had weak eyes', 'Her parents were too poor for windows']),
+    Q('Who caused her transformation?', ['Longue-Épine’s mother', 'Giroflée', 'Prince Guerrier']),
+  ]),
+  CH_('la-biche-au-bois-2', ('La flèche', 'The arrow'), [
+    [S('Longue-Épine se présenta à la cour sous le nom de Désirée. En la voyant, le prince recula : « On m’a trompé ! Ce n’est pas la personne dont j’ai le portrait. »', 'Longue-Épine presented herself at court under the name of Désirée. When he saw her, the prince stepped back: “I have been deceived! This is not the person whose portrait I have.”'),
+     S('Honteux et désespéré, il quitta le palais en secret et chercha refuge au fond d’un bois, dans la cabane d’une vieille femme.', 'Ashamed and in despair, he left the palace secretly and sought refuge deep in a wood, in an old woman’s cottage.')],
+    [S('Or Désirée logeait dans la chambre voisine. Biche tout le jour, elle redevenait femme dès que la nuit tombait, sans que ni l’un ni l’autre se doutât de rien.', 'Now Désirée was staying in the next room. A doe all day long, she became a woman again as soon as night fell, without either of them suspecting a thing.'),
+     S('Le prince aperçut une biche blanche et la poursuivit trois jours durant. Le troisième, il tira une flèche et l’atteignit à la patte.', 'The prince caught sight of a white doe and chased her for three days running. On the third, he shot an arrow and hit her in the leg.'),
+     S('Quand il la vit couchée dans l’herbe, le regard presque humain, il eut honte de son geste. Il pansa la plaie avec son mouchoir et la supplia de ne plus le fuir.', 'When he saw her lying in the grass, with an almost human look in her eyes, he was ashamed of what he had done. He dressed the wound with his handkerchief and begged her not to run from him any more.')],
+    [S('Ce soir-là, son ami Becafigue, qui avait entendu des voix à travers la cloison, y perça un petit trou. Il vit une jeune femme, le bras entouré du mouchoir du prince.', 'That evening, his friend Becafigue, who had heard voices through the partition wall, made a small hole in it. He saw a young woman, her arm wrapped in the prince’s handkerchief.'),
+     S('Le prince reconnut enfin le visage du portrait et tomba à ses genoux. « Quelle que soit votre forme, dit-il, c’est vous que je cherchais. »', 'At last the prince recognised the face in the portrait and fell to his knees. “Whatever your shape,” he said, “it was you I was looking for.”'),
+     S('Le jour se leva, et Désirée resta Désirée : elle avait eu vingt ans dans la nuit. On pardonna même à Longue-Épine, ce que la fée trouva exagéré.', 'Day broke, and Désirée remained Désirée: she had turned twenty in the night. Even Longue-Épine was forgiven, which the fairy thought was going too far.')],
+  ], [
+    W('tromper', 'tʁɔ̃.pe', 'to deceive'), W('le refuge', 'lə ʁə.fyʒ', 'the refuge, the shelter'), W('se douter de', 'sə du.te də', 'to suspect'), W('la flèche', 'la flɛʃ', 'the arrow'),
+    W('panser', 'pɑ̃.se', 'to dress (a wound)'), W('la plaie', 'la plɛ', 'the wound'), W('le mouchoir', 'lə mu.ʃwaʁ', 'the handkerchief'), W('la cloison', 'la klwa.zɔ̃', 'the partition wall'),
+  ], [
+    Q('How did the prince know Longue-Épine was an impostor?', ['She did not look like the portrait', 'Giroflée had warned him', 'She was wearing his handkerchief']),
+    Q('What gave Désirée away?', ['The prince’s handkerchief on her arm', 'Her voice in the forest', 'A letter from her father']),
+  ]),
+])
+
+FR_STORIES = [CHAPERON, CHAT, FEES, CENDRILLON, POUCET, BARBE, RIQUET, BELLE_BOIS, PEAU, SOUHAITS, BELLE_BETE, OISEAU, CHATTE, FINETTE, BICHE]
 mix(FR_STORIES)
 is_fr = lambda s: s['level'].startswith(('DELF', 'DALF'))
 data = json.load(open(P, encoding='utf-8'))
 data['stories'] = [s for s in data['stories'] if not is_fr(s)] + FR_STORIES
 data.setdefault('notices', {})['fr'] = {
-  'fr': 'Contes de Charles Perrault (Histoires ou contes du temps passé, 1697, domaine public) et, au B1, de Jeanne-Marie Leprince de Beaumont (1756), réécrits pour Koto Quest dans un français adapté à chaque niveau. La prononciation est notée en alphabet phonétique (API).',
-  'en': 'Tales by Charles Perrault (Histoires ou contes du temps passé, 1697, public domain) and, at B1, by Jeanne-Marie Leprince de Beaumont (1756), retold for Koto Quest in French suited to each level. Pronunciation is given in phonetic alphabet (IPA).'}
+  'fr': 'Contes de Charles Perrault (Histoires ou contes du temps passé, 1697, domaine public) ainsi que de Jeanne-Marie Leprince de Beaumont (1756, au B1), de Marie-Catherine d’Aulnoy (1697 et 1698) et de Marie-Jeanne Lhéritier (1696, au B2), réécrits pour Koto Quest dans un français adapté à chaque niveau. La prononciation est notée en alphabet phonétique (API).',
+  'en': 'Tales by Charles Perrault (Histoires ou contes du temps passé, 1697, public domain) as well as by Jeanne-Marie Leprince de Beaumont (1756, at B1), Marie-Catherine d’Aulnoy (1697 and 1698) and Marie-Jeanne Lhéritier (1696, at B2), retold for Koto Quest in French suited to each level. Pronunciation is given in phonetic alphabet (IPA).'}
 slugs = [c['slug'] for s in data['stories'] for c in s['chapters']]
 assert len(slugs) == len(set(slugs)), 'slug de chapitre en double'
 others, glyphs = {s['glyph'] for s in data['stories'] if not is_fr(s)}, [s['glyph'] for s in FR_STORIES]

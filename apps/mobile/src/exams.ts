@@ -43,4 +43,5 @@ export const MOCK_EXAM: Record<string, string> = {
   DELFA1: 'delfa1-official',
   DELFA2: 'delfa2-official',
   DELFB1: 'delfb1-official',
+  DELFB2: 'delfb2-official',
 };
