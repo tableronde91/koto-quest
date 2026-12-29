@@ -83,6 +83,21 @@ export async function seed(prisma: PrismaClient, contentRoot = resolve(__dirname
       if (prev && prev !== l.level.code) allErrors.push(`notion « ${it.slug} » présente en ${prev} et en ${l.level.code}`);
       owner.set(it.slug, l.level.code);
     }
+  // Même règle pour les mondes, chapitres et leçons : l'import les retrouve par slug, un doublon remplacerait la leçon d'un autre niveau.
+  const place = new Map<string, string>();
+  const claim = (kind: string, slug: string, code: string) => {
+    const prev = place.get(`${kind}:${slug}`);
+    if (prev && prev !== code) allErrors.push(`${kind} « ${slug} » présent en ${prev} et en ${code}`);
+    place.set(`${kind}:${slug}`, code);
+  };
+  for (const l of levels)
+    for (const w of l.worlds) {
+      claim('monde', w.slug, l.level.code);
+      for (const c of w.chapters) {
+        claim('chapitre', c.slug, l.level.code);
+        for (const le of c.lessons) claim('leçon', le.slug, l.level.code);
+      }
+    }
   if (allErrors.length) throw new Error(`Contenu invalide :\n- ${allErrors.join('\n- ')}`);
 
   for (const data of levels) {

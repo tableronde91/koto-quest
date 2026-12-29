@@ -149,6 +149,21 @@ describe('Niveaux : parcours N4', () => {
     const { agent } = await signUp(ctx.app);
     await agent.get('/api/path/N0').expect(400);
   });
+
+  it('chaque leçon écrite existe dans son niveau : deux niveaux ne partagent jamais un slug', async () => {
+    const { readFileSync, readdirSync, existsSync } = require('fs') as typeof import('fs');
+    const { resolve } = require('path') as typeof import('path');
+    const root = resolve(__dirname, '../../../content');
+    const written: string[] = [];
+    for (const d of readdirSync(root)) {
+      const file = resolve(root, d, `${d}.json`);
+      const data = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+      for (const w of data?.worlds ?? []) for (const c of w.chapters) for (const l of c.lessons) written.push(`${data.level.code} ${c.slug} ${l.slug} ${l.items.length}`);
+    }
+    const rows = await ctx.prisma.lesson.findMany({ include: { chapter: { include: { world: true } }, _count: { select: { items: true } } } });
+    expect(rows.map((l) => `${l.chapter.world.levelCode} ${l.chapter.slug} ${l.slug} ${l._count.items}`).sort()).toEqual(written.sort());
+    for (const slug of ['zh-hz-market-h1', 'zh-transport-h1', 'zh-hz-feelings-h1', 'zh-hz-travel-h2', 'zh-argue-h4', 'de-medien-a2', 'de-charakter-b1']) expect(rows.some((l) => l.slug === slug)).toBe(true);
+  });
 });
 
 describe('Contenus : identifiants des notions', () => {

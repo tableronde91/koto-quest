@@ -275,7 +275,7 @@ W5 = WORLD('hsk1-w5', ('Le marché de Xinzheng', 'The Xinzheng market'), REGION,
   ('Faire ses courses : acheter, demander un prix, compter l’argent, manger, boire, dire ce que l’on veut.', 'Go shopping: buy, ask a price, count money, eat, drink, say what you would like.'),
   (('Le Pixiu dévoreur d’or', 'The Gold-Eating Pixiu'), '貔', ('Au marché de Xinzheng, le Pixiu avale toutes les pièces sans jamais les rendre. Marchande au juste prix et il crachera l’or des marchands.', 'At the Xinzheng market, the Pixiu swallows every coin and never gives any back. Bargain at the right price and it will spit out the merchants’ gold.')),
   [CH('hsk1-w5-c1', ('Combien ça coûte ?', 'How much is it?'), [
-    HL('zh-hz-market', ('Les caractères du marché : 买 钱 块 多 少 东 西 些', 'Market characters: 买 钱 块 多 少 东 西 些'), ('Reconnaître les caractères des achats.', 'Recognise the characters of shopping.'), [
+    HL('zh-hz-market-h1', ('Les caractères du marché : 买 钱 块 多 少 东 西 些', 'Market characters: 买 钱 块 多 少 东 西 些'), ('Reconnaître les caractères des achats.', 'Recognise the characters of shopping.'), [
       ('钱 (qián, argent) porte la clé du métal 钅 : les premières monnaies étaient en bronze. 买 (mǎi, acheter) et 卖 (mài, vendre) ne diffèrent que d’un trait et d’un ton.', '钱 (qián, money) has the metal radical 钅: the first coins were bronze. 买 (mǎi, to buy) and 卖 (mài, to sell) differ by just one stroke and one tone.'),
       ('东 (dōng, est) + 西 (xī, ouest) = 东西 (dōngxi), « les choses » : tout ce qu’on trouve d’est en ouest.', '东 (dōng, east) + 西 (xī, west) = 东西 (dōngxi), “things”: everything found from east to west.'),
     ], [
@@ -471,7 +471,7 @@ W7 = WORLD('hsk1-w7', ('Les routes de Handan', 'The roads of Handan'), REGION,
       ]),
   ]),
   CH('hsk1-w7-c2', ('En route', 'On the way'), [
-    L('zh-transport', ('Aller et venir : 去、来、坐', 'Going and coming: 去, 来, 坐'), ('Dire où l’on va et comment.', 'Say where you are going and how.'), 10, [
+    L('zh-transport-h1', ('Aller et venir : 去、来、坐', 'Going and coming: 去, 来, 坐'), ('Dire où l’on va et comment.', 'Say where you are going and how.'), 10, [
         ('去 + lieu = aller à : 我去北京 (je vais à Pékin). 来 + lieu = venir : 你来我家吧 (viens chez moi).', '去 + place = to go to: 我去北京 (I’m going to Beijing). 来 + place = to come: 你来我家吧 (come to my place).'),
         ('Le moyen de transport se place avant le verbe : 坐 + transport + 去 + lieu. 我坐出租车去医院 (je vais à l’hôpital en taxi).', 'The means of transport goes before the verb: 坐 + transport + 去 + place. 我坐出租车去医院 (I go to the hospital by taxi).'),
         ('Lieux : 学校 (école), 医院 (hôpital), 火车站 (gare). Transports : 飞机 (avion), 火车 (train), 出租车 (taxi).', 'Places: 学校 (school), 医院 (hospital), 火车站 (railway station). Transport: 飞机 (plane), 火车 (train), 出租车 (taxi).'),
@@ -502,7 +502,7 @@ W8 = WORLD('hsk1-w8', ('Les portes de Xianyang', 'The gates of Xianyang'), REGIO
   ('Le temps qu’il fait, ce que l’on aime, ce que l’on sait faire avec 会 et 能, et les premières conversations.', 'The weather, what you like, what you can do with 会 and 能, and the first conversations.'),
   (('Le Zhulong, dragon-chandelle', 'The Zhulong Candle Dragon'), '烛', ('Aux portes de Xianyang veille le Zhulong : quand il ouvre les yeux, c’est le jour ; quand il les ferme, la nuit. Parle-lui du temps, de ce que tu aimes et de ce que tu sais faire, et il t’ouvrira la capitale de Qin.', 'At the gates of Xianyang watches the Zhulong: when it opens its eyes it is day, when it closes them it is night. Talk to it about the weather, what you like and what you can do, and it will open the capital of Qin to you.')),
   [CH('hsk1-w8-c1', ('Le temps qu’il fait', 'The weather'), [
-    HL('zh-hz-feelings', ('Les caractères du cœur : 爱 喜 欢 会 能 说 听 请', 'Heart characters: 爱 喜 欢 会 能 说 听 请'), ('Reconnaître les caractères des goûts et des capacités.', 'Recognise the characters of likes and abilities.'), [
+    HL('zh-hz-feelings-h1', ('Les caractères du cœur : 爱 喜 欢 会 能 说 听 请', 'Heart characters: 爱 喜 欢 会 能 说 听 请'), ('Reconnaître les caractères des goûts et des capacités.', 'Recognise the characters of likes and abilities.'), [
       ('说 (shuō, parler) et 请 (qǐng, prier, inviter) portent la clé de la parole 讠. 听 (tīng, écouter) porte celle de la bouche 口.', '说 (shuō, to speak) and 请 (qǐng, to ask, to invite) carry the speech radical 讠. 听 (tīng, to listen) carries the mouth radical 口.'),
       ('喜 (xǐ, joie) + 欢 (huān, gaieté) = 喜欢, aimer bien. 爱 (ài) est plus fort : aimer, adorer.', '喜 (xǐ, joy) + 欢 (huān, merriment) = 喜欢, to like. 爱 (ài) is stronger: to love.'),
     ], [

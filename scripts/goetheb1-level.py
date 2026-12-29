@@ -134,7 +134,7 @@ W2 = WORLD('goetheb1-w2', ('Les monts de Rübezahl', 'Rübezahl’s mountains'),
       ]),
   ]),
   CH('goetheb1-w2-c2', ('Mille visages', 'A thousand faces'), [
-    L('de-charakter', ('Décrire le caractère', 'Describing character'), ('Parler des qualités et des défauts de quelqu’un et nuancer son jugement.', 'Talk about someone’s qualities and faults and qualify your judgement.'), 8, [
+    L('de-charakter-b1', ('Décrire le caractère', 'Describing character'), ('Parler des qualités et des défauts de quelqu’un et nuancer son jugement.', 'Talk about someone’s qualities and faults and qualify your judgement.'), 8, [
         ('Qualités : ehrlich (honnête), hilfsbereit (serviable), geduldig (patient), fleißig (travailleur), zuverlässig (fiable). Défauts : faul (paresseux), geizig (avare), stur (têtu), neugierig (curieux).', 'Qualities: ehrlich (honest), hilfsbereit (helpful), geduldig (patient), fleißig (hard-working), zuverlässig (reliable). Faults: faul (lazy), geizig (stingy), stur (stubborn), neugierig (curious).'),
         ('Le préfixe un- forme souvent le contraire : freundlich → unfreundlich, höflich → unhöflich, geduldig → ungeduldig, ehrlich → unehrlich.', 'The prefix un- often forms the opposite: freundlich → unfreundlich, höflich → unhöflich, geduldig → ungeduldig, ehrlich → unehrlich.'),
         ('Pour nuancer : ziemlich (assez), ein bisschen (un peu), überhaupt nicht (pas du tout), eher (plutôt). Er ist ziemlich stur, aber überhaupt nicht geizig.', 'To qualify: ziemlich (rather), ein bisschen (a bit), überhaupt nicht (not at all), eher (rather, more). Er ist ziemlich stur, aber überhaupt nicht geizig.'),

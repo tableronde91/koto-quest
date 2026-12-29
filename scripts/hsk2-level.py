@@ -186,7 +186,7 @@ W4 = WORLD('hsk2-w4', ('Les voyages du stratège', 'The strategist’s travels')
   ('Raconter une expérience avec 过, dire que c’est déjà fait avec 已经…了, voyager : aéroport, billet, hôtel, chambre.', 'Talk about experiences with 过, say something is already done with 已经…了, travelling: airport, ticket, hotel, room.'),
   (('Le Kun des mers du Nord', 'The Kun of the Northern Sea'), '鲲', ('Le Kun, poisson si grand que nul ne sait combien de milliers de li il mesure, barre la route maritime vers Wu. Raconte-lui tes voyages et il se changera en oiseau Peng pour t’emporter.', 'The Kun, a fish so huge no one knows how many thousand li long it is, blocks the sea route to Wu. Tell it about your travels and it will turn into the Peng bird and carry you away.')),
   [CH('hsk2-w4-c1', ('Déjà vu ?', 'Been there before?'), [
-    HL('zh-hz-travel', ('Les caractères du voyage : 过 已 经 旅 游 票 房 次', 'Travel characters: 过 已 经 旅 游 票 房 次'), ('Reconnaître les caractères du voyage et de l’expérience.', 'Recognise the characters of travel and experience.'), [
+    HL('zh-hz-travel-h2', ('Les caractères du voyage : 过 已 经 旅 游 票 房 次', 'Travel characters: 过 已 经 旅 游 票 房 次'), ('Reconnaître les caractères du voyage et de l’expérience.', 'Recognise the characters of travel and experience.'), [
       ('过 (guò, passer) et beaucoup de verbes de mouvement portent la clé de la marche 辶, en bas à gauche.', '过 (guò, to pass) and many movement verbs carry the walking radical 辶, at the bottom left.'),
       ('旅 (lǚ) montre des gens sous un étendard : une troupe en déplacement. 游 (yóu) porte l’eau 氵 : nager, puis voyager.', '旅 (lǚ) shows people under a banner: a troop on the move. 游 (yóu) carries water 氵: to swim, then to travel.'),
     ], [
