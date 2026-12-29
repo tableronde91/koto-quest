@@ -651,6 +651,8 @@ export const EXAM_DELFB2 = DELF_OFFICIAL('DELFB2', 150, 20, 20, 5);
 export const EXAM_DELFB2_MOCK = DELF_MOCK('DELFB2');
 export const EXAM_DALFC1 = DELF_OFFICIAL('DALFC1', 240, 20, 20, 5);
 export const EXAM_DALFC1_MOCK = DELF_MOCK('DALFC1');
+export const EXAM_DALFC2 = DELF_OFFICIAL('DALFC2', 240, 20, 20, 5);
+export const EXAM_DALFC2_MOCK = DELF_MOCK('DALFC2');
 export const EXAM_GOETHEA1 = GOETHE_OFFICIAL('GOETHEA1', 65, 15, 15, 5);
 export const EXAM_GOETHEA1_MOCK = GOETHE_MOCK('GOETHEA1');
 export const EXAM_GOETHEA2 = GOETHE_OFFICIAL('GOETHEA2', 90, 20, 20, 5);
@@ -712,6 +714,8 @@ export const EXAMS: Record<string, ExamDef> = {
   [EXAM_DELFB2.slug]: EXAM_DELFB2,
   [EXAM_DALFC1_MOCK.slug]: EXAM_DALFC1_MOCK,
   [EXAM_DALFC1.slug]: EXAM_DALFC1,
+  [EXAM_DALFC2_MOCK.slug]: EXAM_DALFC2_MOCK,
+  [EXAM_DALFC2.slug]: EXAM_DALFC2,
   [EXAM_GOETHEA1_MOCK.slug]: EXAM_GOETHEA1_MOCK,
   [EXAM_GOETHEA1.slug]: EXAM_GOETHEA1,
   [EXAM_GOETHEA2_MOCK.slug]: EXAM_GOETHEA2_MOCK,
@@ -1113,6 +1117,14 @@ const TIPS_DALF_C1: Partial<Record<ExamSectionId, string>> = {
   writing: 'Production écrite : entraîne-toi à croiser deux textes en 220 mots, sans avis personnel ni phrase recopiée, puis à défendre ta position en 250 mots.',
 };
 
+/** Conseils propres au DALF C2 : document sonore entendu deux fois, dossier de 2 000 mots, texte structuré en 3 h 30. */
+const TIPS_DALF_C2: Partial<Record<ExamSectionId, string>> = {
+  grammar: 'Grammaire : reprends les leçons sur le « ne » littéraire, les accords difficiles et la longue phrase (soit que, tantôt, non seulement), puis entraîne-toi dans l’atelier DELF.',
+  listening: 'Écoute : au C2, le document dure longtemps et passe deux fois. Note les liens logiques plutôt que les phrases, puis classe les idées par importance.',
+  reading: 'Lecture : lis un dossier de plusieurs textes et cherche ce qui les relie, ce qui les oppose et la question commune à laquelle ils répondent.',
+  writing: 'Production écrite : à partir d’un dossier, écris en 3 h 30 un éditorial, une tribune, un rapport ou un discours, avec une ligne claire, puis relis-toi pour alléger.',
+};
+
 /** Conseils CIMA : lettres et vocalisation, écoute unique, textes sans voyelles. */
 const TIPS_CIMA: Partial<Record<ExamSectionId, string>> = {
   vocab: 'Vocabulaire : lance une séance de révision, puis relis les mots en masquant les voyelles brèves pour les reconnaître à leur silhouette.',
@@ -1204,7 +1216,7 @@ export function examRecommendations(grade: ExamGrade, level = 'N5'): string[] {
   if (/^(DELF|DALF)/.test(level)) {
     const weakFr = grade.sections.filter((s) => s.total > 0 && s.percent < 75).sort((a, b) => a.percent - b.percent);
     if (!weakFr.length) return ['Très bon résultat dans toutes les sections. Continue tes révisions quotidiennes pour le garder dans la durée.'];
-    const tipsFr = { ...TIPS_DELF, ...(level === 'DELFA2' ? TIPS_DELF_A2 : level === 'DELFB1' ? TIPS_DELF_B1 : level === 'DELFB2' ? TIPS_DELF_B2 : level === 'DALFC1' ? TIPS_DALF_C1 : {}) };
+    const tipsFr = { ...TIPS_DELF, ...(level === 'DELFA2' ? TIPS_DELF_A2 : level === 'DELFB1' ? TIPS_DELF_B1 : level === 'DELFB2' ? TIPS_DELF_B2 : level === 'DALFC1' ? TIPS_DALF_C1 : level === 'DALFC2' ? TIPS_DALF_C2 : {}) };
     return weakFr.map((s) => tipsFr[s.id] ?? tipsFr.grammar!).filter(Boolean);
   }
   if (/^CIMA[ABC][12]$/.test(level)) {

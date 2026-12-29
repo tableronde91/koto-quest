@@ -1358,7 +1358,7 @@ test('hors ligne : apprendre le français pour le DELF (explications en anglais,
   await expect(page.getByRole('radio', { name: /DELF B1 — seuil/ })).toBeEnabled();
   await expect(page.getByRole('radio', { name: /DELF B2 — avancé/ })).toBeEnabled();
   await expect(page.getByRole('radio', { name: /DALF C1 — autonome/ })).toBeEnabled();
-  await expect(page.getByRole('radio', { name: /DALF C2 — maîtrise/ })).toBeDisabled();
+  await expect(page.getByRole('radio', { name: /DALF C2 — maîtrise/ })).toBeEnabled();
   for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
   await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
 
@@ -1534,6 +1534,42 @@ test('hors ligne : français DALF C1, le Cabinet des fées (parcours, leçon, co
   await page.goto(FILE + '#/path?niveau=DALFC1');
   await expect(page.getByRole('heading', { name: 'DALF C1: The Fairies’ Cabinet' })).toBeVisible();
   await expect(page.getByText('Micromegas of Sirius', { exact: true }).first()).toBeVisible();
+  await shot('path-en');
+});
+
+test('hors ligne : français DALF C2, la Bibliothèque de minuit (parcours, leçon, conte, examen)', async ({ page }) => {
+  const shot = (name: string, fullPage = false) => (process.env.SHOTS ? page.screenshot({ path: `${process.env.SHOTS}/${name}.png`, fullPage }) : null);
+  await page.goto(FILE);
+  await page.getByRole('radio', { name: /Français/ }).click();
+  await page.getByRole('radio', { name: /Je pars de zéro/ }).click();
+  await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('radio', { name: /DALF C2 — maîtrise/ }).click();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Suivant' }).click();
+  await page.getByRole('button', { name: 'Commencer l’aventure' }).click();
+  await expect(page.getByRole('link', { name: 'Commencer la leçon' })).toBeVisible();
+
+  await page.goto(FILE + '#/path?niveau=DALFC2');
+  await expect(page.getByRole('heading', { name: 'DALF C2 : La Bibliothèque de minuit' })).toBeVisible();
+  await expect(page.getByText('Trilby le Lutin', { exact: true }).first()).toBeVisible();
+  await shot('path', true);
+  await page.goto(FILE + '#/lesson/fr-indirect-libre');
+  await expect(page.getByText(/Free indirect speech drops the introducing verb/)).toBeVisible();
+  await shot('lesson', true);
+
+  await page.goto(FILE + '#/lecture/la-venus-d-ille-1');
+  await expect(page.getByText(/Cave amantem/).first()).toBeVisible();
+
+  await page.evaluate(() => localStorage.setItem('koto-locale', 'en'));
+  await page.goto(FILE + '#/exam/dalfc2-official');
+  await page.reload();
+  await expect(page.getByRole('heading', { name: /DALF C2 mock exam/ })).toBeVisible();
+  await expect(page.getByText(/45 questions in 240 minutes/)).toBeVisible();
+  await page.getByRole('button', { name: 'Start the exam' }).click();
+  await expect(page.getByText(/Vous entendez un extrait de conférence/).first()).toBeVisible();
+  await shot('exam');
+  await page.goto(FILE + '#/path?niveau=DALFC2');
+  await expect(page.getByRole('heading', { name: 'DALF C2: The Midnight Library' })).toBeVisible();
+  await expect(page.getByText('Trilby the Goblin', { exact: true }).first()).toBeVisible();
   await shot('path-en');
 });
 

@@ -1,0 +1,3838 @@
+{
+ "contentVersion": "2026.12.28",
+ "level": {
+  "code": "DALFC2",
+  "title": "DALF C2 : la Bibliothèque de minuit",
+  "region": "Paris romantique",
+  "order": 55
+ },
+ "notice": "Les listes de vocabulaire de Koto Quest suivent les compétences du niveau C2 du CECRL et préparent au DALF C2, mais ne sont pas des listes officielles de France Éducation international.",
+ "worlds": [
+  {
+   "slug": "dalfc2-w1",
+   "title": "Trilby au salon de l’Arsenal",
+   "region": "Paris romantique",
+   "description": "Entendre la voix d’un personnage dans le récit, sentir la valeur des temps et nommer les figures de style.",
+   "boss": {
+    "name": "Trilby le Lutin",
+    "glyph": "∂",
+    "intro": "Trilby, lutin du foyer venu d’Écosse, s’est installé dans la cheminée de Charles Nodier, à la bibliothèque de l’Arsenal. Il souffle ses pensées dans la voix des autres : devine qui parle."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w1-c1",
+     "title": "Des voix dans la cheminée",
+     "lessons": [
+      {
+       "slug": "fr-indirect-libre",
+       "title": "Que lui voulait-on ? Le discours indirect libre",
+       "objective": "Repérer les pensées d’un personnage glissées dans le récit.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Compare three ways to report a thought. Direct: Il se dit : « Je partirai demain. » Indirect: Il se dit qu’il partirait le lendemain. Free indirect: Il partirait demain. Assez de mensonges !⁠",
+        "⁠Free indirect speech drops the introducing verb and the que, but keeps the third person and the past tenses of narration. What gives it away is the voice: exclamations, questions, spoken words, and markers such as demain or ici.⁠",
+        "⁠Flaubert and Zola use it constantly. In an exam, always ask who is thinking this: the narrator, or the character? Many readers mistake a character’s prejudice for the author’s opinion.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-indirect-libre",
+         "kind": "vocabulary",
+         "front": "le discours indirect libre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠free indirect speech⁠"
+        },
+        {
+         "slug": "fr-le-narrateur",
+         "kind": "vocabulary",
+         "front": "le narrateur / la narratrice",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the narrator⁠"
+        },
+        {
+         "slug": "fr-monologue-interieur",
+         "kind": "vocabulary",
+         "front": "le monologue intérieur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the interior monologue⁠"
+        },
+        {
+         "slug": "fr-for-interieur",
+         "kind": "vocabulary",
+         "front": "dans son for intérieur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠deep down, in one’s heart of hearts⁠"
+        },
+        {
+         "slug": "fr-se-raviser",
+         "kind": "vocabulary",
+         "front": "se raviser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to think better of it⁠"
+        },
+        {
+         "slug": "fr-songer-a",
+         "kind": "vocabulary",
+         "front": "songer à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to think of, to contemplate (doing)⁠"
+        },
+        {
+         "slug": "fr-ruminer",
+         "kind": "vocabulary",
+         "front": "ruminer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to brood over⁠"
+        },
+        {
+         "slug": "fr-preter-a",
+         "kind": "vocabulary",
+         "front": "prêter une intention à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to ascribe an intention to⁠"
+        },
+        {
+         "slug": "fr-a-son-insu",
+         "kind": "vocabulary",
+         "front": "à son insu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠without his / her knowing⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Elle relut la lettre. Comment osait-il ? Elle ne répondrait pas, ah non !",
+         "reading": null,
+         "fr": "⁠She read the letter again. How dare he? She would not reply, oh no!⁠"
+        },
+        {
+         "jp": "Dans son for intérieur, il savait qu’elle avait raison.",
+         "reading": null,
+         "fr": "⁠Deep down, he knew she was right.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which sentence continues in free indirect speech?⁠",
+         "sentence": "Marc regarda sa montre. ＿",
+         "choices": [
+          "⁠Encore en retard ! Elle ne changerait donc jamais.⁠",
+          "⁠Il pensa qu’elle était encore en retard.⁠",
+          "⁠« Elle est encore en retard », pensa-t-il.⁠"
+         ],
+         "answer": "⁠Encore en retard ! Elle ne changerait donc jamais.⁠",
+         "explanation": "⁠No introducing verb and no quotation marks, but we hear Marc’s own exasperation.⁠",
+         "translation": "⁠Marc looked at his watch. Late again! So she would never change.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Le directeur sourit. Ces ouvriers étaient décidément de grands enfants.",
+         "translation": "⁠We can be sure that the author looks down on the workers.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠The second sentence is most likely the director’s thought in free indirect speech, not the author’s view.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "On l’avait filmée à son ＿.",
+         "choices": [
+          "⁠insu⁠",
+          "⁠issue⁠",
+          "⁠intention⁠"
+         ],
+         "answer": "⁠insu⁠",
+         "explanation": "⁠À son insu = without her knowing. À son intention would mean “for her”.⁠",
+         "translation": "⁠She had been filmed without her knowledge.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il allait sonner, puis il se ＿ et redescendit l’escalier.",
+         "choices": [
+          "⁠ravisa⁠",
+          "⁠ravit⁠",
+          "⁠raviva⁠"
+         ],
+         "answer": "⁠ravisa⁠",
+         "explanation": "⁠Se raviser = to change one’s mind. Raviver is to revive, ravir to delight.⁠",
+         "translation": "⁠He was about to ring, then thought better of it and went back down the stairs.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-valeurs-temps",
+       "title": "Le lendemain, il mourait : la valeur des temps",
+       "objective": "Comprendre pourquoi un auteur choisit un temps inattendu.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Le présent de narration brings a past event before our eyes: En 1830, Paris se soulève. Le futur historique looks ahead from a point in the past: Il ne reverra jamais son pays.⁠",
+        "⁠L’imparfait narratif (or “de rupture”) reports a single, dated event as if it were still unfolding: Trois jours plus tard, elle quittait la France. Newspapers love it for its dramatic effect.⁠",
+        "⁠L’imparfait can also soften a request (Je voulais vous demander…) and, after si, launch a suggestion: Si on sortait ? With a near miss, it replaces the past conditional: Une minute de plus et le train partait.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-present-narration",
+         "kind": "vocabulary",
+         "front": "le présent de narration",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the historic present⁠"
+        },
+        {
+         "slug": "fr-imparfait-narratif",
+         "kind": "vocabulary",
+         "front": "l’imparfait narratif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the narrative imperfect⁠"
+        },
+        {
+         "slug": "fr-la-valeur",
+         "kind": "vocabulary",
+         "front": "la valeur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the value, the function⁠"
+        },
+        {
+         "slug": "fr-le-recul-historique",
+         "kind": "vocabulary",
+         "front": "avec le recul",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠with hindsight⁠"
+        },
+        {
+         "slug": "fr-l-instantane",
+         "kind": "vocabulary",
+         "front": "l’instantané",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the snapshot⁠"
+        },
+        {
+         "slug": "fr-se-soulever",
+         "kind": "vocabulary",
+         "front": "se soulever",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to rise up, to revolt⁠"
+        },
+        {
+         "slug": "fr-au-lendemain-de",
+         "kind": "vocabulary",
+         "front": "au lendemain de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in the aftermath of⁠"
+        },
+        {
+         "slug": "fr-le-denouement",
+         "kind": "vocabulary",
+         "front": "le dénouement",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the outcome of a story⁠"
+        },
+        {
+         "slug": "fr-tenir-en-haleine",
+         "kind": "vocabulary",
+         "front": "tenir en haleine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to keep in suspense⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Une minute de plus et la bibliothèque brûlait.",
+         "reading": null,
+         "fr": "⁠One more minute and the library would have burned down.⁠"
+        },
+        {
+         "jp": "En 1824, Nodier s’installe à l’Arsenal ; il y restera vingt ans.",
+         "reading": null,
+         "fr": "⁠In 1824, Nodier moved into the Arsenal; he was to stay there for twenty years.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Un pas de plus et il tombait.",
+         "translation": "⁠He fell.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠The imperfect stands for the past conditional: he would have fallen, but he did not.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the narrative imperfect.⁠",
+         "sentence": "Elle prit sa décision en mars ; six semaines plus tard, elle ＿ à Dakar.",
+         "choices": [
+          "⁠débarquait⁠",
+          "⁠débarquerait⁠",
+          "⁠débarque⁠"
+         ],
+         "answer": "⁠débarquait⁠",
+         "explanation": "⁠A single dated event told in the imperfect for dramatic effect. The conditional would present it as still to come.⁠",
+         "translation": "⁠She made up her mind in March; six weeks later she was landing in Dakar.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le romancier nous tient en ＿ jusqu’à la dernière ligne.",
+         "choices": [
+          "⁠haleine⁠",
+          "⁠laine⁠",
+          "⁠attente⁠"
+         ],
+         "answer": "⁠haleine⁠",
+         "explanation": "⁠Tenir en haleine (literally: in breath) = to keep in suspense.⁠",
+         "translation": "⁠The novelist keeps us in suspense until the last line.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Avec le ＿, je me dis que cet échec fut une chance.",
+         "choices": [
+          "⁠recul⁠",
+          "⁠retard⁠",
+          "⁠reculement⁠"
+         ],
+         "answer": "⁠recul⁠",
+         "explanation": "⁠Avec le recul = with hindsight.⁠",
+         "translation": "⁠With hindsight, I tell myself that failure was a stroke of luck.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w1-c2",
+     "title": "Le grenier des figures",
+     "lessons": [
+      {
+       "slug": "fr-figures",
+       "title": "Une obscure clarté : les figures de style",
+       "objective": "Nommer un procédé et dire l’effet qu’il produit.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Figures of resemblance: la métaphore (no comme), la métaphore filée (carried on over several words), la personnification. Figures of replacement: la métonymie names a thing by something linked to it: boire un verre, l’Élysée a répondu.⁠",
+        "⁠Figures of opposition: l’oxymore joins two contradictory words (cette obscure clarté, Corneille); le chiasme crosses them (Il faut manger pour vivre, et non vivre pour manger, Molière).⁠",
+        "⁠Figures of insistence: l’anaphore repeats the opening words of a sentence; la gradation climbs step by step. Naming the figure earns little: say what it does. L’anaphore martèle, l’oxymore trouble, la gradation emporte.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-metaphore-filee",
+         "kind": "vocabulary",
+         "front": "la métaphore filée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the extended metaphor⁠"
+        },
+        {
+         "slug": "fr-la-metonymie",
+         "kind": "vocabulary",
+         "front": "la métonymie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠naming something by what it is linked to⁠"
+        },
+        {
+         "slug": "fr-l-oxymore",
+         "kind": "vocabulary",
+         "front": "l’oxymore",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the oxymoron⁠"
+        },
+        {
+         "slug": "fr-le-chiasme",
+         "kind": "vocabulary",
+         "front": "le chiasme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the criss-cross pattern (A B B A)⁠"
+        },
+        {
+         "slug": "fr-l-anaphore",
+         "kind": "vocabulary",
+         "front": "l’anaphore",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠repetition at the start of sentences⁠"
+        },
+        {
+         "slug": "fr-la-gradation",
+         "kind": "vocabulary",
+         "front": "la gradation",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the build-up of ever stronger words⁠"
+        },
+        {
+         "slug": "fr-le-procede",
+         "kind": "vocabulary",
+         "front": "le procédé",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the (literary) device⁠"
+        },
+        {
+         "slug": "fr-la-clarte",
+         "kind": "vocabulary",
+         "front": "la clarté",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠clarity, brightness⁠"
+        },
+        {
+         "slug": "fr-conferer",
+         "kind": "vocabulary",
+         "front": "conférer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to lend, to confer (a quality)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "« Un silence assourdissant » est un oxymore.",
+         "reading": null,
+         "fr": "⁠“A deafening silence” is an oxymoron.⁠"
+        },
+        {
+         "jp": "L’anaphore confère au discours la force d’une prière.",
+         "reading": null,
+         "fr": "⁠The repetition gives the speech the force of a prayer.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Name the figure.⁠",
+         "sentence": "« Je vins, je vis, je vainquis, je régnai » : c’est une ＿.",
+         "choices": [
+          "⁠gradation⁠",
+          "⁠métonymie⁠",
+          "⁠litote⁠"
+         ],
+         "answer": "⁠gradation⁠",
+         "explanation": "⁠Each verb goes one step further than the last.⁠",
+         "translation": "⁠“I came, I saw, I conquered, I reigned” is a build-up.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Name the figure.⁠",
+         "sentence": "« Matignon refuse de commenter » : le lieu désigne le Premier ministre, c’est une ＿.",
+         "choices": [
+          "⁠métonymie⁠",
+          "⁠gradation⁠",
+          "⁠hyperbole⁠"
+         ],
+         "answer": "⁠métonymie⁠",
+         "explanation": "⁠The place stands for the person who works there.⁠",
+         "translation": "⁠“Matignon declines to comment”: the place stands for the Prime Minister.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Find the oxymoron.⁠",
+         "sentence": "Il régnait dans la salle un ＿.",
+         "choices": [
+          "⁠tumulte silencieux⁠",
+          "⁠silence profond⁠",
+          "⁠bruit infernal⁠"
+         ],
+         "answer": "⁠tumulte silencieux⁠",
+         "explanation": "⁠Tumulte and silencieux contradict each other.⁠",
+         "translation": "⁠A silent uproar reigned in the room.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "« Le navire de l’État prend l’eau, et le capitaine cherche encore la barre. »",
+         "translation": "⁠This is an extended metaphor.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Navire, prendre l’eau, capitaine and barre all belong to the same image.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-w2",
+   "title": "Le bal de la Cafetière",
+   "region": "Paris romantique",
+   "description": "Passer de l’argot au latin et reconnaître les français du monde.",
+   "boss": {
+    "name": "La Cafetière enchantée",
+    "glyph": "∴",
+    "intro": "À onze heures, la Cafetière de Théophile Gautier descend du buffet et invite les fauteuils à danser. Ses invités viennent de partout et parlent tous français, chacun à sa façon : réponds à chacun dans son registre."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w2-c1",
+     "title": "Du trottoir au salon",
+     "lessons": [
+      {
+       "slug": "fr-argot",
+       "title": "Chelou, relou, la flemme : argot et verlan",
+       "objective": "Comprendre la langue familière sans l’employer à contretemps.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Verlan swaps the syllables: l’envers becomes verlan, louche becomes chelou, lourd becomes relou, fou becomes ouf, femme becomes meuf. Some words have entered dictionaries; others age within a few years.⁠",
+        "⁠Older slang is understood by all generations: le fric (money), la baraque (house), piger (to get it), se planter (to get it wrong), avoir la flemme (can’t be bothered).⁠",
+        "⁠At C2 you must understand these words and know when they jar. In an exam essay, use them only in quotation marks, as an example. A sudden drop in register is also a comic device.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-verlan",
+         "kind": "vocabulary",
+         "front": "le verlan",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠back slang⁠"
+        },
+        {
+         "slug": "fr-l-argot",
+         "kind": "vocabulary",
+         "front": "l’argot",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠slang⁠"
+        },
+        {
+         "slug": "fr-chelou",
+         "kind": "vocabulary",
+         "front": "chelou",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠dodgy, weird (slang)⁠"
+        },
+        {
+         "slug": "fr-relou",
+         "kind": "vocabulary",
+         "front": "relou",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠annoying, a pain (slang)⁠"
+        },
+        {
+         "slug": "fr-le-fric",
+         "kind": "vocabulary",
+         "front": "le fric",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠dough, cash (slang)⁠"
+        },
+        {
+         "slug": "fr-piger",
+         "kind": "vocabulary",
+         "front": "piger",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to get it, to twig (slang)⁠"
+        },
+        {
+         "slug": "fr-se-planter",
+         "kind": "vocabulary",
+         "front": "se planter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to mess up, to get it all wrong (casual)⁠"
+        },
+        {
+         "slug": "fr-avoir-la-flemme",
+         "kind": "vocabulary",
+         "front": "avoir la flemme de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠can’t be bothered to⁠"
+        },
+        {
+         "slug": "fr-ringard",
+         "kind": "vocabulary",
+         "front": "ringard / ringarde",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠uncool, naff⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "J’ai la flemme de sortir, il fait un temps chelou.",
+         "reading": null,
+         "fr": "⁠I can’t be bothered to go out, the weather’s weird.⁠"
+        },
+        {
+         "jp": "Je me suis planté dans mes calculs.",
+         "reading": null,
+         "fr": "⁠I messed up my sums.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Turn the verlan back into standard French: relou.⁠",
+         "sentence": "Arrête, tu es ＿ avec tes blagues !",
+         "choices": [
+          "⁠lourd⁠",
+          "⁠louche⁠",
+          "⁠loup⁠"
+         ],
+         "answer": "⁠lourd⁠",
+         "explanation": "⁠Lourd → relou. Louche gives chelou.⁠",
+         "translation": "⁠Stop it, you’re a pain with your jokes!⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Laisse tomber, il a rien pigé.",
+         "translation": "⁠He understood everything.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Piger = to understand; the ne of the negative is dropped in casual speech.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the neutral equivalent of « le fric ».⁠",
+         "sentence": "Cette association manque d’＿.",
+         "choices": [
+          "⁠argent⁠",
+          "⁠pognon⁠",
+          "⁠oseille⁠"
+         ],
+         "answer": "⁠argent⁠",
+         "explanation": "⁠Pognon and oseille are slang too. Only argent suits formal writing.⁠",
+         "translation": "⁠This charity is short of money.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Un collègue⁠",
+           "jp": "Franchement, ton projet, c’est un peu ringard, non ?"
+          }
+         ],
+         "translation": "⁠He finds the idea out of date. Answer in the same casual register.⁠",
+         "choices": [
+          "⁠Peut-être, mais au moins ça marche !⁠",
+          "⁠Je vous saurais gré de préciser votre pensée.⁠",
+          "⁠Merci, je suis ravi qu’il soit si moderne !⁠"
+         ],
+         "answer": "⁠Peut-être, mais au moins ça marche !⁠",
+         "explanation": "⁠The second reply is far too formal between colleagues who use tu; the third misunderstands ringard.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-francophonie",
+       "title": "Septante, magasiner, drache : les français du monde",
+       "objective": "Reconnaître quelques mots de Belgique, de Suisse, du Québec et d’Afrique.",
+       "minutes": 10,
+       "explanation": [
+        "⁠In Belgium and Switzerland, septante = 70 and nonante = 90. A Belgian drache is a downpour. In Belgium, Switzerland and Quebec, the meals of the day are le déjeuner, le dîner and le souper: midday is dîner.⁠",
+        "⁠Quebec French says la fin de semaine (weekend), magasiner (to go shopping), un dépanneur (corner shop; in France, a repairman) and C’est plate ! (It’s boring!).⁠",
+        "⁠In West Africa, l’essencerie is the petrol station (Senegal) and s’enjailler, born in Abidjan, means to have fun; the word has since travelled to France. None of these words is a mistake: each belongs to a living norm.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-septante",
+         "kind": "vocabulary",
+         "front": "septante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠seventy (Belgium, Switzerland)⁠"
+        },
+        {
+         "slug": "fr-nonante",
+         "kind": "vocabulary",
+         "front": "nonante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠ninety (Belgium, Switzerland)⁠"
+        },
+        {
+         "slug": "fr-la-drache",
+         "kind": "vocabulary",
+         "front": "la drache",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the downpour (Belgium)⁠"
+        },
+        {
+         "slug": "fr-magasiner",
+         "kind": "vocabulary",
+         "front": "magasiner",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to go shopping (Quebec)⁠"
+        },
+        {
+         "slug": "fr-la-fin-de-semaine",
+         "kind": "vocabulary",
+         "front": "la fin de semaine",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the weekend (Quebec)⁠"
+        },
+        {
+         "slug": "fr-le-depanneur",
+         "kind": "vocabulary",
+         "front": "le dépanneur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the corner shop (Quebec)⁠"
+        },
+        {
+         "slug": "fr-s-enjailler",
+         "kind": "vocabulary",
+         "front": "s’enjailler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to have fun (Ivory Coast)⁠"
+        },
+        {
+         "slug": "fr-l-essencerie",
+         "kind": "vocabulary",
+         "front": "l’essencerie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the petrol station (Senegal)⁠"
+        },
+        {
+         "slug": "fr-le-francophone",
+         "kind": "vocabulary",
+         "front": "le francophone / la francophone",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the French speaker⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Mon grand-père bruxellois a nonante-deux ans.",
+         "reading": null,
+         "fr": "⁠My grandfather from Brussels is ninety-two.⁠"
+        },
+        {
+         "jp": "On va magasiner en fin de semaine ?",
+         "reading": null,
+         "fr": "⁠Shall we go shopping at the weekend?⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠You are in Montreal.⁠",
+         "sentence": "Il n’y a plus de lait : je descends au ＿.",
+         "choices": [
+          "⁠dépanneur⁠",
+          "⁠garagiste⁠",
+          "⁠souper⁠"
+         ],
+         "answer": "⁠dépanneur⁠",
+         "explanation": "⁠In Quebec, le dépanneur is the corner shop.⁠",
+         "translation": "⁠We’re out of milk: I’ll pop down to the corner shop.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "« Septante-cinq euros, s’il vous plaît. »",
+         "translation": "⁠It costs 65 euros.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Septante-cinq = 75.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠You are in Brussels.⁠",
+         "sentence": "Prends ton parapluie, il va tomber une ＿ !",
+         "choices": [
+          "⁠drache⁠",
+          "⁠essencerie⁠",
+          "⁠flemme⁠"
+         ],
+         "answer": "⁠drache⁠",
+         "explanation": "⁠Une drache is a heavy shower in Belgium.⁠",
+         "translation": "⁠Take your umbrella, it’s going to pour!⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une amie québécoise⁠",
+           "jp": "Viens-tu dîner chez nous demain ? Ma mère sera là."
+          }
+         ],
+         "translation": "⁠She is inviting you, and you want to know when to arrive.⁠",
+         "choices": [
+          "⁠Avec plaisir ! Vers midi ?⁠",
+          "⁠Avec plaisir ! Vers vingt heures ?⁠",
+          "⁠Avec plaisir ! Au petit matin ?⁠"
+         ],
+         "answer": "⁠Avec plaisir ! Vers midi ?⁠",
+         "explanation": "⁠In Quebec, le dîner is the midday meal; the evening meal is le souper.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w2-c2",
+     "title": "La table des savants",
+     "lessons": [
+      {
+       "slug": "fr-latin",
+       "title": "A priori, sine qua non : le latin de tous les jours",
+       "objective": "Employer à bon escient les locutions savantes.",
+       "minutes": 10,
+       "explanation": [
+        "⁠French keeps many Latin phrases in ordinary use. In speech, a priori simply means “in principle, on the face of it”: A priori, je suis libre. In philosophy, it means “before any experience”.⁠",
+        "⁠Sine qua non follows condition: une condition sine qua non. Ad hoc means “made for the purpose”: une commission ad hoc. De facto (in fact) is opposed to de jure (in law).⁠",
+        "⁠Use them sparingly and pronounce every letter: a posteriori, grosso modo, in extremis. Etc. already means “and the rest”: write it with a single full stop, never followed by three dots.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-a-priori",
+         "kind": "vocabulary",
+         "front": "a priori",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠on the face of it⁠"
+        },
+        {
+         "slug": "fr-a-posteriori",
+         "kind": "vocabulary",
+         "front": "a posteriori",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠after the fact⁠"
+        },
+        {
+         "slug": "fr-de-facto",
+         "kind": "vocabulary",
+         "front": "de facto",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in practice, if not in law⁠"
+        },
+        {
+         "slug": "fr-in-extremis",
+         "kind": "vocabulary",
+         "front": "in extremis",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠at the very last moment⁠"
+        },
+        {
+         "slug": "fr-sine-qua-non",
+         "kind": "vocabulary",
+         "front": "la condition sine qua non",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the absolute prerequisite⁠"
+        },
+        {
+         "slug": "fr-ad-hoc",
+         "kind": "vocabulary",
+         "front": "ad hoc",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠set up for that specific purpose⁠"
+        },
+        {
+         "slug": "fr-grosso-modo",
+         "kind": "vocabulary",
+         "front": "grosso modo",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠roughly speaking⁠"
+        },
+        {
+         "slug": "fr-le-statu-quo",
+         "kind": "vocabulary",
+         "front": "le statu quo",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the current state of affairs⁠"
+        },
+        {
+         "slug": "fr-a-bon-escient",
+         "kind": "vocabulary",
+         "front": "à bon escient",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠advisedly, wisely⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Un accord a été trouvé in extremis.",
+         "reading": null,
+         "fr": "⁠An agreement was reached at the eleventh hour.⁠"
+        },
+        {
+         "jp": "La confiance est la condition sine qua non de toute négociation.",
+         "reading": null,
+         "fr": "⁠Trust is the absolute prerequisite for any negotiation.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Nous avons attrapé le dernier train ＿, dix secondes avant le départ.",
+         "choices": [
+          "⁠in extremis⁠",
+          "⁠grosso modo⁠",
+          "⁠ad hoc⁠"
+         ],
+         "answer": "⁠in extremis⁠",
+         "explanation": "⁠At the very last moment.⁠",
+         "translation": "⁠We caught the last train just in time, ten seconds before it left.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Personne n’ose réformer : on préfère le ＿.",
+         "choices": [
+          "⁠statu quo⁠",
+          "⁠sine qua non⁠",
+          "⁠de facto⁠"
+         ],
+         "answer": "⁠statu quo⁠",
+         "explanation": "⁠Le statu quo, without an s at the end of statu in French.⁠",
+         "translation": "⁠Nobody dares to bring in reform: they prefer things as they are.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Grosso modo, le trajet dure deux heures.",
+         "translation": "⁠The journey takes exactly two hours.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Grosso modo = roughly.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Une citation, c’est comme le sel : à employer à bon ＿.",
+         "choices": [
+          "⁠escient⁠",
+          "⁠conscient⁠",
+          "⁠essence⁠"
+         ],
+         "answer": "⁠escient⁠",
+         "explanation": "⁠À bon escient = advisedly, at the right moment.⁠",
+         "translation": "⁠A quotation is like salt: use it wisely.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-w3",
+   "title": "L’anneau de la Vénus",
+   "region": "Paris romantique",
+   "description": "Manier le « ne » littéraire, réussir les accords les plus difficiles et parler d’une œuvre d’art.",
+   "boss": {
+    "name": "La Vénus d’Ille",
+    "glyph": "∆",
+    "intro": "La Vénus de bronze imaginée par Mérimée a quitté le Roussillon pour une salle fermée du Louvre. À son doigt, un anneau qu’elle n’entend pas rendre. Une faute d’accord, et sa main se referme."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w3-c1",
+     "title": "Une main de bronze",
+     "lessons": [
+      {
+       "slug": "fr-ne-litteraire",
+       "title": "Je ne saurais dire : le « ne » sans « pas »",
+       "objective": "Distinguer le « ne » qui nie de celui qui ne nie pas.",
+       "minutes": 11,
+       "explanation": [
+        "⁠In formal French, pouvoir, savoir, oser and cesser can be negative with ne alone: Je ne puis répondre, Il n’ose parler, Elle ne cesse de rire. Je ne saurais… means “I could not possibly…”.⁠",
+        "⁠The ne explétif, on the other hand, negates nothing. It appears after avant que, à moins que, de peur que, verbs of fear, and in unequal comparisons: Il est plus rusé qu’il ne le dit. You can leave it out.⁠",
+        "⁠So be careful: Je crains qu’il ne vienne = I am afraid he will come. Je crains qu’il ne vienne pas = I am afraid he won’t. Two more fixed forms: si ce n’est (except), n’était (were it not for).⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-je-ne-saurais",
+         "kind": "grammar",
+         "front": "je ne saurais + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I could not possibly …⁠"
+        },
+        {
+         "slug": "gram-fr-je-ne-puis",
+         "kind": "grammar",
+         "front": "je ne puis",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I cannot (formal)⁠"
+        },
+        {
+         "slug": "gram-fr-n-oser",
+         "kind": "grammar",
+         "front": "il n’ose + infinitif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠he does not dare to (formal)⁠"
+        },
+        {
+         "slug": "gram-fr-ne-expletif",
+         "kind": "grammar",
+         "front": "je crains qu’il ne vienne",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠I am afraid that he will come⁠"
+        },
+        {
+         "slug": "gram-fr-si-ce-n-est",
+         "kind": "grammar",
+         "front": "si ce n’est",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠except, if not⁠"
+        },
+        {
+         "slug": "gram-fr-n-etait",
+         "kind": "grammar",
+         "front": "n’était + nom",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠were it not for⁠"
+        },
+        {
+         "slug": "gram-fr-de-peur-que",
+         "kind": "grammar",
+         "front": "de peur que + (ne) subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠for fear that⁠"
+        },
+        {
+         "slug": "fr-le-bronze",
+         "kind": "vocabulary",
+         "front": "le bronze",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠bronze⁠"
+        },
+        {
+         "slug": "fr-l-anneau",
+         "kind": "vocabulary",
+         "front": "l’anneau",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the ring⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Je ne saurais vous dire à quel point ce lieu m’a troublé.",
+         "reading": null,
+         "fr": "⁠I could not possibly tell you how much this place unsettled me.⁠"
+        },
+        {
+         "jp": "Il cacha l’anneau de peur qu’on ne le lui volât.",
+         "reading": null,
+         "fr": "⁠He hid the ring for fear it might be stolen from him.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Je crains qu’il ne pleuve.",
+         "translation": "⁠I am afraid it will not rain.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Ne alone is expletive here: I am afraid it will rain.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Say that you hope they come but fear they will not.⁠",
+         "sentence": "J’ai peur qu’ils ne viennent ＿.",
+         "choices": [
+          "⁠pas⁠",
+          "⁠point du tout pas⁠",
+          "⁠ne⁠"
+         ],
+         "answer": "⁠pas⁠",
+         "explanation": "⁠To make it truly negative, you need pas.⁠",
+         "translation": "⁠I am afraid they won’t come.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Je ne ＿ trop vous remercier.",
+         "choices": [
+          "⁠saurais⁠",
+          "⁠saurai pas⁠",
+          "⁠savais pas⁠"
+         ],
+         "answer": "⁠saurais⁠",
+         "explanation": "⁠Je ne saurais trop + infinitive: I cannot … enough.⁠",
+         "translation": "⁠I cannot thank you enough.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "La maison serait parfaite, ＿ le bruit de la route.",
+         "choices": [
+          "⁠n’était⁠",
+          "⁠n’étant⁠",
+          "⁠ne soit⁠"
+         ],
+         "answer": "⁠n’était⁠",
+         "explanation": "⁠N’était + noun = were it not for.⁠",
+         "translation": "⁠The house would be perfect, were it not for the noise of the road.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-accords-difficiles",
+       "title": "Ils se sont succédé : les accords difficiles",
+       "objective": "Éviter les fautes d’accord que même les Français commettent.",
+       "minutes": 12,
+       "explanation": [
+        "⁠Reflexive verbs agree with a direct object placed before them. Elle s’est lavée (herself), but Elle s’est lavé les mains (the object comes after). Se succéder, se plaire, se parler, se nuire take an indirect object: they never agree.⁠",
+        "⁠Fait followed by an infinitive never changes: Elle s’est fait voler son sac. Impersonal verbs never do either: les efforts qu’il a fallu, la chaleur qu’il a fait.⁠",
+        "⁠Tout as an adverb (completely) only agrees before a feminine word starting with a consonant: elle est tout étonnée, elle est toute surprise. Demi before a noun stays the same: une demi-heure, but une heure et demie.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-se-succeder",
+         "kind": "grammar",
+         "front": "ils se sont succédé",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠they followed one another⁠"
+        },
+        {
+         "slug": "gram-fr-se-laver-accord",
+         "kind": "grammar",
+         "front": "elle s’est lavé les mains",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠she washed her hands⁠"
+        },
+        {
+         "slug": "gram-fr-s-est-fait",
+         "kind": "grammar",
+         "front": "elle s’est fait avoir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠she was taken in (casual)⁠"
+        },
+        {
+         "slug": "gram-fr-qu-il-a-fallu",
+         "kind": "grammar",
+         "front": "les efforts qu’il a fallu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the efforts that were needed⁠"
+        },
+        {
+         "slug": "gram-fr-tout-etonnee",
+         "kind": "grammar",
+         "front": "tout étonnée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠quite astonished (said of a woman)⁠"
+        },
+        {
+         "slug": "gram-fr-demi-heure",
+         "kind": "grammar",
+         "front": "une demi-heure",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠half an hour⁠"
+        },
+        {
+         "slug": "gram-fr-ci-joint",
+         "kind": "grammar",
+         "front": "ci-joint",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠attached, enclosed⁠"
+        },
+        {
+         "slug": "fr-se-plaire-a",
+         "kind": "vocabulary",
+         "front": "se plaire à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to take pleasure in⁠"
+        },
+        {
+         "slug": "fr-l-ecueil",
+         "kind": "vocabulary",
+         "front": "l’écueil",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the pitfall, the reef⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Trois ministres se sont succédé en un an.",
+         "reading": null,
+         "fr": "⁠Three ministers followed one another in one year.⁠"
+        },
+        {
+         "jp": "Vous trouverez ci-joint les deux documents.",
+         "reading": null,
+         "fr": "⁠Please find the two documents attached.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Les générations se sont ＿ dans cette maison.",
+         "choices": [
+          "⁠succédé⁠",
+          "⁠succédées⁠",
+          "⁠succédés⁠"
+         ],
+         "answer": "⁠succédé⁠",
+         "explanation": "⁠On succède à quelqu’un: indirect object, no agreement.⁠",
+         "translation": "⁠Generation followed generation in this house.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Elle s’est ＿ couper les cheveux.",
+         "choices": [
+          "⁠fait⁠",
+          "⁠faite⁠",
+          "⁠faits⁠"
+         ],
+         "answer": "⁠fait⁠",
+         "explanation": "⁠Fait + infinitive never agrees.⁠",
+         "translation": "⁠She had her hair cut.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Les années qu’il a ＿ pour bâtir ce pont furent nombreuses.",
+         "choices": [
+          "⁠fallu⁠",
+          "⁠fallues⁠",
+          "⁠falloir⁠"
+         ],
+         "answer": "⁠fallu⁠",
+         "explanation": "⁠Falloir is impersonal: its participle never changes.⁠",
+         "translation": "⁠The years it took to build this bridge were many.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Elle était ＿ honteuse et tout émue.",
+         "choices": [
+          "⁠toute⁠",
+          "⁠tout⁠",
+          "⁠toutes⁠"
+         ],
+         "answer": "⁠toute⁠",
+         "explanation": "⁠Before a feminine word beginning with a consonant or an aspirated h, tout becomes toute: toute honteuse.⁠",
+         "translation": "⁠She was thoroughly ashamed and quite moved.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w3-c2",
+     "title": "La salle fermée",
+     "lessons": [
+      {
+       "slug": "fr-art",
+       "title": "L’ébauche, le socle, le clair-obscur : parler d’art",
+       "objective": "Décrire une œuvre et l’émotion qu’elle suscite.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Move from the visible to the meaning. First the object: une statue en bronze, sur un socle de marbre. Then the technique: la facture (handling), le clair-obscur (light and shade), le trait (line). Finally the effect.⁠",
+        "⁠Precise verbs avoid il y a: Une femme se détache du fond sombre. La lumière baigne la scène. Le regard est happé par… L’artiste donne à voir…, joue sur…, renouvelle…⁠",
+        "⁠To judge without clichés, replace c’est beau with what makes it so: une grâce troublante, une œuvre dépouillée (stripped down), saisissante de vérité (strikingly true to life).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-sculpture",
+         "kind": "vocabulary",
+         "front": "la sculpture",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the sculpture⁠"
+        },
+        {
+         "slug": "fr-le-socle",
+         "kind": "vocabulary",
+         "front": "le socle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the plinth, the base⁠"
+        },
+        {
+         "slug": "fr-l-ebauche",
+         "kind": "vocabulary",
+         "front": "l’ébauche",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the rough sketch, the first draft⁠"
+        },
+        {
+         "slug": "fr-clair-obscur",
+         "kind": "vocabulary",
+         "front": "le clair-obscur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the play of light and shade⁠"
+        },
+        {
+         "slug": "fr-se-detacher",
+         "kind": "vocabulary",
+         "front": "se détacher de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to stand out against⁠"
+        },
+        {
+         "slug": "fr-depouille",
+         "kind": "vocabulary",
+         "front": "dépouillé / dépouillée",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠stripped down, uncluttered⁠"
+        },
+        {
+         "slug": "fr-saisissant",
+         "kind": "vocabulary",
+         "front": "saisissant / saisissante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠striking, gripping⁠"
+        },
+        {
+         "slug": "fr-le-vernissage",
+         "kind": "vocabulary",
+         "front": "le vernissage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the exhibition’s opening night⁠"
+        },
+        {
+         "slug": "fr-donner-a-voir",
+         "kind": "vocabulary",
+         "front": "donner à voir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to show, to make visible⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le visage se détache du fond noir, saisissant de vérité.",
+         "reading": null,
+         "fr": "⁠The face stands out against the black background, strikingly true to life.⁠"
+        },
+        {
+         "jp": "Le peintre donne à voir ce que l’on préfère ignorer.",
+         "reading": null,
+         "fr": "⁠The painter shows what people would rather ignore.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Ce n’est qu’une ＿ : l’artiste n’a jamais achevé la statue.",
+         "choices": [
+          "⁠ébauche⁠",
+          "⁠embauche⁠",
+          "⁠débauche⁠"
+         ],
+         "answer": "⁠ébauche⁠",
+         "explanation": "⁠Une ébauche is an unfinished first version. Une embauche is a hiring.⁠",
+         "translation": "⁠It is only a rough sketch: the artist never finished the statue.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "La silhouette blanche se ＿ du mur sombre.",
+         "choices": [
+          "⁠détache⁠",
+          "⁠dépouille⁠",
+          "⁠déroule⁠"
+         ],
+         "answer": "⁠détache⁠",
+         "explanation": "⁠Se détacher de = to stand out against.⁠",
+         "translation": "⁠The white figure stands out against the dark wall.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Un décor dépouillé : une chaise, une lampe, rien d’autre.",
+         "translation": "⁠The set is richly decorated.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Dépouillé = stripped down to the essentials.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “The light bathes the whole scene in a strange gentleness.”⁠",
+         "answer": [
+          "⁠La lumière⁠",
+          "⁠baigne⁠",
+          "⁠toute la scène⁠",
+          "⁠d’une étrange douceur.⁠"
+         ],
+         "explanation": "⁠Baigner quelque chose de + noun.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-w4",
+   "title": "La promenade du Homard",
+   "region": "Paris romantique",
+   "description": "Goûter les jeux de mots, comprendre les expressions animalières et choisir entre des synonymes.",
+   "boss": {
+    "name": "Le Homard de Nerval",
+    "glyph": "@",
+    "intro": "On raconte que Gérard de Nerval promenait un Homard au bout d’un ruban bleu dans les jardins du Palais-Royal : « Il n’aboie pas, et il connaît les secrets de la mer. » Le Homard, lui, ne parle que par jeux de mots."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w4-c1",
+     "title": "Au bout du ruban bleu",
+     "lessons": [
+      {
+       "slug": "fr-jeux-de-mots",
+       "title": "Calembours et mots-valises : jouer avec la langue",
+       "objective": "Comprendre d’où vient le rire dans un titre ou une réplique.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Le calembour plays on two words that sound alike: Entre deux maux (evils), il faut choisir le moindre ; entre deux mots, le plus court. Headlines depend on it, so say them aloud.⁠",
+        "⁠Le mot-valise merges two words: franglais (français + anglais), courriel (courrier + électronique). Le pléonasme repeats an idea already contained in the word: monter en haut; it is a mistake unless it is intentional.⁠",
+        "⁠Le double sens plays on literal and figurative meaning: Ce boulanger a du pain sur la planche (he has a lot of work to do). Un lapsus is a slip of the tongue, often more honest than its speaker.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-le-calembour",
+         "kind": "vocabulary",
+         "front": "le calembour",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the pun⁠"
+        },
+        {
+         "slug": "fr-mot-valise",
+         "kind": "vocabulary",
+         "front": "le mot-valise",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the blend of two words⁠"
+        },
+        {
+         "slug": "fr-le-pleonasme",
+         "kind": "vocabulary",
+         "front": "le pléonasme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠saying the same thing twice (pleonasm)⁠"
+        },
+        {
+         "slug": "fr-le-lapsus",
+         "kind": "vocabulary",
+         "front": "le lapsus",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the slip of the tongue⁠"
+        },
+        {
+         "slug": "fr-au-sens-propre",
+         "kind": "vocabulary",
+         "front": "au sens propre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in the literal sense⁠"
+        },
+        {
+         "slug": "fr-au-sens-figure",
+         "kind": "vocabulary",
+         "front": "au sens figuré",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in the figurative sense⁠"
+        },
+        {
+         "slug": "fr-l-homonyme",
+         "kind": "vocabulary",
+         "front": "l’homonyme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the word that sounds the same⁠"
+        },
+        {
+         "slug": "fr-la-boutade",
+         "kind": "vocabulary",
+         "front": "la boutade",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the quip⁠"
+        },
+        {
+         "slug": "fr-du-pain-sur-la-planche",
+         "kind": "vocabulary",
+         "front": "avoir du pain sur la planche",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to have a lot on one’s plate⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Ce n’était qu’une boutade, ne le prenez pas mal.",
+         "reading": null,
+         "fr": "⁠It was only a quip, don’t take it badly.⁠"
+        },
+        {
+         "jp": "« Courriel » est un mot-valise né au Québec.",
+         "reading": null,
+         "fr": "⁠“Courriel” is a blend of two words that was born in Quebec.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Find the pleonasm.⁠",
+         "sentence": "« ＿ » est un pléonasme.",
+         "choices": [
+          "⁠Prévoir à l’avance⁠",
+          "⁠Partir à l’aube⁠",
+          "⁠Voir de loin⁠"
+         ],
+         "answer": "⁠Prévoir à l’avance⁠",
+         "explanation": "⁠Prévoir already means to see ahead: à l’avance is redundant.⁠",
+         "translation": "⁠“To foresee in advance” is a pleonasm.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which word is hidden in this blend?⁠",
+         "sentence": "« Clavarder » vient de « clavier » et de « ＿ ».",
+         "choices": [
+          "⁠bavarder⁠",
+          "⁠garder⁠",
+          "⁠regarder⁠"
+         ],
+         "answer": "⁠bavarder⁠",
+         "explanation": "⁠Clavarder is the Quebec word for chatting online: clavier (keyboard) + bavarder (to chat).⁠",
+         "translation": "⁠“Clavarder” comes from “clavier” and “bavarder”.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Un coiffeur nommé « Diminu’tif » joue sur le mot « tif », qui veut dire « cheveu » en argot.",
+         "translation": "⁠The shop’s name is a pun.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Diminutif + tif (slang for hair): shorter hair, shorter word.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "En disant « ma mère » au lieu de « ma chef », il a fait un ＿.",
+         "choices": [
+          "⁠lapsus⁠",
+          "⁠calembour⁠",
+          "⁠pléonasme⁠"
+         ],
+         "answer": "⁠lapsus⁠",
+         "explanation": "⁠An unintentional slip is a lapsus; a calembour is deliberate.⁠",
+         "translation": "⁠By saying “my mother” instead of “my boss”, he made a slip of the tongue.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-animaux",
+       "title": "Noyer le poisson, poser un lapin : le bestiaire des expressions",
+       "objective": "Comprendre les images animalières de la conversation.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Animals to avoid people: poser un lapin (to stand someone up), noyer le poisson (to cloud the issue), avoir d’autres chats à fouetter (to have bigger fish to fry).⁠",
+        "⁠Animals for moods: avoir le cafard (to feel blue), monter sur ses grands chevaux (to get on one’s high horse), être comme un poisson dans l’eau (to be in one’s element).⁠",
+        "⁠Animals for situations: mettre la puce à l’oreille (to arouse suspicion), ménager la chèvre et le chou (to sit on the fence), finir en queue de poisson (to fizzle out). Do not change the words: idioms are fixed.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-poser-un-lapin",
+         "kind": "vocabulary",
+         "front": "poser un lapin à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to stand (someone) up⁠"
+        },
+        {
+         "slug": "fr-noyer-le-poisson",
+         "kind": "vocabulary",
+         "front": "noyer le poisson",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to cloud the issue⁠"
+        },
+        {
+         "slug": "fr-chats-a-fouetter",
+         "kind": "vocabulary",
+         "front": "avoir d’autres chats à fouetter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to have bigger fish to fry⁠"
+        },
+        {
+         "slug": "fr-avoir-le-cafard",
+         "kind": "vocabulary",
+         "front": "avoir le cafard",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to feel blue⁠"
+        },
+        {
+         "slug": "fr-grands-chevaux",
+         "kind": "vocabulary",
+         "front": "monter sur ses grands chevaux",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to get on one’s high horse⁠"
+        },
+        {
+         "slug": "fr-puce-a-l-oreille",
+         "kind": "vocabulary",
+         "front": "mettre la puce à l’oreille",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to arouse someone’s suspicions⁠"
+        },
+        {
+         "slug": "fr-chevre-et-chou",
+         "kind": "vocabulary",
+         "front": "ménager la chèvre et le chou",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to sit on the fence⁠"
+        },
+        {
+         "slug": "fr-queue-de-poisson",
+         "kind": "vocabulary",
+         "front": "finir en queue de poisson",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to fizzle out⁠"
+        },
+        {
+         "slug": "fr-poisson-dans-l-eau",
+         "kind": "vocabulary",
+         "front": "comme un poisson dans l’eau",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in one’s element⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Il m’a encore posé un lapin : deux heures d’attente sous la pluie !",
+         "reading": null,
+         "fr": "⁠He stood me up again: two hours waiting in the rain!⁠"
+        },
+        {
+         "jp": "C’est son silence qui m’a mis la puce à l’oreille.",
+         "reading": null,
+         "fr": "⁠It was his silence that made me suspicious.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠The minister talks about everything except the question.⁠",
+         "sentence": "Le ministre ne répond pas : il ＿.",
+         "choices": [
+          "⁠noie le poisson⁠",
+          "⁠pose un lapin⁠",
+          "⁠a le cafard⁠"
+         ],
+         "answer": "⁠noie le poisson⁠",
+         "explanation": "⁠Noyer le poisson = to confuse the matter so as to avoid answering.⁠",
+         "translation": "⁠The minister is not answering: he is clouding the issue.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il refuse de choisir : il ménage la chèvre et le ＿.",
+         "choices": [
+          "⁠chou⁠",
+          "⁠loup⁠",
+          "⁠chat⁠"
+         ],
+         "answer": "⁠chou⁠",
+         "explanation": "⁠The goat would eat the cabbage: he tries to keep both safe.⁠",
+         "translation": "⁠He refuses to choose: he is sitting on the fence.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Sa colère a fini en queue de poisson.",
+         "translation": "⁠It ended with a great explosion.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠It petered out, like a body that ends in a fish’s tail.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une amie⁠",
+           "jp": "Depuis qu’il est parti, je dors mal et rien ne me fait envie."
+          }
+         ],
+         "translation": "⁠She is feeling down. Show that you understand.⁠",
+         "choices": [
+          "⁠Tu as le cafard, viens dîner à la maison.⁠",
+          "⁠Tu as d’autres chats à fouetter, tant mieux !⁠",
+          "⁠Ne monte pas sur tes grands chevaux !⁠"
+         ],
+         "answer": "⁠Tu as le cafard, viens dîner à la maison.⁠",
+         "explanation": "⁠Avoir le cafard = to feel blue.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w4-c2",
+     "title": "Le mot et sa nuance",
+     "lessons": [
+      {
+       "slug": "fr-nuances",
+       "title": "Frôler, effleurer, entrevoir : le mot exact",
+       "objective": "Choisir entre des synonymes qui ne disent pas la même chose.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Two synonyms are never quite equal. Touch: effleurer (to touch lightly), frôler (to brush past, often by accident). Look: scruter (to examine closely), entrevoir (to glimpse), dévisager (to stare at a face).⁠",
+        "⁠Walk: flâner is a pleasure, errer has no goal, déambuler has no hurry. Talk: chuchoter is to whisper, marmonner to mumble, bredouiller to stammer with embarrassment.⁠",
+        "⁠Synonyms also differ in intensity (inquiet < angoissé), register (se tromper / se planter), and what they combine with: une peur bleue, une faim de loup, un silence de mort.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-effleurer",
+         "kind": "vocabulary",
+         "front": "effleurer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to touch lightly, to skim⁠"
+        },
+        {
+         "slug": "fr-froler",
+         "kind": "vocabulary",
+         "front": "frôler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to brush past, to come close to⁠"
+        },
+        {
+         "slug": "fr-scruter",
+         "kind": "vocabulary",
+         "front": "scruter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to examine closely, to scan⁠"
+        },
+        {
+         "slug": "fr-entrevoir",
+         "kind": "vocabulary",
+         "front": "entrevoir",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to catch a glimpse of⁠"
+        },
+        {
+         "slug": "fr-devisager",
+         "kind": "vocabulary",
+         "front": "dévisager",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to stare at (someone’s face)⁠"
+        },
+        {
+         "slug": "fr-flaner",
+         "kind": "vocabulary",
+         "front": "flâner",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to stroll for pleasure⁠"
+        },
+        {
+         "slug": "fr-errer",
+         "kind": "vocabulary",
+         "front": "errer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to wander aimlessly⁠"
+        },
+        {
+         "slug": "fr-bredouiller",
+         "kind": "vocabulary",
+         "front": "bredouiller",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to stammer out⁠"
+        },
+        {
+         "slug": "fr-la-peur-bleue",
+         "kind": "vocabulary",
+         "front": "une peur bleue",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠a terrible fright⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "L’idée ne m’a même pas effleuré l’esprit.",
+         "reading": null,
+         "fr": "⁠The idea did not even cross my mind.⁠"
+        },
+        {
+         "jp": "Nous avons frôlé la catastrophe.",
+         "reading": null,
+         "fr": "⁠We came within an inch of disaster.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Pick the verb of pleasure.⁠",
+         "sentence": "Rien ne vaut de ＿ sur les quais un dimanche de mai.",
+         "choices": [
+          "⁠flâner⁠",
+          "⁠errer⁠",
+          "⁠bredouiller⁠"
+         ],
+         "answer": "⁠flâner⁠",
+         "explanation": "⁠Flâner = to stroll for the pleasure of it. Errer suggests being lost.⁠",
+         "translation": "⁠Nothing beats strolling along the quays on a Sunday in May.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠He could barely see her, for a second.⁠",
+         "sentence": "Je n’ai fait que l’＿ dans la foule.",
+         "choices": [
+          "⁠entrevoir⁠",
+          "⁠scruter⁠",
+          "⁠dévisager⁠"
+         ],
+         "answer": "⁠entrevoir⁠",
+         "explanation": "⁠Entrevoir = to glimpse. The other two mean looking hard.⁠",
+         "translation": "⁠I only caught a glimpse of her in the crowd.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "La balle l’a frôlé.",
+         "translation": "⁠The bullet hit him.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠It passed very close without hitting him.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le tonnerre lui a fait une peur ＿.",
+         "choices": [
+          "⁠bleue⁠",
+          "⁠noire⁠",
+          "⁠verte⁠"
+         ],
+         "answer": "⁠bleue⁠",
+         "explanation": "⁠The fixed pair is une peur bleue.⁠",
+         "translation": "⁠The thunder gave her a terrible fright.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-w5",
+   "title": "La lampe de la Fée aux gros yeux",
+   "region": "Paris romantique",
+   "description": "Saisir la nuance d’un suffixe, débattre du savoir et des limites de la science.",
+   "boss": {
+    "name": "La Fée aux gros yeux",
+    "glyph": "µ",
+    "intro": "George Sand a connu cette Fée : une gouvernante si myope qu’elle se cognait aux portes, et qui voyait pourtant l’infiniment petit. Elle reçoit chaque nuit des invités de la taille d’un grain de sable. Regarde de plus près."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w5-c1",
+     "title": "L’infiniment petit",
+     "lessons": [
+      {
+       "slug": "fr-suffixes",
+       "title": "Bleuâtre, paperasse, rêvasser : la nuance des suffixes",
+       "objective": "Deviner un jugement caché à la fin d’un mot.",
+       "minutes": 10,
+       "explanation": [
+        "⁠A suffix can pass judgement. -âtre means “more or less”, often unpleasantly: bleuâtre, jaunâtre. -asse and -ard run things down: la paperasse (tiresome paperwork), un chauffard (a dangerous driver).⁠",
+        "⁠On verbs, -asser, -oter and -icher make the action weaker or annoying: rêvasser (to daydream), vivoter (to scrape by), pleurnicher (to whine), toussoter (to cough slightly).⁠",
+        "⁠Diminutives are gentler: une maisonnette, un garçonnet, un livret. But beware of traps: une fourchette is no longer a small fork, and an omelette is not a small anything.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-bleuatre",
+         "kind": "vocabulary",
+         "front": "bleuâtre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠bluish⁠"
+        },
+        {
+         "slug": "fr-la-paperasse",
+         "kind": "vocabulary",
+         "front": "la paperasse",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠tiresome paperwork⁠"
+        },
+        {
+         "slug": "fr-le-chauffard",
+         "kind": "vocabulary",
+         "front": "le chauffard",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the reckless driver⁠"
+        },
+        {
+         "slug": "fr-revasser",
+         "kind": "vocabulary",
+         "front": "rêvasser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to daydream⁠"
+        },
+        {
+         "slug": "fr-vivoter",
+         "kind": "vocabulary",
+         "front": "vivoter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to scrape by⁠"
+        },
+        {
+         "slug": "fr-pleurnicher",
+         "kind": "vocabulary",
+         "front": "pleurnicher",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to whine, to snivel⁠"
+        },
+        {
+         "slug": "fr-la-maisonnette",
+         "kind": "vocabulary",
+         "front": "la maisonnette",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the little cottage⁠"
+        },
+        {
+         "slug": "fr-pejoratif",
+         "kind": "vocabulary",
+         "front": "péjoratif / péjorative",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠derogatory⁠"
+        },
+        {
+         "slug": "fr-le-diminutif",
+         "kind": "vocabulary",
+         "front": "le diminutif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the pet name, the diminutive⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Au lieu de rêvasser, aide-moi à remplir cette paperasse.",
+         "reading": null,
+         "fr": "⁠Instead of daydreaming, help me fill in this wretched paperwork.⁠"
+        },
+        {
+         "jp": "Une lueur bleuâtre filtrait sous la porte.",
+         "reading": null,
+         "fr": "⁠A bluish glow was filtering under the door.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which word shows contempt?⁠",
+         "sentence": "Un ＿ a encore grillé le feu rouge.",
+         "choices": [
+          "⁠chauffard⁠",
+          "⁠chauffeur⁠",
+          "⁠conducteur⁠"
+         ],
+         "answer": "⁠chauffard⁠",
+         "explanation": "⁠The suffix -ard is derogatory: a dangerous driver.⁠",
+         "translation": "⁠Some reckless driver has run the red light again.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le magasin ne marche pas fort : il ＿.",
+         "choices": [
+          "⁠vivote⁠",
+          "⁠vit⁠",
+          "⁠survole⁠"
+         ],
+         "answer": "⁠vivote⁠",
+         "explanation": "⁠Vivoter = to live from hand to mouth.⁠",
+         "translation": "⁠The shop is not doing very well: it is scraping by.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Elle a le teint jaunâtre.",
+         "translation": "⁠The speaker finds her complexion healthy.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠-âtre suggests an unclear, unpleasant colour.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Arrête de ＿ pour un rien !",
+         "choices": [
+          "⁠pleurnicher⁠",
+          "⁠pleuvoir⁠",
+          "⁠pleuvoter⁠"
+         ],
+         "answer": "⁠pleurnicher⁠",
+         "explanation": "⁠Pleurnicher = to whine, from pleurer.⁠",
+         "translation": "⁠Stop snivelling over nothing!⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-savoir",
+       "title": "Érudition, vulgarisation, esprit critique : le savoir",
+       "objective": "Débattre de l’école et de la transmission des connaissances.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Vulgariser is a compliment: it means making science accessible to all, with nothing vulgar about it. L’érudit knows a great deal; l’autodidacte learned alone.⁠",
+        "⁠For debates about school: la méritocratie (reward by merit), le décrochage scolaire (dropping out), l’égalité des chances, le bachotage (cramming), les lacunes (gaps in knowledge).⁠",
+        "⁠Useful openings: L’école a-t-elle encore le monopole du savoir ? Encore faut-il s’entendre sur ce que l’on nomme savoir. The best exam essays begin by defining the word everyone else takes for granted.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-l-erudition",
+         "kind": "vocabulary",
+         "front": "l’érudition",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠deep learning, scholarship⁠"
+        },
+        {
+         "slug": "fr-vulgariser",
+         "kind": "vocabulary",
+         "front": "vulgariser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to make accessible to the general public⁠"
+        },
+        {
+         "slug": "fr-l-autodidacte",
+         "kind": "vocabulary",
+         "front": "l’autodidacte",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the self-taught person⁠"
+        },
+        {
+         "slug": "fr-l-esprit-critique",
+         "kind": "vocabulary",
+         "front": "l’esprit critique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠critical thinking⁠"
+        },
+        {
+         "slug": "fr-la-meritocratie",
+         "kind": "vocabulary",
+         "front": "la méritocratie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠meritocracy⁠"
+        },
+        {
+         "slug": "fr-le-decrochage",
+         "kind": "vocabulary",
+         "front": "le décrochage scolaire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠dropping out of school⁠"
+        },
+        {
+         "slug": "fr-la-lacune",
+         "kind": "vocabulary",
+         "front": "la lacune",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the gap (in knowledge)⁠"
+        },
+        {
+         "slug": "fr-egalite-des-chances",
+         "kind": "vocabulary",
+         "front": "l’égalité des chances",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠equal opportunity⁠"
+        },
+        {
+         "slug": "fr-s-entendre-sur",
+         "kind": "vocabulary",
+         "front": "s’entendre sur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to agree on (terms)⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Elle vulgarise la physique sans jamais la trahir.",
+         "reading": null,
+         "fr": "⁠She makes physics accessible without ever betraying it.⁠"
+        },
+        {
+         "jp": "Autodidacte, il a comblé ses lacunes à la bibliothèque.",
+         "reading": null,
+         "fr": "⁠Self-taught, he filled the gaps in his knowledge at the library.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ce livre de vulgarisation est remarquable.",
+         "translation": "⁠The book is criticised for being vulgar.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠La vulgarisation = popular science writing.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il a tout appris seul : c’est un ＿.",
+         "choices": [
+          "⁠autodidacte⁠",
+          "⁠érudit⁠",
+          "⁠décrocheur⁠"
+         ],
+         "answer": "⁠autodidacte⁠",
+         "explanation": "⁠Autodidacte = self-taught. An érudit may have had many teachers.⁠",
+         "translation": "⁠He learned everything on his own: he is self-taught.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Des cours de soutien l’ont aidée à ＿ ses lacunes.",
+         "choices": [
+          "⁠combler⁠",
+          "⁠remplir⁠",
+          "⁠boucher⁠"
+         ],
+         "answer": "⁠combler⁠",
+         "explanation": "⁠The verb that goes with lacune is combler.⁠",
+         "translation": "⁠Extra lessons helped her fill the gaps in her knowledge.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Avant de débattre, ＿-nous sur les mots.",
+         "choices": [
+          "⁠entendons⁠",
+          "⁠écoutons⁠",
+          "⁠entendez⁠"
+         ],
+         "answer": "⁠entendons⁠",
+         "explanation": "⁠S’entendre sur = to agree on.⁠",
+         "translation": "⁠Before we debate, let us agree on the words.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w5-c2",
+     "title": "Jusqu’où regarder ?",
+     "lessons": [
+      {
+       "slug": "fr-ethique",
+       "title": "Garde-fous et dérives : science et éthique",
+       "objective": "Discuter des limites à fixer aux techniques.",
+       "minutes": 10,
+       "explanation": [
+        "⁠The words of limits: un garde-fou (a safeguard, literally a rail that stops madmen from falling), le principe de précaution, le consentement éclairé (informed consent), la déontologie (professional ethics).⁠",
+        "⁠The words of danger: une dérive (a drift, an abuse), une arme à double tranchant (a double-edged sword), ouvrir la boîte de Pandore (to open Pandora’s box), faire fi de (to disregard).⁠",
+        "⁠Avoid the two easy positions, blind faith and blanket refusal. Ask instead: qui décide, qui profite, qui répond des erreurs ? The question of responsibility gives your argument its backbone.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-bioethique",
+         "kind": "vocabulary",
+         "front": "la bioéthique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠bioethics⁠"
+        },
+        {
+         "slug": "fr-le-consentement",
+         "kind": "vocabulary",
+         "front": "le consentement",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠consent⁠"
+        },
+        {
+         "slug": "fr-principe-de-precaution",
+         "kind": "vocabulary",
+         "front": "le principe de précaution",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the precautionary principle⁠"
+        },
+        {
+         "slug": "fr-la-derive",
+         "kind": "vocabulary",
+         "front": "la dérive",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the drift, the abuse (of a system)⁠"
+        },
+        {
+         "slug": "fr-le-garde-fou",
+         "kind": "vocabulary",
+         "front": "le garde-fou",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the safeguard⁠"
+        },
+        {
+         "slug": "fr-la-deontologie",
+         "kind": "vocabulary",
+         "front": "la déontologie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠professional ethics⁠"
+        },
+        {
+         "slug": "fr-faire-fi-de",
+         "kind": "vocabulary",
+         "front": "faire fi de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to disregard, to flout⁠"
+        },
+        {
+         "slug": "fr-double-tranchant",
+         "kind": "vocabulary",
+         "front": "à double tranchant",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠double-edged⁠"
+        },
+        {
+         "slug": "fr-repondre-de",
+         "kind": "vocabulary",
+         "front": "répondre de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to be accountable for⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Sans garde-fou, la moindre innovation peut donner lieu à des dérives.",
+         "reading": null,
+         "fr": "⁠Without safeguards, the slightest innovation can lead to abuse.⁠"
+        },
+        {
+         "jp": "Qui répondra des erreurs d’un algorithme ?",
+         "reading": null,
+         "fr": "⁠Who will be accountable for the mistakes of an algorithm?⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Répondre à or répondre de?⁠",
+         "sentence": "Le capitaine répond ＿ la vie de ses passagers.",
+         "choices": [
+          "⁠de⁠",
+          "⁠à⁠",
+          "⁠sur⁠"
+         ],
+         "answer": "⁠de⁠",
+         "explanation": "⁠Répondre de = to be accountable for. Répondre à = to answer.⁠",
+         "translation": "⁠The captain is responsible for the lives of his passengers.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le laboratoire a fait ＿ des avertissements.",
+         "choices": [
+          "⁠fi⁠",
+          "⁠foi⁠",
+          "⁠feu⁠"
+         ],
+         "answer": "⁠fi⁠",
+         "explanation": "⁠Faire fi de = to disregard. Faire foi means to be valid as proof.⁠",
+         "translation": "⁠The laboratory disregarded the warnings.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "C’est une arme à double tranchant.",
+         "translation": "⁠It can also hurt the person who uses it.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Like a blade that cuts on both sides.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le comité réclame des ＿ pour empêcher les abus.",
+         "choices": [
+          "⁠garde-fous⁠",
+          "⁠garde-robes⁠",
+          "⁠gardes-malades⁠"
+         ],
+         "answer": "⁠garde-fous⁠",
+         "explanation": "⁠Un garde-fou (plural garde-fous) = a safeguard.⁠",
+         "translation": "⁠The committee is calling for safeguards to prevent abuse.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-w6",
+   "title": "La Stryge et la grande phrase",
+   "region": "Paris romantique",
+   "description": "Bâtir une longue phrase qui tient debout, ponctuer avec finesse et parler d’histoire et de mémoire.",
+   "boss": {
+    "name": "La Stryge de Notre-Dame",
+    "glyph": "⌂",
+    "intro": "Accoudée à la galerie de Notre-Dame, la Stryge de pierre tire la langue à Paris depuis le chantier de Viollet-le-Duc. Elle méprise les phrases courtes : bâtis-lui en une comme on bâtit une cathédrale."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w6-c1",
+     "title": "Piliers et arcs-boutants",
+     "lessons": [
+      {
+       "slug": "fr-periode",
+       "title": "Soit que, tantôt, non seulement : bâtir une longue phrase",
+       "objective": "Équilibrer une phrase complexe sans perdre le lecteur.",
+       "minutes": 12,
+       "explanation": [
+        "⁠A long sentence stands thanks to symmetry. Pair your clauses: tantôt… tantôt (now… now), non seulement… mais encore, soit que… soit que + subjunctive, que… ou que + subjunctive.⁠",
+        "⁠Que can replace any repeated conjunction: Quand il fait nuit et que tout dort… After a repeated si, que takes the subjunctive: Si tu viens et qu’il soit là, préviens-moi.⁠",
+        "⁠Keep subject and verb within sight of each other, put the longest element last, and let a short sentence follow a long one. The famous last sentence hits harder when it is brief.⁠"
+       ],
+       "items": [
+        {
+         "slug": "gram-fr-tantot-tantot",
+         "kind": "grammar",
+         "front": "tantôt… tantôt",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠now … now, sometimes … sometimes⁠"
+        },
+        {
+         "slug": "gram-fr-non-seulement",
+         "kind": "grammar",
+         "front": "non seulement… mais encore",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠not only … but also⁠"
+        },
+        {
+         "slug": "gram-fr-soit-que",
+         "kind": "grammar",
+         "front": "soit que… soit que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠whether because … or because⁠"
+        },
+        {
+         "slug": "gram-fr-que-ou-que",
+         "kind": "grammar",
+         "front": "que… ou que + subjonctif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠whether … or …⁠"
+        },
+        {
+         "slug": "gram-fr-et-que-reprise",
+         "kind": "grammar",
+         "front": "quand… et que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠when … and (when)⁠"
+        },
+        {
+         "slug": "gram-fr-d-autant-moins",
+         "kind": "grammar",
+         "front": "d’autant moins que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠all the less because⁠"
+        },
+        {
+         "slug": "fr-l-apposition",
+         "kind": "vocabulary",
+         "front": "l’apposition",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the noun phrase placed alongside a noun⁠"
+        },
+        {
+         "slug": "fr-la-cadence",
+         "kind": "vocabulary",
+         "front": "la cadence",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the rhythm (of a sentence)⁠"
+        },
+        {
+         "slug": "fr-la-symetrie",
+         "kind": "vocabulary",
+         "front": "la symétrie",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠symmetry⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Que l’on s’en réjouisse ou que l’on s’en plaigne, la ville change.",
+         "reading": null,
+         "fr": "⁠Whether we welcome it or complain about it, the city is changing.⁠"
+        },
+        {
+         "jp": "Elle ne répondit pas, soit qu’elle n’eût pas entendu, soit qu’elle fût vexée.",
+         "reading": null,
+         "fr": "⁠She did not answer, whether because she had not heard or because she was offended.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right form.⁠",
+         "sentence": "Si tu passes par là et que la porte ＿ ouverte, entre.",
+         "choices": [
+          "⁠soit⁠",
+          "⁠est⁠",
+          "⁠sera⁠"
+         ],
+         "answer": "⁠soit⁠",
+         "explanation": "⁠Que replacing a second si takes the subjunctive.⁠",
+         "translation": "⁠If you go that way and the door is open, go in.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Qu’il vente ou qu’il ＿, la Stryge ne bouge pas.",
+         "choices": [
+          "⁠pleuve⁠",
+          "⁠pleut⁠",
+          "⁠pleuvra⁠"
+         ],
+         "answer": "⁠pleuve⁠",
+         "explanation": "⁠Que… ou que + subjunctive.⁠",
+         "translation": "⁠Whether it blows or rains, the Stryge does not move.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Il est ＿ aimable, tantôt odieux.",
+         "choices": [
+          "⁠tantôt⁠",
+          "⁠soit⁠",
+          "⁠non seulement⁠"
+         ],
+         "answer": "⁠tantôt⁠",
+         "explanation": "⁠Tantôt always comes in pairs.⁠",
+         "translation": "⁠He is sometimes pleasant, sometimes horrible.⁠"
+        },
+        {
+         "type": "sentence_order",
+         "prompt": "⁠Put in order: “Not only did she read everything, but she also remembered it all.”⁠",
+         "answer": [
+          "⁠Non seulement⁠",
+          "⁠elle avait tout lu,⁠",
+          "⁠mais encore⁠",
+          "⁠elle avait tout retenu.⁠"
+         ],
+         "explanation": "⁠Non seulement… mais encore: two balanced clauses.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-ponctuation",
+       "title": "Point-virgule, tiret, guillemets : la ponctuation fine",
+       "objective": "Faire entendre une pause, une réserve ou un sourire.",
+       "minutes": 10,
+       "explanation": [
+        "⁠The deux-points announces a cause, a consequence or a list: Il a réussi : il avait travaillé. The point-virgule separates two sentences that belong together: Lui parlait ; elle écoutait.⁠",
+        "⁠Les tirets highlight an aside, les parenthèses play it down. Les guillemets can keep a word at a distance: sa « générosité » implies that he is not generous at all. This is called using ironic quotation marks.⁠",
+        "⁠A comma can change everything: Les élèves, qui avaient triché, furent punis (all of them) / Les élèves qui avaient triché furent punis (only those). Never put a single comma between a subject and its verb.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-point-virgule",
+         "kind": "vocabulary",
+         "front": "le point-virgule",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the semicolon⁠"
+        },
+        {
+         "slug": "fr-deux-points",
+         "kind": "vocabulary",
+         "front": "les deux-points",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the colon⁠"
+        },
+        {
+         "slug": "fr-le-tiret",
+         "kind": "vocabulary",
+         "front": "le tiret",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the dash⁠"
+        },
+        {
+         "slug": "fr-points-de-suspension",
+         "kind": "vocabulary",
+         "front": "les points de suspension",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the three dots⁠"
+        },
+        {
+         "slug": "fr-entre-guillemets",
+         "kind": "vocabulary",
+         "front": "entre guillemets",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠in quotation marks⁠"
+        },
+        {
+         "slug": "fr-la-virgule",
+         "kind": "vocabulary",
+         "front": "la virgule",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the comma⁠"
+        },
+        {
+         "slug": "fr-l-incise",
+         "kind": "vocabulary",
+         "front": "l’incise",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the short inserted clause (such as “he said”)⁠"
+        },
+        {
+         "slug": "fr-mettre-un-bemol",
+         "kind": "vocabulary",
+         "front": "mettre un bémol",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to tone down (a statement)⁠"
+        },
+        {
+         "slug": "fr-la-reticence",
+         "kind": "vocabulary",
+         "front": "la réticence",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the reluctance to speak out⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Son « ami », entre guillemets, l’a dénoncé.",
+         "reading": null,
+         "fr": "⁠His so-called “friend” turned him in.⁠"
+        },
+        {
+         "jp": "Je mettrais un bémol : tout le monde n’a pas été consulté.",
+         "reading": null,
+         "fr": "⁠I would qualify that: not everyone was consulted.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Les tableaux, qui étaient faux, ont été détruits.",
+         "translation": "⁠All the paintings were fakes.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠With commas, the clause describes all of them. Without commas, only the fake ones would have been destroyed.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the right punctuation.⁠",
+         "sentence": "Il n’avait qu’un défaut ＿ il avait toujours raison.",
+         "choices": [
+          "⁠:⁠",
+          "⁠,⁠",
+          "⁠?⁠"
+         ],
+         "answer": "⁠:⁠",
+         "explanation": "⁠The colon announces the explanation.⁠",
+         "translation": "⁠He had only one fault: he was always right.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠What do the quotation marks do?⁠",
+         "sentence": "Écrire « leur “aide” nous a ruinés », c’est ＿ le mot aide.",
+         "choices": [
+          "⁠mettre à distance⁠",
+          "⁠traduire⁠",
+          "⁠admirer⁠"
+         ],
+         "answer": "⁠mettre à distance⁠",
+         "explanation": "⁠Ironic quotation marks show that you do not take the word at face value.⁠",
+         "translation": "⁠Writing “their ‘help’ ruined us” keeps the word help at a distance.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "C’est vrai, mais je mettrais un ＿.",
+         "choices": [
+          "⁠bémol⁠",
+          "⁠dièse⁠",
+          "⁠accent⁠"
+         ],
+         "answer": "⁠bémol⁠",
+         "explanation": "⁠Mettre un bémol (a flat, in music) = to tone down.⁠",
+         "translation": "⁠It’s true, but I would qualify it.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w6-c2",
+     "title": "Ce que la pierre a vu",
+     "lessons": [
+      {
+       "slug": "fr-memoire",
+       "title": "Relater, occulter, commémorer : histoire et mémoire",
+       "objective": "Parler du passé avec la précision d’un historien.",
+       "minutes": 10,
+       "explanation": [
+        "⁠L’histoire seeks to understand, la mémoire seeks to remember: the first is a method, the second a bond. Le devoir de mémoire, the duty to remember, is a common topic in French public debate.⁠",
+        "⁠What people do with the past: relater (to recount), commémorer, réhabiliter (to clear someone’s name), occulter (to conceal), instrumentaliser (to exploit). Each verb carries a judgement.⁠",
+        "⁠Judging the past by today’s standards is un anachronisme. To place it in time: une époque révolue (bygone), une tradition séculaire (centuries old), à l’aube de (at the dawn of).⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-devoir-de-memoire",
+         "kind": "vocabulary",
+         "front": "le devoir de mémoire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the duty to remember⁠"
+        },
+        {
+         "slug": "fr-relater",
+         "kind": "vocabulary",
+         "front": "relater",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to recount⁠"
+        },
+        {
+         "slug": "fr-occulter",
+         "kind": "vocabulary",
+         "front": "occulter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to conceal, to pass over⁠"
+        },
+        {
+         "slug": "fr-commemorer",
+         "kind": "vocabulary",
+         "front": "commémorer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to commemorate⁠"
+        },
+        {
+         "slug": "fr-rehabiliter",
+         "kind": "vocabulary",
+         "front": "réhabiliter",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to restore the good name of⁠"
+        },
+        {
+         "slug": "fr-instrumentaliser",
+         "kind": "vocabulary",
+         "front": "instrumentaliser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to exploit for one’s own ends⁠"
+        },
+        {
+         "slug": "fr-l-anachronisme",
+         "kind": "vocabulary",
+         "front": "l’anachronisme",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the anachronism⁠"
+        },
+        {
+         "slug": "fr-revolu",
+         "kind": "vocabulary",
+         "front": "révolu / révolue",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠bygone, over and done with⁠"
+        },
+        {
+         "slug": "fr-seculaire",
+         "kind": "vocabulary",
+         "front": "séculaire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠centuries old⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le manuel relate la bataille, mais occulte le sort des prisonniers.",
+         "reading": null,
+         "fr": "⁠The textbook recounts the battle but passes over the fate of the prisoners.⁠"
+        },
+        {
+         "jp": "Le temps des certitudes est révolu.",
+         "reading": null,
+         "fr": "⁠The time of certainties is over.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Donner une montre à Jules César dans un film, c’est un ＿.",
+         "choices": [
+          "⁠anachronisme⁠",
+          "⁠archaïsme⁠",
+          "⁠antagonisme⁠"
+         ],
+         "answer": "⁠anachronisme⁠",
+         "explanation": "⁠An anachronism puts something in the wrong period.⁠",
+         "translation": "⁠Giving Julius Caesar a watch in a film is an anachronism.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠He was wrongly convicted and has now been cleared.⁠",
+         "sentence": "Condamné à tort, il a été ＿ cent ans plus tard.",
+         "choices": [
+          "⁠réhabilité⁠",
+          "⁠occulté⁠",
+          "⁠instrumentalisé⁠"
+         ],
+         "answer": "⁠réhabilité⁠",
+         "explanation": "⁠Réhabiliter = to restore someone’s good name.⁠",
+         "translation": "⁠Wrongly convicted, he had his name cleared a hundred years later.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Un chêne séculaire se dresse dans la cour.",
+         "translation": "⁠The oak is very old.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Séculaire = at least a century old. Do not confuse it with séculier (secular).⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Le discours a ＿ les responsabilités de l’État : pas un mot à ce sujet.",
+         "choices": [
+          "⁠occulté⁠",
+          "⁠relaté⁠",
+          "⁠commémoré⁠"
+         ],
+         "answer": "⁠occulté⁠",
+         "explanation": "⁠Occulter = to conceal, to keep quiet about.⁠",
+         "translation": "⁠The speech passed over the State’s responsibility: not a word on the subject.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-w7",
+   "title": "Le Fantôme et l’art oratoire",
+   "region": "Paris romantique",
+   "description": "Tenir un auditoire, démasquer la langue de bois et reconnaître le ton d’un texte.",
+   "boss": {
+    "name": "Le Fantôme de l’Opéra",
+    "glyph": "♩",
+    "intro": "Cinq étages sous la scène du palais Garnier, au bord d’un lac noir, le Fantôme donne des leçons d’éloquence. Il exige la loge numéro cinq et un discours qui fasse trembler le lustre."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w7-c1",
+     "title": "La voix derrière le masque",
+     "lessons": [
+      {
+       "slug": "fr-eloquence",
+       "title": "Haranguer, marteler, émouvoir : l’éloquence",
+       "objective": "Construire un discours qui touche autant qu’il convainc.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Convaincre appeals to reason, persuader appeals to feelings; a good speech does both. The opening wins goodwill, the body argues, and la péroraison, the closing, lifts the audience.⁠",
+        "⁠Devices for speaking: la question rhétorique (Qui oserait le nier ?), la prétérition, which says while claiming not to (Je ne parlerai pas de vos retards…), the rhythm in threes (liberté, égalité, fraternité).⁠",
+        "⁠Address your listeners directly and vary the pace. Silence is punctuation too. Beware of emphase: a style that is too grand for its subject makes people smile. In French, emphatique is a criticism.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-l-eloquence",
+         "kind": "vocabulary",
+         "front": "l’éloquence",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠eloquence⁠"
+        },
+        {
+         "slug": "fr-l-auditoire",
+         "kind": "vocabulary",
+         "front": "l’auditoire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the audience (of a speech)⁠"
+        },
+        {
+         "slug": "fr-question-rhetorique",
+         "kind": "vocabulary",
+         "front": "la question rhétorique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the rhetorical question⁠"
+        },
+        {
+         "slug": "fr-la-preterition",
+         "kind": "vocabulary",
+         "front": "la prétérition",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠mentioning something by claiming not to⁠"
+        },
+        {
+         "slug": "fr-la-peroraison",
+         "kind": "vocabulary",
+         "front": "la péroraison",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the closing flourish of a speech⁠"
+        },
+        {
+         "slug": "fr-haranguer",
+         "kind": "vocabulary",
+         "front": "haranguer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to harangue⁠"
+        },
+        {
+         "slug": "fr-marteler",
+         "kind": "vocabulary",
+         "front": "marteler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to hammer home⁠"
+        },
+        {
+         "slug": "fr-emphatique",
+         "kind": "vocabulary",
+         "front": "emphatique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠pompous, bombastic⁠"
+        },
+        {
+         "slug": "fr-le-panache",
+         "kind": "vocabulary",
+         "front": "le panache",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠flair, bravado⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "« Je ne dirai rien de son avarice » : quelle belle prétérition !",
+         "reading": null,
+         "fr": "⁠“I shall say nothing of his meanness”: what a fine way of saying it!⁠"
+        },
+        {
+         "jp": "L’oratrice martela ses mots, et l’auditoire se leva.",
+         "reading": null,
+         "fr": "⁠The speaker hammered out her words, and the audience rose to its feet.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Name the device.⁠",
+         "sentence": "« Inutile de rappeler que vous étiez absent » : c’est une ＿.",
+         "choices": [
+          "⁠prétérition⁠",
+          "⁠gradation⁠",
+          "⁠litote⁠"
+         ],
+         "answer": "⁠prétérition⁠",
+         "explanation": "⁠You say it while claiming there is no need to.⁠",
+         "translation": "⁠“No need to recall that you were absent”: saying something by claiming not to.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Son style est un peu emphatique.",
+         "translation": "⁠This is a compliment.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠False friend: emphatique = pompous. For “emphatic”, say énergique or catégorique.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠A question that expects no answer.⁠",
+         "sentence": "« Qui voudrait vivre sans livres ? » est une question ＿.",
+         "choices": [
+          "⁠rhétorique⁠",
+          "⁠emphatique⁠",
+          "⁠indirecte⁠"
+         ],
+         "answer": "⁠rhétorique⁠",
+         "explanation": "⁠A rhetorical question already contains its answer.⁠",
+         "translation": "⁠“Who would want to live without books?” is a rhetorical question.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Convaincre or persuader?⁠",
+         "sentence": "Il l’a ＿ par des larmes plus que par des preuves.",
+         "choices": [
+          "⁠persuadée⁠",
+          "⁠convaincue⁠",
+          "⁠démontrée⁠"
+         ],
+         "answer": "⁠persuadée⁠",
+         "explanation": "⁠Persuader works on feelings; convaincre relies on evidence.⁠",
+         "translation": "⁠He persuaded her with tears rather than with proof.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-langue-de-bois",
+       "title": "Éluder, botter en touche : décoder la langue de bois",
+       "objective": "Traduire ce que cachent les formules officielles.",
+       "minutes": 10,
+       "explanation": [
+        "⁠La langue de bois is speech that says nothing while sounding serious. It loves abstract nouns, the passive with no agent (des erreurs ont été commises: by whom?) and prepared phrases, les éléments de langage.⁠",
+        "⁠It renames what is unpleasant: un plan social (mass redundancies), un redéploiement, une croissance négative (a recession), un dommage collatéral. Ask yourself what a child would call it.⁠",
+        "⁠To describe someone who avoids answering: éluder la question, tergiverser (to dither), botter en touche (to kick the ball out of play). And the opposite: jeter un pavé dans la mare, mettre les pieds dans le plat.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-la-langue-de-bois",
+         "kind": "vocabulary",
+         "front": "la langue de bois",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠empty official talk⁠"
+        },
+        {
+         "slug": "fr-elements-de-langage",
+         "kind": "vocabulary",
+         "front": "les éléments de langage",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the prepared talking points⁠"
+        },
+        {
+         "slug": "fr-le-plan-social",
+         "kind": "vocabulary",
+         "front": "le plan social",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the round of mass redundancies⁠"
+        },
+        {
+         "slug": "fr-eluder",
+         "kind": "vocabulary",
+         "front": "éluder",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to dodge (a question)⁠"
+        },
+        {
+         "slug": "fr-tergiverser",
+         "kind": "vocabulary",
+         "front": "tergiverser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to dither, to stall⁠"
+        },
+        {
+         "slug": "fr-botter-en-touche",
+         "kind": "vocabulary",
+         "front": "botter en touche",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to sidestep the issue⁠"
+        },
+        {
+         "slug": "fr-pave-dans-la-mare",
+         "kind": "vocabulary",
+         "front": "jeter un pavé dans la mare",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to drop a bombshell⁠"
+        },
+        {
+         "slug": "fr-pieds-dans-le-plat",
+         "kind": "vocabulary",
+         "front": "mettre les pieds dans le plat",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to blurt out an awkward truth⁠"
+        },
+        {
+         "slug": "fr-edulcorer",
+         "kind": "vocabulary",
+         "front": "édulcorer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to water down⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Interrogé sur la date, le porte-parole a botté en touche.",
+         "reading": null,
+         "fr": "⁠Asked about the date, the spokesperson sidestepped the issue.⁠"
+        },
+        {
+         "jp": "Le rapport publié est une version édulcorée de l’original.",
+         "reading": null,
+         "fr": "⁠The published report is a watered-down version of the original.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Decode the official phrase.⁠",
+         "sentence": "Dans la bouche d’un ministre, « croissance négative » veut dire ＿.",
+         "choices": [
+          "⁠récession⁠",
+          "⁠prospérité⁠",
+          "⁠stabilité⁠"
+         ],
+         "answer": "⁠récession⁠",
+         "explanation": "⁠Growth that is negative is simply a decline.⁠",
+         "translation": "⁠Coming from a minister, “negative growth” means recession.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Cessez de ＿ et prenez une décision !",
+         "choices": [
+          "⁠tergiverser⁠",
+          "⁠édulcorer⁠",
+          "⁠marteler⁠"
+         ],
+         "answer": "⁠tergiverser⁠",
+         "explanation": "⁠Tergiverser = to keep putting off a decision.⁠",
+         "translation": "⁠Stop dithering and make a decision!⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "« Des erreurs ont été commises. »",
+         "translation": "⁠The speaker says who made the mistakes.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠The passive with no agent hides the person responsible.⁠"
+        },
+        {
+         "type": "dialogue_choice",
+         "prompt": "⁠What do you answer?⁠",
+         "lines": [
+          {
+           "speaker": "⁠Une journaliste⁠",
+           "jp": "Monsieur le Maire, allez-vous, oui ou non, fermer cette école ?"
+          }
+         ],
+         "translation": "⁠You want to answer clearly, without empty talk.⁠",
+         "choices": [
+          "⁠Oui, en juillet, et je vais vous dire pourquoi.⁠",
+          "⁠Toutes les options restent sur la table.⁠",
+          "⁠Je me réjouis de la qualité de nos écoles.⁠"
+         ],
+         "answer": "⁠Oui, en juillet, et je vais vous dire pourquoi.⁠",
+         "explanation": "⁠The other two dodge the question.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w7-c2",
+     "title": "Du rire aux larmes",
+     "lessons": [
+      {
+       "slug": "fr-tonalites",
+       "title": "Lyrique, burlesque, polémique : reconnaître un ton",
+       "objective": "Qualifier avec justesse la tonalité d’un texte.",
+       "minutes": 10,
+       "explanation": [
+        "⁠Tones of emotion: lyrique (sings of personal feelings), pathétique (moves to pity), élégiaque (mourns what is lost), tragique (no way out). Pathétique is not an insult when applied to a text.⁠",
+        "⁠Tones of laughter: burlesque treats a noble subject in a low style, satirique mocks to correct, truculent is colourful and earthy, pince-sans-rire keeps a straight face.⁠",
+        "⁠Tones of combat and restraint: polémique (attacks), didactique (teaches), solennel (formal), laconique (says little). Support your label with two quoted words: a tone is something you prove.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-lyrique",
+         "kind": "vocabulary",
+         "front": "lyrique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠full of personal feeling (tone)⁠"
+        },
+        {
+         "slug": "fr-pathetique",
+         "kind": "vocabulary",
+         "front": "pathétique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠moving, stirring pity⁠"
+        },
+        {
+         "slug": "fr-elegiaque",
+         "kind": "vocabulary",
+         "front": "élégiaque",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠mournful, elegiac⁠"
+        },
+        {
+         "slug": "fr-burlesque",
+         "kind": "vocabulary",
+         "front": "burlesque",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠grotesquely comic⁠"
+        },
+        {
+         "slug": "fr-satirique",
+         "kind": "vocabulary",
+         "front": "satirique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠satirical⁠"
+        },
+        {
+         "slug": "fr-polemique",
+         "kind": "vocabulary",
+         "front": "polémique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠combative, controversial⁠"
+        },
+        {
+         "slug": "fr-laconique",
+         "kind": "vocabulary",
+         "front": "laconique",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠terse, using few words⁠"
+        },
+        {
+         "slug": "fr-solennel",
+         "kind": "vocabulary",
+         "front": "solennel / solennelle",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠solemn⁠"
+        },
+        {
+         "slug": "fr-pince-sans-rire",
+         "kind": "vocabulary",
+         "front": "pince-sans-rire",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠deadpan⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Sa réponse fut laconique : « Non. »",
+         "reading": null,
+         "fr": "⁠His answer was terse: “No.”⁠"
+        },
+        {
+         "jp": "Le poème, d’abord lyrique, devient franchement burlesque.",
+         "reading": null,
+         "fr": "⁠The poem, lyrical at first, becomes downright farcical.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which tone?⁠",
+         "sentence": "« Ô saisons enfuies, visages que je ne reverrai plus… » : le ton est ＿.",
+         "choices": [
+          "⁠élégiaque⁠",
+          "⁠satirique⁠",
+          "⁠laconique⁠"
+         ],
+         "answer": "⁠élégiaque⁠",
+         "explanation": "⁠The speaker mourns what is lost.⁠",
+         "translation": "⁠“O vanished seasons, faces I shall never see again…”: the tone is elegiac.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which tone?⁠",
+         "sentence": "Raconter la guerre de Troie comme une dispute de cuisine, c’est ＿.",
+         "choices": [
+          "⁠burlesque⁠",
+          "⁠solennel⁠",
+          "⁠élégiaque⁠"
+         ],
+         "answer": "⁠burlesque⁠",
+         "explanation": "⁠A noble subject in a low style.⁠",
+         "translation": "⁠Telling the Trojan War as a kitchen quarrel is burlesque.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Il raconte des horreurs drôles sans jamais sourire : il est très pince-sans-rire.",
+         "translation": "⁠He laughs at his own jokes.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠Pince-sans-rire = deadpan.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Cet article ＿ attaque nommément trois ministres.",
+         "choices": [
+          "⁠polémique⁠",
+          "⁠lyrique⁠",
+          "⁠élégiaque⁠"
+         ],
+         "answer": "⁠polémique⁠",
+         "explanation": "⁠A polemical text attacks an opponent.⁠",
+         "translation": "⁠This combative article attacks three ministers by name.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-w8",
+   "title": "Le studio de la Lune",
+   "region": "Paris romantique",
+   "description": "Rendre compte d’un document, écrire un éditorial, une tribune ou un discours, et polir son style.",
+   "boss": {
+    "name": "La Lune de Méliès",
+    "glyph": "◐",
+    "intro": "Dans le studio de verre de Georges Méliès, à Montreuil, la Lune de carton a encore un obus dans l’œil. Elle ne signera ton dernier chapitre que s’il ne contient pas un mot de trop."
+   },
+   "chapters": [
+    {
+     "slug": "dalfc2-w8-c1",
+     "title": "Lumière, moteur",
+     "lessons": [
+      {
+       "slug": "fr-compte-rendu",
+       "title": "Restituer, hiérarchiser : le compte rendu",
+       "objective": "Rendre compte d’un long document entendu deux fois.",
+       "minutes": 11,
+       "explanation": [
+        "⁠In the C2 oral, you hear a long recording twice, then have an hour to prepare. You report on it, develop your own view, and debate with the jury. In your notes, write down links (mais, donc, pourtant), not sentences.⁠",
+        "⁠Do not follow the order of the recording: hiérarchisez. Start with the subject and the overall angle, then two or three main ideas, each with one example. Say who speaks and how sure they are.⁠",
+        "⁠Useful phrases: L’intervenante part du constat que… ; elle émaille son propos d’exemples ; en filigrane, on devine… ; elle conclut sur une note d’espoir. Keep your opinion for the second part.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-compte-rendu",
+         "kind": "vocabulary",
+         "front": "le compte rendu",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the report, the account⁠"
+        },
+        {
+         "slug": "fr-l-intervenant",
+         "kind": "vocabulary",
+         "front": "l’intervenant / l’intervenante",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the (guest) speaker⁠"
+        },
+        {
+         "slug": "fr-restituer",
+         "kind": "vocabulary",
+         "front": "restituer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to give a faithful account of⁠"
+        },
+        {
+         "slug": "fr-hierarchiser",
+         "kind": "vocabulary",
+         "front": "hiérarchiser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to rank by importance⁠"
+        },
+        {
+         "slug": "fr-en-filigrane",
+         "kind": "vocabulary",
+         "front": "en filigrane",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠between the lines, implicitly⁠"
+        },
+        {
+         "slug": "fr-fil-conducteur",
+         "kind": "vocabulary",
+         "front": "le fil conducteur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the common thread⁠"
+        },
+        {
+         "slug": "fr-emailler",
+         "kind": "vocabulary",
+         "front": "émailler son propos de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to pepper one’s talk with⁠"
+        },
+        {
+         "slug": "fr-partir-du-constat",
+         "kind": "vocabulary",
+         "front": "partir du constat que",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to start from the observation that⁠"
+        },
+        {
+         "slug": "fr-fidele-a",
+         "kind": "vocabulary",
+         "front": "fidèle à",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠faithful to⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "L’intervenante part du constat que nous lisons moins, mais écrivons davantage.",
+         "reading": null,
+         "fr": "⁠The speaker starts from the observation that we read less but write more.⁠"
+        },
+        {
+         "jp": "En filigrane, c’est toute l’école qu’il critique.",
+         "reading": null,
+         "fr": "⁠Between the lines, it is the whole school system he is criticising.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Un bon compte rendu suit l’ordre du document, minute par minute.",
+         "translation": "⁠This advice is correct.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Faux",
+         "explanation": "⁠A report ranks the ideas; it does not follow the recording step by step.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "La peur du vide est le fil ＿ de son œuvre.",
+         "choices": [
+          "⁠conducteur⁠",
+          "⁠électrique⁠",
+          "⁠barbelé⁠"
+         ],
+         "answer": "⁠conducteur⁠",
+         "explanation": "⁠Le fil conducteur = the common thread.⁠",
+         "translation": "⁠Fear of emptiness is the common thread of his work.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Rien n’est dit clairement, mais la critique apparaît en ＿.",
+         "choices": [
+          "⁠filigrane⁠",
+          "⁠vitrine⁠",
+          "⁠majuscules⁠"
+         ],
+         "answer": "⁠filigrane⁠",
+         "explanation": "⁠Un filigrane is a watermark: visible only if you look through the paper.⁠",
+         "translation": "⁠Nothing is said openly, but the criticism shows through.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Stay neutral: which phrase belongs in a report?⁠",
+         "sentence": "＿ que la culture doit rester gratuite.",
+         "choices": [
+          "⁠L’intervenant soutient⁠",
+          "⁠J’ai toujours pensé⁠",
+          "⁠Tout le monde sait bien⁠"
+         ],
+         "answer": "⁠L’intervenant soutient⁠",
+         "explanation": "⁠Attribute the opinion to the speaker and keep yours for later.⁠",
+         "translation": "⁠The speaker maintains that culture must remain free.⁠"
+        }
+       ]
+      },
+      {
+       "slug": "fr-genres",
+       "title": "Éditorial, tribune, rapport, discours : quatre genres",
+       "objective": "Adapter sa plume au texte demandé à l’examen.",
+       "minutes": 12,
+       "explanation": [
+        "⁠At C2, a file of about 2,000 words serves as raw material for a structured text: article, editorial, report or speech. You may use its facts and ideas, but in your own words and in the service of your own line.⁠",
+        "⁠L’éditorial takes a stand in the name of a newspaper: a striking title, un chapeau (summary under the title), a sharp ending. La tribune is signed in your own name. Le rapport dresse un bilan, then makes recommendations: Il conviendrait de…, Nous préconisons…⁠",
+        "⁠Le discours is written for the ear: Mesdames et Messieurs, short sentences, repetition, direct address. In all four, one idea per paragraph, and the most important sentence at the start or at the end.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-l-editorial",
+         "kind": "vocabulary",
+         "front": "l’éditorial",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the editorial, the leader⁠"
+        },
+        {
+         "slug": "fr-la-tribune",
+         "kind": "vocabulary",
+         "front": "la tribune",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the opinion piece⁠"
+        },
+        {
+         "slug": "fr-le-chapeau",
+         "kind": "vocabulary",
+         "front": "le chapeau",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the summary under a headline⁠"
+        },
+        {
+         "slug": "fr-le-rapport",
+         "kind": "vocabulary",
+         "front": "le rapport",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the (official) report⁠"
+        },
+        {
+         "slug": "fr-dresser-un-bilan",
+         "kind": "vocabulary",
+         "front": "dresser un bilan",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to take stock⁠"
+        },
+        {
+         "slug": "fr-preconiser",
+         "kind": "vocabulary",
+         "front": "préconiser",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to recommend, to advocate⁠"
+        },
+        {
+         "slug": "fr-s-insurger",
+         "kind": "vocabulary",
+         "front": "s’insurger contre",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to protest strongly against⁠"
+        },
+        {
+         "slug": "fr-il-conviendrait",
+         "kind": "vocabulary",
+         "front": "il conviendrait de",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠it would be advisable to⁠"
+        },
+        {
+         "slug": "fr-la-chute",
+         "kind": "vocabulary",
+         "front": "la chute",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the punchline, the closing line⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Le rapport dresse un bilan sévère et préconise trois mesures.",
+         "reading": null,
+         "fr": "⁠The report draws up a harsh assessment and recommends three measures.⁠"
+        },
+        {
+         "jp": "Tout éditorial se juge à sa chute.",
+         "reading": null,
+         "fr": "⁠Every editorial is judged by its closing line.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠You are writing an official report.⁠",
+         "sentence": "Il ＿ de rouvrir la salle de lecture le soir.",
+         "choices": [
+          "⁠conviendrait⁠",
+          "⁠faudrait⁠",
+          "⁠serait super⁠"
+         ],
+         "answer": "⁠conviendrait⁠",
+         "explanation": "⁠Il conviendrait de + infinitive. Il faudrait takes no de.⁠",
+         "translation": "⁠It would be advisable to reopen the reading room in the evening.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which genre begins like this?⁠",
+         "sentence": "« Mesdames et Messieurs, chers amis, ce soir est un commencement. » C’est ＿.",
+         "choices": [
+          "⁠un discours⁠",
+          "⁠un rapport⁠",
+          "⁠un chapeau⁠"
+         ],
+         "answer": "⁠un discours⁠",
+         "explanation": "⁠Direct address to an audience: a speech.⁠",
+         "translation": "⁠“Ladies and gentlemen, dear friends, tonight is a beginning.” It is a speech.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Dans une tribune, l’auteur signe de son nom et défend son avis.",
+         "translation": "⁠An opinion piece is personal.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Unlike the editorial, which speaks for the newspaper.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Complete the sentence.⁠",
+         "sentence": "Les libraires s’insurgent ＿ cette taxe.",
+         "choices": [
+          "⁠contre⁠",
+          "⁠de⁠",
+          "⁠à⁠"
+         ],
+         "answer": "⁠contre⁠",
+         "explanation": "⁠S’insurger contre = to rise up against.⁠",
+         "translation": "⁠Booksellers are up in arms against this tax.⁠"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalfc2-w8-c2",
+     "title": "La dernière coupe",
+     "lessons": [
+      {
+       "slug": "fr-style",
+       "title": "Alléger, étoffer, ciseler : relire son texte",
+       "objective": "Débusquer lourdeurs et clichés avant de rendre sa copie.",
+       "minutes": 11,
+       "explanation": [
+        "⁠Revise three times. First the plan: does each paragraph move forward? Then the sentences: alléger what drags. Finally the spelling. Read aloud: where you run out of breath, the reader will too.⁠",
+        "⁠To lighten: replace le fait que with a noun, delete au niveau de, cut chains of qui and que. Il y a beaucoup de gens qui pensent que → Beaucoup pensent que. To fill out, étoffer, add an example rather than an adverb.⁠",
+        "⁠Hunt down le poncif, the ready-made idea: de tout temps, les hommes…; force est de constater at every line; le monde d’aujourd’hui. A plain, exact sentence is worth more than an ornate one.⁠"
+       ],
+       "items": [
+        {
+         "slug": "fr-alleger",
+         "kind": "vocabulary",
+         "front": "alléger",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to lighten, to trim⁠"
+        },
+        {
+         "slug": "fr-etoffer",
+         "kind": "vocabulary",
+         "front": "étoffer",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to flesh out⁠"
+        },
+        {
+         "slug": "fr-ciseler",
+         "kind": "vocabulary",
+         "front": "ciseler",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to polish, to chisel (a text)⁠"
+        },
+        {
+         "slug": "fr-peaufiner",
+         "kind": "vocabulary",
+         "front": "peaufiner",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠to put the finishing touches to⁠"
+        },
+        {
+         "slug": "fr-la-lourdeur",
+         "kind": "vocabulary",
+         "front": "la lourdeur",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the clumsy wording, heaviness⁠"
+        },
+        {
+         "slug": "fr-la-redite",
+         "kind": "vocabulary",
+         "front": "la redite",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the needless repetition⁠"
+        },
+        {
+         "slug": "fr-le-poncif",
+         "kind": "vocabulary",
+         "front": "le poncif",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠the cliché, the ready-made idea⁠"
+        },
+        {
+         "slug": "fr-la-concision",
+         "kind": "vocabulary",
+         "front": "la concision",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠conciseness⁠"
+        },
+        {
+         "slug": "fr-limpide",
+         "kind": "vocabulary",
+         "front": "limpide",
+         "reading": null,
+         "romaji": null,
+         "meaning": "⁠crystal clear⁠"
+        }
+       ],
+       "examples": [
+        {
+         "jp": "Allège ce paragraphe, étoffe la conclusion, et ton texte sera limpide.",
+         "reading": null,
+         "fr": "⁠Trim this paragraph, flesh out the conclusion, and your text will be crystal clear.⁠"
+        },
+        {
+         "jp": "Elle a passé la nuit à peaufiner son discours.",
+         "reading": null,
+         "fr": "⁠She spent the night putting the finishing touches to her speech.⁠"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Which opening is a cliché to avoid?⁠",
+         "sentence": "« ＿ » est un poncif.",
+         "choices": [
+          "⁠De tout temps, les hommes ont voyagé⁠",
+          "⁠Mon père n’a écrit qu’une lettre dans sa vie⁠",
+          "⁠Ma grand-mère n’a jamais vu la mer⁠"
+         ],
+         "answer": "⁠De tout temps, les hommes ont voyagé⁠",
+         "explanation": "⁠A vague generality about all of humanity. The other two are concrete and make us want to read on.⁠",
+         "translation": "⁠“Since the dawn of time, people have travelled” is a cliché.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠The paragraph is too thin.⁠",
+         "sentence": "L’idée est bonne, mais il faut l’＿ d’un exemple.",
+         "choices": [
+          "⁠étoffer⁠",
+          "⁠étouffer⁠",
+          "⁠alléger⁠"
+         ],
+         "answer": "⁠étoffer⁠",
+         "explanation": "⁠Étoffer = to flesh out. Étouffer = to smother.⁠",
+         "translation": "⁠The idea is good, but it needs fleshing out with an example.⁠"
+        },
+        {
+         "type": "fill_blank",
+         "prompt": "⁠Choose the lightest version.⁠",
+         "sentence": "＿ inquiète les voisins.",
+         "choices": [
+          "⁠La fermeture de l’école⁠",
+          "⁠Le fait que l’école va être fermée⁠",
+          "⁠Le fait qu’il y ait l’école qui ferme⁠"
+         ],
+         "answer": "⁠La fermeture de l’école⁠",
+         "explanation": "⁠A noun replaces le fait que.⁠",
+         "translation": "⁠The closure of the school worries the neighbours.⁠"
+        },
+        {
+         "type": "true_false",
+         "prompt": "Vrai ou faux ?",
+         "sentence": "Ce texte est plein de redites.",
+         "translation": "⁠It says the same thing several times.⁠",
+         "choices": [
+          "Vrai",
+          "Faux"
+         ],
+         "answer": "Vrai",
+         "explanation": "⁠Une redite = a needless repetition.⁠"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalfc2-final",
+   "title": "Minuit, salle Labrouste",
+   "region": "Paris romantique",
+   "description": "Examen blanc au format du DALF C2, en français : compréhension de l’oral, compréhension des écrits et production écrite (l’oral n’est pas évalué). Réussite à partir de 50 %, avec au moins 20 % à chaque épreuve.",
+   "exam": "dalfc2-official",
+   "chapters": []
+  }
+ ]
+}

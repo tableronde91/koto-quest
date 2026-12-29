@@ -382,6 +382,74 @@ const SPECIES: Record<string, Species> = {
     face: <><path d="M88 94 Q100 86 114 95 Q118 108 104 120 Q106 108 96 107 Q86 104 88 94Z" fill="#E8A83A" stroke="#A8701E" strokeWidth="1.800" strokeLinejoin="round" /><path d="M64 68 L90 76 M136 68 L110 76" stroke="#6A4A28" strokeWidth="5" strokeLinecap="round" /></>,
     front: <><g fill="none" stroke="#E8BE4A" strokeWidth="3.500"><circle cx="80" cy="84" r="16" /><circle cx="120" cy="84" r="16" /><path d="M96 84 Q100 80 104 84" /></g><g transform="rotate(-5 100 168)"><rect x="60" y="142" width="80" height="54" rx="2" fill="#FFFDF2" stroke="#C8BC9A" strokeWidth="2" /><path d="M68 152 H132 M68 160 H132 M68 168 H132 M68 176 H104" stroke="#9A927C" strokeWidth="2.500" /><path d="M112 184 l-4 14 l8 -4 l5 7 l2 -15Z" fill="#8A1F2E" /><circle cx="117" cy="179" r="11" fill="#B8323F" stroke="#8A1F2E" strokeWidth="2" /><path d="M112 179 l4 4 l7 -8" stroke="#F2C8C0" strokeWidth="2.500" fill="none" strokeLinecap="round" /></g><path d="M58 150 q8 -8 16 0 l-2 8 h-12Z M126 146 q8 -8 16 0 l-2 8 h-12Z" fill="#E8A83A" stroke="#A8701E" strokeWidth="1.500" /></>,
   },
+  // ───── Gardiens français (DALF C2 — la Bibliothèque de minuit, conteurs du XIXe siècle) ─────
+  // Trilby : lutin du foyer, bonnet écossais, tartan, braises et page roussie
+  '∂': {
+    body: '#3E7A4E', belly: '#C8443A', head: '#E8B080', eye: '#2A3A1E',
+    back: <><path d="M40 198 V120 Q40 60 100 60 Q160 60 160 120 V198Z" fill="#3A2A2E" /><path d="M46 198 Q24 160 44 122 Q48 142 58 134 Q56 160 66 198Z M154 198 Q176 160 156 122 Q152 142 142 134 Q144 160 134 198Z" fill="#F0852E" /><path d="M50 198 Q38 172 48 150 Q54 164 60 198Z M150 198 Q162 172 152 150 Q146 164 140 198Z" fill="#F8CE5A" /></>,
+    top: <path d="M62 76 Q26 58 20 34 Q46 40 70 62Z M138 76 Q174 58 180 34 Q154 40 130 62Z" fill="#E8B080" stroke="#B87C50" strokeWidth="2" strokeLinejoin="round" />,
+    under: <><path d="M50 64 Q52 26 100 24 Q148 26 150 64 Q100 46 50 64Z" fill="#2F4E7E" /><path d="M52 66 Q100 46 148 66 L147 56 Q100 38 53 56Z" fill="#C8443A" /><circle cx="100" cy="22" r="9" fill="#F4F1EA" /><path d="M126 40 Q150 20 162 -2 Q134 4 118 36Z" fill="#E8BE4A" /></>,
+    front: <><g stroke="#F2D27A" strokeWidth="2.500" opacity="0.900"><path d="M76 130 V170 M100 126 V176 M124 130 V170 M70 142 H130 M69 158 H131" /></g><g stroke="#2A5A3A" strokeWidth="2"><path d="M88 128 V174 M112 128 V174 M69 150 H131" /></g><g transform="rotate(9 146 164)"><path d="M132 144 H162 V178 L156 184 L150 179 L143 186 L138 180 L132 184Z" fill="#FFFDF2" stroke="#A86C3E" strokeWidth="2" strokeLinejoin="round" /><path d="M137 152 H157 M137 159 H157 M137 166 H150" stroke="#9A927C" strokeWidth="2" /></g></>,
+  },
+  // La Cafetière enchantée : porcelaine bleue, bec, anse et volutes de vapeur
+  '∴': {
+    body: '#F6F3EC', belly: '#FFFFFF', head: '#F6F3EC', eye: '#1F3A6E',
+    back: <><path d="M146 104 Q196 96 188 142 Q182 172 144 164" stroke="#2F5FA0" strokeWidth="9" fill="none" strokeLinecap="round" /><path d="M56 150 Q22 144 18 92 L6 84 Q24 74 34 86 Q38 122 62 124Z" fill="#F6F3EC" stroke="#2F5FA0" strokeWidth="3" strokeLinejoin="round" /><path d="M14 74 q-8 -10 0 -20 q8 -10 0 -20 M26 70 q-8 -10 0 -18" stroke="#C8D2DE" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+    top: <><path d="M58 60 Q62 34 100 32 Q138 34 142 60Z" fill="#2F5FA0" /><rect x="94" y="20" width="12" height="14" fill="#2F5FA0" /><circle cx="100" cy="16" r="9" fill="#E8BE4A" stroke="#B8862A" strokeWidth="2" /></>,
+    under: <path d="M55 64 Q100 46 145 64" stroke="#E8BE4A" strokeWidth="5" fill="none" strokeLinecap="round" />,
+    front: <><path d="M60 126 Q100 142 140 126" stroke="#2F5FA0" strokeWidth="5" fill="none" /><g fill="#2F5FA0">{[0, 60, 120, 180, 240, 300].map((a) => <ellipse key={a} cx="100" cy="146" rx="5" ry="9" transform={`rotate(${a} 100 157)`} />)}</g><circle cx="100" cy="157" r="5" fill="#E8BE4A" /><path d="M70 150 q-10 6 -8 18 M130 150 q10 6 8 18" stroke="#4E8A4A" strokeWidth="3" fill="none" strokeLinecap="round" /><path d="M62 178 H138 L144 190 H56Z" fill="#E8BE4A" stroke="#B8862A" strokeWidth="2" strokeLinejoin="round" /></>,
+  },
+  // La Vénus d'Ille : bronze verdi, yeux d'argent, diadème, drapé et anneau de diamants
+  '∆': {
+    body: '#3E6E5E', belly: '#4E8270', head: '#5A8E7C', eye: '#DCE6EE',
+    back: <path d="M46 200 V176 H154 V200Z" fill="#C9C2B2" stroke="#9A927E" strokeWidth="2" />,
+    top: <><circle cx="100" cy="36" r="17" fill="#2F5648" /><path d="M54 96 Q42 48 100 40 Q158 48 146 96 Q150 124 138 124 Q144 100 130 80 H70 Q56 100 62 124 Q50 124 54 96Z" fill="#2F5648" /></>,
+    under: <><path d="M56 78 Q60 44 100 44 Q140 44 144 78 Q124 58 100 60 Q76 58 56 78Z" fill="#2F5648" /><path d="M64 60 Q100 40 136 60" stroke="#C8A24A" strokeWidth="5" fill="none" /><path d="M94 50 L100 36 L106 50Z" fill="#C8A24A" /><path d="M66 70 Q78 62 90 69 M110 69 Q122 62 134 70" stroke="#2F5648" strokeWidth="3.500" fill="none" strokeLinecap="round" /></>,
+    face: <path d="M101 82 L95 101 H105" stroke="#2F5648" strokeWidth="2.500" fill="none" strokeLinecap="round" strokeLinejoin="round" />,
+    front: <><path d="M56 122 Q100 142 144 122 L150 180 H50Z" fill="#7AAE98" /><path d="M66 128 Q74 154 68 180 M88 134 Q96 158 90 180 M112 134 Q120 156 114 180 M134 128 Q140 152 134 180" stroke="#3E6E5E" strokeWidth="2.500" fill="none" /><path d="M56 122 Q100 142 144 122" stroke="#C8A24A" strokeWidth="4" fill="none" /><path d="M140 150 Q160 140 164 118 L160 96 Q164 88 169 96 L173 116 Q176 142 152 162Z" fill="#5A8E7C" stroke="#2F5648" strokeWidth="2" /><ellipse cx="166" cy="106" rx="8" ry="4" fill="none" stroke="#F2D27A" strokeWidth="3.500" /><path d="M160 100 l6 -9 l6 9 l-6 6Z" fill="#CFF2FF" stroke="#7AB8D8" strokeWidth="1.500" /><path d="M56 186 H144" stroke="#9A927E" strokeWidth="2" /></>,
+  },
+  // Le Homard de Nerval : pinces, antennes, haut-de-forme et ruban bleu
+  '@': {
+    body: '#2E5A8E', belly: '#7AA2CE', head: '#3A6CA6', eye: '#141E34',
+    back: <><path d="M58 132 Q30 124 26 96" stroke="#2E5A8E" strokeWidth="12" fill="none" strokeLinecap="round" /><path d="M142 132 Q170 124 174 96" stroke="#2E5A8E" strokeWidth="12" fill="none" strokeLinecap="round" /><path d="M28 100 Q-2 92 4 56 Q12 40 20 50 L22 72 L32 48 Q46 52 44 76 Q42 96 28 100Z M172 100 Q202 92 196 56 Q188 40 180 50 L178 72 L168 48 Q154 52 156 76 Q158 96 172 100Z" fill="#3A6CA6" stroke="#1F3E66" strokeWidth="2.500" strokeLinejoin="round" /><path d="M56 160 l-24 10 M56 172 l-22 16 M144 160 l24 10 M144 172 l22 16" stroke="#2E5A8E" strokeWidth="5" strokeLinecap="round" /></>,
+    top: <path d="M78 48 Q50 20 24 22 M122 48 Q150 20 176 22" stroke="#1F3E66" strokeWidth="3.500" fill="none" strokeLinecap="round" />,
+    under: <><ellipse cx="80" cy="84" rx="14" ry="16" fill="#F4F8FC" /><ellipse cx="120" cy="84" rx="14" ry="16" fill="#F4F8FC" /><path d="M62 48 H138 Q142 56 134 56 H66 Q58 56 62 48Z" fill="#241E2E" /><path d="M74 50 L71 10 Q100 4 129 10 L126 50Z" fill="#2E2638" /><path d="M73 38 Q100 44 127 38 V48 H74Z" fill="#B8323F" /></>,
+    front: <><path d="M70 146 Q100 156 130 146 M72 160 Q100 170 128 160" stroke="#2E5A8E" strokeWidth="3" fill="none" strokeLinecap="round" /><path d="M64 126 Q100 144 136 126" stroke="#6AB8E8" strokeWidth="7" fill="none" /><path d="M100 136 L82 126 V148Z M100 136 L118 126 V148Z" fill="#6AB8E8" stroke="#2F7AB0" strokeWidth="2" strokeLinejoin="round" /><circle cx="100" cy="136" r="4.500" fill="#2F7AB0" /><path d="M136 130 Q168 140 160 166 Q152 190 196 192" stroke="#6AB8E8" strokeWidth="4" fill="none" strokeLinecap="round" /></>,
+  },
+  // La Fée aux gros yeux : yeux immenses, chignon, lampe et papillons de nuit
+  'µ': {
+    body: '#6A4A7E', belly: '#8A6AA0', head: '#F2CDB0', eye: '#3A2A5E',
+    back: <><path d="M56 118 Q8 104 14 60 Q42 62 62 100Z M144 118 Q192 104 186 60 Q158 62 138 100Z" fill="#D8CCE8" opacity="0.850" stroke="#A892C0" strokeWidth="2" /><path d="M58 134 Q22 136 20 164 Q44 166 62 148Z M142 134 Q178 136 180 164 Q156 166 138 148Z" fill="#E8E0F2" opacity="0.850" stroke="#A892C0" strokeWidth="2" /></>,
+    top: <><circle cx="100" cy="34" r="17" fill="#A8542E" /><path d="M52 90 Q44 44 100 40 Q156 44 148 90 L140 100 H60Z" fill="#A8542E" /></>,
+    under: <><path d="M56 78 Q58 46 100 46 Q142 46 144 78 Q128 56 100 60 Q72 56 56 78Z" fill="#B8643A" /><circle cx="78" cy="86" r="21" fill="#FFFFFF" stroke="#C89A7A" strokeWidth="1.500" /><circle cx="122" cy="86" r="21" fill="#FFFFFF" stroke="#C89A7A" strokeWidth="1.500" /><circle cx="80" cy="85" r="14" fill="#9AC8B8" /><circle cx="120" cy="85" r="14" fill="#9AC8B8" /></>,
+    face: <path d="M97 104 q3 3 6 0" stroke="#B87A5A" strokeWidth="2.500" fill="none" strokeLinecap="round" />,
+    front: <><path d="M76 124 Q100 138 124 124 L128 134 Q100 150 72 134Z" fill="#F4F1EA" stroke="#D8CEDE" strokeWidth="1.500" /><circle cx="100" cy="137" r="5" fill="#4E8A4A" /><circle cx="150" cy="146" r="26" fill="#F8E08A" opacity="0.400" /><path d="M138 170 H162 L158 160 H142Z" fill="#B8862A" /><path d="M142 160 Q136 144 150 132 Q164 144 158 160Z" fill="#FFF6D0" stroke="#D8B45A" strokeWidth="2" /><path d="M150 156 Q144 148 150 140 Q156 148 150 156Z" fill="#F0852E" /><g>{[[168, 128, '#B8C2D0', 20], [128, 126, '#C8543F', -20], [178, 154, '#5EA08A', 60], [40, 148, '#B8C2D0', -30]].map(([cx, cy, c, r]) => <g key={`${cx}`} transform={`translate(${cx} ${cy}) rotate(${r})`}><path d="M0 0 Q-9 -9 -8 2 Q-5 7 0 2 Q5 7 8 2 Q9 -9 0 0Z" fill={String(c)} stroke="#4A3A5E" strokeWidth="1" /><path d="M0 -3 V5" stroke="#4A3A5E" strokeWidth="1.800" strokeLinecap="round" /></g>)}</g></>,
+  },
+  // La Stryge de Notre-Dame : pierre grise, ailes, cornes, langue tirée, accoudée à la balustrade
+  '⌂': {
+    body: '#8E8C94', belly: '#A4A2AA', head: '#9A98A0', eye: '#2A2A34',
+    back: <path d="M58 122 Q18 128 4 62 Q22 70 28 60 Q38 80 48 70 Q54 88 66 92Z M142 122 Q182 128 196 62 Q178 70 172 60 Q162 80 152 70 Q146 88 134 92Z" fill="#74727C" stroke="#56545E" strokeWidth="2" strokeLinejoin="round" />,
+    top: <><path d="M70 54 Q56 34 62 12 Q76 26 88 46Z M130 54 Q144 34 138 12 Q124 26 112 46Z" fill="#74727C" stroke="#56545E" strokeWidth="2" strokeLinejoin="round" /><path d="M58 78 Q30 66 26 50 Q46 50 64 64Z M142 78 Q170 66 174 50 Q154 50 136 64Z" fill="#9A98A0" stroke="#74727C" strokeWidth="2" /></>,
+    under: <><path d="M64 70 Q80 60 94 74 M136 70 Q120 60 106 74" stroke="#5E5C66" strokeWidth="6" fill="none" strokeLinecap="round" /><path d="M70 112 l6 5 M132 56 l-7 7 l3 7" stroke="#74727C" strokeWidth="2" fill="none" /></>,
+    face: <><path d="M94 82 Q88 100 96 103 H104 Q112 100 106 82Z" fill="#86848E" stroke="#5E5C66" strokeWidth="1.800" /><path d="M78 110 Q100 118 122 110" stroke="#3E3C46" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M94 114 V126 Q100 134 106 126 V114Z" fill="#B87A7E" stroke="#8A5258" strokeWidth="1.500" /></>,
+    front: <><path d="M14 168 H186 V182 H14Z" fill="#C9C2B2" stroke="#9A927E" strokeWidth="2" /><g fill="#D8D0BE" stroke="#9A927E" strokeWidth="2">{[22, 54, 86, 118, 150].map((x) => <path key={x} d={`M${x} 200 V190 Q${x + 14} 176 ${x + 28} 190 V200`} />)}</g><path d="M52 170 Q48 146 66 126 Q72 118 80 124 Q76 140 74 170Z M148 170 Q152 146 134 126 Q128 118 120 124 Q124 140 126 170Z" fill="#9A98A0" stroke="#74727C" strokeWidth="2" /><path d="M26 168 q6 -12 14 0Z M160 168 q8 -9 14 0Z" fill="#6A9A5E" /></>,
+  },
+  // Le Fantôme de l'Opéra : demi-masque, cape doublée de rouge, rose et partition
+  '♩': {
+    body: '#241E2E', belly: '#F4F1EA', head: '#E2C8A8', eye: '#3A1E1E',
+    back: <><path d="M56 112 Q14 130 8 200 H192 Q186 130 144 112 Q100 132 56 112Z" fill="#241E2E" /><path d="M60 118 Q34 140 34 200 H166 Q166 140 140 118 Q100 134 60 118Z" fill="#A82A38" /></>,
+    top: <path d="M46 120 L52 84 L76 110Z M154 120 L148 84 L124 110Z" fill="#241E2E" stroke="#4A3E58" strokeWidth="2" strokeLinejoin="round" />,
+    under: <><path d="M54 80 Q54 40 100 40 Q146 40 146 80 Q132 56 104 56 Q74 54 54 80Z" fill="#1A1622" /><path d="M100 58 Q142 54 145 84 Q144 104 126 110 Q112 108 108 98 Q100 100 100 94Z" fill="#FFFFFF" stroke="#C8C2D0" strokeWidth="2" /><ellipse cx="120" cy="84" rx="12" ry="12" fill="#E4DEE8" /></>,
+    front: <><path d="M82 124 L100 134 L118 124 V144 L100 136 L82 144Z" fill="#A82A38" stroke="#701A26" strokeWidth="1.500" strokeLinejoin="round" /><path d="M66 126 L92 176 L78 180 Q58 160 58 134Z M134 126 L108 176 L122 180 Q142 160 142 134Z" fill="#241E2E" /><g fill="#241E2E"><circle cx="100" cy="150" r="2.500" /><circle cx="100" cy="162" r="2.500" /></g><path d="M146 176 Q152 156 148 136" stroke="#3E7A3E" strokeWidth="4" fill="none" strokeLinecap="round" /><path d="M150 160 q12 -8 16 2 q-8 8 -16 -2Z" fill="#4E8A4A" /><circle cx="148" cy="128" r="12" fill="#C8323F" /><path d="M141 128 q7 -8 13 -1 q-1 7 -7 5 q-3 -3 1 -5" stroke="#7A1420" strokeWidth="2" fill="none" strokeLinecap="round" /><g transform="rotate(-8 46 164)"><rect x="28" y="144" width="36" height="42" rx="2" fill="#FFFDF2" stroke="#C8BC9A" strokeWidth="2" /><path d="M33 154 H59 M33 159 H59 M33 169 H59 M33 174 H59" stroke="#9A927C" strokeWidth="1.300" /><path d="M40 160 v-8 M50 174 v-8" stroke="#241E2E" strokeWidth="1.800" /><circle cx="38.500" cy="160" r="2.500" fill="#241E2E" /><circle cx="48.500" cy="174" r="2.500" fill="#241E2E" /></g></>,
+  },
+  // La Lune de Méliès : visage de carton crémeux, fusée dans l'œil, étoiles, nuage et ciseaux
+  '◐': {
+    body: '#5A6AA0', belly: '#7A8AC0', head: '#F6ECC8', eye: '#4A3E2A',
+    back: <><circle cx="100" cy="86" r="62" fill="#F2E2A8" opacity="0.350" /><g fill="#F2D27A">{[[20, 40, 0], [180, 44, 12], [14, 116, 20], [186, 120, 0]].map(([cx, cy, r]) => <path key={`${cx}-${cy}`} transform={`translate(${cx} ${cy}) rotate(${r})`} d="M0 -10 L2.800 -3 L10 -3 L4.300 1.600 L6.200 9 L0 4.800 L-6.200 9 L-4.300 1.600 L-10 -3 L-2.800 -3Z" />)}</g></>,
+    under: <><circle cx="100" cy="88" r="48" fill="#F6ECC8" stroke="#D8C68E" strokeWidth="3" /><g fill="#E8D8A2"><circle cx="76" cy="58" r="7" /><circle cx="98" cy="50" r="4" /><circle cx="64" cy="108" r="6" /><circle cx="134" cy="112" r="5" /></g></>,
+    face: <><path d="M100 84 Q92 100 98 103 H104" stroke="#C8B070" strokeWidth="3" fill="none" strokeLinecap="round" /><circle cx="120" cy="84" r="13" fill="#E8D8A2" stroke="#C8B070" strokeWidth="2" /><g transform="rotate(38 120 84)"><path d="M111 84 V50 Q111 36 120 36 Q129 36 129 50 V84Z" fill="#8A929E" stroke="#4A525E" strokeWidth="2.500" /><path d="M111 52 H129 M111 74 H129" stroke="#4A525E" strokeWidth="2" /><circle cx="120" cy="63" r="4" fill="#CFE8F2" stroke="#4A525E" strokeWidth="1.500" /></g><path d="M110 96 q-4 9 0 12 q5 -2 0 -12Z" fill="#8AC0E0" /></>,
+    front: <><path d="M20 200 Q12 180 34 178 Q40 160 62 168 Q76 154 98 166 Q118 152 136 168 Q160 160 166 178 Q188 180 180 200Z" fill="#FFFFFF" stroke="#D0D8E8" strokeWidth="2" /><g transform="rotate(20 154 152)" stroke="#6A727E" strokeWidth="4" fill="none" strokeLinecap="round"><path d="M146 128 L160 160 M164 128 L150 160" /><circle cx="146" cy="167" r="7" stroke="#B8323F" /><circle cx="164" cy="167" r="7" stroke="#B8323F" /></g></>,
+  },
   // ───── Gardiens chinois (HSK 1 — Royaumes combattants, bêtes du Classique des monts et des mers) ─────
   // Nian : bête du Nouvel An, rouge, corne unique, crinière dorée, pétards
   年: {
@@ -2707,7 +2775,7 @@ export function BossCreature({ glyph, mood = 'idle', size = 180, title }: { glyp
       {sp.under}
       <Eyes mood={mood} color={sp.eye ?? INK} />
       {sp.face}
-      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È', 'à', 'è', 'ô', 'î', 'æ', 'Ï', '&', '÷', '≈', '↑', '№'].includes(glyph) && <Mouth mood={mood} />}
+      {!['河', '天', '鶴', '獏', '해', '범', '용', '두', '까', '삼', '탈', '봉', '백', '산', '록', '변', '업', '억', '강', '개', '연', '목', '마', '생', '종', '적', '처', '단', '毕', '¡', 'ß', '♔', '♟', '♕', '♢', '♤', '♡', '♘', '♖', '☾', '✠', '❖', '✥', '☄', '♛', '⚔', '☤', '♨', '⚒', '❀', '⚜', '☽', '✹', '✵', '✶', '❈', '❁', 'ب', 'ح', 'ل', 'ر', 'È', 'à', 'è', 'ô', 'î', 'æ', 'Ï', '&', '÷', '≈', '↑', '№', '⌂'].includes(glyph) && <Mouth mood={mood} />}
       {sp.front}
     </svg>
   );

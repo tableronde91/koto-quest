@@ -27,7 +27,7 @@ describe('Français : préparer le DELF', () => {
     expect(me.preferences).toMatchObject({ studyLanguage: 'fr', targetLevel: 'DELFA1' });
     const path = (await agent.get('/api/path/DELFA1').expect(200)).body;
     expect(path.level).toMatchObject({ code: 'DELFA1', region: 'Val de Loire' });
-    expect(path.levels.map((l: any) => l.code)).toEqual(['DELFA1', 'DELFA2', 'DELFB1', 'DELFB2', 'DALFC1']);
+    expect(path.levels.map((l: any) => l.code)).toEqual(['DELFA1', 'DELFA2', 'DELFB1', 'DELFB2', 'DALFC1', 'DALFC2']);
     expect(path.worlds).toHaveLength(9);
     expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['À', 'Ê', 'È', 'Œ', 'Â', 'Ô', 'Î', 'Û']);
     expect(path.worlds.at(-1)).toMatchObject({ slug: 'delfa1-final', exam: { slug: 'delfa1-official' } });
@@ -50,7 +50,7 @@ describe('Français : préparer le DELF', () => {
     expect(s.questions.length).toBeGreaterThan(5);
 
     const reading = (await agent.get('/api/reading').expect(200)).body;
-    expect(reading.stories.map((x: any) => x.slug)).toEqual(['petit-chaperon-rouge', 'le-chat-botte', 'les-fees', 'cendrillon', 'petit-poucet', 'barbe-bleue', 'riquet-a-la-houppe', 'belle-au-bois-dormant', 'peau-d-ane', 'souhaits-ridicules', 'la-belle-et-la-bete', 'l-oiseau-bleu', 'la-chatte-blanche', 'l-adroite-princesse', 'la-biche-au-bois', 'micromegas', 'la-chienne-de-la-reine', 'le-prince-cheri', 'jeannot-et-colin']);
+    expect(reading.stories.map((x: any) => x.slug)).toEqual(['petit-chaperon-rouge', 'le-chat-botte', 'les-fees', 'cendrillon', 'petit-poucet', 'barbe-bleue', 'riquet-a-la-houppe', 'belle-au-bois-dormant', 'peau-d-ane', 'souhaits-ridicules', 'la-belle-et-la-bete', 'l-oiseau-bleu', 'la-chatte-blanche', 'l-adroite-princesse', 'la-biche-au-bois', 'micromegas', 'la-chienne-de-la-reine', 'le-prince-cheri', 'jeannot-et-colin', 'la-venus-d-ille', 'la-fee-aux-gros-yeux', 'la-chevre-de-monsieur-seguin', 'l-homme-a-la-cervelle-d-or']);
     await agent.get('/api/reading/chapters/suesser-brei-1').expect(404);
     const ch = content('reading/stories.json').stories.find((x: any) => x.slug === 'les-fees').chapters[0];
     const r = (await agent.post('/api/reading/chapters/les-fees-1/complete').send({ answers: ch.questions.map((q: any) => q.answer) }).expect(201)).body;
@@ -156,10 +156,23 @@ describe('Français : préparer le DELF', () => {
     expect(exam.exam.durationMin).toBe(240);
   });
 
+  it('DALF C2 : 24 leçons, huit gardiens et un examen blanc de 45 questions en 240 minutes', async () => {
+    const { agent } = await signUpFrench(ctx);
+    const path = (await agent.get('/api/path/DALFC2').expect(200)).body;
+    expect(path.level).toMatchObject({ code: 'DALFC2', region: 'Paris romantique' });
+    expect(path.worlds.slice(0, 8).map((w: any) => w.boss.glyph)).toEqual(['∂', '∴', '∆', '@', 'µ', '⌂', '♩', '◐']);
+    expect(path.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons))).toHaveLength(24);
+    expect(path.worlds.at(-1)).toMatchObject({ slug: 'dalfc2-final', exam: { slug: 'dalfc2-official' } });
+    const exam = (await agent.post('/api/exams/dalfc2-official/start').expect(201)).body;
+    expect(content('exams/dalfc2.json').parts.flatMap((p: any) => p.questions).length).toBeGreaterThanOrEqual(60);
+    expect(exam.questions).toHaveLength(45);
+    expect(exam.exam.durationMin).toBe(240);
+  });
+
   it('contenu : aucun sens en double, dessins de gardiens et saga présents', () => {
     const meanings: string[] = [];
     const boss = readFileSync(resolve(__dirname, '../../web/src/components/BossCreature.tsx'), 'utf8');
-    for (const [code, glyph] of [['DELFA1', 'É'], ['DELFA2', 'Ç'], ['DELFB1', 'Æ'], ['DELFB2', 'Q'], ['DALFC1', 'Œ']] as const) {
+    for (const [code, glyph] of [['DELFA1', 'É'], ['DELFA2', 'Ç'], ['DELFB1', 'Æ'], ['DELFB2', 'Q'], ['DALFC1', 'Œ'], ['DALFC2', 'Ê']] as const) {
       const level = content(`${code.toLowerCase()}/${code.toLowerCase()}.json`);
       const items = level.worlds.flatMap((w: any) => w.chapters.flatMap((c: any) => c.lessons.flatMap((l: any) => l.items)));
       expect(items.length).toBeGreaterThan(200);
