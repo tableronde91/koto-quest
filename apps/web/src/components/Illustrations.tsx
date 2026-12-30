@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import type { AvatarConfig } from '@koto/shared';
 import { Avatar } from './Avatar';
+import { Koto } from './Koto';
 import { T } from '../i18n';
 
 /**
@@ -37,7 +38,7 @@ function FallingPetals({ count = 7, width = 400, height = 300 }: { count?: numbe
   );
 }
 
-/** Scène d'accueil : mont, torii, branche de cerisier et le personnage qui salue. */
+/** Scène d'accueil : mont, torii, branche de cerisier le personnage et Koto qui saluent. */
 export function HeroScene({ avatar }: { avatar: AvatarConfig }) {
   return (
     <div className="relative mx-auto aspect-[4/3] md:mx-0 w-full max-w-md" aria-hidden="true">
@@ -77,7 +78,15 @@ export function HeroScene({ avatar }: { avatar: AvatarConfig }) {
         </motion.div>
       </motion.div>
       <motion.div
-        className="absolute left-[44%] top-[44%] rounded-2xl bg-surface px-3 py-2 shadow-md"
+        className="absolute bottom-[1%] right-[4%] w-[36%]"
+        initial={{ y: 30, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ delay: 0.4, type: 'spring', stiffness: 160, damping: 14 }}
+      >
+        <Koto pose="salut" className="w-full" />
+      </motion.div>
+      <motion.div
+        className="absolute left-[29%] top-[31%] rounded-2xl bg-surface px-3 py-2 shadow-md"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ delay: 0.7, type: 'spring' }}
@@ -86,35 +95,6 @@ export function HeroScene({ avatar }: { avatar: AvatarConfig }) {
         <span lang="ja" className="jp text-xl font-bold">こんにちは！</span>
       </motion.div>
     </div>
-  );
-}
-
-/** Chat endormi : état vide « rien à réviser ». */
-export function SleepingCat({ className = '' }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 220 140" className={className} aria-hidden="true">
-      <ellipse cx="110" cy="122" rx="86" ry="10" fill="var(--surface-2)" />
-      <path d="M40 116 C30 70 90 52 130 64 C170 74 186 100 176 118Z" fill={GOLD} />
-      <path d="M60 112 C40 112 34 96 50 92" stroke={GOLD} strokeWidth="12" fill="none" strokeLinecap="round" />
-      <circle cx="152" cy="92" r="24" fill={GOLD} />
-      <path d="M134 76 L138 58 L150 72Z M160 70 L170 56 L172 76Z" fill={GOLD} />
-      <path d="M142 94 Q146 98 150 94 M158 94 Q162 98 166 94" stroke={INK} strokeWidth="2.5" fill="none" strokeLinecap="round" />
-      <path d="M90 82 Q100 76 110 82 M80 96 Q92 90 104 96" stroke="#B8803A" strokeWidth="4" fill="none" strokeLinecap="round" opacity={0.6} />
-      {['Z', 'z', 'z'].map((z, i) => (
-        <motion.text
-          key={i}
-          x={184 + i * 10}
-          y={60 - i * 14}
-          fontSize={18 - i * 3}
-          fontWeight="700"
-          fill="var(--ink-soft)"
-          animate={{ opacity: [0, 1, 0], y: [60 - i * 14, 50 - i * 14] }}
-          transition={{ duration: 2.4, repeat: Infinity, delay: i * 0.5 }}
-        >
-          {z}
-        </motion.text>
-      ))}
-    </svg>
   );
 }
 

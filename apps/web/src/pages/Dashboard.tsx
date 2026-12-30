@@ -2,6 +2,7 @@ import { Link } from 'react-router';
 import { motion } from 'motion/react';
 import { CountUp, Flame, SpeechBubble } from '../components/Celebrate';
 import { Avatar } from '../components/Avatar';
+import { Koto } from '../components/Koto';
 import { Coins } from './Character';
 import { useAchievements, useDashboard } from '../api/hooks';
 import { Medal } from '../components/Achievements';
@@ -67,7 +68,8 @@ export function DashboardPage() {
       </section>
 
       {/* Action principale : une seule chose à faire maintenant */}
-      <section aria-label={T("Prochaine étape")} className="relative overflow-hidden rounded-3xl bg-ink p-6 text-paper sm:p-8">
+      <section aria-label={T("Prochaine étape")} className="relative overflow-hidden rounded-3xl bg-ink p-6 text-paper sm:p-8 sm:pr-48">
+        <Koto pose={hasReviews ? 'reflexion' : d.nextLesson ? 'lecture' : 'fete'} className="absolute bottom-3 right-6 hidden w-36 sm:block" />
         <span aria-hidden="true" className="jp pointer-events-none absolute -right-4 -top-10 select-none text-[11rem] font-black leading-none opacity-10">
           {hasReviews ? D('review') : D('learn')}
         </span>

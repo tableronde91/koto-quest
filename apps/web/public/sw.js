@@ -1,5 +1,5 @@
 /* Service Worker Koto Quest : cache de l'interface + notifications push. */
-const CACHE = 'koto-shell-v1';
+const CACHE = 'koto-shell-v2';
 const SHELL = ['/', '/manifest.webmanifest', '/icons/icon-192.png'];
 
 self.addEventListener('install', (event) => {

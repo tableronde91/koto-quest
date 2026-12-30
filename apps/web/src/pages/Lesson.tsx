@@ -10,6 +10,7 @@ import { ErrorBox, Jp, SpeakButtons, Spinner } from '../components/ui';
 import { MASTERY_LABEL, kindLabelOf } from '../lib/format';
 import { Avatar } from '../components/Avatar';
 import { Cheer, Confetti, Stamp } from '../components/Celebrate';
+import { Koto } from '../components/Koto';
 import { T } from '../i18n';
 import { langOf } from '../lib/format';
 import { ArabicToggles } from '../components/ArabicToggles';
@@ -170,8 +171,9 @@ function LessonDone({ lesson, completion, mini, avatar }: { lesson: LessonDto; c
   return (
     <div className="flex flex-col items-start gap-6 py-6">
       <Confetti count={completion.perfect ? 60 : 36} />
-      <div className="flex items-end gap-4">
+      <div className="flex flex-wrap items-end gap-4">
         <Cheer><Avatar config={avatar} size={110} /></Cheer>
+        <Cheer><Koto pose="fete" className="w-28 sm:w-32" /></Cheer>
       <Stamp className="jp text-8xl font-black text-ko">{completion.perfect ? D('perfect') : D('done')}</Stamp>
       </div>
       <h1 className="text-4xl">{completion.perfect ? T("Sans faute !") : T("Leçon terminée")}</h1>

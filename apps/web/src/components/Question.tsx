@@ -1,4 +1,5 @@
 import { useDecor } from './StudyLanguage';
+import { Koto } from './Koto';
 import { ReactNode, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { TIMEOUT_ANSWER, fillBlank, hasBlank } from '@koto/learning-engine';
@@ -174,7 +175,10 @@ export function Question({ question: q, furigana, onDone, onResult, initialResul
             aria-live="polite"
           >
             {result.correct && <FloatingXp amount={result.xpGained} />}
-            <Hanko correct={result.correct} />
+            <div className="flex flex-col items-center gap-2">
+              <Hanko correct={result.correct} />
+              <Koto pose={result.correct ? 'fete' : 'encouragement'} className="w-16 sm:w-20" />
+            </div>
             <div className="min-w-0">
               <p className="text-xl font-bold">{result.correct ? T("Bonne réponse !") : result.timedOut ? T("Temps écoulé !") : T("Pas tout à fait.")}</p>
               {!result.correct && q.type !== 'matching' && (

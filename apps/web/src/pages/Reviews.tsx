@@ -8,8 +8,8 @@ import { useReviewSummary } from '../api/hooks';
 import { Question } from '../components/Question';
 import { QuizRunner, RunSummary } from '../components/QuizRunner';
 import { ErrorBox, PageTitle, Spinner } from '../components/ui';
-import { Stamp } from '../components/Celebrate';
-import { SleepingCat } from '../components/Illustrations';
+import { Cheer, Stamp } from '../components/Celebrate';
+import { Koto } from '../components/Koto';
 import { T } from '../i18n';
 
 export function ReviewsPage() {
@@ -27,7 +27,7 @@ export function ReviewsPage() {
         </div>
       ) : (
         <div className="flex flex-col gap-4 rounded-3xl border-2 border-dashed border-line p-6 sm:flex-row sm:items-center">
-          <SleepingCat className="w-40 shrink-0" />
+          <Koto pose="dodo" className="w-36 shrink-0" />
           <div>
           <p className="text-xl font-bold">{T("Rien à réviser pour l’instant.")}</p>
           <p className="mt-1 text-ink-soft">
@@ -60,7 +60,12 @@ export function ReviewSessionPage({ me }: { me: MeDto }) {
   if (summary || session.questions.length === 0)
     return (
       <div className="flex flex-col items-start gap-5 py-6">
-        {summary ? <Stamp className="jp text-8xl font-black text-ko">{D('reviewStamp')}</Stamp> : <SleepingCat className="w-52" />}
+        {summary ? (
+          <div className="flex flex-wrap items-end gap-4">
+            <Cheer><Koto pose="fete" className="w-36" /></Cheer>
+            <Stamp className="jp text-8xl font-black text-ko">{D('reviewStamp')}</Stamp>
+          </div>
+        ) : <Koto pose="dodo" className="w-44" />}
         <h1 className="text-4xl">{summary ? T("Révision terminée") : T("Aucune révision due")}</h1>
         {summary && <p className="text-lg">{T("{0}/{1} bonnes réponses · +{2} XP", [summary.correct , summary.total , summary.xp ])}</p>}
         <div className="flex gap-3">

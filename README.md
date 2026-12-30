@@ -295,6 +295,10 @@ L'application existe en **français** (langue source) et en **anglais**. On choi
 - Les **Réglages** gardent ce qui concerne l'application : défis dans la journée, langue et affichage, compte et données.
 - Appli mobile : onglet **Profil** (人) à la place de Réglages ; les réglages s'ouvrent depuis le bouton « 設 Réglages » du profil.
 
+## Mascotte et logo
+
+Koto, le panda roux, est la mascotte. Ses six poses (`salut`, `lecture`, `fete`, `reflexion`, `encouragement`, `dodo`) sont dans `apps/web/src/components/kotoPoses.ts` et s'affichent avec `<Koto pose="…" />` (`Koto.tsx`) : page de bienvenue, accueil, correction des exercices, fin de leçon et de révision, « rien à réviser ». `public/icons/logo.svg` est le logo complet, dont `npm run icons -w @koto/web` tire les PNG ; `icon.svg` est la version à grosse tête pour l'onglet et les petits formats. Les icônes de l'application mobile n'ont pas encore changé.
+
 ## Amis
 
 - Dans **Profil → Mes amis** : ajout par code de duelliste (`KQ-XXXXXX`) ou par nom, demande à accepter (alerte « X veut devenir ton ami » partout dans l'application), demandes croisées acceptées automatiquement.
